@@ -181,9 +181,11 @@ done
 
 To analyse the data files created from running the above bash script the momentum and z distribution were initially plotted for each of the thickness values, 
 
-<details>
 
+<details>
 <summary>momentum_v_z.gpl</summary>
+
+
 ```
 # Load styles
 load "./nature.journal"
@@ -243,7 +245,6 @@ p 'P_mean_versus_z.txt' u 1:2 w l notitle
 
 exit
 ```
-
 </details>
 
 The figures below show the stopping efficiency versus the degrader thickness for each of the degrader materials, each of the materials show a distribution of efficiency over specific degrader thickness values. The peak efficiency values are similar for each being approximately 0.8, the main difference is the width of the distribution. Mylar has the largest distribution, this suggests there are more values of degrader thickness for mylar that stops the muons within the cell than graphite and silver.
@@ -265,3 +266,4 @@ The figures below show the stopping efficiency versus the degrader thickness for
 # Choosing cell dimensions 
 ## Cell radius 
 ## Cell length
+```
