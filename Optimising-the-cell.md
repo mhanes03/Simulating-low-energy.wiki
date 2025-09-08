@@ -470,11 +470,13 @@ The figures below show the stopping efficiency versus the degrader thickness for
 
 <img width="890" height="440" alt="stopping_efficiency_v_thickness" src="https://github.com/user-attachments/assets/980f87c5-6247-4c5f-bba1-b418fee21b72" />
 
-The figures below show the average stopping distance versus the thickness, this plot is useful because it enables you to read off a desired average stopping distance and able to pick the thickness range which could achieve this. For example the plots above show 
+The figures below show the average stopping distance versus the thickness, this plot is useful because it enables you to read off a desired average stopping distance and able to pick the thickness range which could achieve this. For example the plots above show the thickness needed for a stopping efficiency but though two thickness values have the same stopping efficiency they will stop the muons in different parts of the cell. For mylar both thicknesses ~0.5 mm and ~0.8 mm have efficiency values close ~50 % but when looking at the plots below their average stopping distances were towards the end of the cell for ~0.5 mm and nearer the start for ~0.8 mm. 
+
 <img width="1005" height="449" alt="avg_stopping_dist_v_thickness" src="https://github.com/user-attachments/assets/a9e18caf-3b82-47db-9adf-d04f4b68d1dd" />
 
+The gifs below show for each degrader material the z stopping distribution as a function of thickness, where the muons is stopped is important for when adding the electric and picking where to place the electric field, as different thicknesses may be better for different placements. For each of the degraders as the thickness increases the stopping distribution moves closer to behind the degrader, this suggests that if the electric field is placed closer to the degrader the thicker you may want the degrader and vice versa, as you would want the electric field where the muons begin to slow down.
 ### Graphite
-![z_stop_new (2)](https://github.com/user-attachments/assets/5f4cb0a9-dbc5-45e3-8ba3-aed98c76a2b2)
+![z_stop_new (2)](https://github.com/user-attachments/assets/5f4cb0a9-dbc5-45e3-8ba3-aed98c76a2b2) 
 
 ### Mylar
 ![z_stop_new (3)](https://github.com/user-attachments/assets/c31b0d86-246d-43fd-b981-86c6113097ce)
