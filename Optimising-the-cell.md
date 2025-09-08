@@ -1,5 +1,5 @@
 # Optimising the cell 
-To optimise the cell first the degrader material and thickness were chosen, then the cell radius was altered and as the cell length was altered the density of helium was taken into consideration. The magnitude of the magnitude of the magnetic field was also considered while changing the cell radius. The input file run for these simulations is shown below in high_energy.g4bl. 
+To optimise the cell first the degrader material and thickness were chosen, then the cell radius was altered and as the cell length was altered the density of helium was taken into consideration. The magnitude of the magnetic field was also considered while changing the cell radius. The input file run for these simulations is shown below in high_energy.g4bl. 
 
 <details>
 <summary>high_energy.g4bl</summary>
@@ -140,11 +140,51 @@ enddo
 
 # Choosing degrader material and thickness 
 
-The materials chosen to sample were mylar, silver, and graphite
+The materials chosen to sample were mylar, silver, and graphite. The thickness of the degraders was sampled between 0.01 mm and 1 mm in steps of 0.01 mm by utilising the bash script sample_thickness.sh : 
+<details>
+<summary>sample_thickness.sh</summary>
+
+```
+# !/bin/sh
+# this bash script samples the thickness of the degrader between 0.01 mm and 1 mmm in
+# steps of 0.01 mm
+
+for thickness in $(seq 0.01 0.01 1)
+do 
+    # makes directory for thickness
+    mkdir $thickness
+
+    # coping the input file into the directory corresponds to thickness being run
+    cp -r ./high_energy.g4bl ../BEAM_100K.txt ./$thickness
+
+    # moves into the directory for thickness being sampled
+    cd $thickness
+
+    # prints the current working directory
+    pwd 
+
+    # prints which thickness the simulation is being run with 
+    echo "Running simulation for thickness = "$thickness 'mm'
+
+    # runs simulation in the correct thickness directory
+    g4bl high_energy.g4bl degrader_thickness=$thickness > g4_out.txt
+
+    mkdir zntuples
+    mv Z* ./zntuples
+
+    # move to previous directory
+    cd ..
+
+done 
+```
+</details>
 
 
 
+<img width="890" height="440" alt="stopping_efficiency_v_thickness" src="https://github.com/user-attachments/assets/980f87c5-6247-4c5f-bba1-b418fee21b72" />
 
+
+<img width="1005" height="449" alt="avg_stopping_dist_v_thickness" src="https://github.com/user-attachments/assets/a9e18caf-3b82-47db-9adf-d04f4b68d1dd" />
 
 # Choosing cell dimensions 
 ## Cell radius 
