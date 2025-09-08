@@ -179,7 +179,74 @@ done
 ```
 </details>
 
-The figures below show the stopping efficiency versus the degrader thickness for each of the degrader materials, each of the materials show a distribution of efficiency over specific degrader thickness values. The peak efficiency values are similar for each being approximately 0.8, the main difference is the width of the distribution. Mylar has the largest distribution, this suggests there are more values of degrader thickness for mylar that stops the muons within the cell. 
+To analyse the data files created from running the above bash script the momentum and z distribution were initially plotted for each of the thickness values, 
+
+<details>
+
+<summary>momentum_v_z.gpl</summary>
+```
+# Load styles
+load "./nature.journal"
+load "./bluegold-sl.colour"
+
+set format y '%1.0f'
+set format x '%1.0f'
+
+cd 'zntuples' 
+
+################################ Each of the z binned ##############################
+
+set term pdfcairo
+set autoscale
+set key top left
+
+# Set axis labels
+set xlabel "|P| (MeV/c)"
+set ylabel "Counts"
+set style fill solid 0.5 
+
+# using autoscale
+files(n) = sprintf('Z%d.txt', n)
+do for [i=10:510:10] {set output sprintf('%d.pdf', i) 
+p files(i) u (sqrt(($4)**2+($5)**2+($6)**2)) bins=25 w boxes title sprintf('z = %d mm', i)}
+
+######################################### Gif ##########################################
+
+set term gif animate delay 50 loop 0 
+
+set output 'momentum_distr.gif'
+set style fill solid 0.5 
+
+set xlabel "|P| (MeV/c)"
+set ylabel 'Counts'
+
+# using autoscale
+files(n) = sprintf('Z%d.txt', n)
+
+#do for [i=10:510:10] {p files(i) u (sqrt(($4)**2+($5)**2+($6)**2)) bins=25 w boxes title sprintf('z = %d', i)}
+
+# with scales defined 
+do for [i=10:510:10] {p[0:32.5][0:120] files(i) u (sqrt(($4)**2+($5)**2+($6)**2)) bins=25 w boxes title sprintf('z = %d mm', i)}
+
+cd '..'
+
+############################ Mean momentum versus z ####################################
+
+set term pdfcairo
+set autoscale
+
+set xlabel 'z (mm)'
+set ylabel '|P_{avg}| (MeV/c)'
+
+set output 'mean_momentum_v_z_lines.pdf'
+p 'P_mean_versus_z.txt' u 1:2 w l notitle 
+
+exit
+```
+
+</details>
+
+The figures below show the stopping efficiency versus the degrader thickness for each of the degrader materials, each of the materials show a distribution of efficiency over specific degrader thickness values. The peak efficiency values are similar for each being approximately 0.8, the main difference is the width of the distribution. Mylar has the largest distribution, this suggests there are more values of degrader thickness for mylar that stops the muons within the cell than graphite and silver.
 
 <img width="890" height="440" alt="stopping_efficiency_v_thickness" src="https://github.com/user-attachments/assets/980f87c5-6247-4c5f-bba1-b418fee21b72" />
 
