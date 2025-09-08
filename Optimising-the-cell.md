@@ -140,6 +140,8 @@ enddo
 
 # Choosing degrader material and thickness 
 
+## Method
+
 The materials chosen to sample were mylar, silver, and graphite. The thickness of the degraders were sampled between 0.01 mm and 1 mm in steps of 0.01 mm by utilising the bash script sample_thickness.sh : 
 <details>
 <summary>sample_thickness.sh</summary>
@@ -179,7 +181,8 @@ done
 ```
 </details>
 
-To analyse the data files created from running the above bash script the momentum and z distribution were initially plotted for each of the thickness values, 
+### Momentum distributions
+To analyse the data files created from running the above bash script the momentum distribution was plotted as a function of the z position using the momentum_v_z.gpl script shown below. This script also produced a gif of the momentum distributions to show all the z plots for each thickness, and it produced the plot of average momentum versus z, with the average momentum calculated using the python script find_mean_step.py shown below.
 
 
 <details>
@@ -248,6 +251,49 @@ exit
 </details>
 
 <details>
+<summary>find_mean_step.py</summary>
+
+
+```
+# extracts all the parameters from the zntuple 
+# calculates the mean value of magnitude of the momentum and writes them to a text file 
+# for plotting 
+
+import numpy as np 
+
+# parameters of the cell ran by simulation 
+cell_length = 500
+cell_start = 10
+step = 0.1
+N = 100 
+
+# opens new file for data to be written to 
+open('P_mean_versus_z.txt', 'x')
+
+# loops over each of the zntuples files and extracts the momentum and finds the mean
+for i in range (0, 51, 1):
+  file = 'Z' + str(int(cell_start + 10*i)) + '.txt'
+  x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight,Bx,By,Bz,Ex,Ey,Ez,ProperTime,PathLength,PolX,PolY,PolZ,InitX,InitY,InitZ,InitT,InitKE= np.loadtxt(file, skiprows = 2, unpack=True)
+  
+  # finds the mean and the average value 
+  P = np.sqrt(Px**2 + Py**2 + Pz**2)
+  P_mean = np.mean(P)
+  z = np.mean(z)
+
+  # writes the values to file
+  with open('P_mean_versus_z.txt', 'a') as f:
+  	f.write(str(z) + ' ' + str(P_mean)+'\n')
+
+
+f.close()
+```
+
+</details>
+
+### Stopping distributions
+To evaluate the degraders better the stopping distributions were plotted, these shown where in the cell on average the muons stopped and how many of them were stopped, shown by the stopping efficiency. The stopping_distr.gpl script plots the z stopping distribution for each of the thickness values, using the data from the beamlossntuple which is produced by G4beamline and keeps track of the all the stopped muons and records where they stop. The z_stop_gif.gpl uses all the z stopping distribution plots for each thickness and creates a gif to easily show how they change for each thickness. Whereas stopping_analysis.gpl plots the stopping efficiency for each thickness by using the calculated efficiency from stopping_efficiency.py with the bash script find_efficiency running both of these scripts to produce the plot. 
+
+<details>
 <summary>stopping_distr.gpl</summary>
 
 ```
@@ -306,7 +352,7 @@ n = 0.29
 path(n) = sprintf('%.2f', n)
 
 do for [i=29:100] {cd path(n)
-p[0:515][0:200] '0.001.txt' u 3 bins=50 w boxes title sprintf('thickness = %.2f mm' , i*0.01)
+p[0:515][0:200] 'beamloss.txt' u 3 bins=50 w boxes title sprintf('thickness = %.2f mm' , i*0.01)
 n = n+0.01
 cd '..'}
 
@@ -418,6 +464,7 @@ gnuplot stopping_analysis.gpl
 
 </details>
 
+## Results and analysis
 
 The figures below show the stopping efficiency versus the degrader thickness for each of the degrader materials, each of the materials show a distribution of efficiency over specific degrader thickness values. The peak efficiency values are similar for each being approximately 0.8, the main difference is the width of the distribution. Mylar has the largest distribution, this suggests there are more values of degrader thickness for mylar that stops the muons within the cell than graphite and silver.
 
