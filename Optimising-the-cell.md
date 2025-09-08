@@ -1,9 +1,5 @@
 # Optimising the cell 
-To optimise the cell first the degrader material and thickness were chosen, then the cell radius and length were chosen 
-# Choosing degrader material and thickness 
-
-The materials chosen to sample were mylar, silver, and graphite
-
+To optimise the cell first the degrader material and thickness were chosen, then the cell radius was altered and as the cell length was altered the density of helium was taken into consideration. The magnitude of the magnitude of the magnetic field was also considered while changing the cell radius. The input file run for these simulations is shown below in high_energy.g4bl. 
 
 <details>
 <summary>high_energy.g4bl</summary>
@@ -140,6 +136,14 @@ enddo
 
 ```
 </details>
+
+
+# Choosing degrader material and thickness 
+
+The materials chosen to sample were mylar, silver, and graphite
+
+
+
 
 
 # Choosing cell dimensions 
