@@ -466,11 +466,11 @@ gnuplot stopping_analysis.gpl
 
 ## Results and analysis
 
-The figures below show the stopping efficiency versus the degrader thickness for each of the degrader materials, each of the materials show a distribution of efficiency over specific degrader thickness values. The peak efficiency values are similar for each being approximately 0.8, the main difference is the width of the distribution. Mylar has the largest distribution, this suggests there are more values of degrader thickness for mylar that stops the muons within the cell than graphite and silver.
+The figures below show the stopping efficiency versus the degrader thickness for each of the degrader materials, each of the materials show a distribution of efficiency over specific degrader thickness values. The peak efficiency values are similar for each being approximately 0.8, the main difference is the width of the distribution. Mylar has the largest distribution, this suggests there are more values of degrader thickness for mylar that stops the muons within the cell than graphite and silver. Silver only has stopping efficiency values between approximately 0.1 mm and 0.25 mm this suggests many of the available thickness values will either have a stopping efficiency close to the peak or zero with very little in between. Whereas graphite and mylar have more possible thickness values as they have larger standard deviations, with mylar having the widest distribution. 
 
 <img width="890" height="440" alt="stopping_efficiency_v_thickness" src="https://github.com/user-attachments/assets/980f87c5-6247-4c5f-bba1-b418fee21b72" />
 
-
+The figures below show the average stopping distance versus the thickness, this plot is useful because it enables you to read off a desired average stopping distance and able to pick the thickness range which could achieve this. For example the plots above show 
 <img width="1005" height="449" alt="avg_stopping_dist_v_thickness" src="https://github.com/user-attachments/assets/a9e18caf-3b82-47db-9adf-d04f4b68d1dd" />
 
 ### Graphite
