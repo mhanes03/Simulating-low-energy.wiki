@@ -140,7 +140,7 @@ enddo
 
 # Choosing degrader material and thickness 
 
-The materials chosen to sample were mylar, silver, and graphite. The thickness of the degraders was sampled between 0.01 mm and 1 mm in steps of 0.01 mm by utilising the bash script sample_thickness.sh : 
+The materials chosen to sample were mylar, silver, and graphite. The thickness of the degraders were sampled between 0.01 mm and 1 mm in steps of 0.01 mm by utilising the bash script sample_thickness.sh : 
 <details>
 <summary>sample_thickness.sh</summary>
 
@@ -179,12 +179,21 @@ done
 ```
 </details>
 
-
+The figures below show the stopping efficiency versus the degrader thickness for each of the degrader materials, each of the materials show a distribution of efficiency over specific degrader thickness values. The peak efficiency values are similar for each being approximately 0.8, the main difference is the width of the distribution. Mylar has the largest distribution, this suggests there are more values of degrader thickness for mylar that stops the muons within the cell. 
 
 <img width="890" height="440" alt="stopping_efficiency_v_thickness" src="https://github.com/user-attachments/assets/980f87c5-6247-4c5f-bba1-b418fee21b72" />
 
 
 <img width="1005" height="449" alt="avg_stopping_dist_v_thickness" src="https://github.com/user-attachments/assets/a9e18caf-3b82-47db-9adf-d04f4b68d1dd" />
+
+### Graphite
+![z_stop_new (2)](https://github.com/user-attachments/assets/5f4cb0a9-dbc5-45e3-8ba3-aed98c76a2b2)
+
+### Mylar
+![z_stop_new (3)](https://github.com/user-attachments/assets/c31b0d86-246d-43fd-b981-86c6113097ce)
+
+### Silver
+![z_stop (3)](https://github.com/user-attachments/assets/fbc02379-5e30-47eb-b553-6fbf376fcbbd)
 
 # Choosing cell dimensions 
 ## Cell radius 
