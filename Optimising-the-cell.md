@@ -474,7 +474,7 @@ The figures below show the average stopping distance versus the thickness, this 
 
 <img width="1005" height="449" alt="avg_stopping_dist_v_thickness" src="https://github.com/user-attachments/assets/a9e18caf-3b82-47db-9adf-d04f4b68d1dd" />
 
-The gifs below show for each degrader material the z stopping distribution as a function of thickness, where the muons is stopped is important for when adding the electric and picking where to place the electric field, as different thicknesses may be better for different placements. For each of the degraders as the thickness increases the stopping distribution moves closer to behind the degrader, this suggests that if the electric field is placed closer to the degrader the thicker you may want the degrader and vice versa, as you would want the electric field where the muons begin to slow down.
+The gifs below show for each degrader material the z stopping distribution as a function of thickness, where the muons is stopped is important for when adding the electric and picking where to place the electric field, as different thicknesses may be better for different placements. For each of the degraders as the thickness increases the stopping distribution moves closer to behind the degrader, this suggests that if the electric field is placed closer to the degrader the thicker you may want the degrader and vice versa, as you would want the electric field where the muons begin to slow down. 
 ### Graphite
 ![z_stop_new (2)](https://github.com/user-attachments/assets/5f4cb0a9-dbc5-45e3-8ba3-aed98c76a2b2) 
 
@@ -483,6 +483,7 @@ The gifs below show for each degrader material the z stopping distribution as a 
 
 ### Silver
 ![z_stop (3)](https://github.com/user-attachments/assets/fbc02379-5e30-47eb-b553-6fbf376fcbbd)
+
 
 # Choosing cell dimensions 
 ## Cell radius 
