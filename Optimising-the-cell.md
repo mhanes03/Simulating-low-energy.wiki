@@ -247,6 +247,178 @@ exit
 ```
 </details>
 
+<details>
+<summary>stopping_distr.gpl</summary>
+
+```
+# Load styles
+load "./nature.journal"
+load "./bluegold-sl.colour"
+
+set format y '%1.0f'
+set format x '%1.0f'
+
+################################ Muons stopped by z ############################
+
+set term pdfcairo
+set autoscale 
+
+# Set axis labels
+set xlabel "z (mm)"
+set ylabel "Counts"
+
+set style fill solid 0.5
+
+set output 'muons_stopped_versus_z.pdf'
+
+# plots the z stopping distance distribution
+p 'beamloss.txt' u 3 bins=50 w boxes notitle
+
+exit
+```
+
+
+</details>
+
+<details>
+<summary>z_stop_gif.gpl</summary>
+
+
+```
+# Load styles
+load "./nature.journal"
+load "./bluegold-sl.colour"
+
+set format '%.0f'
+
+set term gif animate delay 50 loop 0 
+set autoscale
+
+set output 'z_stop.gif'
+set style fill solid 0.5 
+
+# Set axis labels
+set xlabel "z (mm)"
+set ylabel "Counts"
+
+# using autoscale
+n = 0.29
+path(n) = sprintf('%.2f', n)
+
+do for [i=29:100] {cd path(n)
+p[0:515][0:200] '0.001.txt' u 3 bins=50 w boxes title sprintf('thickness = %.2f mm' , i*0.01)
+n = n+0.01
+cd '..'}
+
+exit
+```
+
+</details>
+
+
+<details>
+<summary>stopping_analysis.gpl</summary>
+
+
+```
+# Load styles
+load "./nature.journal"
+load "./bluegold-sl.colour"
+
+set term pdfcairo
+set autoscale 
+
+# Set axis labels
+set xlabel "Degrader thickness (mm)"
+set ylabel "Stopping efficiency of muons"
+
+set output 'stopping_efficiency.pdf'
+
+# plots the z stopping distance distribution
+p[0:1][0:1] 'efficiency.txt' u 1:2 w l notitle
+
+exit
+```
+
+</details>
+
+
+<details>
+<summary>stopping_efficiency.py</summary>
+
+
+```
+# extracts all the parameters from the zntuple 
+# calculates the mean value of magnitude of the momentum and writes them to a text file 
+# for plotting 
+
+import numpy as np 
+
+initial_muons = 5000
+
+x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight,Bx,By,Bz,Ex,Ey,Ez,ProperTime,PathLength,PolX,PolY,PolZ,InitX,InitY,InitZ,InitT,InitKE= np.loadtxt('beamloss.txt', skiprows = 2, unpack=True)
+
+stopped_muons = len(z)
+efficiency = stopped_muons/initial_muons
+
+print(efficiency)
+```
+
+</details>
+
+<details>
+<summary>avg_stopp.py</summary>
+
+
+```
+# extracts all the parameters from the zntuple 
+# calculates the mean value of magnitude of the momentum and writes them to a text file 
+# for plotting 
+
+import numpy as np 
+
+initial_muons = 5000
+thickness = change_this
+
+x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight,Bx,By,Bz,Ex,Ey,Ez,ProperTime,PathLength,PolX,PolY,PolZ,InitX,InitY,InitZ,InitT,InitKE= np.loadtxt('0.001.txt', skiprows = 2, unpack=True)
+
+z_avg = np.mean(z)
+
+print(thickness, z_avg)
+```
+
+
+</details>
+
+
+<details>
+<summary>find_efficiency.sh</summary>
+
+
+```
+# !/bin/sh
+for i in $(seq 0.01 0.01 1)
+do
+
+	cd $i 
+	
+	sed 's/change_this/'"$i"'/g' ../stopping_efficiency.py > ./stopping_efficiency.py 
+	python3 stopping_efficiency.py >> ../efficiency.txt
+
+	sed 's/change_this/'"$i"'/g' ../avg_stopp.py > ./avg_stopp.py 
+	python3 avg_stopp.py >> ../avg_stopp.txt
+
+	cd ..
+
+done 
+
+gnuplot stopping_analysis.gpl
+```
+
+
+</details>
+
+
 The figures below show the stopping efficiency versus the degrader thickness for each of the degrader materials, each of the materials show a distribution of efficiency over specific degrader thickness values. The peak efficiency values are similar for each being approximately 0.8, the main difference is the width of the distribution. Mylar has the largest distribution, this suggests there are more values of degrader thickness for mylar that stops the muons within the cell than graphite and silver.
 
 <img width="890" height="440" alt="stopping_efficiency_v_thickness" src="https://github.com/user-attachments/assets/980f87c5-6247-4c5f-bba1-b418fee21b72" />
