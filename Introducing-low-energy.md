@@ -138,5 +138,44 @@ enddo
 
 </details>
 
+### Run one 
+The stopping efficiency values shown in stopp_eff_val.txt were lower than expected, this may be because comparing to the stopping efficiency values calculated when the density was higher when choosing a thickness value for the degrader. But to check that it wasn't due to decay being turned off run two turned decay on to see how it affected the values. The stopping distribution shown in muons stopped versus z pdf was also not what was expected as the distribution was not closer to the start of the cell or end. The average stopping distance though is close to the middle of the cell as the length of the cell was 500 mm which is beneficial if want to have electric field in the middle of the cell. 
 
-### Run One 
+* Stopping efficiency = 0.269
+* Average stopping distance = 243.48 mm
+
+[muons_stopped_versus_z.pdf](https://github.com/user-attachments/files/22232168/muons_stopped_versus_z.pdf)
+
+[stopp_eff_val.txt](https://github.com/user-attachments/files/22232197/stopp_eff_val.txt)
+
+### Run two 
+With decay turned on it made very little difference to the values calculated and the distributions plotted. The values calculated as shown below were very similar 
+
+* Stopping efficiency = 0.2568
+* Average stopping distance = 238.28 mm
+
+[muons_stopped_versus_z.pdf](https://github.com/user-attachments/files/22232315/muons_stopped_versus_z.pdf)
+
+[stop_eff_values.txt](https://github.com/user-attachments/files/22232314/stop_eff_values.txt)
+
+### Run three 
+The runs with muCool were much slower than with normal physics list and so to see if it was the density value that was impacting the values ran the simulation without muCool and decay turned off to see how this changed the values. This did change the values, and so suggests that the introduction of muCool decreases the stopping efficiency which may be what is expected because it does not kill low energy muons as freely as standard physic list. 
+
+* Stopping efficiency = 0.3844
+* Average stopping distance = 245.70 mm 
+
+[muons_stopped_versus_z.pdf](https://github.com/user-attachments/files/22232368/muons_stopped_versus_z.pdf)
+
+[stop_eff_values.txt](https://github.com/user-attachments/files/22232367/stop_eff_values.txt)
+
+### Run four 
+This was the same as run three but with decay turned on because wanted to see how this impacted the values and if it changes values drastically. But the values are very similar and so suggests it makes very little difference to the stopping efficiency values 
+
+* Stopping efficiency = 0.3836
+* Average stopping distance = 242.84 mm 
+
+[muons_stopped_versus_z.pdf](https://github.com/user-attachments/files/22232434/muons_stopped_versus_z.pdf)
+
+[stop_eff_values.txt](https://github.com/user-attachments/files/22232442/stop_eff_values.txt)
+
+The runs show that the stopping efficiency  does change because of the low energy physics added, with the efficiency decreasing by approximately 10 %. The average stopping distance though remains quite close for all the runs with the largest deviation being run two being less than 240 mm, but the rest are between 240 and 246 mm. This could be because the stopping efficiency with the standard physics list would have included muons that were killed due to their energy being too low. This then suggests that it is because the density is smaller than when the thickness was being varied. 
