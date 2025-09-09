@@ -179,3 +179,6 @@ This was the same as run three but with decay turned on because wanted to see ho
 [stop_eff_values.txt](https://github.com/user-attachments/files/22232442/stop_eff_values.txt)
 
 The runs show that the stopping efficiency  does change because of the low energy physics added, with the efficiency decreasing by approximately 10 %. The average stopping distance though remains quite close for all the runs with the largest deviation being run two being less than 240 mm, but the rest are between 240 and 246 mm. This could be because the stopping efficiency with the standard physics list would have included muons that were killed due to their energy being too low. This then suggests that it is because the density is smaller than when the thickness was being varied. 
+
+### Run five 
+Ran the simulation with pressures 20, 40, 60 and 80 mbar to see how this changed the stopping efficiency and the average stopping distance. 
