@@ -1,5 +1,5 @@
 # Introducing low energy 
-Using the optimised cell in previous page the muCool physics list was added to the input file and the simulation was run with the optimised parameters, to see the impact the momentum and stopping distributions were plotted again, and the stopping efficiency and average stopping distance was calculated using the python script. 
+Using the optimised cell in previous page the muCool physics list was added to the input file and the simulation was run with the optimised parameters. The momentum and stopping distributions were plotted to see the impact of adding the low energy physics, the stopping efficiency and average stopping distance were calculated using the python script. 
 
 <details>
 <summary>input.g4bl</summary>
@@ -139,5 +139,4 @@ enddo
 </details>
 
 
-<details>
-<summary>
+### Run One 
