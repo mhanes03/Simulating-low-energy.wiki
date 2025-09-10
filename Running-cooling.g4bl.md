@@ -1,5 +1,5 @@
 # Running cooling.g4bl 
-Before introducing an electric field in the gas cell will investigate the cooling cell produced by the input file cooling.g4bl shown below. This input file takes the muons and has them decelerated by an rf pulse to stop the muons and then a reacceleration pulse to get the muons to approximately 0.5 % speed of light. 
+Before introducing an electric field in the gas cell that was described in the optimising the cell will investigate the cooling cell produced by the input file cooling.g4bl shown below. This input file takes the muons and has them decelerated by an rf pulse to stop the muons and then a reacceleration pulse to get the muons to approximately 0.5 % speed of light. This input file initially uses the physics list QGSP_BIC. 
 <details>
 <summary>cooling.g4bl</summary>
 
@@ -100,13 +100,13 @@ endif
 </details>
 
 
-The aim was to reproduce the plots shown in the gif below, but when plotting the z slices there were muons that appeared to be stuck at approximately zero energy which didn't seem to present when comparing to the outputs shown below. 
+The aim was to reproduce the plots shown in the gif below, but when plotting the z slices there were muons that appeared to be stuck at approximately zero energy which didn't seem to be present when comparing to the outputs shown below. 
 
 ![animation_plane_kinetic_energy](https://github.com/user-attachments/assets/26f03c6d-539b-417e-8ceb-744087ca65ef)
 
-## Run One 
-Ran the input file above, cooling.g4bl, and when plotting the kinetic energy versus time as a function of the z position this produced the figure shown below. 
-<img width="655" height="420" alt="image" src="https://github.com/user-attachments/assets/e5a39498-dbf4-4631-ad7a-1b34089985ad" /> 
+## Run one and two
+Initially ran the input file cooling.g4bl with no changes, and for plotting ran it again to have the zntuple positions outputted separately. These outputs produced the plots shown below. The first plot shows the energy versus time for a z slice of the cell, for this plot it was the end of the cell, z = 1000 mm, and the second plot shows the energy distribution for the same position.
+
 <details>
 <summary>energy_v_time.gpl</summary>
 
@@ -146,8 +146,8 @@ p[][] files(i) u 7:((($4)**2+($5)**2+($6)**2)/(2*105.66)) w p title sprintf('z =
 ```
 
 
-</details>
-Plotted the energy distribution as shown below, and as indicated above there seem to be some muons with very low energy, 
+</details> 
+
 <details>
 <summary></summary>
 
@@ -158,8 +158,13 @@ Plotted the energy distribution as shown below, and as indicated above there see
 
 
 </details>
+<img width="655" height="420" alt="image" src="https://github.com/user-attachments/assets/e5a39498-dbf4-4631-ad7a-1b34089985ad" /> 
 
 <img width="559" height="405" alt="image" src="https://github.com/user-attachments/assets/1b9918eb-db79-4f87-b209-92b97e54b5f6" />
+
+
+Plotted the energy distribution as shown below, and as indicated above there seem to be some muons with very low energy, 
+
 
 <img width="640" height="480" alt="t_vs_kinetic_energy_0050" src="https://github.com/user-attachments/assets/3db03ab8-2b7e-4916-a43b-65fa20560f13" />
 
@@ -298,4 +303,5 @@ Is the same as run five but was run using the muCool physics list, this produced
 <img width="646" height="435" alt="run_six_energy_versus_time" src="https://github.com/user-attachments/assets/6508a384-1dde-48d1-a78d-de59da7147b9" />
 
 <img width="647" height="437" alt="energy_v_time_ttuple" src="https://github.com/user-attachments/assets/77ef103a-ccc0-43ff-aa67-b7947fecc8ca" />
+
 
