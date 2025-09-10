@@ -104,7 +104,7 @@ The aim was to reproduce the plots shown in the gif below, but when plotting the
 
 ![animation_plane_kinetic_energy](https://github.com/user-attachments/assets/26f03c6d-539b-417e-8ceb-744087ca65ef)
 
-### Run One 
+## Run One 
 Ran the input file above, cooling.g4bl, and when plotting the kinetic energy versus time as a function of the z position this produced the figure shown below. 
 <img width="655" height="420" alt="image" src="https://github.com/user-attachments/assets/e5a39498-dbf4-4631-ad7a-1b34089985ad" /> 
 <details>
@@ -163,15 +163,139 @@ Plotted the energy distribution as shown below, and as indicated above there see
 
 <img width="640" height="480" alt="t_vs_kinetic_energy_0050" src="https://github.com/user-attachments/assets/3db03ab8-2b7e-4916-a43b-65fa20560f13" />
 
-### Run two
+## Run three
 Turned on muCool physics list to see how this changed the outputs, below shows the energy versus time as a function of z, with z = 1000 mm being at the end of the cell. The plot on the right is the energy versus time for the whole simulation, this data came from the timentuple whereas the z slice plots get their data from the zntuples. These seem to still show stragglers at low energy, but also now include much higher energy muons. 
 
 <img width="550" height="375" alt="run_three_energy_v_time" src="https://github.com/user-attachments/assets/d0f82a85-df36-4b57-8b5e-c3a17d491f87" />
 
 <img width="553" height="382" alt="run_three_energy_versus_time_ttuple" src="https://github.com/user-attachments/assets/adb9d4d2-5d35-4a88-8318-e478ab68f733" />
 
-### Run three
+## Run four
 Ran the same as above but turned decay on to see if this would remove the high energy muons  
-<img width="550" height="375" alt="run_four_energy_v_time" src="https://github.com/user-attachments/assets/cd3a50c6-9dcc-4912-9d5c-70133829b8b7" />
+<img width="530" height="375" alt="run_four_energy_v_time" src="https://github.com/user-attachments/assets/cd3a50c6-9dcc-4912-9d5c-70133829b8b7" />
 
 <img width="518" height="363" alt="run_four_energy_versus_Time_ttuple" src="https://github.com/user-attachments/assets/fadf0163-3aa4-456c-b3b6-dcc48fc12414" />
+
+
+## Run five 
+Found out that the input file shown above tracks all the particles, and so in the plots previously they included electrons as well as the muons, and so the stragglers shown in the plots were not low energy muons but instead were muons. And after changing the line as shown below to only keep the muons tracked. The plots now looked more like what was expected. 
+```
+trackcuts steppingVerbose=1
+
+trackcuts keep=mu+ steppingVerbose=1
+```
+
+<details>
+
+<summary>cooling.g4bl</summary>
+
+```
+# The lattice file fires a beam of muons through a cell. First the beam gets
+# slowed by a decelerating pulse, which stops the muons. Then the beam gets
+# reaccelerated by a second pulse, which picks the muons up and reaccelerates
+# them. The aim is that the muons "surf" the second pulse, at about 0.5 % speed of
+# light, so that they stay at the frictional cooling velocity.
+#
+# This is not carefully optimised - feel free to mess with the parameters
+#
+
+# Helium density
+param density_factor=0.005
+# physics and administrative parameters
+param epsMax=1e-3
+param c_light=300 # mm/ns
+param beam_filename=beam.bltrk
+param do_zntuple=0
+
+# Controls the reacceleration pulse
+param rf1_pulse_beta_rel=0.005 # speed at which the rf pulse moves along device [fraction of c_light]
+param dt1_device=100.0 # ns, time before rf starts switching on
+param dt1_ramp_up=10 # ns, time for ramp up of each rf cell
+param dt1_flattop=10 # ns. flat top time for each rf cell
+param dt1_ramp_dn=10 # ns, time for ramp down of each rf cell
+param ez1=1.0 # MV/m
+
+# Controls the deceleration pulse (at the moment ez set to 0 - i.e. no deceleration)
+param rf2_pulse_beta_rel=0.2 # speed at which the rf pulse moves along device [fraction of c_light]
+param dt2_device=50.0 # ns, time before rf starts switching on
+param dt2_ramp_up=10 # ns, time for ramp up of each rf cell
+param dt2_flattop=10 # ns. flat top time for each rf cell
+param dt2_ramp_dn=10 # ns, time for ramp down of each rf cell
+param ez2=-0.0 # MV/m
+
+# Cell parameters
+param full_length=1000 # mm, length of the entire device
+param rf_length=10 # mm, length of an individual rf cell
+param n_cells=100
+param n_events=1000
+
+physics QGSP_BIC disable=Decay # Muon decays are switched off
+trackcuts keep=mu+ steppingVerbose=1
+
+reference particle=mu+ beamZ=0.0 referenceMomentum=1.0
+
+# helium volume - note there is no beam pipe (muons can wander off in radial
+# direction, not realistic!)
+material tubeHe Z=2 A=4.0026 density=1.663e-04*$density_factor
+tube atube outerRadius=100 length=1000 material=tubeHe
+beam ascii filename=$beam_filename nEvents=$n_events
+fieldexpr bz length=1000 width=100 height=100 Bz=2.0
+
+place atube z=500
+place bz z=500
+
+
+# the reacceleration pulse
+do i 0 $n_cells
+    # make a ramp from 0 to +1 followed by flattop (infinitely long)
+    fieldexpr rfup$i length=$rf_length width=100 height=100 Ez=+$ez1 tmin=0.0 tmax=$dt1_ramp_up time=t/$dt1_ramp_up \
+              timeOffset=$dt1_device+$rf_length*($i+0.5)/$c_light/$rf1_pulse_beta_rel
+    # make a ramp from 0 to -1 followed by flattop (infinitely long); sum to 0 in combination
+    fieldexpr rfdn$i length=$rf_length width=100 height=100 Ez=-$ez1 tmin=0.0 tmax=$dt1_ramp_dn time=t/$dt1_ramp_dn \
+              timeOffset=$dt1_device+$dt1_ramp_up+$dt1_flattop+$rf_length*($i+0.5)/$c_light/$rf1_pulse_beta_rel
+    place rfup$i z=$rf_length*($i+0.5)
+    place rfdn$i z=$rf_length*($i+0.5)
+enddo
+
+# the deceleration pulse
+do i 0 $n_cells
+    # make a ramp from 0 to +1 followed by flattop (infinitely long)
+    fieldexpr rfup$i length=$rf_length width=100 height=100 Ez=+$ez2 tmin=0.0 tmax=$dt2_ramp_up time=t/$dt2_ramp_up \
+              timeOffset=$dt2_device+$rf_length*($i+0.5)/$c_light/$rf2_pulse_beta_rel
+    # make a ramp from 0 to -1 followed by flattop (infinitely long); sum to 0 in combination
+    fieldexpr rfdn$i length=$rf_length width=100 height=100 Ez=-$ez2 tmin=0.0 tmax=$dt2_ramp_dn time=t/$dt2_ramp_dn \
+              timeOffset=$dt2_device+$dt2_ramp_up+$dt2_flattop+$rf_length*($i+0.5)/$c_light/$rf2_pulse_beta_rel
+    place rfup$i z=$rf_length*($i+0.5)
+    place rfdn$i z=$rf_length*($i+0.5)
+enddo
+
+# output field map
+fieldntuple field file=field t=0.0,1000.0,5.0 z=0,1000,10
+# G4BL bug - seems like it either does zntuple or timentuple but not both
+if $do_zntuple
+    zntuple format=ascii zloop=0:1000:20 referenceParticle=1
+else
+    do ti 0 1000
+        timentuple output_t file=output_t format=ascii time=$ti*1 referenceParticle=1
+    enddo
+endif
+```
+
+
+</details>
+
+Below shows the energy versus time plots, the first being the plot as a function of z, with data from zntuple, and the second plot is the energy versus time from the timentuple data. 
+
+
+<img width="672" height="441" alt="run_five_energy_v_time" src="https://github.com/user-attachments/assets/f5cdc218-281f-4c07-81ed-49cf3a4a3d34" />
+
+<img width="653" height="435" alt="run_five_energy_versus_time_ttuple" src="https://github.com/user-attachments/assets/cdd83a5f-e625-491c-a5d3-61178488f754" />
+
+## Run six
+
+Is the same as run five but was run using the muCool physics list, this produced the expected output 
+
+<img width="646" height="435" alt="run_six_energy_versus_time" src="https://github.com/user-attachments/assets/6508a384-1dde-48d1-a78d-de59da7147b9" />
+
+<img width="647" height="437" alt="energy_v_time_ttuple" src="https://github.com/user-attachments/assets/77ef103a-ccc0-43ff-aa67-b7947fecc8ca" />
+
