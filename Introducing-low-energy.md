@@ -1,5 +1,7 @@
 # Introducing low energy 
-Using the optimised cell in previous page the muCool physics list was added to the input file and the simulation was run with the optimised parameters. The momentum and stopping distributions were plotted to see the impact of adding the low energy physics, the stopping efficiency and average stopping distance were calculated using the python script shown below stopping_efficiency.py. The analysis was done using the bash script analysis.sh to produce the plots and run the python scripts.
+https://github.com/mhanes03/Simulating-low-energy/tree/main/intro_low_energy 
+
+Using the optimised cell in previous page the muCool physics list was added to the input file and the simulation was run with the optimised parameters. The momentum and stopping distributions were plotted to see the impact of adding the low energy physics, the stopping efficiency and average stopping distance were calculated using the python script shown below, stopping_efficiency.py. The analysis was done using the bash script, analysis.sh, to produce the plots and run the python scripts. The relevant gpl scripts used in gnuplot are shown below.
 
 <details>
 <summary>input.g4bl</summary>
@@ -308,7 +310,7 @@ exit
 
 </details>
 
-### Run one 
+## Run one 
 The stopping efficiency values shown in stopp_eff_val.txt were lower than expected, this may be because comparing to the stopping efficiency values calculated when the density was higher when choosing a thickness value for the degrader. But to check that it wasn't due to decay being turned off run two turned decay on to see how it affected the values. The stopping distribution shown in muons stopped versus z pdf was also not what was expected as the distribution was not closer to the start of the cell or end. The average stopping distance though is close to the middle of the cell as the length of the cell was 500 mm which is beneficial if want to have electric field in the middle of the cell. 
 
 * Stopping efficiency = 0.269
@@ -318,8 +320,8 @@ The stopping efficiency values shown in stopp_eff_val.txt were lower than expect
 
 [stopp_eff_val.txt](https://github.com/user-attachments/files/22232197/stopp_eff_val.txt)
 
-### Run two 
-With decay turned on it made very little difference to the values calculated and the distributions plotted. The values calculated as shown below were very similar 
+## Run two 
+With decay turned on it made very little difference to the values calculated and the distributions plotted. The values calculated as shown below were very similar. The stopping distance distribution was mostly unaffected. 
 
 * Stopping efficiency = 0.2568
 * Average stopping distance = 238.28 mm
@@ -328,7 +330,7 @@ With decay turned on it made very little difference to the values calculated and
 
 [stop_eff_values.txt](https://github.com/user-attachments/files/22232314/stop_eff_values.txt)
 
-### Run three 
+## Run three 
 The runs with muCool were much slower than with normal physics list and so to see if it was the density value that was impacting the values ran the simulation without muCool and decay turned off to see how this changed the values. This did change the values, and so suggests that the introduction of muCool decreases the stopping efficiency which may be what is expected because it does not kill low energy muons as freely as standard physic list. 
 
 * Stopping efficiency = 0.3844
@@ -338,7 +340,7 @@ The runs with muCool were much slower than with normal physics list and so to se
 
 [stop_eff_values.txt](https://github.com/user-attachments/files/22232367/stop_eff_values.txt)
 
-### Run four 
+## Run four 
 This was the same as run three but with decay turned on because wanted to see how this impacted the values and if it changes values drastically. But the values are very similar and so suggests it makes very little difference to the stopping efficiency values 
 
 * Stopping efficiency = 0.3836
@@ -350,5 +352,79 @@ This was the same as run three but with decay turned on because wanted to see ho
 
 The runs show that the stopping efficiency  does change because of the low energy physics added, with the efficiency decreasing by approximately 10 %. The average stopping distance though remains quite close for all the runs with the largest deviation being run two being less than 240 mm, but the rest are between 240 and 246 mm. This could be because the stopping efficiency with the standard physics list would have included muons that were killed due to their energy being too low. This then suggests that it is because the density is smaller than when the thickness was being varied. 
 
-### Run five 
+## Run five 
 Ran the simulation with pressures 20, 40, 60 and 80 mbar to see how this changed the stopping efficiency and the average stopping distance. 
+
+### Pressure = 20 mbar 
+
+* Stopping efficiency = 0.1728
+* Average stopping distance = 251.82 mm 
+
+[stop_eff_values.txt](https://github.com/user-attachments/files/22277382/stop_eff_values.txt)
+
+[muons_stopped_versus_z.pdf](https://github.com/user-attachments/files/22277529/muons_stopped_versus_z.pdf)
+
+### Pressure = 40 mbar 
+
+* Stopping efficiency = 0.3218
+* Average stopping distance = 248.57 mm
+
+[stop_eff_values.txt](https://github.com/user-attachments/files/22277697/stop_eff_values.txt)
+
+[muons_stopped_versus_z.pdf](https://github.com/user-attachments/files/22277711/muons_stopped_versus_z.pdf)
+
+### Pressure = 60 mbar 
+
+* Stopping efficiency = 0.4376
+* Average stopping distance = 236.89 mm
+
+[stop_eff_values.txt](https://github.com/user-attachments/files/22277725/stop_eff_values.txt)
+
+[muons_stopped_versus_z.pdf](https://github.com/user-attachments/files/22277729/muons_stopped_versus_z.pdf)
+
+### Pressure = 80 mbar 
+
+* Stopping efficiency = 0.5128
+* Average stopping distance = 218.19 mm
+
+[stop_eff_values.txt](https://github.com/user-attachments/files/22277746/stop_eff_values.txt)
+
+[muons_stopped_versus_z.pdf](https://github.com/user-attachments/files/22277749/muons_stopped_versus_z.pdf)
+
+## Run six 
+
+### Pressure = 20 mbar 
+
+* Stopping efficiency = 0.1702
+* Average stopping distance = 260.56 mm 
+
+[stop_eff_values.txt](https://github.com/user-attachments/files/22277897/stop_eff_values.txt)
+
+[muons_stopped_versus_z.pdf](https://github.com/user-attachments/files/22277906/muons_stopped_versus_z.pdf)
+
+### Pressure = 40 mbar 
+
+* Stopping efficiency = 0.3188
+* Average stopping distance = 249.50 mm
+
+[stop_eff_values.txt](https://github.com/user-attachments/files/22277919/stop_eff_values.txt)
+
+[muons_stopped_versus_z.pdf](https://github.com/user-attachments/files/22277920/muons_stopped_versus_z.pdf)
+
+### Pressure = 60 mbar 
+
+* Stopping efficiency = 0.4354
+* Average stopping distance = 236.59 mm
+
+[stop_eff_values.txt](https://github.com/user-attachments/files/22277950/stop_eff_values.txt)
+
+[muons_stopped_versus_z.pdf](https://github.com/user-attachments/files/22277953/muons_stopped_versus_z.pdf)
+
+### Pressure = 80 mbar 
+
+* Stopping efficiency = 0.5154
+* Average stopping distance = 221.10 mm
+
+[stop_eff_values.txt](https://github.com/user-attachments/files/22277986/stop_eff_values.txt)
+
+[muons_stopped_versus_z.pdf](https://github.com/user-attachments/files/22277987/muons_stopped_versus_z.pdf)
