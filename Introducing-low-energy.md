@@ -1,5 +1,5 @@
 # Introducing low energy 
-Using the optimised cell in previous page the muCool physics list was added to the input file and the simulation was run with the optimised parameters. The momentum and stopping distributions were plotted to see the impact of adding the low energy physics, the stopping efficiency and average stopping distance were calculated using the python script. 
+Using the optimised cell in previous page the muCool physics list was added to the input file and the simulation was run with the optimised parameters. The momentum and stopping distributions were plotted to see the impact of adding the low energy physics, the stopping efficiency and average stopping distance were calculated using the python script shown below stopping_efficiency.py. The analysis was done using the bash script analysis.sh to produce the plots and run the python scripts.
 
 <details>
 <summary>input.g4bl</summary>
@@ -135,6 +135,176 @@ do tim 0 1000
 enddo 
 
 ```
+
+</details>
+
+<details>
+<summary>stopping_efficiency.py</summary>
+
+
+```python
+# extracts all the parameters from the beamlossntuple
+# calculates the stopping efficiency of the muons by finding length 
+# of the z array that is extracted from the beamlossntuple and dividing by number of muons
+
+import numpy as np 
+
+# reads in the thickness
+initial_muons = 5000
+
+x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight,Bx,By,Bz,Ex,Ey,Ez,ProperTime,PathLength,PolX,PolY,PolZ,InitX,InitY,InitZ,InitT,InitKE= np.loadtxt('beamloss.txt', skiprows = 2, unpack=True)
+
+# finds the length of z array and this number of stopped muons 
+stopped_muons = len(z)
+efficiency = stopped_muons/initial_muons
+z_avg = np.mean(z)
+
+# prints to screen so that can be written to file
+print('Average stopping distance :', z_avg)
+print('Stopping efficiency :', efficiency)
+```
+
+
+</details>
+
+<details>
+<summary>analysis.sh</summary>
+
+
+```bash
+# !/bin/sh
+
+#mkdir zntuples
+mkdir analysis
+
+#mv Z* ./zntuples
+
+echo 'plotting momentum plots'
+
+gnuplot ~/gpls/momentum_v_z.gpl
+
+mv ./zntuples/*.pdf ./analysis
+mv ./zntuples/*gif ./analysis
+
+echo 'plotting z stopping distribution'
+
+gnuplot ~/gpls/stopping_distr.gpl
+
+mv *.pdf ./analysis
+
+echo 'calculating stopping efficiency and average stopping distance'
+
+python3 ../../stopp_efficiency.py > stop_eff_values.txt
+```
+
+
+
+</details>
+
+
+<details>
+<summary>momentum_v_z.gpl</summary>
+
+
+```
+# Load styles
+load "~/nature.journal"
+load "~/bluegold-sl.colour"
+
+set format y '%1.0f'
+set format x '%1.0f'
+
+cd 'zntuples' 
+
+start = 10
+end = 200
+step = 10
+
+################################ Each of the z binned ##############################
+
+set term pdfcairo
+set autoscale
+set key top left
+
+# Set axis labels
+set xlabel "|P| (MeV/c)"
+set ylabel "Counts"
+set style fill solid 0.5 
+
+# using autoscale
+files(n) = sprintf('Z%d.txt', n)
+do for [i=start:end:step] {set output sprintf('%d.pdf', i) 
+p files(i) u (sqrt(($4)**2+($5)**2+($6)**2)) bins=25 w boxes title sprintf('z = %d mm', i)}
+
+######################################### Gif ##########################################
+
+set term gif animate delay 50 loop 0 
+
+set output 'momentum_distr.gif'
+set style fill solid 0.5 
+
+set xlabel "|P| (MeV/c)"
+set ylabel 'Counts'
+
+# using autoscale
+files(n) = sprintf('Z%d.txt', n)
+
+#do for [i=start:end:step] {p files(i) u (sqrt(($4)**2+($5)**2+($6)**2)) bins=25 w boxes title sprintf('z = %d', i)}
+
+# with scales defined 
+do for [i=start:end:step] {p[0:32.5][0:120] files(i) u (sqrt(($4)**2+($5)**2+($6)**2)) bins=25 w boxes title sprintf('z = %d mm', i)}
+
+cd '..'
+
+############################ Mean momentum versus z ####################################
+
+set term pdfcairo
+set autoscale
+
+set xlabel 'z (mm)'
+set ylabel '|P_{avg}| (MeV/c)'
+
+#set output 'mean_momentum_v_z_lines.pdf'
+#p 'P_mean_versus_z.txt' u 1:2 w l notitle 
+
+exit
+```
+
+
+
+</details>
+
+<details>
+<summary>stopping_distr.gpl</summary>
+
+```
+# Load styles
+load "~/gpls/nature.journal"
+load "~/gpls/bluegold-sl.colour"
+
+set format y '%1.0f'
+set format x '%1.0f'
+
+################################ Muons stopped by z ############################
+
+set term pdfcairo
+set autoscale 
+
+# Set axis labels
+set xlabel "z (mm)"
+set ylabel "Counts"
+
+set style fill solid 0.5
+
+set output 'muons_stopped_versus_z.pdf'
+
+# plots the z stopping distance distribution
+p 'beamloss.txt' u 3 bins=50 w boxes notitle
+
+exit
+```
+
+
 
 </details>
 
