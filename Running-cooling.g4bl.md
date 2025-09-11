@@ -113,7 +113,7 @@ zntuple format=ascii zloop=0:1000:20 referenceParticle=1
 
 These outputs produced the plots shown below. The first plot shows the energy versus time for a z slice of the cell, for this plot it was the end of the cell, z = 1000 mm, and the second plot shows the energy distribution for the same position. The energy versus time plot was done in gnuplot using the gpl script energy_v_time.gpl shown below. The energy distribution was produced using gnuplot using 
 
-The other z positions were plotted and are shown in the run_cooling_g4bl folder in each of the runs, using the z = 1000 mm for comparison to check that can get the same output. 
+The other z positions were plotted and are shown in the run_cooling_g4bl folder in each of the runs, using the z = 1000 mm here for comparison to check that can get the same output. 
 
 <details>
 <summary>energy_v_time.gpl</summary>
@@ -189,32 +189,30 @@ p files(i) u ((($4)**2+($5)**2+($6)**2)/(2*105.66)) bins=20 w boxes title sprint
 
 
 </details>
+When comparing the two plots to that seen in the frame from the gif for z = 1000 mm, shown below, there are some low energy muons that are in the plot. The energy distribution has a large number of the muons close to zero as the bar is much bigger than those at higher energies. This is seen in the energy versus time plot too with a few points at close to zero energy at before 100 ns. This suggests there may be some low energy muons which were not expected. 
 <img width="655" height="420" alt="image" src="https://github.com/user-attachments/assets/e5a39498-dbf4-4631-ad7a-1b34089985ad" /> 
 
 <img width="559" height="405" alt="image" src="https://github.com/user-attachments/assets/1b9918eb-db79-4f87-b209-92b97e54b5f6" />
 
-
-Plotted the energy distribution as shown below, and as indicated above there seem to be some muons with very low energy, 
-
-
 <img width="640" height="480" alt="t_vs_kinetic_energy_0050" src="https://github.com/user-attachments/assets/3db03ab8-2b7e-4916-a43b-65fa20560f13" />
 
 ## Run three
-Turned on muCool physics list to see how this changed the outputs, below shows the energy versus time as a function of z, with z = 1000 mm being at the end of the cell. The plot on the right is the energy versus time for the whole simulation, this data came from the timentuple whereas the z slice plots get their data from the zntuples. These seem to still show stragglers at low energy, but also now include much higher energy muons. 
+Turned on muCool physics list to see how this changed the outputs, below shows the energy versus time as a function of z, with z = 1000 mm being at the end of the cell. The first plot shows the energy versus time plot, and unlike the plot from run two there are some much higher energy muons, getting to 12 MeV, and there still appears to be the low energy ones before 100 ns. This was not was expected, wasn't sure if decay being turned on was causing this and so the next run decay was turned off. These high energy muon were seen in the energy versus time plot not a function of z, with some muons reaching 15 MeV, which was not expected by the rf pulse. 
 
 <img width="550" height="375" alt="run_three_energy_v_time" src="https://github.com/user-attachments/assets/d0f82a85-df36-4b57-8b5e-c3a17d491f87" />
 
 <img width="553" height="382" alt="run_three_energy_versus_time_ttuple" src="https://github.com/user-attachments/assets/adb9d4d2-5d35-4a88-8318-e478ab68f733" />
 
 ## Run four
-Ran the same as above but turned decay on to see if this would remove the high energy muons  
+Ran the same as above but turned decay on to see if this would remove the high energy muons, and as seen in the plots below it seems to have removed the high energy muons. Not sure why this removed them, or how they reached such high energy. However, these plots still have the low energy muons before 100 ns and so suggests that it is not something to do with the physics list. 
+
 <img width="530" height="375" alt="run_four_energy_v_time" src="https://github.com/user-attachments/assets/cd3a50c6-9dcc-4912-9d5c-70133829b8b7" />
 
 <img width="518" height="363" alt="run_four_energy_versus_Time_ttuple" src="https://github.com/user-attachments/assets/fadf0163-3aa4-456c-b3b6-dcc48fc12414" />
 
 
 ## Run five 
-Found out that the input file shown above tracks all the particles, and so in the plots previously they included electrons as well as the muons, and so the stragglers shown in the plots were not low energy muons but instead were muons. And after changing the line as shown below to only keep the muons tracked. The plots now looked more like what was expected. 
+Found out that the input file shown above tracks all the particles, and so in the plots previously they included electrons as well as the muons, and so the stragglers shown in the plots were not low energy muons but instead were electrons. And after changing the line as shown below to only keep the muons tracked. The plots now looked more like what was expected. 
 ```
 trackcuts steppingVerbose=1
 
@@ -320,16 +318,14 @@ endif
 
 </details>
 
-Below shows the energy versus time plots, the first being the plot as a function of z, with data from zntuple, and the second plot is the energy versus time from the timentuple data. 
+Below shows the energy versus time plots, the first being the plot as a function of z, with data from zntuple, and the second plot is the energy versus time from the timentuple data. The energy versus time as a function of z now matches what was seen in the gif and so suggests that the input file is behaving as would be expected.
 
-
-<img width="672" height="441" alt="run_five_energy_v_time" src="https://github.com/user-attachments/assets/f5cdc218-281f-4c07-81ed-49cf3a4a3d34" />
+<img width="636" height="444" alt="run_five_energy_v_time" src="https://github.com/user-attachments/assets/04194419-d124-4c07-96de-8eea8fdacfda" />
 
 <img width="653" height="435" alt="run_five_energy_versus_time_ttuple" src="https://github.com/user-attachments/assets/cdd83a5f-e625-491c-a5d3-61178488f754" />
 
 ## Run six
-
-Is the same as run five but was run using the muCool physics list, this produced the expected output 
+Is the same as run five but was run using the muCool physics list, the energy versus time plot as a function of z plot looks very similar expect there are muons that are arriving to z = 1000 mm much later than the majority of muons. 
 
 <img width="646" height="435" alt="run_six_energy_versus_time" src="https://github.com/user-attachments/assets/6508a384-1dde-48d1-a78d-de59da7147b9" />
 
