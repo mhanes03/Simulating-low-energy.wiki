@@ -331,4 +331,55 @@ Is the same as run five but was run using the muCool physics list, the energy ve
 
 <img width="647" height="437" alt="energy_v_time_ttuple" src="https://github.com/user-attachments/assets/77ef103a-ccc0-43ff-aa67-b7947fecc8ca" />
 
+## Making gifs 
+Made some gifs for when using QGSP_BIC physics list and muCool to be able to see how enegry versus time changes as a function of z properly using the gpl script shown below, energy_v_time_gif.gpl. 
 
+<details>
+<summary>energy_v_time_gif.gpl</summary>
+
+
+```
+# Load styles
+load "~/nature.journal"
+load "~/bluegold-sl.colour"
+
+set term gif animate delay 50 loop 0 
+set key top right
+
+set output 'energy_v_time_3000.gif'
+
+cd 'zntuples'
+
+start = 0
+end = 1000
+step = 20
+
+# Set axis labels
+set ylabel "Kinetic energy (MeV)"
+set xlabel "Time (ns)"
+
+# using autoscale
+files(n) = sprintf('Z%d.txt', n)
+
+# with scales defined 
+do for [i=start:end:step] {p[0:190][0:1.1] files(i) u 7:((($4)**2+($5)**2+($6)**2)/(2*105.66)) w p title sprintf('z = %d mm', i)}
+
+exit 
+```
+
+
+</details>
+
+### QGSP_BIC 
+
+Below shows the gif when using the QGSP_BIC physics, this seems to match the same shape as the gif shown at the top of the page 
+
+
+![energy_v_time](https://github.com/user-attachments/assets/b58e140c-6bc2-4624-b628-569dec4af6a7)
+
+### muCool 
+Below shows the gif when using the muCool physics list and so this includes the low energy physics processes. The only difference between the gifs is the scale of the time axis, because there are some muons that appear at 3000 ns for larger z values, and so this was done to accommodate for those, but it is easier to see what is happening when the scale is smaller and so both were done.
+
+![energy_v_time_1000](https://github.com/user-attachments/assets/03605149-006c-4558-9466-2719adea85f3)
+
+![energy_v_time_3000](https://github.com/user-attachments/assets/6ab3e2b2-a059-443f-b434-4afd9029bca8)
