@@ -1,5 +1,5 @@
 # Running cooling.g4bl 
-Before introducing an electric field in the gas cell that was described in the optimising the cell will investigate the cooling cell produced by the input file cooling.g4bl shown below. This input file takes the muons and has them decelerated by an rf pulse to stop the muons and then a reacceleration pulse to get the muons to approximately 0.5 % speed of light. This input file initially uses the physics list QGSP_BIC. 
+Before introducing an electric field in the gas cell that was described in the optimising the cell page will investigate the cooling cell produced by the input file cooling.g4bl shown below. This input file takes the muons and has them decelerated by an rf pulse to stop the muons and then a reacceleration pulse to get the muons to approximately 0.5 % speed of light. This input file initially uses the physics list QGSP_BIC. 
 <details>
 <summary>cooling.g4bl</summary>
 
@@ -105,7 +105,15 @@ The aim was to reproduce the plots shown in the gif below, but when plotting the
 ![animation_plane_kinetic_energy](https://github.com/user-attachments/assets/26f03c6d-539b-417e-8ceb-744087ca65ef)
 
 ## Run one and two
-Initially ran the input file cooling.g4bl with no changes, and for plotting ran it again to have the zntuple positions outputted separately. These outputs produced the plots shown below. The first plot shows the energy versus time for a z slice of the cell, for this plot it was the end of the cell, z = 1000 mm, and the second plot shows the energy distribution for the same position.
+Initially ran the input file cooling.g4bl with no changes for run one. Then run two ran it again to have the zntuple positions outputted separately, by changing the zntuple line to what is shown below.
+
+```
+zntuple format=ascii zloop=0:1000:20 referenceParticle=1
+```
+
+These outputs produced the plots shown below. The first plot shows the energy versus time for a z slice of the cell, for this plot it was the end of the cell, z = 1000 mm, and the second plot shows the energy distribution for the same position. The energy versus time plot was done in gnuplot using the gpl script energy_v_time.gpl shown below. The energy distribution was produced using gnuplot using 
+
+The other z positions were plotted and are shown in the run_cooling_g4bl folder in each of the runs, using the z = 1000 mm for comparison to check that can get the same output. 
 
 <details>
 <summary>energy_v_time.gpl</summary>
@@ -149,11 +157,34 @@ p[][] files(i) u 7:((($4)**2+($5)**2+($6)**2)/(2*105.66)) w p title sprintf('z =
 </details> 
 
 <details>
-<summary></summary>
+<summary>energy_distr.gpl</summary>
 
 
 ```
+# Load styles
+load "~/nature.journal"
+load "~/bluegold-sl.colour"
 
+cd 'zntuples' 
+
+start = 0
+end = 1000
+step = 20
+
+set term pdfcairo
+set autoscale
+set key top right
+
+# Set axis labels
+set xlabel "Energy (MeV)"
+set ylabel "Events"
+
+set style fill solid 0.5 
+
+# using autoscale
+files(n) = sprintf('Z%d.txt', n)
+do for [i=start:end:step] {set output sprintf('%d.pdf', i) 
+p files(i) u ((($4)**2+($5)**2+($6)**2)/(2*105.66)) bins=20 w boxes title sprintf('z = %d mm', i)}
 ```
 
 
