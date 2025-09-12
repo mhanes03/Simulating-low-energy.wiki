@@ -38,3 +38,8 @@ done
 
 </details>
 
+
+
+<img width="1131" height="639" alt="energy_distr_45_70" src="https://github.com/user-attachments/assets/6883c11a-3d4e-4144-ad19-241bb5c6a50e" />
+<img width="1102" height="643" alt="energy_distr_75_100" src="https://github.com/user-attachments/assets/3a8f6993-3527-4e5f-8a17-c7abeec3785e" />
+<img width="1122" height="317" alt="energy_distr_105_110" src="https://github.com/user-attachments/assets/33c6a544-f952-448b-87a3-a5584f9d11f2" />
