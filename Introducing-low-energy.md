@@ -429,6 +429,11 @@ done
 
 [muons_stopped_versus_z.pdf](https://github.com/user-attachments/files/22277749/muons_stopped_versus_z.pdf)
 
+<img width="800" height="518" alt="test_five_stopp_eff_v_press" src="https://github.com/user-attachments/assets/8642fc92-b95d-4932-90b9-7a55c1be70c2" />
+
+<img width="753" height="500" alt="test_five_avg_stopp_v_press" src="https://github.com/user-attachments/assets/849eaa28-e856-45d5-ad23-e3250f063222" />
+
+
 ## Run six 
 
 ### Pressure = 20 mbar 
@@ -466,3 +471,7 @@ done
 [stop_eff_values.txt](https://github.com/user-attachments/files/22277986/stop_eff_values.txt)
 
 [muons_stopped_versus_z.pdf](https://github.com/user-attachments/files/22277987/muons_stopped_versus_z.pdf)
+
+<img width="728" height="497" alt="run_six_stopp_eff_v_press" src="https://github.com/user-attachments/assets/dcec5938-7d99-41fa-b78b-d4c2cba16c0a" />
+
+<img width="770" height="489" alt="run_six_avg_stop_v_press" src="https://github.com/user-attachments/assets/95066ec6-54bf-489e-9543-a45ee46ee059" />
