@@ -1,4 +1,5 @@
 # Sampling higher stopping powers 
+https://github.com/mhanes03/Simulating-low-energy/tree/main/muCool_tests/stp_45_110
 
 Will be sampling higher stopping powers to see how the energy distributions change it is increased, the stopping power will be sampled up to 110 MeV cm^2/g from 45 MeV cm^2/g in steps of 5 MeV cm^2/g. The bash script used to carry this out is shown below. 
 
