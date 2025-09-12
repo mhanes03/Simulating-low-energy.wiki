@@ -111,7 +111,7 @@ done
 ```bash
 # !/bin/bash
 
-for sp in $(seq 45 5 110)
+for sp in $(seq 20 5 45)
 do
 
     # moves into the directory for stopping power being sampled
