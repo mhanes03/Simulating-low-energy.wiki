@@ -13,6 +13,6 @@ The next step was then to run the input file produced in the wiki linked above f
 <img width="442" height="659" alt="energy_distr_yangli" src="https://github.com/user-attachments/assets/41f5160a-9629-48de-87b7-37763264fbbe" />
 
 
-<img width="1500" height="512" alt="energy_distr_35_45" src="https://github.com/user-attachments/assets/ad50df1d-5f9c-4ab1-a75b-d86c79b5c44f" />
+<img width="1002" height="250" alt="energy_distr_35_45" src="https://github.com/user-attachments/assets/ad50df1d-5f9c-4ab1-a75b-d86c79b5c44f" />
 
-<img width="1500" height="507" alt="energy_distr_20_30" src="https://github.com/user-attachments/assets/280ceef4-cf5d-41fb-bcf4-e5718c92a3fe" />
+<img width="1002" height="250" alt="energy_distr_20_30" src="https://github.com/user-attachments/assets/280ceef4-cf5d-41fb-bcf4-e5718c92a3fe" />
