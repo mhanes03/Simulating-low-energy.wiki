@@ -482,4 +482,11 @@ Runs seven to ten had each of the pressures 20, 40, 60 and 80 mbar and varied th
 
 <img width="542" height="367" alt="pressures_length_efficiency" src="https://github.com/user-attachments/assets/ead91fc7-a224-4bb8-83e5-049c3978fc30" />
 
-<img width="506" height="345" alt="pressure_avg_stop" src="https://github.com/user-attachments/assets/08d9624a-65ed-4b9e-9de5-71ac5059f508" />
+<img width="506" height="345" alt="pressure_avg_stop" src="https://github.com/user-attachments/assets/49682d08-fa35-4449-b878-6b1e8b9db53b" />
+
+## More pressures 
+
+<img width="504" height="360" alt="pressures_avg_stop_more_sampled" src="https://github.com/user-attachments/assets/3553d0a0-f794-4116-9e2c-e7b8e4bf4189" />
+
+<img width="502" height="340" alt="stopping_Eff_pressure_length" src="https://github.com/user-attachments/assets/e41c77fc-a2a1-423e-a11b-4a9af5cb337d" />
+
