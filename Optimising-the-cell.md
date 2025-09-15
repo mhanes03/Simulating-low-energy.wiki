@@ -146,7 +146,7 @@ The materials chosen to sample were mylar, silver, and graphite. The thickness o
 <details>
 <summary>sample_thickness.sh</summary>
 
-```bash
+```
 # !/bin/sh
 # this bash script samples the thickness of the degrader between 0.01 mm and 1 mmm in
 # steps of 0.01 mm
@@ -254,7 +254,7 @@ exit
 <summary>find_mean_step.py</summary>
 
 
-```python
+```
 # extracts all the parameters from the zntuple 
 # calculates the mean value of magnitude of the momentum and writes them to a text file 
 # for plotting 
@@ -393,7 +393,7 @@ exit
 <summary>stopping_efficiency.py</summary>
 
 
-```python
+```
 # extracts all the parameters from the zntuple 
 # calculates the mean value of magnitude of the momentum and writes them to a text file 
 # for plotting 
@@ -416,7 +416,7 @@ print(efficiency)
 <summary>avg_stopp.py</summary>
 
 
-```python
+```
 # extracts all the parameters from the zntuple 
 # calculates the mean value of magnitude of the momentum and writes them to a text file 
 # for plotting 
@@ -441,7 +441,7 @@ print(thickness, z_avg)
 <summary>find_efficiency.sh</summary>
 
 
-```bash
+```
 # !/bin/sh
 for i in $(seq 0.01 0.01 1)
 do
