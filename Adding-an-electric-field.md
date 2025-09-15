@@ -211,4 +211,8 @@ The stopping distribution for each of the positions was plotted and these are sh
 
 <img width="486" height="362" alt="0 75_position_stopping_distr" src="https://github.com/user-attachments/assets/db79b3fa-a90e-4a34-8f55-b15be08a18d2" />
 
+The plots below show the average stopping distance for each of the positions along with the stopping efficiency. From these plots and those shown above it appears that as the position of the electric field is moved along the cell the more muons that are stopped. This could be because an electric field introduced earlier in the cell is able to accelerate any of the slow moving muons that would have stopped without it. And so the muons in the regime where the electric field is introduced three quarters the way along the cell are able to have more opportunity to stop before being accelerated in the last quarter of the cell.  There was a larger increase in the stopping efficiency for 0.75 position than from 0.25 to 0.5, but the difference is only two percent so may not be that significant. 
 
+<img width="530" height="345" alt="efficiency_of_each_position" src="https://github.com/user-attachments/assets/76ba1239-cf16-41aa-bc3f-d1ae36da966d" />
+
+<img width="498" height="346" alt="avg_stop_of_position" src="https://github.com/user-attachments/assets/4f67afd0-50ac-4582-ac34-cf237a67eb8b" />
