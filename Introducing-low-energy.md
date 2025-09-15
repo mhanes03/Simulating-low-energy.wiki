@@ -475,3 +475,9 @@ done
 <img width="728" height="497" alt="run_six_stopp_eff_v_press" src="https://github.com/user-attachments/assets/dcec5938-7d99-41fa-b78b-d4c2cba16c0a" />
 
 <img width="770" height="489" alt="run_six_avg_stop_v_press" src="https://github.com/user-attachments/assets/95066ec6-54bf-489e-9543-a45ee46ee059" />
+
+## Runs seven - ten 
+
+<img width="542" height="367" alt="pressures_length_efficiency" src="https://github.com/user-attachments/assets/ead91fc7-a224-4bb8-83e5-049c3978fc30" />
+
+<img width="506" height="345" alt="pressure_avg_stop" src="https://github.com/user-attachments/assets/08d9624a-65ed-4b9e-9de5-71ac5059f508" />
