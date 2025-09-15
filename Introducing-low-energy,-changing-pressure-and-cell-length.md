@@ -353,7 +353,7 @@ This was the same as run three but with decay turned on because wanted to see ho
 The runs show that the stopping efficiency  does change because of the low energy physics added, with the efficiency decreasing by approximately 10 %. The average stopping distance though remains quite close for all the runs with the largest deviation being run two being less than 240 mm, but the rest are between 240 and 246 mm. This could be because the stopping efficiency with the standard physics list would have included muons that were killed due to their energy being too low. This then suggests that it is because the density is smaller than when the thickness was being varied. 
 
 ## Run five 
-Ran the simulation with pressures 20, 40, 60 and 80 mbar to see how this changed the stopping efficiency and the average stopping distance. This was done because wanted to check had the optimal density for the cell length as this wasn't done properly in the optimising the cell page earlier. From the values below the stopping efficiency 
+Ran the simulation with pressures 20, 40, 60 and 80 mbar to see how this changed the stopping efficiency and the average stopping distance. This was done because wanted to check had the optimal density for the cell length as this wasn't done properly in the optimising the cell page earlier. From the values below the stopping efficiency seemed to increase as the pressure increased. This was expected because as the pressure increased so did the density of the helium, which would increase the number of collisions the muons would be having and therefore they would lose more energy. The average stopping distance decreased gradually suggesting it has an impact on where the muons stop in the cell, this could also be due to the number of collisions increasing as the density increased. This behaviour is summarised in the plots at the bottom, with the stopping efficiency increasing with pressure and average stopping distance decreasing. 
 
 <details>
 <summary>press_sample.sh</summary>
@@ -435,6 +435,7 @@ done
 
 
 ## Run six 
+This run was the same as run five except decay was turned off, the values decreased very slightly as the beamlossntuple no longer held the muons which had decayed. The plots summarising the values, were also the same suggesting having decay switched on has very little effect on the stopping efficiency and average stopping distance values. 
 
 ### Pressure = 20 mbar 
 
@@ -477,6 +478,7 @@ done
 <img width="770" height="489" alt="run_six_avg_stop_v_press" src="https://github.com/user-attachments/assets/95066ec6-54bf-489e-9543-a45ee46ee059" />
 
 ## Runs seven - ten 
+Runs seven to ten had each of the pressures 20, 40, 60 and 80 mbar and varied the cell length between 200 and 1000 mm in steps of 100 mm to produce the plots shown below. The stopping efficiency versus cell length shows that as cell length was increased for each pressure the stopping efficiency increased. This could be because longer cells mean that the muons have longer to interact with the helium and therefore more can be stopped. For pressures 60 and 80 mbar the stopping efficiency appears to stay constant after large cell lengths, for 60 mbar it happens after 900 mm and for 80 mbar it happens sooner at approximately 700 mm. The stopping efficiency increases at a greater rate as the pressure of the gas is increased, this could be related to the number of collisions of the muons. The average stopping distance plot shows the average stopping distance of each pressure divided by the length of the cell to show how where in relation to the cell length the muons stop as the length was increased for each pressure. For lengths lower than 500 mm the average stopping distance values for all the pressures seem similar to one another, then as the length increases the higher pressure lines begin to have the muons stopping earlier in the cell. 
 
 <img width="542" height="367" alt="pressures_length_efficiency" src="https://github.com/user-attachments/assets/ead91fc7-a224-4bb8-83e5-049c3978fc30" />
 
