@@ -1,6 +1,8 @@
 # Optimising the cell 
 To optimise the cell first the degrader material and thickness were chosen, then the cell radius was altered and as the cell length was altered the density of helium was taken into consideration. The magnitude of the magnetic field was also considered while changing the cell radius. The input file run for these simulations is shown below in high_energy.g4bl. 
 
+These simulations were run with a much higher density than the other pages, with the density being 0.001 g/cm^3
+
 <details>
 <summary>high_energy.g4bl</summary>
 
@@ -118,7 +120,7 @@ The materials chosen to sample were mylar, silver, and graphite. The thickness o
 <details>
 <summary>sample_thickness.sh</summary>
 
-```
+```bash
 # !/bin/sh
 # this bash script samples the thickness of the degrader between 0.01 mm and 1 mmm in
 # steps of 0.01 mm
@@ -226,7 +228,7 @@ exit
 <summary>find_mean_step.py</summary>
 
 
-```
+```python
 # extracts all the parameters from the zntuple 
 # calculates the mean value of magnitude of the momentum and writes them to a text file 
 # for plotting 
@@ -365,7 +367,7 @@ exit
 <summary>stopping_efficiency.py</summary>
 
 
-```
+```python
 # extracts all the parameters from the zntuple 
 # calculates the mean value of magnitude of the momentum and writes them to a text file 
 # for plotting 
@@ -388,7 +390,7 @@ print(efficiency)
 <summary>avg_stopp.py</summary>
 
 
-```
+```python
 # extracts all the parameters from the zntuple 
 # calculates the mean value of magnitude of the momentum and writes them to a text file 
 # for plotting 
@@ -413,7 +415,7 @@ print(thickness, z_avg)
 <summary>find_efficiency.sh</summary>
 
 
-```
+```bash
 # !/bin/sh
 for i in $(seq 0.01 0.01 1)
 do
@@ -431,6 +433,86 @@ do
 done 
 
 gnuplot stopping_analysis.gpl
+```
+
+
+</details>
+
+<details>
+<summary>create_plots.sh</summary>
+
+
+```bash
+# !/bin/sh
+# bash script to create the plots for each of the different thicknesses sampled for
+# the degrader
+
+mkdir analysis 
+
+# loops over all the data folders for thickness 0 to 1 mm degraders 
+for i in $(seq 0.01 0.01 1)
+do
+	# move into analysis folder
+	cd analysis 
+
+	# makes directory in analysis for the thickness being analysed 
+	mkdir $i
+
+    # move back to main directory
+	cd ../
+
+    # copies the gnuplot gpl file, and the styles for gpl file, and the python 
+    # script used to find mean momentum for each zntuple
+	cp -r momentum_v_z.gpl x_and_y_v_x.gpl stopping_distr.gpl nature.journal bluegold-sl.colour find_mean_step.py ./$i
+
+    # move into the thickness being analysed folder that holds the data
+	cd $i
+
+    # prints to screen which z the python script is being performed on
+	echo 'finding the mean momentum at each z value along gas cell'
+
+	# runs python script
+	python3 find_mean_step.py 
+
+    # prints to terminal that the plots are being made 
+    echo 'generating plots for thickness =' $i 'mm'
+
+    # call gnuplot
+
+    echo 'plotting momentum versus z plots'
+	gnuplot momentum_v_z.gpl 
+
+    # creates folder to organise the momentum plots into 
+    mkdir ../analysis/$i/momentum_v_z
+	mv ./*.pdf ../analysis/$i/momentum_v_z
+
+    echo 'plotting z stopping distribution'
+	gnuplot stopping_distr.gpl 
+
+    # creates folder to organise the stopping distr. plots into
+	mkdir ../analysis/$i/stopping_distr
+	mv ./*.pdf ../analysis/$i/stopping_distr
+    
+    echo 'plotting x and y plots'
+	gnuplot x_and_y_v_x.gpl 
+
+    # creates folder to organise files, keeps all x and y plots together
+	mkdir ../analysis/$i/x_and_y
+	mv ./*.pdf ../analysis/$i/x_and_y
+
+    # moves the graphs and gifs to the relevant folders 
+	mv ./*.gif ../analysis/$i
+
+    # back to main directory 
+	cd ..
+
+done
+
+# creating the stopping distr. gif 
+echo 'plotting z stopping distribution gif'
+gnuplot z_stop_gif.gpl
+
+mv ./*.gif ./analysis/
 ```
 
 
@@ -607,6 +689,73 @@ The gifs shown below are the x and y momentum components as a function of z, the
 ![px_py](https://github.com/user-attachments/assets/2740cc91-95b1-4821-a6e7-009692a62497)
 
 ## Stopping plots 
-The plots below show the stopping efficiency and the average stopping distance as a function of cell radius, from these plots it is shown that the efficiency and average stopping distance remains constant after a radius of approximately 20 mm. To ensure this was maintained and to make sure that the beam could fit within the gas cell 30 mm was chosen. 
+The plots below show the stopping efficiency and the average stopping distance as a function of cell radius, from these plots it is shown that the efficiency and average stopping distance remains constant after a radius of approximately 20 mm. To ensure this was maintained and to make sure that the beam could fit within the gas cell 30 mm was chosen. To produce the plots shown below the following scripts were used.
+
+<details>
+<summary>stopping_analysis.gpl</summary>
+
+
+```
+# Load styles
+load "./nature.journal"
+load "./bluegold-sl.colour"
+
+set term pdfcairo
+set autoscale 
+
+# Set axis labels
+set xlabel "Cell radius (mm)"
+set ylabel "Stopping efficiency of muons"
+
+
+set output 'stopping_efficiency.pdf'
+
+# plots the z stopping distance distribution
+p[0:40][0:1] 'efficiency.txt' u 1:2 w l notitle
+
+# Set axis labels
+set xlabel "Cell radius (mm)"
+set ylabel "Average stopping distance (mm)"
+
+set output 'avg_stopp.pdf'
+
+# plots the z stopping distance distribution
+p 'avg_stopp.txt' u 1:2 w l notitle
+
+exit
+```
+
+
+
+</details>
+
+<details>
+<summary>efficiency_radius.sh</summary>
+
+
+```bash
+# !/bin/sh
+for i in $(seq 1.5 0.5 40)
+do
+
+	cd $i 
+	
+	sed 's/change_this/'"$i"'/g' ../stopping_efficiency.py > ./stopping_efficiency.py 
+	python3 stopping_efficiency.py >> ../efficiency.txt
+
+	sed 's/change_this/'"$i"'/g' ../avg_stopp.py > ./avg_stopp.py 
+	python3 avg_stopp.py >> ../avg_stopp.txt
+
+	cd ..
+
+done 
+
+gnuplot stopping_analysis.gpl
+```
+
+
+</details>
+
+
 
 <img width="1100" height="388" alt="cell_radius_eff_and_avg_stop" src="https://github.com/user-attachments/assets/20f0c5e0-2dfe-4c67-a4aa-7e79812d5e64" />
