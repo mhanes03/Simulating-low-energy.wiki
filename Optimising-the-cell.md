@@ -1,4 +1,6 @@
 # Optimising the cell 
+https://github.com/mhanes03/Simulating-low-energy/tree/main/optimising_cell
+
 To optimise the cell first the degrader material and thickness were chosen, then the cell radius was altered and as the cell length was altered the density of helium was taken into consideration. The magnitude of the magnetic field was also considered while changing the cell radius. The input file run for these simulations is shown below in high_energy.g4bl. 
 
 These simulations were run with a much higher density than the other pages, with the density being 0.001 g/cm^3
