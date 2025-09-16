@@ -487,33 +487,7 @@ The gifs below show for each degrader material the z stopping distribution as a 
 
 # Choosing cell dimensions 
 ## Cell radius 
-The radius of the cell was sampled between 0.5 mm and 40 mm in steps of 0.5 mm using the bash script below, sample_radius.sh. To evaluate the value of the radius the 
-
-### Radius = 5 mm
-![x_y](https://github.com/user-attachments/assets/ffb740de-cebd-4f1f-8326-652ecb27532e)
-
-![px_py](https://github.com/user-attachments/assets/c02661c3-1979-4009-9666-190a3c513fd8)
-
-### Radius = 10 mm 
-![x_y](https://github.com/user-attachments/assets/be27497d-2d37-4587-a4b0-1fd8200e4ad8)
-
-![px_py](https://github.com/user-attachments/assets/d13cca5b-6e0c-4c07-a99b-325895a560e8)
-
-### Radius = 20 mm 
-![x_y](https://github.com/user-attachments/assets/ead2e9c6-5f2b-409a-93c2-1559f8dd89fb)
-
-![px_py](https://github.com/user-attachments/assets/70609815-5b3a-4a36-9bf7-f3e1e3fed97f)
-
-### Radius = 30 mm 
-![x_y](https://github.com/user-attachments/assets/dd6b5d9e-c8d8-43dc-a874-14908281a834)
-
-![px_py](https://github.com/user-attachments/assets/b4c5913e-4213-4aad-90a8-7f716f5de1dd)
-
-### Radius = 40 mm 
-![x_y](https://github.com/user-attachments/assets/95cd3244-9450-4deb-a40c-d1e02f17b111)
-
-![px_py](https://github.com/user-attachments/assets/2740cc91-95b1-4821-a6e7-009692a62497)
-
+The radius of the cell was sampled between 0.5 mm and 40 mm in steps of 0.5 mm using the bash script below, sample_radius.sh. A key feature of the cell radius is that it needs to be big enough that it can fit the beam, to evaluate this easily the x and y positions were plotted, as shown below. These gifs show as a function of z the x and y positions, and for radii 5 mm and 10 mm the beam does not fit in the cell, shown by the muons outside the diameter of the cell, demonstrating that the beam is being scattered by the cell. But for radii values 20, 30 and 40 mm the beam the scattering does not appear, and the beam remains in the cell. Both the x and y plots and the momentum plots shown below were made using the gpl script shown below, x_and_y_v_x.gpl. 
 <details>
 <summary>sample_radius.sh</summary>
 
@@ -551,6 +525,113 @@ done
 
 
 </details>
+
+<details>
+<summary>x_and_y_v_x.gpl</summary>
+
+```
+# Load styles
+load "./nature.journal"
+load "./bluegold-sl.colour"
+
+set format y '%1.0f'
+set format x '%1.0f'
+
+################################ x versus y #############################################
+
+set term pdfcairo
+set autoscale 
+
+# Set axis labels
+set xlabel "z (mm)"
+set ylabel "x (mm)"
+
+#set output 'z_v_x.pdf'
+
+# using autoscale
+#files(n) = sprintf('Z%d.txt', n)
+#do for [i=10:510:10] {p files(i) u 3:1 notitle}
+
+# Set axis labels
+set xlabel "x (mm)"
+set ylabel "y (mm)"
+
+set output 'x_v_y.pdf'
+
+files(n) = sprintf('Z%d.txt', n)
+do for [i=10:510:10] {p files(i) u 1:2 title sprintf('z = %d mm', i)}
+
+############################## Px versus Py #########################################
+# Set axis labels
+set xlabel "P_x (MeV/c)"
+set ylabel "P_y (MeV/c)"
+
+set output 'px_v_py.pdf'
+
+files(n) = sprintf('Z%d.txt', n)
+do for [i=10:510:10] {p files(i) u 4:5 title sprintf('z = %d mm', i)}
+
+########################################### Gifs ######################################
+set term gif animate delay 50 loop 0 
+
+set output 'x_y.gif'
+
+# Set axis labels
+set xlabel "x (mm)"
+set ylabel "y (mm)"
+
+# using autoscale
+files(n) = sprintf('Z%d.txt', n)
+do for [i=10:510:10] {p[-40:40][-40:40] files(i) u 1:2 title sprintf('z = %d mm', i)}
+
+set output 'px_py.gif'
+set term gif animate delay 50 loop 0 
+
+# Set axis labels
+set xlabel "P_x (MeV/c)"
+set ylabel "P_y (MeV/c)"
+
+# using autoscale
+files(n) = sprintf('Z%d.txt', n)
+do for [i=10:510:10] {p[-10:10][-10:10] files(i) u 4:5 title sprintf('z = %d mm', i)}
+
+exit 
+```
+
+
+</details>
+
+### Radius = 5 mm
+
+![x_y](https://github.com/user-attachments/assets/ffb740de-cebd-4f1f-8326-652ecb27532e)
+
+### Radius = 10 mm 
+![x_y](https://github.com/user-attachments/assets/be27497d-2d37-4587-a4b0-1fd8200e4ad8)
+
+### Radius = 20 mm 
+![x_y](https://github.com/user-attachments/assets/ead2e9c6-5f2b-409a-93c2-1559f8dd89fb)
+
+### Radius = 30 mm 
+![x_y](https://github.com/user-attachments/assets/dd6b5d9e-c8d8-43dc-a874-14908281a834)
+
+### Radius = 40 mm 
+![x_y](https://github.com/user-attachments/assets/95cd3244-9450-4deb-a40c-d1e02f17b111)
+
+## Momentum 
+### Radius = 5 mm 
+![px_py](https://github.com/user-attachments/assets/c02661c3-1979-4009-9666-190a3c513fd8)
+
+### Radius = 10 mm 
+![px_py](https://github.com/user-attachments/assets/d13cca5b-6e0c-4c07-a99b-325895a560e8)
+
+### Radius = 20 mm 
+![px_py](https://github.com/user-attachments/assets/70609815-5b3a-4a36-9bf7-f3e1e3fed97f)
+
+### Radius = 30 mm 
+![px_py](https://github.com/user-attachments/assets/b4c5913e-4213-4aad-90a8-7f716f5de1dd)
+
+### Radius = 40 mm
+![px_py](https://github.com/user-attachments/assets/2740cc91-95b1-4821-a6e7-009692a62497)
 
 The plots below show the stopping efficiency and the average stopping distance as a function of cell radius, from these plots it is shown that the efficiency and average stopping distance remains constant after a radius of approximately 20 mm. To ensure this was maintained and to make sure that the beam could fit within the gas cell 30 mm was chosen. 
 
