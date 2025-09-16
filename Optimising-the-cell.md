@@ -6,23 +6,13 @@ To optimise the cell first the degrader material and thickness were chosen, then
 
 ```
 * produces a He-4 gas cell, with a degrader of chosen width and material 
-* using a BLtrack file for the beam and has a simple solenoidal field
-*
-* creates a zntuple, timentuple, profile ntuple, and a beamlossntuple 
+* using a Gaussian beam and high energy
 
-physics QGSP_BERT disable=Decay
-trackcuts keep=mu+ maxTime=1e+9 steppingVerbose=1
+physics QGSP_BERT 
+trackcuts keep=mu+ maxTime=1e+9
 
-param epsMax=1e-3
-reference particle=mu+ beamZ=0.0 referenceMomentum=1.0
-
-**********************************Parameters******************************************
-
-param for_file=0
-
-*******************************Beam file**********************************************
-
-param beam_filename=BEAM_100K.txt
+# trace the first 10 tracks
+trace nTrace=1000 oneNTuple=1 require=(PDGid==-13)
 
 ************************************Gas cell*******************************************
 * cell dimensions in mm defined, and He-4 gas parameters defined
@@ -32,7 +22,7 @@ param cell_start=10.0
 
 # length and radius dimensions
 param -unset cell_length=500.0
-param -unset cell_radius=30.0
+param -unset cell_radius=20.0
 
 # Gas constant cm3*atm/K/mol
 param R=82.056
@@ -41,12 +31,23 @@ param R=82.056
 param MHe=4.002602
 param He_temp=10
 
-# 50 mbar, converted to atm 
-param -unset Pressure=50/1013 
-param He_density=($Pressure*$MHe)/($R*$He_temp)
+# density
+param He_density=0.001
 
-****************************Degrader**************************************************
+#He_density=$MHe*$Pre/$R/$He_temp
 
+# mbar
+param -unset Pressure=50 
+param Pre=($R*$He_temp*$He_density)/$MHe
+
+# define He-4 gas at some density and temperature
+material He Z=2 A=$MHe state=g density=$He_density temperature=$He_temp pressure=$Pre
+
+# creating the gas cell and placing the cell
+tubs gas_cell outerRadius=$cell_radius length=$cell_length material=He color=0,1,0
+place gas_cell z=$cell_start+($cell_length/2) 
+
+*******************************Degrader parameters**************************************
 * degrader thickness in mm
 
 # in mm
@@ -54,23 +55,6 @@ param -unset degrader_thickness=0.88
 
 # in K
 param degrader_temp=298
-
-*****************************Fields*************************************************
-
-# magnetic fields
-param sol_inner_R=$cell_radius+0.1 
-param sol_outer_R=$sol_inner_R+2
-
-****************************Placing the gas cell*************************************
-
-# define He-4 gas at some density and temperature
-material He Z=2 A=$MHe state=g density=$He_density temperature=$He_temp pressure=$Pressure
-
-# creating the gas cell and placing the cell
-tubs gas_cell outerRadius=$cell_radius length=$cell_length material=He color=0,1,0
-place gas_cell z=$cell_start+($cell_length/2) 
-
-*******************************Placing the degrader************************************
 
 # defining the degrader and placing the degrader
 tubs degrader outerRadius=$cell_radius length=$degrader_thickness material=MYLAR color=1,0,0 
@@ -82,7 +66,8 @@ place degrader z=0.9*$cell_start
 
 # defines the solenoidal field parameters, small offset used so that particle trakcs that 
 # die on the solenoid are not included in the beamlossntuple
-
+param sol_inner_R=$cell_radius+0.1 
+param sol_outer_R=$sol_inner_R+2
 
 coil default material=Cu 
 
@@ -99,40 +84,27 @@ fieldlines exit=1 center=0,0,$cell_start nLines=100
 # adds the solenoid to the world
 place USFocus z=($cell_length/2)+$cell_start
 
-********************************Setting up the beam************************************
+********************************Setting up the beam**************************************
 
 # more realistic beam
-beam ASCII file=$beam_filename beamZ=-$cell_start nEvents=5000
+beam ASCII file=BEAM_100K.txt beamZ=-$cell_start nEvents=5000
 
 particlecolor mu+=1,0,0
 
 ************************Setting up the tuples*****************************************
 
-**************************zntuple*****************************************************
+# zntuple to sample along the gas cell 
 
-# creates the zntuple files 
+#zntuple zloop=$cell_start:($cell_start+$cell_length):($cell_length*0.25) format=asciiExtended
+
 zntuple zloop=$cell_start:($cell_start+$cell_length):10 format=asciiExtended
 
-***********************beamlossntuple trace profile***********************************
+# keeps track of the positive muons that are within the gas cell that have stopped 
+beamlossntuple $He_density require=(z>$cell_start&&z<$cell_start+$cell_length&&(Pz*Pz+Py*Py+Px*Px)<0.0000000001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
 
-beamlossntuple $He_density filename=beamloss require=(z>$cell_start&&z<$cell_start+$cell_length&&(Pz*Pz+Py*Py+Px*Px)<0.0000000001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
+param -unset time_val=0.1
 
-# creates a for009.dat file for ecalc9 if wanted otherwise makes an ascii file 
-if $for_file
- trace nTrace=1000 oneNTuple=1 require=(PDGid==-13) format=for009.dat
-else
- trace nTrace=1000 oneNTuple=1 require=(PDGid==-13) format=asciiExtended
-endif 
-
-# profile tuple can be used to plot emittance 
-profile filename=profile.txt particle=mu+ zloop=$cell_start:($cell_start+$cell_length):10 coordinates=centerline
-
-*****************************timentuples***********************************************
-
-# loops over time 0 to 1000 to create timentuple
-do tim 0 1000
-  timentuple time_output file=time_output time=$tim format=asciiExtended referenceParticle=1
-enddo 
+timentuple $cell_length time=$time_val format=asciiExtended
 
 ```
 </details>
