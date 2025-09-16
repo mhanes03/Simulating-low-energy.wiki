@@ -487,6 +487,48 @@ The gifs below show for each degrader material the z stopping distribution as a 
 
 # Choosing cell dimensions 
 ## Cell radius 
+The radius of the cell was sampled between 0.5 mm and 40 mm in steps of 0.5 mm using the bash script below, sample_radius.sh. To evaluate the value of the radius the 
+
+<details>
+<summary>sample_radius.sh</summary>
+
+
+```bash
+# !/bin/sh
+
+mkdir cell_radius
+cd cell_radius
+
+for radius in $(seq 0.5 0.5 40)
+do
+    # makes directory for radius
+    mkdir $radius
+
+    # coping the input file into the directory corresponds to radius being run
+    cp ../high_energy.g4bl ../BEAM_100K.txt ./$radius
+
+    # moves into the directory for radius being sampled
+    cd $radius
+
+    # prints the current working directory
+    pwd 
+
+    # runs simulation in the correct radius directory
+    g4bl high_energy.g4bl cell_radius=$radius > g4_out.txt
+
+    # prints which radiusthe simulation is being run with 
+    echo "Running simulation for radius = "$radius
+
+    # move to previous directory
+    cd ..
+done
+```
+
+
+</details>
+
 The plots below show the stopping efficiency and the average stopping distance as a function of cell radius, from these plots it is shown that the efficiency and average stopping distance remains constant after a radius of approximately 20 mm. To ensure this was maintained and to make sure that the beam could fit within the gas cell 30 mm was chosen. 
 
 <img width="1100" height="388" alt="cell_radius_eff_and_avg_stop" src="https://github.com/user-attachments/assets/20f0c5e0-2dfe-4c67-a4aa-7e79812d5e64" />
+
+
