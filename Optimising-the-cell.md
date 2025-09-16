@@ -489,6 +489,31 @@ The gifs below show for each degrader material the z stopping distribution as a 
 ## Cell radius 
 The radius of the cell was sampled between 0.5 mm and 40 mm in steps of 0.5 mm using the bash script below, sample_radius.sh. To evaluate the value of the radius the 
 
+### Radius = 5 mm
+![x_y](https://github.com/user-attachments/assets/ffb740de-cebd-4f1f-8326-652ecb27532e)
+
+![px_py](https://github.com/user-attachments/assets/c02661c3-1979-4009-9666-190a3c513fd8)
+
+### Radius = 10 mm 
+![x_y](https://github.com/user-attachments/assets/be27497d-2d37-4587-a4b0-1fd8200e4ad8)
+
+![px_py](https://github.com/user-attachments/assets/d13cca5b-6e0c-4c07-a99b-325895a560e8)
+
+### Radius = 20 mm 
+![x_y](https://github.com/user-attachments/assets/ead2e9c6-5f2b-409a-93c2-1559f8dd89fb)
+
+![px_py](https://github.com/user-attachments/assets/70609815-5b3a-4a36-9bf7-f3e1e3fed97f)
+
+### Radius = 30 mm 
+![x_y](https://github.com/user-attachments/assets/dd6b5d9e-c8d8-43dc-a874-14908281a834)
+
+![px_py](https://github.com/user-attachments/assets/b4c5913e-4213-4aad-90a8-7f716f5de1dd)
+
+### Radius = 40 mm 
+![x_y](https://github.com/user-attachments/assets/95cd3244-9450-4deb-a40c-d1e02f17b111)
+
+![px_py](https://github.com/user-attachments/assets/2740cc91-95b1-4821-a6e7-009692a62497)
+
 <details>
 <summary>sample_radius.sh</summary>
 
