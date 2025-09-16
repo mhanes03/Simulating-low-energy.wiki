@@ -618,6 +618,7 @@ exit
 ![x_y](https://github.com/user-attachments/assets/95cd3244-9450-4deb-a40c-d1e02f17b111)
 
 ## Momentum 
+The gifs shown below are the x and y momentum components as a function of z, these demonstrate that as the radius increases the momentum values become more concentrated, and less widely distributed. This could be because the beam is able to make it into the cell and so interacts with the helium gas more and the degrader. 
 ### Radius = 5 mm 
 ![px_py](https://github.com/user-attachments/assets/c02661c3-1979-4009-9666-190a3c513fd8)
 
@@ -633,8 +634,7 @@ exit
 ### Radius = 40 mm
 ![px_py](https://github.com/user-attachments/assets/2740cc91-95b1-4821-a6e7-009692a62497)
 
+## Stopping plots 
 The plots below show the stopping efficiency and the average stopping distance as a function of cell radius, from these plots it is shown that the efficiency and average stopping distance remains constant after a radius of approximately 20 mm. To ensure this was maintained and to make sure that the beam could fit within the gas cell 30 mm was chosen. 
 
 <img width="1100" height="388" alt="cell_radius_eff_and_avg_stop" src="https://github.com/user-attachments/assets/20f0c5e0-2dfe-4c67-a4aa-7e79812d5e64" />
-
-
