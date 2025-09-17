@@ -1,5 +1,8 @@
 # Adding an electric field 
-The input file below, low_energy.g4bl, was the input file run with a simple electric field added with the position of the field changed from starting at a quarter of the cell, half way and three-quarters of the way. 
+The input file below, low_energy.g4bl, was the input file run with a simple electric field added with the position of the field changed from starting at a quarter of the cell, half way and three-quarters of the way. The stopping distribution for comparison with no electric field is shown below. 
+
+<img width="480" height="352" alt="no_electric_field" src="https://github.com/user-attachments/assets/b0262386-e108-4413-9bc1-fc59bcb40db2" />
+
 <details>
 <summary>low_energy.g4bl</summary>
 
