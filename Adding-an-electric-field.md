@@ -221,3 +221,11 @@ The plots below show the average stopping distance for each of the positions alo
 <img width="530" height="345" alt="efficiency_of_each_position" src="https://github.com/user-attachments/assets/76ba1239-cf16-41aa-bc3f-d1ae36da966d" />
 
 <img width="498" height="346" alt="avg_stop_of_position" src="https://github.com/user-attachments/assets/4f67afd0-50ac-4582-ac34-cf237a67eb8b" />
+
+## Run two 
+
+This run aimed to have the electric field placed throughout the whole cell
+
+## Run three 
+
+Ran the same simulations above for 0.25, 0.50, 0.75 and the whole cell but with radius set to 40 mm, cell length 1000 mm and pressure set to 60 mbar to see how this changed the stopping distributions. 
