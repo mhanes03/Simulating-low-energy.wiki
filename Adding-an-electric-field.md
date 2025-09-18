@@ -237,4 +237,7 @@ Ran the same simulations above for 0.25, 0.50, 0.75 and the whole cell but with 
 
 <img width="680" height="420" alt="electric_field_stopp_run_3" src="https://github.com/user-attachments/assets/9f13683d-eb8e-4b83-baec-1b5a9a2b58c2" />
 
+The stopping distribution below is the same cell with no electric field applied to compare. 
+
+<img width="494" height="346" alt="stopping_distri_no_electric_field" src="https://github.com/user-attachments/assets/e2022d47-a54c-4d06-b6bc-722be539ee6e" />
 
