@@ -191,7 +191,7 @@ enddo
 
 </details>
 
-The stopping distributions for the two stopping powers is shown below, the main difference between the two stopping powers is that it appears all the muons in the cell are stopped by less than 300 mm for $S = 1000 \ MeV cm^2/g$ whereas $S = 50 \ MeV cm^2/ g$ has a larger distribution, with the most muons being stopped early in the cell, less than 250 mm and another bunch stopped in the last 200 mm of cell. It looks that for $S = 1000 \ MeV cm^2/g$ the muons stop before reaching the electric field this could be because the stopping power force is too large that the muons are unable to move much through the cell, this suggests it is too high. Whereas for $S = 50 \ MeV cm^2/g$ the muons appear to be able to reach the electric field
+The stopping distributions for the two stopping powers is shown below, the main difference between the two stopping powers is that it appears all the muons in the cell are stopped by less than 300 mm for $S = 1000 \ MeV cm^2/g$ whereas $S = 50 \ MeV cm^2/ g$ has a larger distribution, with the most muons being stopped early in the cell, less than 250 mm and another bunch stopped in the last 200 mm of cell. 
 
 <img width="690" height="285" alt="run_one_stopp" src="https://github.com/user-attachments/assets/84c22caa-9ef2-444e-8ad9-c5c10761232e" />
 
