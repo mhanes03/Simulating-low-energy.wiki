@@ -44,6 +44,12 @@ done
 
 </details>
 
+The stopping distributions for the two stopping powers is shown below 
+
+<img width="690" height="285" alt="run_one_stopp" src="https://github.com/user-attachments/assets/84c22caa-9ef2-444e-8ad9-c5c10761232e" />
+
+
+
 ## Run two 
 This run was done for a pressure of $50 \ mbar$, and temperature $10 \ K$ this corresponded to electrics fields : $E = 1.20 , \ 24.08 \ MV/m$ calculated using the equation shown above. The bash script used for this simulation is shown below. 
 
@@ -83,3 +89,7 @@ done
 
 
 </details>
+
+The stopping distributions for the stopping powers are shown below. 
+
+<img width="689" height="300" alt="run_two_stopp" src="https://github.com/user-attachments/assets/b994ba92-188b-4722-b556-f4cce6cc5ac4" />
