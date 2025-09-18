@@ -228,6 +228,13 @@ This run aimed to have the electric field placed throughout the whole cell, did 
 
 <img width="466" height="361" alt="whole_Cell_stopp_distr" src="https://github.com/user-attachments/assets/7cc01be9-8e52-4c04-bded-238ae4c73872" />
 
+
+<img width="657" height="426" alt="electric_field_stopp" src="https://github.com/user-attachments/assets/be78a7b9-63db-4572-9bb0-a393c3cfcf4f" />
+
 ## Run three 
 
 Ran the same simulations above for 0.25, 0.50, 0.75 and the whole cell but with radius set to 40 mm, cell length 1000 mm and pressure set to 60 mbar to see how this changed the stopping distributions. 
+
+<img width="680" height="420" alt="electric_field_stopp_run_3" src="https://github.com/user-attachments/assets/9f13683d-eb8e-4b83-baec-1b5a9a2b58c2" />
+
+
