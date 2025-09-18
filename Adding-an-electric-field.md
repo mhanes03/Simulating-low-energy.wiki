@@ -204,15 +204,15 @@ done
 
 The stopping distribution for each of the positions was plotted and these are shown below
 
-### Quarter the way along the cell
+### Starts 1/4 of cell 
 
 <img width="493" height="345" alt="0 25_position_stopping_distr" src="https://github.com/user-attachments/assets/cab84478-3eed-4dd8-b8c7-2547ed451116" />
 
-### Half way along the cell 
+### Starts 1/2 of cell 
 
 <img width="487" height="343" alt="0 50_position_stopping_distr" src="https://github.com/user-attachments/assets/64f3bcf9-36cf-4e4c-84b5-bab6d3ed173b" />
 
-### Three-quarters the way along the cell 
+### Starts 3/4 of cell
 
 <img width="486" height="362" alt="0 75_position_stopping_distr" src="https://github.com/user-attachments/assets/db79b3fa-a90e-4a34-8f55-b15be08a18d2" />
 
@@ -224,7 +224,9 @@ The plots below show the average stopping distance for each of the positions alo
 
 ## Run two 
 
-This run aimed to have the electric field placed throughout the whole cell
+This run aimed to have the electric field placed throughout the whole cell, did this by placing the electric field at cell start and length of the field map is the length of the cell. For these simulations the cell length was 500 mm. The stopping distribution for this electric field is shown below, this stopping distribution is very similar to that for an electric field placed from 0.25 of the cell. 
+
+<img width="466" height="361" alt="whole_Cell_stopp_distr" src="https://github.com/user-attachments/assets/7cc01be9-8e52-4c04-bded-238ae4c73872" />
 
 ## Run three 
 
