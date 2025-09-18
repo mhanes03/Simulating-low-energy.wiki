@@ -195,9 +195,17 @@ The stopping distributions for the two stopping powers is shown below, the main 
 
 <img width="690" height="285" alt="run_one_stopp" src="https://github.com/user-attachments/assets/84c22caa-9ef2-444e-8ad9-c5c10761232e" />
 
+### Time distributions from beamlossntuple
+
 <img width="491" height="344" alt="time_distribution_of_stopping_run_one_1 4" src="https://github.com/user-attachments/assets/df6d3654-8114-41cb-bebc-15214c7caa44" />
 
 <img width="493" height="344" alt="time_distribution_of_stopping_run_one_28" src="https://github.com/user-attachments/assets/468ac84e-0027-4a78-979a-9d69b988f60d" />
+
+### Time distributions from end of the cell zntuple z = 1010 mm
+
+<img width="533" height="385" alt="time_distrib_run_one_1 4_z_1010" src="https://github.com/user-attachments/assets/68c3b08e-33b3-44d7-8177-e33264dd35df" />
+
+<img width="585" height="377" alt="time_distrib_run_one_28_z_1010" src="https://github.com/user-attachments/assets/6de84385-f018-47eb-ab4a-f11b17965aa7" />
 
 ## Run two 
 This run was done for a pressure of $50 \ mbar$, and temperature $10 \ K$ this corresponded to electrics fields : $E = 1.20 , \ 24.08 \ MV/m$ calculated using the equation shown above. As for run one the electric field begins from the middle of the cell and continues until the end. The bash script used for this simulation is shown below with the input file too. 
