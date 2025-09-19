@@ -155,6 +155,21 @@ enddo
 ## Run one 
 The figure below was plotted using the script below, from the plots it is clear the electric field is not being placed where it is intended, when run for the same length of 500 mm, as done in adding electric, it is evident that the electric field is placed wrong and explains the shapes of the stopping distributions.
 
+```
+# electric field / MV/m
+param -unset E_field_magnitude=0.1
+
+param -unset factor=0.5
+param -unset position=$cell_start+($cell_length*$factor)
+
+************************Electric field*************************************************
+# want to have an artifical spike in the electric field at position along the cell
+
+fieldexpr E_forward length=$cell_length-($position-$cell_start) radius=$cell_radius Ez=$E_field_magnitude 
+
+place E_forward z=$position
+```
+
 <details>
 <summary>plot_fields.gpl</summary>
 
@@ -202,3 +217,70 @@ For the earlier simulations the electric field for the cell of 500 mm was as sho
 
 <img width="676" height="417" alt="ez_z_500" src="https://github.com/user-attachments/assets/a3b638e6-c89a-40bc-8ea8-387f62f5738f" />
 
+## Run Two 
+
+Tried to add an offset parameter because for half way along the cell found that the position shown below works 
+
+```
+param offset=$cell_start+$cell_length/4
+param -unset factor=0.5
+param -unset position=$offset+($cell_length*$factor)
+
+************************Electric field*************************************************
+# want to have an artifical spike in the electric field at position along the cell
+
+fieldexpr E_forward length=$cell_length-($position-$cell_start) radius=$cell_radius Ez=$E_field_magnitude 
+
+place E_forward z=$position
+```
+
+## Run Three
+
+Changed how the length of the fieldmap was calculated because it didn't include the offset
+
+```
+# electric field / MV/m
+param -unset E_field_magnitude=0.1
+
+param offset=$cell_start+$cell_length/4
+param -unset factor=0.5
+param -unset position=$offset+($cell_length*$factor)
+
+************************Electric field*************************************************
+# want to have an artifical spike in the electric field at position along the cell
+
+fieldexpr E_forward length=$cell_length-($position-$offset) radius=$cell_radius Ez=$E_field_magnitude 
+
+place E_forward z=$position
+
+```
+
+## Run four
+
+Changed the offset 
+
+```
+param offset=$cell_start+$cell_length/2
+param -unset factor=0.5
+param -unset position=$offset+($cell_length*$factor)
+
+************************Electric field*************************************************
+# want to have an artifical spike in the electric field at position along the cell
+
+fieldexpr E_forward length=$cell_length-($position-$offset) radius=$cell_radius Ez=$E_field_magnitude 
+
+place E_forward z=$position
+```
+
+## Run five 
+
+Wanted to check properly that could generate the field half way along the cell using the snippet below 
+
+```
+************************Electric field*************************************************
+# want to have an artifical spike in the electric field at position along the cell
+
+fieldexpr E_forward length=$cell_length/2+$cell_start radius=$cell_radius Ez=$E_field_magnitude 
+
+place E_forward z=$cell_start+(0.75*$cell_length)
+```
