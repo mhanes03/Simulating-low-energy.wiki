@@ -601,4 +601,188 @@ place E_forward z=$cell_start+(0.75*$cell_length)
 
 <img width="729" height="309" alt="stopping_distr_half_way_higherstops" src="https://github.com/user-attachments/assets/02b0c906-8615-4220-895d-033eced96f90" />
 
+## Run six and seven 
+
+When placing the electric field it is relative to the length of the fieldmap and not the volume it's being placed in and so to change the placement of the electric field the snippet below can be used. 
+
+<details>
+<summary>low_energy.g4bl</summary>
+
+```
+* produces a He-4 gas cell, with a degrader of chosen width and material 
+* using a BLtrack file for the beam and has a simple solenoidal field
+*
+* creates a zntuple, timentuple, profile ntuple, and a beamlossntuple 
+
+#physics muCool list=0 disable=Decay
+physics QGSP_BERT disable=Decay
+trackcuts keep=mu+ maxTime=1e+9 steppingVerbose=1
+
+param epsMax=1e-3
+reference particle=mu+ beamZ=0.0 referenceMomentum=1.0
+
+**********************************Parameters******************************************
+
+param for_file=0
+
+*******************************Beam file**********************************************
+
+param beam_filename=BEAM_100K.txt
+
+************************************Gas cell*******************************************
+* cell dimensions in mm defined, and He-4 gas parameters defined
+
+# how far from the start of the world the gas cell will begin
+param cell_start=10.0
+
+# length and radius dimensions
+param -unset cell_length=1000.0
+param -unset cell_radius=40.0
+
+# Gas constant cm3*atm/K/mol
+param R=82.056
+
+# mass and temperature of He-4
+param MHe=4.002602
+param He_temp=10
+
+# 60 mbar, converted to atm 
+param -unset Pressure=60/1013 
+param He_density=($Pressure*$MHe)/($R*$He_temp)
+
+****************************Degrader**************************************************
+
+* degrader thickness in mm
+
+# in mm
+param -unset degrader_thickness=0.88
+
+# in K
+param degrader_temp=298
+
+*****************************Fields*************************************************
+
+# magnetic fields
+param sol_inner_R=$cell_radius+0.1 
+param sol_outer_R=$sol_inner_R+2
+
+# electric field / MV/m
+param -unset E_field_magnitude=0.1
+
+param -unset factor=0.5
+param -unset position=$cell_start+($cell_length*$factor)
+param -unset field_len=$cell_length-($position-$cell_start)
+
+****************************Placing the gas cell*************************************
+
+# define He-4 gas at some density and temperature
+material He Z=2 A=$MHe state=g density=$He_density temperature=$He_temp pressure=$Pressure
+
+# creating the gas cell and placing the cell
+tubs gas_cell outerRadius=$cell_radius length=$cell_length material=He color=0,1,0
+place gas_cell z=$cell_start+($cell_length/2) 
+
+*******************************Placing the degrader************************************
+
+# defining the degrader and placing the degrader
+tubs degrader outerRadius=$cell_radius length=$degrader_thickness material=MYLAR color=1,0,0 
+place degrader z=0.9*$cell_start
+
+*****************************Fields****************************************************
+
+*****************************Magnetic field********************************************
+
+# defines the solenoidal field parameters, small offset used so that particle trakcs that 
+# die on the solenoid are not included in the beamlossntuple
+
+
+coil default material=Cu 
+
+solenoid default alternate=1 color=0,1,0 kill=1
+
+coil Focus1 innerRadius=$sol_inner_R outerRadius=$sol_outer_R length=$cell_length*2
+
+# need a coil and current, coil defined above as Focus1
+solenoid USFocus coilName=Focus1 current=1990 
+
+# field lines shown in visualisation
+fieldlines exit=1 center=0,0,$cell_start nLines=100
+
+# adds the solenoid to the world
+place USFocus z=($cell_length/2)+$cell_start
+
+************************Electric field*************************************************
+# want to have an artifical spike in the electric field at position along the cell
+
+fieldexpr E_forward length=$field_len radius=$cell_radius Ez=$E_field_magnitude 
+
+place E_forward z=$position+$field_len/2
+
+********************************Setting up the beam************************************
+
+# more realistic beam
+beam ASCII file=$beam_filename beamZ=-$cell_start nEvents=5000
+
+particlecolor mu+=1,0,0
+
+************************Setting up the tuples*****************************************
+
+fieldntuple field file=field z=10,1010,10 format=ascii
+
+**************************zntuple*****************************************************
+
+zntuple zloop=$cell_start:($cell_start+$cell_length):10 format=asciiExtended
+
+***********************beamlossntuple trace profile***********************************
+
+beamlossntuple $He_density filename=beamloss require=(z>$cell_start&&z<$cell_start+$cell_length&&(Pz*Pz+Py*Py+Px*Px)<0.0000000001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
+
+if $for_file
+ trace nTrace=1000 oneNTuple=1 require=(PDGid==-13) format=for009.dat
+else
+ trace nTrace=1000 oneNTuple=1 require=(PDGid==-13) format=asciiExtended
+endif 
+
+profile filename=profile.txt particle=mu+ zloop=$cell_start:($cell_start+$cell_length):10 coordinates=centerline
+
+*****************************timentuples***********************************************
+
+do tim 0 1000
+  timentuple time_output file=time_output time=$tim format=asciiExtended referenceParticle=1
+enddo 
+
+```
+
+
+</details>
+
+```
+# electric field / MV/m
+param -unset E_field_magnitude=0.1
+
+param -unset factor=0.5
+param -unset position=$cell_start+($cell_length*$factor)
+param -unset field_len=$cell_length-($position-$cell_start)
+
+************************Electric field*************************************************
+# want to have an artifical spike in the electric field at position along the cell
+
+fieldexpr E_forward length=$field_len radius=$cell_radius Ez=$E_field_magnitude 
+
+place E_forward z=$position+$field_len/2
+```
+
+This produced the plots show below, and now the electric fields are being placed in the correct place, but the fields don't seem to reach the end the cell and so added the cell start to the length in the next run as it was missing the last 10 mm of the cell. The plots from this run are shown at the bottom and seems to have fixed the field. 
+
+<img width="950" height="598" alt="ez_run_6" src="https://github.com/user-attachments/assets/d4e9a774-07a5-410c-882d-54eeda350b6c" />
+
+```
+************************Electric field*************************************************
+# want to have an artifical spike in the electric field at position along the cell
+
+fieldexpr E_forward length=$field_len+$cell_start radius=$cell_radius Ez=$E_field_magnitude 
+
+place E_forward z=$position+$field_len/2
+```
+<img width="1104" height="679" alt="ez_run7" src="https://github.com/user-attachments/assets/f59eb85f-02be-456b-adb3-f001c7a179d3" />
 
