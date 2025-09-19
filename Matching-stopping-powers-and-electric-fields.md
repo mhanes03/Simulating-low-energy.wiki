@@ -1,11 +1,11 @@
 # Matching stopping powers and electric fields
 
-To find the electric field that corresponds to a particular stopping power used the equations shown below, where $E$ was the electric field in $M V/m$, $\rho$ was the density of helium in the gas cell in $g/cm^3$ and $S$ was the stopping power in $MeV cm^2/g$. For run one and two the corresponding electric was found for stopping powers 50 and 1000 $MeV cm^2/g$. 
+The aim was to balance the electric field applied to the gas cell with the stopping power, to find the electric field that corresponds to a particular stopping power the equation below was used. Where $E$ was the electric field in $M V/m$, $\rho$ was the density of the helium in the gas cell in $g/cm^3$ and $S$ was the stopping power in $MeV cm^2/g$. For run one and two the corresponding electric field was found for stopping powers 50 and 1000 $MeV cm^2/g$, for two different gas cells.
 
 $E = S \rho \times 100$
 
 ## Run one 
-This run was done for a pressure of $60 \ mbar$, and temperature $10 \ K$ this corresponded to electrics fields : $E = 1.45 , \ 28.89 \ MV/m$ calculated using the equation shown above. For these simulations the electric field begins from the middle of the cell and continues to the end of the cell. The bash script used to carry this simulation is shown below as well as the input file. 
+This run was done for a pressure of $60 \ mbar$, and temperature $10 \ K$ this corresponded to electrics fields : $E = 1.45 , \ 28.89 \ MV/m$ calculated using the equation above. For these simulations the electric field begins from the middle of the cell and continues to the end of the cell. The bash script used to carry this simulation is shown below as well as the input file. 
 
 <details>
 <summary>sample_stp.sh</summary>
@@ -191,11 +191,13 @@ enddo
 
 </details>
 
-The stopping distributions for the two stopping powers is shown below, the main difference between the two stopping powers is that it appears all the muons in the cell are stopped by less than 300 mm for $S = 1000 \ MeV cm^2/g$ whereas $S = 50 \ MeV cm^2/ g$ has a larger distribution, with the most muons being stopped early in the cell, less than 250 mm and another bunch stopped in the last 200 mm of cell. 
+The stopping distributions for the two stopping powers is shown below, the main difference between the two stopping powers is that for $S = 1000 \ MeV cm^2/g$ muons are only stopped in approximately the first 280 mm. This is not was expected because the electric field should not be acting until half way through the cell and would expect it to only affect the stopping distribution closer to the middle of the cell. Similar behaviour is seen for $S = 50 \ MeV cm^2/g$ where the electric field seems to be acting earlier than the middle of the cell. 
 
 <img width="690" height="285" alt="run_one_stopp" src="https://github.com/user-attachments/assets/84c22caa-9ef2-444e-8ad9-c5c10761232e" />
 
 ### Time distributions from beamlossntuple
+
+The time distributions for the two stopping powers are very similar, showing that muons are either being stopped between ~ 700 ns and 950 ns. The large peak at t = 2000 ns is strange as this implies that no muons are stopped between 1000 ns and 2000 ns, the peak is also larger than the largest bar in the earlier times. 
 
 <img width="491" height="344" alt="time_distribution_of_stopping_run_one_1 4" src="https://github.com/user-attachments/assets/df6d3654-8114-41cb-bebc-15214c7caa44" />
 
@@ -203,12 +205,14 @@ The stopping distributions for the two stopping powers is shown below, the main 
 
 ### Time distributions from end of the cell zntuple z = 1010 mm
 
+The time distributions show what times the muons arrive at the end of the cell, this is a similar time range to that seen in the bunch in the beamloss data distribution above, there are however no muons around at the end of the cell after approximately 900 ns. 
+
 <img width="533" height="385" alt="time_distrib_run_one_1 4_z_1010" src="https://github.com/user-attachments/assets/68c3b08e-33b3-44d7-8177-e33264dd35df" />
 
 <img width="585" height="377" alt="time_distrib_run_one_28_z_1010" src="https://github.com/user-attachments/assets/6de84385-f018-47eb-ab4a-f11b17965aa7" />
 
 ## Run two 
-This run was done for a pressure of $50 \ mbar$, and temperature $10 \ K$ this corresponded to electrics fields : $E = 1.20 , \ 24.08 \ MV/m$ calculated using the equation shown above. As for run one the electric field begins from the middle of the cell and continues until the end. The bash script used for this simulation is shown below with the input file too. 
+This run was done for a pressure of $50 \ mbar$, and temperature $10 \ K$ this corresponded to electrics fields : $E = 1.20 , \ 24.08 \ MV/m$ calculated using the equation shown above. Like done in run one the electric field begins from the middle of the cell and continues until the end. The bash script used for this simulation is shown below with the input file too. 
 
 <details>
 <summary>sample_stp_two.sh</summary>
@@ -393,13 +397,21 @@ enddo
 
 </details>
 
-The stopping distributions for the stopping powers are shown below, these distributions are very similar to those seen in run one which is expected as the only change is the pressure, which was only a $10 \ mbar$ difference.
+The stopping distributions for the stopping powers are shown below, these distributions are very similar to those seen in run one which is expected as the only change is the pressure, which was only a $10 \ mbar$ difference. These simulations also suggest that the electric field is acting before the middle of the cell. To check this will plot the electric field in the simulations. 
 
 <img width="689" height="300" alt="run_two_stopp" src="https://github.com/user-attachments/assets/b994ba92-188b-4722-b556-f4cce6cc5ac4" />
 
+### Time distributions from beamloss 
 <img width="504" height="352" alt="time_distribution_of_stopping_run_two_1 2" src="https://github.com/user-attachments/assets/6510fa77-f23a-47a3-9b8c-0b93980ee67a" />
 
 <img width="490" height="361" alt="time_distribution_of_stopping_run_two_24" src="https://github.com/user-attachments/assets/d9948f9a-99c3-424c-b3ec-8541d209cff8" />
+
+## Electric field 
+
+By introducing a fieldntuple was able to plot the Ez versus z to check when the electric field was being implemented in the cell. To check this ran an earlier input file that didn't use muCool so that the simulation would run quicker, the way the field is implemented was the same. As shown below the field was not being added to the gas cell correctly. This was solved in field tests page and was due to how volumes are placed in g4 beamline, and not considering that the field is a cylinder volume added to the world. 
+
+<img width="687" height="421" alt="ez_z_original_positions" src="https://github.com/user-attachments/assets/b60fbb52-cba0-439b-9f44-1dd5fad9a900" />
+
 
 
 
