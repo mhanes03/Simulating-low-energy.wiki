@@ -23,5 +23,25 @@ When optimising the radius value of the cell x and y plots were created to see t
 
 ## Optimising cell radius 
 
+### Radius = 5 mm
+
+![x_y_two](https://github.com/user-attachments/assets/f4bc2c26-3f50-4357-8dc1-36254ecb414e)
+
+### Radius = 10 mm 
+
+![x_y_two](https://github.com/user-attachments/assets/5e3850fa-ec25-4625-a346-296ee1a2a586)
+
+### Radius = 20 mm 
+
+![x_y_two](https://github.com/user-attachments/assets/0dc10ce1-ffd7-417a-81d7-5125be448ec2)
+
+### Radius = 30 mm 
+
+![x_y_two](https://github.com/user-attachments/assets/332c25f4-5c0e-4dea-8181-9a4d241bdc9d)
+
+
+### Radius = 40 mm 
+
+![x_y_two](https://github.com/user-attachments/assets/cb574d1a-bb26-4305-b48c-c80ddfd47a36)
 
 
