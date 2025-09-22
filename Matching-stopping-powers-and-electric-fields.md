@@ -199,9 +199,9 @@ The stopping distributions for the two stopping powers is shown below, the main 
 
 The time distributions for the two stopping powers are very similar, showing that muons are either being stopped between ~ 700 ns and 950 ns. The large peak at t = 2000 ns is strange as this implies that no muons are stopped between 1000 ns and 2000 ns, the peak is also larger than the largest bar in the earlier times. 
 
-<img width="491" height="344" alt="time_distribution_of_stopping_run_one_1 4" src="https://github.com/user-attachments/assets/df6d3654-8114-41cb-bebc-15214c7caa44" />
+<img width="472" height="330" alt="time_distribution_of_stopping_run_one_1 4" src="https://github.com/user-attachments/assets/a1650744-5a5e-4892-a083-2a706bb4bf74" />
 
-<img width="493" height="344" alt="time_distribution_of_stopping_run_one_28" src="https://github.com/user-attachments/assets/468ac84e-0027-4a78-979a-9d69b988f60d" />
+<img width="477" height="330" alt="time_distribution_of_stopping_run_one_28" src="https://github.com/user-attachments/assets/0b2ea2ae-908f-41f9-8868-ec671811b9ff" />
 
 ### Time distributions from end of the cell zntuple z = 1010 mm
 
@@ -402,9 +402,10 @@ The stopping distributions for the stopping powers are shown below, these distri
 <img width="689" height="300" alt="run_two_stopp" src="https://github.com/user-attachments/assets/b994ba92-188b-4722-b556-f4cce6cc5ac4" />
 
 ### Time distributions from beamloss 
-<img width="504" height="352" alt="time_distribution_of_stopping_run_two_1 2" src="https://github.com/user-attachments/assets/6510fa77-f23a-47a3-9b8c-0b93980ee67a" />
 
-<img width="490" height="361" alt="time_distribution_of_stopping_run_two_24" src="https://github.com/user-attachments/assets/d9948f9a-99c3-424c-b3ec-8541d209cff8" />
+<img width="648" height="458" alt="time_distribution_of_stopping_run_two_1 2" src="https://github.com/user-attachments/assets/89ffaba8-f63c-417e-8f3f-988d73c3fa8b" />
+
+<img width="645" height="451" alt="time_distribution_of_stopping_run_two_24" src="https://github.com/user-attachments/assets/243a2e8b-81e8-4ddf-8d62-7c7a2fe922ee" />
 
 ## Electric field 
 
