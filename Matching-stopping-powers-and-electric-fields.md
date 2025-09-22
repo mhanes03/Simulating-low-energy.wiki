@@ -442,9 +442,17 @@ After fixing the field the placement was confirmed and produced the following pl
 
 <img width="701" height="281" alt="run_one_stopp_correct" src="https://github.com/user-attachments/assets/48c3709d-b5b1-4cb4-8be7-bbb7a04d98ef" />
 
+### $S = 50 \ MeV \ cm^2 / g$ 
+
+![time_distributions](https://github.com/user-attachments/assets/5ecd50d2-0902-4285-b44f-105546db8015)
+
 
 <img width="494" height="358" alt="time_distr_run_2_z_120" src="https://github.com/user-attachments/assets/5a31c232-7cc0-466d-ae61-93e5e1360d11" />
 
+
+### $S = 1000 \ MeV \ cm^2 / g$ 
+
+![time_distributions](https://github.com/user-attachments/assets/811b2d52-5690-49d1-8155-02051f3697c9)
 
 <img width="522" height="362" alt="time_distr_run_2_z_120_1000" src="https://github.com/user-attachments/assets/1ad921ca-ad5a-47fb-ba00-7680e21904b8" />
 
