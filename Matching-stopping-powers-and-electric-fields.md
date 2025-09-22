@@ -416,20 +416,32 @@ This was confirmed using the fieldntuple data again which produced the following
 
 ## Run one repeated with fixed electric field 
 
+### x and y plots with time colour bar 
+### S = 50 
+![x_y_one](https://github.com/user-attachments/assets/93758c14-c881-4c03-b92b-6ba6403331c2)
+![x_y_two](https://github.com/user-attachments/assets/75f43d97-992b-4352-96c2-41dc3af9a1de)
+
+
+### S = 1000 
+![x_y_one](https://github.com/user-attachments/assets/3462376c-6762-43df-8e45-3b254755c822)
+![x_y_two](https://github.com/user-attachments/assets/f02050eb-2fae-43b1-b4a0-9e1fbb0fa323)
+
+
 
 ## Run two repeated with fixed electric field 
 
-### Electric fields 
-<img width="606" height="440" alt="ez_run_one" src="https://github.com/user-attachments/assets/f74b6914-9a73-4a60-9387-8bff9d31b9cb" />
-<img width="512" height="354" alt="ez_run_one_1 2" src="https://github.com/user-attachments/assets/1b46f382-d7d7-4cfa-bc7d-ea9fa8cc0e62" />
-
 
 ### x and y plots with time colour bar 
+
 ### S = 50 
+![x_y_one](https://github.com/user-attachments/assets/379e1405-ad54-4c6e-92d9-20b8236e2f85)
+![x_y_two](https://github.com/user-attachments/assets/fae09a78-7de2-4eb6-8305-0126c3e84421)
 
 
 ### S = 1000 
 
+![x_y_one](https://github.com/user-attachments/assets/373cc306-62c8-4955-b239-0ba08434d765)
+![x_y_two](https://github.com/user-attachments/assets/8a24b493-3848-4184-a5bb-fd77abc53f77)
 
 
 
