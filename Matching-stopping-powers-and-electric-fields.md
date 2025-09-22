@@ -408,40 +408,25 @@ The stopping distributions for the stopping powers are shown below, these distri
 
 ## Electric field 
 
-By introducing a fieldntuple was able to plot the Ez versus z to check when the electric field was being implemented in the cell. To check this ran an earlier input file that didn't use muCool so that the simulation would run quicker, the way the field was implemented was the same. As shown below the field was not being added to the gas cell correctly. This was solved in field tests page and was due to how volumes are placed in g4 beamline, and not considering that the field is a cylinder volume added to the world. 
+By introducing a fieldntuple was able to plot the Ez versus z to check when the electric field was being implemented in the cell. To check this ran an earlier input file that didn't use muCool so that the simulation would run quicker, the way the field was implemented was the same. As shown below the field was not being added to the gas cell correctly. This was solved in field tests page and was due to placing the volume of the field incorrectly.  
 
 <img width="687" height="421" alt="ez_z_original_positions" src="https://github.com/user-attachments/assets/b60fbb52-cba0-439b-9f44-1dd5fad9a900" />
 
-This was confirmed using the fieldntuple data again which produced the following plots, confirming the field was starting where expected.
+After fixing the field the placement was confirmed and produced the following plots, confirming the field was starting where expected. And so run one and two above were repeated with the field placed correctly. 
+
+<img width="687" height="421" alt="ez_run7" src="https://github.com/user-attachments/assets/ec304dec-f6b3-4c76-a201-78789619019a" />
+
 
 ## Run one repeated with fixed electric field 
 
-### x and y plots with time colour bar 
-### S = 50 
-![x_y_one](https://github.com/user-attachments/assets/93758c14-c881-4c03-b92b-6ba6403331c2)
-![x_y_two](https://github.com/user-attachments/assets/75f43d97-992b-4352-96c2-41dc3af9a1de)
-
-
-### S = 1000 
-![x_y_one](https://github.com/user-attachments/assets/3462376c-6762-43df-8e45-3b254755c822)
-![x_y_two](https://github.com/user-attachments/assets/f02050eb-2fae-43b1-b4a0-9e1fbb0fa323)
-
+<img width="682" height="262" alt="run_one_stopp_correct" src="https://github.com/user-attachments/assets/d3348b89-2373-481a-88a9-4bb3cd8e0c8d" />
 
 
 ## Run two repeated with fixed electric field 
 
 
-### x and y plots with time colour bar 
+<img width="689" height="300" alt="run_two_stopp" src="https://github.com/user-attachments/assets/cb0d5f8c-375f-49d2-8e5b-d0fe470e5f6a" />
 
-### S = 50 
-![x_y_one](https://github.com/user-attachments/assets/379e1405-ad54-4c6e-92d9-20b8236e2f85)
-![x_y_two](https://github.com/user-attachments/assets/fae09a78-7de2-4eb6-8305-0126c3e84421)
-
-
-### S = 1000 
-
-![x_y_one](https://github.com/user-attachments/assets/373cc306-62c8-4955-b239-0ba08434d765)
-![x_y_two](https://github.com/user-attachments/assets/8a24b493-3848-4184-a5bb-fd77abc53f77)
 
 
 
