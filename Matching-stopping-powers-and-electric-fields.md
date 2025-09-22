@@ -584,6 +584,46 @@ Below are the time distributions, first is the time distributions as a function 
 
 ### Time distribution from the zntuples
 
+The gifs produced for the different stopping powers was produced using the gpl script shown below. 
+
+<details>
+<summary>time_distributions.gpl</summary>
+
+
+```
+# Load styles
+load "~/nature.journal"
+load "~/gpls/bluegold-sl.colour"
+
+set format y '%1.0f'
+set format x '%1.0f'
+
+cd 'zntuples' 
+
+start = 10
+end = 1010
+step = 10
+
+########################################### Gifs ######################################
+set term gif animate delay 50 loop 0 
+
+set output 'time_distributions.gif'
+
+set style fill solid 0.5
+
+# Set axis labels
+set xlabel "Time (ns)"
+set ylabel "Events"
+
+# using autoscale
+files(n) = sprintf('Z%d.txt', n)
+do for [i=start:end:step] {p[650:950][0:200] files(i) u 7 bins=50 w boxes title sprintf('z = %d mm', i)}
+```
+
+
+
+</details>
+
 The gif below show the time distribution as a function of z, this shows a similar distribution that decreases as z increases along the length of the cell. Only at z = 140 mm is there a change where the distribution changes, this frame is shown separately below. In this frame the left distribution is very similar to the other z positions expect a greater height is seen. But on the right there is a much later time bar shown at approximately 1500 ns which doesn't appear in any other z slice, it is not clear why this is there. 
 
 ![time_distributions](https://github.com/user-attachments/assets/4f8d78b1-346d-4283-8146-7dbde968be40)
@@ -592,7 +632,7 @@ The gif below show the time distribution as a function of z, this shows a simila
 
 ### Time distribution from beamloss 
 
-The beamloss time distribution
+The beamloss time distribution below shows the time distribution of the stopped muons, the distribution on the left of the plot has a similar shape to that seen in the time distributions as a function of z, but there is a large peak at approximately 2000 ns. This peak is larger than the the bars in the rest of the plot still not sure what this peak represents, it could relate to the peak seen in the z = 140 mm frame shown above.
 
 <img width="400" height="268" alt="beamloss_time_distri_50" src="https://github.com/user-attachments/assets/41d573ad-2f18-4b4e-9792-e237ee0df421" />
 
@@ -607,7 +647,9 @@ Like before the gif before shows the time distribution as a function of z, the d
 <img width="504" height="354" alt="time_distrib_run_one_140_1000" src="https://github.com/user-attachments/assets/ce56062b-1ee2-458f-a40c-454a408a828a" />
 
 ### Time distribution from beamloss 
-Below shows the time distribution of the stopped muons within the dimensions of the gas cell, this distribution is very similar to $S = 50 \ MeV \ cm^2/g$ with a peak at approximately 2000 ns 
+Below shows the time distribution of the stopped muons within the dimensions of the gas cell, this distribution is very similar to $S = 50 \ MeV \ cm^2/g$ with a peak at approximately 2000 ns. However, unlike $S = 50 \ MeV \ cm^2/g$ there are no muons in any of the time distributions as a function of z at times later than 950 ns, and so unsure how muons could be stopping at approximately 2000 ns in the cell and not be in one of the zntuples. 
+
+
 <img width="387" height="267" alt="beamloss_time_distri_1000" src="https://github.com/user-attachments/assets/360736a8-b09e-4088-be4a-759d62cf32d6" />
 
 
