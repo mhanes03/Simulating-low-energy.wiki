@@ -421,6 +421,18 @@ After fixing the field the placement was confirmed and produced the following pl
 
 <img width="682" height="262" alt="run_one_stopp_correct" src="https://github.com/user-attachments/assets/d3348b89-2373-481a-88a9-4bb3cd8e0c8d" />
 
+### $S = 50 \ MeV \ cm^2 / g$ 
+
+![time_distributions](https://github.com/user-attachments/assets/4f8d78b1-346d-4283-8146-7dbde968be40)
+
+
+### $S = 1000 \ MeV \ cm^2 / g$ 
+
+![time_distributions](https://github.com/user-attachments/assets/a021b0a6-986d-4e7f-8129-8430ca1b5f20)
+
+
+
+
 
 ## Run two repeated with fixed electric field 
 
