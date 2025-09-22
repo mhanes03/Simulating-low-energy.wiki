@@ -27,22 +27,32 @@ When optimising the radius value of the cell x and y plots were created to see t
 
 ![x_y_two](https://github.com/user-attachments/assets/f4bc2c26-3f50-4357-8dc1-36254ecb414e)
 
+![px_py_one](https://github.com/user-attachments/assets/e46f927b-7fe6-4961-84d2-b49bbd4f93c2)
+
 ### Radius = 10 mm 
 
 ![x_y_two](https://github.com/user-attachments/assets/5e3850fa-ec25-4625-a346-296ee1a2a586)
+
+![px_py_one](https://github.com/user-attachments/assets/afa3a048-ffce-49e9-a8d2-c3ee6cd914c8)
+
 
 ### Radius = 20 mm 
 
 ![x_y_two](https://github.com/user-attachments/assets/0dc10ce1-ffd7-417a-81d7-5125be448ec2)
 
+![px_py_one](https://github.com/user-attachments/assets/b8a745f7-8ce6-4635-aad7-8fe8097c82e5)
+
 ### Radius = 30 mm 
 
 ![x_y_two](https://github.com/user-attachments/assets/332c25f4-5c0e-4dea-8181-9a4d241bdc9d)
 
+![px_py_one](https://github.com/user-attachments/assets/afcb67f7-117c-47bf-959a-0feff5f3efae)
 
 ### Radius = 40 mm 
 
 ![x_y_two](https://github.com/user-attachments/assets/cb574d1a-bb26-4305-b48c-c80ddfd47a36)
+
+![px_py_one](https://github.com/user-attachments/assets/5c7f49a1-7f16-493f-9455-60806c0ac406)
 
 
 
