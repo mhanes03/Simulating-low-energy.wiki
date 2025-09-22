@@ -419,40 +419,195 @@ After fixing the field the placement was confirmed and produced the following pl
 
 ## Run one repeated with fixed electric field 
 
+This run was for a pressure of 60 mbar, cell length 1000 mm and radius 40 mm, first the stopping distributions are shown for the two stopping powers sampled $50$ and $1000 \ MeV \ cm^2/g$. The input file run for these is shown below, with the corrected electric field.
+
+<details>
+<summary>low_energy.g4bl</summary>
+
+
+```
+* produces a He-4 gas cell, with a degrader of chosen width and material 
+* using a BLtrack file for the beam and has a simple solenoidal field
+*
+* creates a zntuple, timentuple, profile ntuple, and a beamlossntuple 
+
+physics muCool list=0 disable=Decay
+
+trackcuts keep=mu+ maxTime=1e+9 steppingVerbose=1
+
+param epsMax=1e-3
+reference particle=mu+ beamZ=0.0 referenceMomentum=1.0
+
+**********************************Parameters******************************************
+
+param for_file=0
+
+*******************************Beam file**********************************************
+
+param beam_filename=BEAM_100K.txt
+
+************************************Gas cell*******************************************
+* cell dimensions in mm defined, and He-4 gas parameters defined
+
+# how far from the start of the world the gas cell will begin
+param cell_start=10.0
+
+# length and radius dimensions
+param -unset cell_length=1000.0
+param -unset cell_radius=40.0
+
+# Gas constant cm3*atm/K/mol
+param R=82.056
+
+# mass and temperature of He-4
+param MHe=4.002602
+param He_temp=10
+
+# 60 mbar, converted to atm 
+param -unset Pressure=60/1013 
+param He_density=($Pressure*$MHe)/($R*$He_temp)
+
+****************************Degrader**************************************************
+
+* degrader thickness in mm
+
+# in mm
+param -unset degrader_thickness=0.88
+
+# in K
+param degrader_temp=298
+
+*****************************Fields*************************************************
+
+# magnetic fields
+param sol_inner_R=$cell_radius+0.1 
+param sol_outer_R=$sol_inner_R+2
+
+# electric field / MV/m
+param -unset E_field_magnitude=0.1
+
+param -unset factor=0.5
+param -unset position=$cell_start+($cell_length*$factor)
+param -unset field_len=$cell_length-($position-$cell_start)
+
+****************************Placing the gas cell*************************************
+
+# define He-4 gas at some density and temperature
+material He Z=2 A=$MHe state=g density=$He_density temperature=$He_temp pressure=$Pressure
+
+# creating the gas cell and placing the cell
+tubs gas_cell outerRadius=$cell_radius length=$cell_length material=He color=0,1,0
+place gas_cell z=$cell_start+($cell_length/2) 
+
+*******************************Placing the degrader************************************
+
+# defining the degrader and placing the degrader
+tubs degrader outerRadius=$cell_radius length=$degrader_thickness material=MYLAR color=1,0,0 
+place degrader z=0.9*$cell_start
+
+*****************************Fields****************************************************
+
+*****************************Magnetic field********************************************
+
+# defines the solenoidal field parameters, small offset used so that particle trakcs that 
+# die on the solenoid are not included in the beamlossntuple
+
+
+coil default material=Cu 
+
+solenoid default alternate=1 color=0,1,0 kill=1
+
+coil Focus1 innerRadius=$sol_inner_R outerRadius=$sol_outer_R length=$cell_length*2
+
+# need a coil and current, coil defined above as Focus1
+solenoid USFocus coilName=Focus1 current=1990 
+
+# field lines shown in visualisation
+fieldlines exit=1 center=0,0,$cell_start nLines=100
+
+# adds the solenoid to the world
+place USFocus z=($cell_length/2)+$cell_start
+
+************************Electric field*************************************************
+# want to have an artifical spike in the electric field at position along the cell
+
+fieldexpr E_forward length=$field_len+$cell_start radius=$cell_radius Ez=$E_field_magnitude 
+
+place E_forward z=$position+$field_len/2
+
+********************************Setting up the beam************************************
+
+# more realistic beam
+beam ASCII file=$beam_filename beamZ=-$cell_start nEvents=5000
+
+particlecolor mu+=1,0,0
+
+************************Setting up the tuples*****************************************
+
+fieldntuple field file=field z=10,1010,10 format=ascii
+
+**************************zntuple*****************************************************
+
+zntuple zloop=$cell_start:($cell_start+$cell_length):10 format=asciiExtended
+
+***********************beamlossntuple trace profile***********************************
+
+beamlossntuple $He_density filename=beamloss require=(z>$cell_start&&z<$cell_start+$cell_length&&(Pz*Pz+Py*Py+Px*Px)<0.0000000001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
+
+if $for_file
+ trace nTrace=1000 oneNTuple=1 require=(PDGid==-13) format=for009.dat
+else
+ trace nTrace=1000 oneNTuple=1 require=(PDGid==-13) format=asciiExtended
+endif 
+
+profile filename=profile.txt particle=mu+ zloop=$cell_start:($cell_start+$cell_length):10 coordinates=centerline
+
+*****************************timentuples***********************************************
+
+do tim 0 1000
+  timentuple time_output file=time_output time=$tim format=asciiExtended referenceParticle=1
+enddo 
+```
+
+
+
+</details>
+
+### Stopping distributions 
+
+From the stopping distributions shown below as soon as the electric field is turned on at ~510 mm the stopping distributions change drastically. For $S = 1000 \ MeV \ cm^2/g$ the distribution ends and it appears that no more muons are stopped after this point. Whereas for the lower stopping power $S = 50 \ MeV \ cm^2/g$ there still are muons at later times but there much fewer being stopped.
+
 <img width="682" height="262" alt="run_one_stopp_correct" src="https://github.com/user-attachments/assets/d3348b89-2373-481a-88a9-4bb3cd8e0c8d" />
 
 ### $S = 50 \ MeV \ cm^2 / g$ 
+Below are the time distributions, first is the time distributions as a function of z, obtained from the zntuples and next is the time distribution from the beamlossntuple. Therefore, the time distribution from the beamlossntuple shows the time distribution of muons stopping. 
+
+### Time distribution from the zntuples
+
+The gif below show the time distribution as a function of z, this shows a similar distribution that decreases as z increases along the length of the cell. Only at z = 140 mm is there a change where the distribution changes, this frame is shown separately below. In this frame the left distribution is very similar to the other z positions expect a greater height is seen. But on the right there is a much later time bar shown at approximately 1500 ns which doesn't appear in any other z slice, it is not clear why this is there. 
 
 ![time_distributions](https://github.com/user-attachments/assets/4f8d78b1-346d-4283-8146-7dbde968be40)
 
 <img width="413" height="285" alt="s_50_run_one_z_140" src="https://github.com/user-attachments/assets/2b77820a-420a-43f9-b9cc-ecad88336339" />
 
+### Time distribution from beamloss 
+
+The beamloss time distribution
+
+<img width="400" height="268" alt="beamloss_time_distri_50" src="https://github.com/user-attachments/assets/41d573ad-2f18-4b4e-9792-e237ee0df421" />
 
 ### $S = 1000 \ MeV \ cm^2 / g$ 
+
+### Time distributions from zntuples 
+
+Like before the gif before shows the time distribution as a function of z, the distribution height decreases as z increases, and has a slight widening of the distribution. But unlike the lower stopping power there is no frame where the distribution changes drastically, and the z = 140 mm frame is shown below and does not resemble that seen above. 
 
 ![time_distributions](https://github.com/user-attachments/assets/a021b0a6-986d-4e7f-8129-8430ca1b5f20)
 
 <img width="504" height="354" alt="time_distrib_run_one_140_1000" src="https://github.com/user-attachments/assets/ce56062b-1ee2-458f-a40c-454a408a828a" />
 
+### Time distribution from beamloss 
+Below shows the time distribution of the stopped muons within the dimensions of the gas cell, this distribution is very similar to $S = 50 \ MeV \ cm^2/g$ with a peak at approximately 2000 ns 
+<img width="387" height="267" alt="beamloss_time_distri_1000" src="https://github.com/user-attachments/assets/360736a8-b09e-4088-be4a-759d62cf32d6" />
 
-
-
-## Run two repeated with fixed electric field 
-
-
-<img width="701" height="281" alt="run_one_stopp_correct" src="https://github.com/user-attachments/assets/48c3709d-b5b1-4cb4-8be7-bbb7a04d98ef" />
-
-### $S = 50 \ MeV \ cm^2 / g$ 
-
-![time_distributions](https://github.com/user-attachments/assets/5ecd50d2-0902-4285-b44f-105546db8015)
-
-
-<img width="494" height="358" alt="time_distr_run_2_z_120" src="https://github.com/user-attachments/assets/5a31c232-7cc0-466d-ae61-93e5e1360d11" />
-
-
-### $S = 1000 \ MeV \ cm^2 / g$ 
-
-![time_distributions](https://github.com/user-attachments/assets/811b2d52-5690-49d1-8155-02051f3697c9)
-
-<img width="522" height="362" alt="time_distr_run_2_z_120_1000" src="https://github.com/user-attachments/assets/1ad921ca-ad5a-47fb-ba00-7680e21904b8" />
 
