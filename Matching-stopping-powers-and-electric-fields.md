@@ -416,17 +416,19 @@ This was confirmed using the fieldntuple data again which produced the following
 
 ## Run one repeated with fixed electric field 
 
+
 ## Run two repeated with fixed electric field 
+
+### Electric fields 
+<img width="606" height="440" alt="ez_run_one" src="https://github.com/user-attachments/assets/f74b6914-9a73-4a60-9387-8bff9d31b9cb" />
+<img width="512" height="354" alt="ez_run_one_1 2" src="https://github.com/user-attachments/assets/1b46f382-d7d7-4cfa-bc7d-ea9fa8cc0e62" />
+
 
 ### x and y plots with time colour bar 
 ### S = 50 
-![x_y_one](https://github.com/user-attachments/assets/b7657159-2cc8-45d1-8c2b-94dbb9c6f3ec)
-![x_y_two](https://github.com/user-attachments/assets/54362397-fbe1-40c2-85e3-b539b16471ab)
 
 
 ### S = 1000 
-![x_y_one](https://github.com/user-attachments/assets/42574e74-70d4-4d69-b80f-caa489edb939)
-![x_y_two](https://github.com/user-attachments/assets/74f9372e-4501-4df2-aff9-b3bf115e9789)
 
 
 
