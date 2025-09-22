@@ -408,9 +408,27 @@ The stopping distributions for the stopping powers are shown below, these distri
 
 ## Electric field 
 
-By introducing a fieldntuple was able to plot the Ez versus z to check when the electric field was being implemented in the cell. To check this ran an earlier input file that didn't use muCool so that the simulation would run quicker, the way the field is implemented was the same. As shown below the field was not being added to the gas cell correctly. This was solved in field tests page and was due to how volumes are placed in g4 beamline, and not considering that the field is a cylinder volume added to the world. 
+By introducing a fieldntuple was able to plot the Ez versus z to check when the electric field was being implemented in the cell. To check this ran an earlier input file that didn't use muCool so that the simulation would run quicker, the way the field was implemented was the same. As shown below the field was not being added to the gas cell correctly. This was solved in field tests page and was due to how volumes are placed in g4 beamline, and not considering that the field is a cylinder volume added to the world. 
 
 <img width="687" height="421" alt="ez_z_original_positions" src="https://github.com/user-attachments/assets/b60fbb52-cba0-439b-9f44-1dd5fad9a900" />
+
+This was confirmed using the fieldntuple data again which produced the following plots, confirming the field was starting where expected.
+
+## Run one repeated with fixed electric field 
+
+## Run two repeated with fixed electric field 
+
+### x and y plots with time colour bar 
+### S = 50 
+![x_y_one](https://github.com/user-attachments/assets/b7657159-2cc8-45d1-8c2b-94dbb9c6f3ec)
+![x_y_two](https://github.com/user-attachments/assets/54362397-fbe1-40c2-85e3-b539b16471ab)
+
+
+### S = 1000 
+![x_y_one](https://github.com/user-attachments/assets/42574e74-70d4-4d69-b80f-caa489edb939)
+![x_y_two](https://github.com/user-attachments/assets/74f9372e-4501-4df2-aff9-b3bf115e9789)
+
+
 
 
 
