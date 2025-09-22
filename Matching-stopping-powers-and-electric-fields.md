@@ -425,11 +425,14 @@ After fixing the field the placement was confirmed and produced the following pl
 
 ![time_distributions](https://github.com/user-attachments/assets/4f8d78b1-346d-4283-8146-7dbde968be40)
 
+<img width="413" height="285" alt="s_50_run_one_z_140" src="https://github.com/user-attachments/assets/2b77820a-420a-43f9-b9cc-ecad88336339" />
+
 
 ### $S = 1000 \ MeV \ cm^2 / g$ 
 
 ![time_distributions](https://github.com/user-attachments/assets/a021b0a6-986d-4e7f-8129-8430ca1b5f20)
 
+<img width="504" height="354" alt="time_distrib_run_one_140_1000" src="https://github.com/user-attachments/assets/ce56062b-1ee2-458f-a40c-454a408a828a" />
 
 
 
@@ -437,10 +440,11 @@ After fixing the field the placement was confirmed and produced the following pl
 ## Run two repeated with fixed electric field 
 
 
-<img width="689" height="300" alt="run_two_stopp" src="https://github.com/user-attachments/assets/cb0d5f8c-375f-49d2-8e5b-d0fe470e5f6a" />
+<img width="701" height="281" alt="run_one_stopp_correct" src="https://github.com/user-attachments/assets/48c3709d-b5b1-4cb4-8be7-bbb7a04d98ef" />
 
 
+<img width="494" height="358" alt="time_distr_run_2_z_120" src="https://github.com/user-attachments/assets/5a31c232-7cc0-466d-ae61-93e5e1360d11" />
 
 
-
+<img width="522" height="362" alt="time_distr_run_2_z_120_1000" src="https://github.com/user-attachments/assets/1ad921ca-ad5a-47fb-ba00-7680e21904b8" />
 
