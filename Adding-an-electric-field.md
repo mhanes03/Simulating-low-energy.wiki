@@ -243,12 +243,8 @@ The stopping distribution below is the same cell with no electric field applied 
 
 ## Correct placement of electric field
 
-The previous plots did not have the electric field where it was expected and so after testing to make sure the field was placed correctly, shown in the field tests page, produced the following stopping distributions, changing the position of the electric field within the gas cell. The second plot shows these stopping distributions compared with no electric field applied to the cell. 
+The previous plots did not have the electric field where it was expected and so after testing to make sure the field was placed correctly, shown in the field tests page, produced the following stopping distributions, changing the position of the electric field within the gas cell. The second plot shows these stopping distributions compared with no electric field applied to the cell. From these distributions it is clear to the see where the electric fields begin as the stopping distribution amplitude decreases as soon as the electric field is introduced. The distributions before the electric field is introduced matches with the no electric field case as expected, showing that the impact of adding the electric field is that it reduces the number of muons stopped.
 
 <img width="535" height="327" alt="correct_stopp_distri_e_fields" src="https://github.com/user-attachments/assets/6a726902-b750-478c-b340-5a80b5c80be3" />
 
 <img width="522" height="327" alt="comparison_field_and_nofield" src="https://github.com/user-attachments/assets/1206df0a-f091-417d-8774-68111c7bcdeb" />
-
-
-
-
