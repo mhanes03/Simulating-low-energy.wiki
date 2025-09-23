@@ -625,7 +625,7 @@ do for [i=start:end:step] {p[650:950][0:200] files(i) u 7 bins=50 w boxes title 
 
 </details>
 
-The gif below show the time distribution as a function of z, this shows a similar distribution that decreases as z increases along the length of the cell. Only at z = 140 mm is there a change where the distribution changes, this frame is shown separately below. In this frame the left distribution is very similar to the other z positions expect a greater height is seen. But on the right there is a much later time bar shown at approximately 1500 ns which doesn't appear in any other z slice, it is not clear why this is there. 
+The gif below show the time distribution as a function of z, this shows a similar distribution that decreases as z increases along the length of the cell. Only at z = 140 mm is there a change where the distribution changes, this frame is shown separately below. In this frame the left distribution is very similar to the other z positions expect a greater height is seen. But on the right there is a much later time bar shown at approximately 1500 ns which doesn't appear in any other z slice, it is not clear why this is there. The amplitude for this z = 140 mm slice is much larger at approximately 450 opposed to approximately 200 for the rest, suspect this is because of how the data is binned because each frame has 50 bins and this frame has a larger area to have the same bins, and so the height and width will be greater.
 
 ![time_distributions](https://github.com/user-attachments/assets/4f8d78b1-346d-4283-8146-7dbde968be40)
 
