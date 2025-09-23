@@ -653,4 +653,169 @@ Below shows the time distribution of the stopped muons within the dimensions of 
 
 <img width="387" height="267" alt="beamloss_time_distri_1000" src="https://github.com/user-attachments/assets/360736a8-b09e-4088-be4a-759d62cf32d6" />
 
+## Peak at t = 2000 ns
+
+To investigate why there is a peak at t = 2000 ns for the beamloss time distribution decided to plot z versus t from the beamloss file to see if this can show where these muons are in the gas cell at this time. Below show the z versus t for both of the stopping powers, 50 and 1000 $MeV \ cm^2/g$, these show that there appears to be a muon for all the z positions up to approximately 500 mm. When looking through the input file saw that there was a reference particle command, and so thought these muons may be reference muons, and so may disappear from the beamlossntuple when this is removed, as the manual states that they are tracked in the beamlossntuple and they are not tracked in zntuples. 
+
+<img width="490" height="339" alt="z_v_t_run_one_50" src="https://github.com/user-attachments/assets/02368a9a-63bc-44d8-a2c1-9dbb5de70c65" />
+
+
+<img width="473" height="335" alt="run_one_z_v_t_1000" src="https://github.com/user-attachments/assets/1445106b-9112-49ed-a1b7-169a9e6d7dbc" />
+
+## Run three 
+
+Ran the input file without the reference particle to see if this removed the peak at t = 2000 ns, when plotting z versus t and time distributions both still show a peak at t = 2000 ns. This suggests that the reference particle isn't responsible for the peak, or that it wasn't removed properly. Used the input file shown below, didn't produce timentuples, traces or profiles to make the simulation run quicker the needed tuples were the beamloss and zntuples. 
+
+<details>
+<summary>low_energy.g4bl</summary>
+
+```
+* produces a He-4 gas cell, with a degrader of chosen width and material 
+* using a BLtrack file for the beam and has a simple solenoidal field
+*
+* creates a zntuple, timentuple, profile ntuple, and a beamlossntuple 
+
+physics muCool list=0 disable=Decay
+
+trackcuts keep=mu+ maxTime=1e+9 steppingVerbose=1
+
+param epsMax=1e-3
+
+**********************************Parameters******************************************
+
+param for_file=0
+
+*******************************Beam file**********************************************
+
+param beam_filename=BEAM_100K.txt
+
+************************************Gas cell*******************************************
+* cell dimensions in mm defined, and He-4 gas parameters defined
+
+# how far from the start of the world the gas cell will begin
+param cell_start=10.0
+
+# length and radius dimensions
+param -unset cell_length=1000.0
+param -unset cell_radius=40.0
+
+# Gas constant cm3*atm/K/mol
+param R=82.056
+
+# mass and temperature of He-4
+param MHe=4.002602
+param He_temp=10
+
+# 60 mbar, converted to atm 
+param -unset Pressure=60/1013 
+param He_density=($Pressure*$MHe)/($R*$He_temp)
+
+****************************Degrader**************************************************
+
+* degrader thickness in mm
+
+# in mm
+param -unset degrader_thickness=0.88
+
+# in K
+param degrader_temp=298
+
+*****************************Fields*************************************************
+
+# magnetic fields
+param sol_inner_R=$cell_radius+0.1 
+param sol_outer_R=$sol_inner_R+2
+
+# electric field / MV/m
+param -unset E_field_magnitude=0.1
+
+param -unset factor=0.5
+param -unset position=$cell_start+($cell_length*$factor)
+param -unset field_len=$cell_length-($position-$cell_start)
+
+****************************Placing the gas cell*************************************
+
+# define He-4 gas at some density and temperature
+material He Z=2 A=$MHe state=g density=$He_density temperature=$He_temp pressure=$Pressure
+
+# creating the gas cell and placing the cell
+tubs gas_cell outerRadius=$cell_radius length=$cell_length material=He color=0,1,0
+place gas_cell z=$cell_start+($cell_length/2) 
+
+*******************************Placing the degrader************************************
+
+# defining the degrader and placing the degrader
+tubs degrader outerRadius=$cell_radius length=$degrader_thickness material=MYLAR color=1,0,0 
+place degrader z=0.9*$cell_start
+
+*****************************Fields****************************************************
+
+*****************************Magnetic field********************************************
+
+# defines the solenoidal field parameters, small offset used so that particle trakcs that 
+# die on the solenoid are not included in the beamlossntuple
+
+
+coil default material=Cu 
+
+solenoid default alternate=1 color=0,1,0 kill=1
+
+coil Focus1 innerRadius=$sol_inner_R outerRadius=$sol_outer_R length=$cell_length*2
+
+# need a coil and current, coil defined above as Focus1
+solenoid USFocus coilName=Focus1 current=1990 
+
+# field lines shown in visualisation
+fieldlines exit=1 center=0,0,$cell_start nLines=100
+
+# adds the solenoid to the world
+place USFocus z=($cell_length/2)+$cell_start
+
+************************Electric field*************************************************
+# want to have an artifical spike in the electric field at position along the cell
+
+fieldexpr E_forward length=$field_len+$cell_start radius=$cell_radius Ez=$E_field_magnitude 
+
+place E_forward z=$position+($field_len/2)
+
+********************************Setting up the beam************************************
+
+# more realistic beam
+beam ASCII file=$beam_filename beamZ=-$cell_start nEvents=5000
+
+particlecolor mu+=1,0,0
+
+************************Setting up the tuples*****************************************
+
+fieldntuple field file=field z=10,1010,10 format=ascii
+
+**************************zntuple*****************************************************
+
+zntuple zloop=$cell_start:($cell_start+$cell_length):10 format=asciiExtended
+
+***********************beamlossntuple trace profile***********************************
+
+beamlossntuple $He_density filename=beamloss require=(z>$cell_start&&z<$cell_start+$cell_length&&(Pz*Pz+Py*Py+Px*Px)<0.0000000001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
+
+profile filename=profile.txt particle=mu+ zloop=$cell_start:($cell_start+$cell_length):10 coordinates=centerline
+
+```
+
+
+
+</details>
+
+### S = 50 $MeV \ cm^2/g$
+
+<img width="627" height="419" alt="tun_three_50" src="https://github.com/user-attachments/assets/670e8904-97df-46e4-a118-7b21d20affa9" />
+
+<img width="620" height="423" alt="time_dist_beamloss_50" src="https://github.com/user-attachments/assets/2401943f-a4d2-41f8-a981-e9d452829d95" />
+
+
+### S = 1000 $MeV \ cm^2/g$
+
+<img width="607" height="427" alt="run_three_1000" src="https://github.com/user-attachments/assets/b7cb01f8-4ba3-4b88-a05e-1cc62abed4cc" />
+
+<img width="626" height="433" alt="run_three_1000_beamloos_time" src="https://github.com/user-attachments/assets/1b95df30-994e-47bb-b2f7-8649e946c15d" />
+
 
