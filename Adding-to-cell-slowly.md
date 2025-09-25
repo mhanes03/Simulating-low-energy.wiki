@@ -62,6 +62,10 @@ Will look at the three electric fields used previously but just across the whole
 ![energy_v_time_log](https://github.com/user-attachments/assets/9dff320f-a1ab-43fa-a162-806a39e02800)
 
 ## Pressure = 1000 mbar 
+
+<img width="417" height="278" alt="avg_mom_helium_1000" src="https://github.com/user-attachments/assets/d61a4c85-e44f-4b15-bb00-6256df624bc7" />
+
+
 ![energy_v_time_log](https://github.com/user-attachments/assets/18060f39-d410-48fd-8643-08b14cb531f3)
 
 
