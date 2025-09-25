@@ -32,18 +32,26 @@ Will look at the three electric fields used previously but just across the whole
 
 <img width="415" height="285" alt="average_mom_e_0 1" src="https://github.com/user-attachments/assets/107ccd28-a63f-47e6-9447-8783f4fffcf0" />
 
+
+![px_py_one](https://github.com/user-attachments/assets/1dc2f6b3-faf1-4b7a-8d45-eef2d74a12e1)
+
 ## E = 1.445 M V/m
 ![energy_v_time_log](https://github.com/user-attachments/assets/0e4f66d8-3265-4bf5-8593-da49d377630d)
 
 
 <img width="433" height="284" alt="average_mom_e_1 4" src="https://github.com/user-attachments/assets/d92bd045-de30-4f38-824e-da0d11d5d041" />
 
+![px_py_one](https://github.com/user-attachments/assets/d28f25d6-120d-441e-bb7a-1530572000c1)
 
 ## E = 28.891 M V/m
 ![energy_v_time_log](https://github.com/user-attachments/assets/09f8504f-3a6b-412a-a4d0-807b92ae5c8e)
 
 
 <img width="423" height="288" alt="average_mom_e_28" src="https://github.com/user-attachments/assets/1ac3bc26-c953-4662-8f9c-1ab52fa8500e" />
+
+![px_py_one](https://github.com/user-attachments/assets/019b1115-8892-4f99-bc0d-ee288e13de16)
+
+
 
 # Cell and helium
 
