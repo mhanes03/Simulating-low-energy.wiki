@@ -59,6 +59,13 @@ Will look at the three electric fields used previously but just across the whole
 
 <img width="426" height="290" alt="avg_mom_helium_60" src="https://github.com/user-attachments/assets/4407dc76-922d-4365-be3b-21ad8b659dba" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/9dff320f-a1ab-43fa-a162-806a39e02800)
+
+## Pressure = 1000 mbar 
+![energy_v_time_log](https://github.com/user-attachments/assets/18060f39-d410-48fd-8643-08b14cb531f3)
+
+
+
 # Cell and degrader 
 
 # Cell, helium and degrader 
