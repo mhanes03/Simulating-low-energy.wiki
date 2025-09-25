@@ -22,10 +22,14 @@ The plots below demonstrate the time distribution of the beam used in the simula
 
 
 # Cell and magnetic field 
-Now have added the magnetic field to the cell to see the impact of the magnetic field to the beam
+The next plots are for the cell when a magnetic field was reintroduced, from the x versus y plots it is clear that the magnetic field was necessary to focus the beam and keep them from moving from one another. The magnetic field has also focussed the beam to an approximately constant radius that means it remains in the cell. The radius of the cell used was 40 mm and the beam has a radius between 30 and 35 mm as it appears to move in and out, this seems to be due to the magnetic field as it was not seen in the pressure x versus y plots. The Px versus Py plot unlike the no magnetic field appears to move in a circular orbit this is due to the solenoidal field applied to the cell. 
+
 ![x_y_two](https://github.com/user-attachments/assets/dd9c9be5-eb55-4311-a9db-ea0a799496d6)
 ![px_py_one](https://github.com/user-attachments/assets/89cea55d-4037-409f-b52b-3515012b8f7d)
  
+
+The energy versus time gif shown below demonstrates that the magnetic field does not impact the energy of the muons, as expected, and the energy remains constant through the simulation. 
+
 ![energy_v_time_log](https://github.com/user-attachments/assets/762a04b5-1059-478f-90d1-9f3f70ee5302)
 
 
