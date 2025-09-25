@@ -25,6 +25,20 @@ Now have added the magnetic field to the cell to see the impact of the magnetic 
 
 
 # Cell and electric field 
+Will look at the three electric fields used previously but just across the whole cell to simply what is being seen 
+
+## E = 0.1 M V/m 
+![energy_v_time_log](https://github.com/user-attachments/assets/dbdc5464-0e0e-4fd4-88dc-9b25f5929439)
+
+
+## E = 1.445 M V/m
+![energy_v_time_log](https://github.com/user-attachments/assets/0e4f66d8-3265-4bf5-8593-da49d377630d)
+
+
+
+## E = 28.891 M V/m
+![energy_v_time_log](https://github.com/user-attachments/assets/09f8504f-3a6b-412a-a4d0-807b92ae5c8e)
+
 
 
 # Cell and helium
