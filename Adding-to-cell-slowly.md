@@ -34,31 +34,37 @@ The energy versus time gif shown below demonstrates that the magnetic field does
 
 
 # Cell and electric field 
-Will look at the three electric fields used previously but just across the whole cell to simply what is being seen 
+The following plots were created by running the same electric fields that were sampled before 0.1, 1.445 and 28.891 M V/m. The electric was put over the full cell to show how the electric field impacted the energy of the muons as they passed through the cell. This cell still had no helium and so was just a vacuum. 
 
-## E = 0.1 M V/m 
-![energy_v_time_log](https://github.com/user-attachments/assets/dbdc5464-0e0e-4fd4-88dc-9b25f5929439)
+## E = 0.1 M V/m
+For this electric field the average momentum versus z plot demonstrated that there was a small increase in the average momentum, this increase was very small of approximately 0.45 MeV/c over the 1000 mm cell. This increase in energy is seen slightly in the energy versus time plot as the muons move a small amount up to a higher energy. The Px versus Py gif demonstrates that the electric field did not impact the x and y components of the momentum as expected, as it was only acting in the z direction, meaning the increase in energy was the increase in the z component of the momentum. 
 
 <img width="415" height="285" alt="average_mom_e_0 1" src="https://github.com/user-attachments/assets/107ccd28-a63f-47e6-9447-8783f4fffcf0" />
+
+![energy_v_time_log](https://github.com/user-attachments/assets/dbdc5464-0e0e-4fd4-88dc-9b25f5929439)
 
 
 ![px_py_one](https://github.com/user-attachments/assets/1dc2f6b3-faf1-4b7a-8d45-eef2d74a12e1)
 
 ## E = 1.445 M V/m
-![energy_v_time_log](https://github.com/user-attachments/assets/0e4f66d8-3265-4bf5-8593-da49d377630d)
-
+The average momentum for an electric field of 1.445 MV/m increased more than for 0.1 M V/m, increasing by approximately 5 MeV/c this is as expected as the electric field is one order of magnitude larger. This energy increase is more apparent in the energy versus time plot. The x and y components of the momentum plot still remains constant further showing that the electric field does not affect them as it acts in the x direction. 
 
 <img width="433" height="284" alt="average_mom_e_1 4" src="https://github.com/user-attachments/assets/d92bd045-de30-4f38-824e-da0d11d5d041" />
+
+![energy_v_time_log](https://github.com/user-attachments/assets/0e4f66d8-3265-4bf5-8593-da49d377630d)
 
 ![px_py_one](https://github.com/user-attachments/assets/d28f25d6-120d-441e-bb7a-1530572000c1)
 
 ## E = 28.891 M V/m
+The increase in average momentum for this electric is higher than the other electric fields sampled increasing by approximately 60 MeV/c, this further shows the expected behaviour as it one order of magnitude larger than 1.445 M V/m electric field applied. The energy versus time gif shows how the energy increases more for this voltage. 
+
+![px_py_one](https://github.com/user-attachments/assets/019b1115-8892-4f99-bc0d-ee288e13de16)
+
 ![energy_v_time_log](https://github.com/user-attachments/assets/09f8504f-3a6b-412a-a4d0-807b92ae5c8e)
 
 
 <img width="423" height="288" alt="average_mom_e_28" src="https://github.com/user-attachments/assets/1ac3bc26-c953-4662-8f9c-1ab52fa8500e" />
 
-![px_py_one](https://github.com/user-attachments/assets/019b1115-8892-4f99-bc0d-ee288e13de16)
 
 
 
