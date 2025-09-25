@@ -55,6 +55,9 @@ Will look at the three electric fields used previously but just across the whole
 
 # Cell and helium
 
+## Pressure = 60 mbar 
+
+<img width="426" height="290" alt="avg_mom_helium_60" src="https://github.com/user-attachments/assets/4407dc76-922d-4365-be3b-21ad8b659dba" />
 
 # Cell and degrader 
 
