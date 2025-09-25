@@ -1,5 +1,7 @@
-# Only cell 
-To understand what each component of the gas cell does to the muons as they enter the system will be adding each component after the other, and so the first run will be a cell with no helium, so this will just be the beam passing through a vacuum to see how the plots look when nothing is being done to it. 
+# Beam and vacuum cell 
+To understand what each component of the gas cell does to the muons as they enter the system will be adding each component after the other, and so the first run will be a cell with no helium and no magnetic field, so this will just be the beam passing through a vacuum to see how the plots look when nothing is being done to it. 
+
+First shown is the x versus y gif as a function of z through the gas cell, as the muons move through the cell the more the muons move apart from one another. This demonstrates the impact of removing the magnetic field from the system, as it no longer focuses the muons through the cell. After 100 mm the muons start to significantly move away from one another, with the radius of the beam exceeding the initial radius of approximately 40 mm. The energy versus time and the Px versus Py plot demonstrate the same effect on the beam, as for both they remain constant for the whole simulation, this is because there is nothing acting on the muons to cause them to lose or gain energy within the cell and so them remain the same for the duration.
 
 ![x_y_two](https://github.com/user-attachments/assets/480652e2-5f9b-44e7-90f0-e19a8537bd49)
 
@@ -9,6 +11,9 @@ To understand what each component of the gas cell does to the muons as they ente
 
 
 ## Beam 
+The plots below demonstrate the time distribution of the beam used in the simulations, and the x versus y and Px versus Py plots. From below it is clear that most muons arrive between 750 and 800 ns and that the time distribution is normal. The x versus y plot shows that the beam has a radius of approximately 60 mm. The Px versus Py plot shows that the x and y components of the beam are concentrated mostly between -5 and 5 MeV/c. 
+
+
 <img width="403" height="284" alt="time_distr_beam" src="https://github.com/user-attachments/assets/55a7af2a-ffdc-46bb-99f3-d76802369625" />
 <img width="409" height="284" alt="x_y_beam" src="https://github.com/user-attachments/assets/8dae315c-34b4-49d3-b9c8-36b020f01aa8" />
 <img width="404" height="281" alt="px_py_beam" src="https://github.com/user-attachments/assets/d8d265d2-ae41-4c59-8ab8-02af35790d74" />
