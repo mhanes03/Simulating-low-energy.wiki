@@ -70,9 +70,13 @@ The increase in average momentum for this electric is higher than the other elec
 
 # Cell and helium
 
+These simulations were performed for the gas cell containing helium only at two pressures, first a lower pressure of 60 mbar was simulated and then a larger pressure of 1000 mbar was done. This was to demonstrate the impact of changing the pressure and therefore the density of the helium gas within the cell. As the pressure was increased, and so the density of the helium gas the energy of muons decreased. This is as expected because a denser gas means there are more collisions between muons and helium particles and so the muons will lose more energy on average.
+
 ## Pressure = 60 mbar 
 
-<img width="426" height="290" alt="avg_mom_helium_60" src="https://github.com/user-attachments/assets/4407dc76-922d-4365-be3b-21ad8b659dba" />
+For pressure of 60 mbar the average energy of the input beam decreases by approximately 1 MeV by the end of the gas cell, this is demonstrated in the average energy versus position plot and the energy versus time gif shown below. The energy versus time gif as a function of the z position in the cell highlights that the energy distribution remains relatively constant, only broadening slightly after 300 mm. There are some muons that reach lower energies but this seems to only be one. The x versus y and Px and Py plot demonstrate that the x and y components appear to unaffected by the addition of the helium to the gas cell. 
+
+<img width="417" height="283" alt="avg_eneergy_p_60mbar" src="https://github.com/user-attachments/assets/10a02ec0-4786-4cc4-88f9-1c509f64f22e" />
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/9dff320f-a1ab-43fa-a162-806a39e02800)
 
@@ -83,7 +87,10 @@ The increase in average momentum for this electric is higher than the other elec
 
 ## Pressure = 1000 mbar 
 
-<img width="417" height="278" alt="avg_mom_helium_1000" src="https://github.com/user-attachments/assets/d61a4c85-e44f-4b15-bb00-6256df624bc7" />
+For a pressure of 1000 mbar a more dramatic effect was seen as shown below, first shown by the average energy versus z position along the cell. In this plot the average energy drops to below 0.50 MeV from approximately 3.80 Mev. The energy drops this low very quickly, as there are muons tracked past 310 mm in the simulation, showing that the helium was dense enough to stop all the muons which entered the cell before they could reach the end. This energy loss is demonstrated by the energy versus time gif which shows the muons falling off as the z position increases until none are seen past 310 mm. The energy of the muons seem to stay at a constant energy spread moving down the energy scale together but past 150 mm the muons begin to separate by energy more and the energy distribution becomes much wider until they are all lost by 310 mm. The x and y and Px and Py demonstrate how many muons have been lost as they are much fewer points in the plots compared to a pressure of 60 mbar. These also demonstrate that the higher pressure also impacts the x and y components, as the x and y components of momentum seem to decrease. This follows what was expected as the muons are having more collisions at this higher density therefore losing more energy, and so more muons stop. 
+
+
+<img width="432" height="288" alt="energy_v_time_1000mbar_presure" src="https://github.com/user-attachments/assets/852db1af-6385-4bf2-964a-2c605e16b177" />
 
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/18060f39-d410-48fd-8643-08b14cb531f3)
@@ -95,6 +102,7 @@ The increase in average momentum for this electric is higher than the other elec
 
 # Cell and degrader 
 
+The following simulations were just the cell but the thickness of the degrader was altered, the following plots show the energy versus time gifs as a function of z for thicknesses between 0.2 $\mu \ m$ and 1.40 $\mu \ m$ in steps of 0.2 $\mu \ m$ the plot for 0.88 $\mu \ m$ was also made as this thickness was used in previous simulations. As the thickness of the degrader was increased from 0.2 to 1.00 $\mu \ m$ the energy distribution broadened, though for 1.00 there were much fewer muons making it through the degrader. This follows what was expected because as the degrader thickness was increased fewer muons make through with a high energy and so a distribution of energies begins. But as the thickness was increased too much fewer muons made it through and so past 1.00 $\mu \ m$ only a few of the high energy muons made it through. 
 <details>
 <summary>cell_and_degrader.g4bl</summary>
 
