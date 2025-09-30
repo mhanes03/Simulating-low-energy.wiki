@@ -39,17 +39,16 @@ The following plots were created by running the same electric fields that were s
 ## E = 0.1 M V/m
 For this electric field the average momentum versus z plot demonstrated that there was a small increase in the average momentum, this increase was very small of approximately 0.45 MeV/c over the 1000 mm cell. This increase in energy is seen slightly in the energy versus time plot as the muons move a small amount up to a higher energy. The Px versus Py gif demonstrates that the electric field did not impact the x and y components of the momentum as expected, as it was only acting in the z direction, meaning the increase in energy was the increase in the z component of the momentum. 
 
-<img width="415" height="285" alt="average_mom_e_0 1" src="https://github.com/user-attachments/assets/107ccd28-a63f-47e6-9447-8783f4fffcf0" />
+<img width="435" height="288" alt="avg_e_0 1" src="https://github.com/user-attachments/assets/7443a4ab-0dcb-40f6-a020-c529bb38637f" />
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/dbdc5464-0e0e-4fd4-88dc-9b25f5929439)
-
 
 ![px_py_one](https://github.com/user-attachments/assets/1dc2f6b3-faf1-4b7a-8d45-eef2d74a12e1)
 
 ## E = 1.445 M V/m
 The average momentum for an electric field of 1.445 MV/m increased more than for 0.1 M V/m, increasing by approximately 5 MeV/c this is as expected as the electric field is one order of magnitude larger. This energy increase is more apparent in the energy versus time plot. The x and y components of the momentum plot still remains constant further showing that the electric field does not affect them as it acts in the x direction. 
 
-<img width="433" height="284" alt="average_mom_e_1 4" src="https://github.com/user-attachments/assets/d92bd045-de30-4f38-824e-da0d11d5d041" />
+<img width="420" height="292" alt="avg_e_1 445" src="https://github.com/user-attachments/assets/d0569aad-7bb7-4be5-8985-4d4e9e6c8621" />
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/0e4f66d8-3265-4bf5-8593-da49d377630d)
 
@@ -63,9 +62,7 @@ The increase in average momentum for this electric is higher than the other elec
 ![energy_v_time_log](https://github.com/user-attachments/assets/09f8504f-3a6b-412a-a4d0-807b92ae5c8e)
 
 
-<img width="423" height="288" alt="average_mom_e_28" src="https://github.com/user-attachments/assets/1ac3bc26-c953-4662-8f9c-1ab52fa8500e" />
-
-
+<img width="423" height="283" alt="avg_E_28 891" src="https://github.com/user-attachments/assets/86d1ab77-c0f8-4d63-b4cd-29c2bb38ee91" />
 
 
 # Cell and helium
