@@ -95,11 +95,181 @@ The increase in average momentum for this electric is higher than the other elec
 
 # Cell and degrader 
 
+<details>
+<summary>cell_and_degrader.g4bl</summary>
+
+
+```
+* produces a He-4 gas cell, with a degrader of chosen width and material 
+* using a BLtrack file for the beam and has a simple solenoidal field
+*
+* creates a zntuple, timentuple, profile ntuple, and a beamlossntuple 
+
+physics muCool list=0 disable=Decay
+
+trackcuts keep=mu+ maxTime=1e+9 steppingVerbose=1
+
+param epsMax=1e-3
+
+**********************************Parameters******************************************
+
+param for_file=0
+
+*******************************Beam file**********************************************
+
+param beam_filename=BEAM_100K.txt
+
+************************************Gas cell*******************************************
+* cell dimensions in mm defined
+
+# how far from the start of the world the gas cell will begin
+param cell_start=10.0
+
+# length and radius dimensions
+param -unset cell_length=1000.0
+param -unset cell_radius=40.0
+
+*****************************Fields*************************************************
+
+# magnetic fields
+param sol_inner_R=$cell_radius+0.1 
+param sol_outer_R=$sol_inner_R+2
+
+****************************Placing the gas cell*************************************
+
+# creating the gas cell and placing the cell
+tubs cell outerRadius=$cell_radius length=$cell_length material=Vacuum color=0,1,0
+place cell z=$cell_start+($cell_length/2) 
+
+*******************************Degrader parameters**************************************
+* degrader thickness in mm
+
+# in mm
+param -unset degrader_thickness=0.88
+
+# in K
+param degrader_temp=298
+
+# defining the degrader and placing the degrader
+tubs degrader outerRadius=$cell_radius length=$degrader_thickness material=MYLAR color=1,0,0 
+place degrader z=0.9*$cell_start
+
+
+*****************************Fields****************************************************
+
+*****************************Magnetic field********************************************
+
+# defines the solenoidal field parameters, small offset used so that particle trakcs that 
+# die on the solenoid are not included in the beamlossntuple
+
+
+coil default material=Cu 
+
+solenoid default alternate=1 color=0,1,0 kill=1
+
+coil Focus1 innerRadius=$sol_inner_R outerRadius=$sol_outer_R length=$cell_length*2
+
+# need a coil and current, coil defined above as Focus1
+solenoid USFocus coilName=Focus1 current=1990 
+
+# field lines shown in visualisation
+fieldlines exit=1 center=0,0,$cell_start nLines=100
+
+# adds the solenoid to the world
+place USFocus z=($cell_length/2)+$cell_start
+
+********************************Setting up the beam************************************
+
+# more realistic beam
+beam ASCII file=$beam_filename beamZ=-$cell_start nEvents=5000
+
+particlecolor mu+=1,0,0
+
+************************Setting up the tuples*****************************************
+
+fieldntuple field file=field z=10,1010,10 format=ascii
+
+**************************zntuple*****************************************************
+
+zntuple zloop=-$cell_start:($cell_start+$cell_length):10 format=asciiExtended
+
+***********************beamlossntuple trace profile***********************************
+
+beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+$cell_length&&(Pz*Pz+Py*Py+Px*Px)<0.0000000001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
+
+if $for_file
+ trace nTrace=1000 oneNTuple=1 require=(PDGid==-13) format=for009.dat
+else
+ trace nTrace=1000 oneNTuple=1 require=(PDGid==-13) format=asciiExtended
+endif 
+
+profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start+$cell_length):10 coordinates=centerline
+
+*****************************timentuples***********************************************
+
+do tim 0 1000
+  timentuple time_output file=time_output time=$tim format=asciiExtended referenceParticle=1
+enddo 
+```
+
+
+
+</details>
+
+### Thickness = 0.20 $\mu \ m$
+![energy_v_time_log](https://github.com/user-attachments/assets/0c621a48-b4b3-4067-be0e-015c1789ba1b)
+
+
+### Thickness = 0.40 $\mu \ m$
+![energy_v_time_log](https://github.com/user-attachments/assets/deb85f75-2bfc-4c2e-bfcc-daac3226af1b)
+
+
+
+### Thickness = 0.60 $\mu \ m$
+![energy_v_time_log](https://github.com/user-attachments/assets/91804149-64db-499a-9661-b5ea733a5450)
+
+
+
+### Thickness = 0.80 $\mu \ m$
+![energy_v_time_log](https://github.com/user-attachments/assets/d8d4e9c9-a1dc-4c4a-967c-fd7072b61ea8)
+
+
+
+### Thickness = 0.88 $\mu \ m$
+![energy_v_time_log](https://github.com/user-attachments/assets/24082def-ebd6-4fe4-aed1-405714aa6d5b)
+
+
+
+### Thickness = 0.90 $\mu \ m$
+![energy_v_time_log](https://github.com/user-attachments/assets/1cf2a5cd-923f-41e8-8e41-047bbf33527e)
+
+
+
+### Thickness = 1.00 $\mu \ m$
+![energy_v_time_log](https://github.com/user-attachments/assets/ef0f1bbf-9951-4e47-ac3b-a9e8f10e70c2)
+
+
+### Thickness = 1.20 $\mu \ m$
+![energy_v_time_log](https://github.com/user-attachments/assets/49c74ee9-c973-4378-9db4-19f9cd804bbc)
+
+
+### Thickness = 1.40 $\mu \ m$
+
+![energy_v_time_log](https://github.com/user-attachments/assets/83f10dc4-1eb7-445d-9ecc-98f8706895a9)
 
 
 # Cell, helium and degrader 
 
+### Electric field = 1.445 MV/m 
+
+![energy_v_time_log](https://github.com/user-attachments/assets/14c544a6-c50d-4564-8c72-f8f2b42f6b56)
+
+
+
+
 # Cell, helium and electric field 
+
+
 
 # Cell, helium, electric field, degrader 
 
