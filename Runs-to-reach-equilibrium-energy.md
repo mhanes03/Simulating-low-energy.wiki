@@ -78,8 +78,14 @@ The system did not reach equilibrium energy and muons seemed to stop 10 mm into 
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/8e4d38d6-1db0-4e82-99a6-cdff6527b78b)
 
+## Run Six
 
+* Pressure = 5 mbar
+* Electric field = 6.25 kV/m 
+* Input energy = 900 eV
+* Temperature = 293 K
 
+<img width="470" height="338" alt="run_six_p_5mbar_6 25kvm" src="https://github.com/user-attachments/assets/d5e47f5d-6d27-4e4b-9093-d0364a35f12f" />
 
 
 
