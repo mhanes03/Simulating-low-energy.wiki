@@ -28,13 +28,27 @@
 
 ## Run three
 
+
 ## Run four 
 
+* Pressure = 5 mbar
+* Electric field = 6.25 kV/m 
+* Input energy = 200 eV
+* Temperature = 293 K
+
+<img width="412" height="282" alt="run_four_p_5mbar_6 25kvm" src="https://github.com/user-attachments/assets/5e7c5a37-2f2c-4931-b627-f7415b92b0ab" />
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/3f080ea4-14d1-4feb-8163-4ec80e0e70ba)
 
 
 ## Run five 
+
+* Pressure = 60 mbar
+* Electric field = 7.5 E-2 MV/m 
+* Input energy = 400 eV
+* Temperature = 293 K
+
+<img width="397" height="283" alt="run_five_p_60mbar_7 5vm" src="https://github.com/user-attachments/assets/68906b5c-5b8e-4b6c-8e4c-abffa0e0e60d" />
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/8e4d38d6-1db0-4e82-99a6-cdff6527b78b)
 
