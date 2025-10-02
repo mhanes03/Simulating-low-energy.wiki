@@ -1,5 +1,23 @@
 # Equilibrium energy 
 
+To reach equilibrium energy using frictional cooling wanted to use the parameters identified in [1,2] shown in the plot below from these sources. Chose to do the 5 mbar and 62.5 V/cm parameters first, shown in blue below, because these would reach an equilibrium closer to what is wanted. 
+
+<img width="827" height="555" alt="plot_from_yu_bau" src="https://github.com/user-attachments/assets/5332d687-9e03-48dd-9f2e-4b6c28b547fd" />
+
+
+1. Bao Y, Antognini A, Bertl W, Hildebrandt M, Khaw KS, Kirch K, et al. Muon Cooling: Longitudinal Compression. Physical Review Letters. 2014 Jun 4;112(22).
+
+2. Li Y, Bao Y, Fan R, Li X, Ning C, Tong X, et al. Moderation of Positive Muons by Helium Gas. 10th Int Particle Accelerator Conf (IPAC’19), Melbourne, Australia, 19-24 May 2019. 2019 Nov 1;1350(1):3667–9.
+
+Runs one to four use these initial parameters identified above, but use different input energies for the monochromatic beam defined like below. This was to see how far from the equilibrium the input energy had to be, so that if a higher input beam was used we would know how much the energy needed to be lowered. Run five aimed to use approximately the same stopping power as the other simulations but with a pressure of 60 mbar, as used previously. 
+
+```
+# mean momentum value chosen for Gaussian beam
+param Ek=1e-4 M=105.658
+param P=sqrt(($M+$Ek)*($M+$Ek)-$M*$M)
+
+beam gaussian beamZ=-$cell_length+10 sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.*$P nEvents=10000 particle=mu+
+```
 
 ## Run one 
 
@@ -12,7 +30,7 @@
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/2d3719a9-9d7d-4f34-af0d-724ba6731733)
 
-
+From this run it looks as though the system is achieving an average energy of the equilibrium energy shown in the average energy versus position plot, with a constant average after approximately 150 mm. The energy versus time gif as a function of z along the gas cell shows that there is a spread of energy, especially at the start of the cell that narrows after 90 mm in. 
 
 ## Run two 
 
@@ -35,7 +53,8 @@
 
 <img width="386" height="286" alt="run_three_input_100" src="https://github.com/user-attachments/assets/2c7c5427-5d00-4b1d-9866-50cd1813929a" />
 
-The system did not reach equilibrium energy and muons 
+The system did not reach equilibrium energy and muons seemed to stop 10 mm into the cell as shown in the plot above of the average energy versus position in the cell. This suggests this input energy was too low and the muons could not gain enough energy to reach approximately 300 eV. 
+
 ## Run four 
 
 * Pressure = 5 mbar
