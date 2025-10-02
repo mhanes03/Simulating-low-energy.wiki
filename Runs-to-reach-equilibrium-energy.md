@@ -9,7 +9,7 @@ To reach equilibrium energy using frictional cooling wanted to use the parameter
 
 2. Li Y, Bao Y, Fan R, Li X, Ning C, Tong X, et al. Moderation of Positive Muons by Helium Gas. 10th Int Particle Accelerator Conf (IPAC’19), Melbourne, Australia, 19-24 May 2019. 2019 Nov 1;1350(1):3667–9.
 
-Runs one to four use these initial parameters identified above, but use different input energies for the monochromatic beam defined like below. This was to see how far from the equilibrium the input energy had to be, so that if a higher input beam was used we would know how much the energy needed to be lowered. Run five aimed to use approximately the same stopping power as the other simulations but with a pressure of 60 mbar, as used previously. 
+Runs one to four use these initial parameters identified above, but use different input energies for the monochromatic beam defined like below. This was to see how far from the equilibrium the input energy had to be, so that if a higher input beam was used we would know how much the energy needed to be lowered. Run five aimed to use approximately the same stopping power as the other simulations but with a pressure of 60 mbar, as used previously. Then wanted to find the upper bound of the initial beam energy to see how moving up the stopping curve shown above affects reaching the equilibrium, these tests are runs six to 13.  
 
 ```
 # mean momentum value chosen for Gaussian beam
@@ -30,7 +30,7 @@ beam gaussian beamZ=-$cell_length+10 sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/2d3719a9-9d7d-4f34-af0d-724ba6731733)
 
-From this run it looks as though the system is achieving an average energy of the equilibrium energy shown in the average energy versus position plot, with a constant average after approximately 150 mm. The energy versus time gif as a function of z along the gas cell shows that there is a spread of energy, especially at the start of the cell that narrows after 90 mm in. 
+From this run it looks as though the system is achieving an average energy of the equilibrium energy shown in the average energy versus position plot, with a constant average after approximately 150 mm. The energy versus time gif as a function of z along the gas cell shows that there is a spread of energy, especially at the start of the cell that narrows after 90 mm in. It looks from the gif that as it moves through the cell that muons are lost, there are no muons in the beamloss tuple. This suggests that they are not stopping completely but instead they are moving too slow to reach the end of the cell and so the only muons seen in the gif near the end of the cell are the high energy ones. Most of the muons appear to move together through the cell. 
 
 ## Run two 
 
@@ -43,6 +43,7 @@ From this run it looks as though the system is achieving an average energy of th
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/ab0f5d46-0cd5-4cbc-bf5f-bc248110e66f)
 
+Like run one this run was able to reach the equilibrium energy shown in the average energy versus position plot also after approximately 150 mm 
 
 ## Run three
 
@@ -66,7 +67,6 @@ The system did not reach equilibrium energy and muons seemed to stop 10 mm into 
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/3f080ea4-14d1-4feb-8163-4ec80e0e70ba)
 
-
 ## Run five 
 
 * Pressure = 60 mbar
@@ -77,6 +77,8 @@ The system did not reach equilibrium energy and muons seemed to stop 10 mm into 
 <img width="397" height="283" alt="run_five_p_60mbar_7 5vm" src="https://github.com/user-attachments/assets/68906b5c-5b8e-4b6c-8e4c-abffa0e0e60d" />
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/8e4d38d6-1db0-4e82-99a6-cdff6527b78b)
+
+This run was the parameters used previously but scaled so that the pressure was 60 mbar, and so the electric field was also scaled by 12. This was able to reach an equilibrium energy, the energy loss though seems more dramatic than lower pressure which may be because it is a higher density for muons to move through. This created a larger energy spread for the first 100 mm than the other runs seen in the energy versus time gif above. The average energy that the muons achieve seems to be lower than what was expected for this stopping power not sure why that is.
 
 ## Run Six
 
@@ -168,3 +170,6 @@ The system did not reach equilibrium energy and muons seemed to stop 10 mm into 
 <img width="398" height="278" alt="run_13_p_5mbar_6 25kvm" src="https://github.com/user-attachments/assets/71db8bf1-b319-43fc-9e22-e0da93c99307" />
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/a9f7cb82-f80b-4de8-8693-9fd2b38dec7d)
+
+From runs six to 13 the maximum input energy that still reaches equilibrium seem to about 10 keV, think this may be because on the stopping power curve above this is over the peak and so it is harder for the muon to move across. And that it can still reach the equilibrium below 10 keV because the stopping power in that region is much greater than the electric field and so the muons can quickly lose energy and then are able to reach an equilibrium with the electric field after losing the energy. 
+
