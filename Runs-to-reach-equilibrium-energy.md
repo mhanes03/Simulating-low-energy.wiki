@@ -97,3 +97,8 @@ The system did not reach equilibrium energy and muons seemed to stop 10 mm into 
 * Temperature = 293 K
 
 <img width="417" height="291" alt="run_eight_p_5mbar_6 25kvm" src="https://github.com/user-attachments/assets/7f50ed81-5a2e-47f7-9168-ec017722dc31" />
+
+![energy_v_time_log](https://github.com/user-attachments/assets/8d8c4243-fe17-4938-8599-25380b221d5b)
+
+
+
