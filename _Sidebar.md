@@ -18,3 +18,5 @@
 * [Plotting](https://github.com/mhanes03/Simulating-low-energy/wiki/Adding-a-colour-bar-to-plots)
 
 * [Running cooling.g4bl](https://github.com/mhanes03/Simulating-low-energy/wiki/Running-cooling.g4bl)
+
+* [Reaching equilibrium energy](https://github.com/mhanes03/Simulating-low-energy/wiki/Runs-to-reach-equilibrium-energy)
