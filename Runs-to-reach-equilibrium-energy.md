@@ -153,6 +153,8 @@ The system did not reach equilibrium energy and muons seemed to stop 10 mm into 
 * Input energy = 30 keV
 * Temperature = 293 K
 
+<img width="400" height="280" alt="run_12_p_5mbar_6 25kvm" src="https://github.com/user-attachments/assets/72535a86-facc-48d7-9172-0916a34adcb5" />
+
 ![energy_v_time_log](https://github.com/user-attachments/assets/38cb875e-9b64-441b-8074-f9a3df3c6bfc)
 
 
@@ -163,6 +165,6 @@ The system did not reach equilibrium energy and muons seemed to stop 10 mm into 
 * Input energy = 20 keV
 * Temperature = 293 K
 
+<img width="398" height="278" alt="run_13_p_5mbar_6 25kvm" src="https://github.com/user-attachments/assets/71db8bf1-b319-43fc-9e22-e0da93c99307" />
+
 ![energy_v_time_log](https://github.com/user-attachments/assets/a9f7cb82-f80b-4de8-8693-9fd2b38dec7d)
-
-
