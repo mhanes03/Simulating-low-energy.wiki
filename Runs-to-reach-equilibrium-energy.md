@@ -87,5 +87,6 @@ The system did not reach equilibrium energy and muons seemed to stop 10 mm into 
 
 <img width="470" height="338" alt="run_six_p_5mbar_6 25kvm" src="https://github.com/user-attachments/assets/d5e47f5d-6d27-4e4b-9093-d0364a35f12f" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/c21f10d9-d631-4a6c-9798-ede75ae5ea46)
 
 
