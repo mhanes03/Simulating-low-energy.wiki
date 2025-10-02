@@ -99,7 +99,7 @@ For a pressure of 1000 mbar a more dramatic effect was seen as shown below, firs
 
 # Cell and degrader 
 
-The following simulations were just the cell but the thickness of the degrader was altered, the following plots show the energy versus time gifs as a function of z for thicknesses between 0.2 $\mu \ m$ and 1.40 $\mu \ m$ in steps of 0.2 $\mu \ m$ the plot for 0.88 $\mu \ m$ was also made as this thickness was used in previous simulations. As the thickness of the degrader was increased from 0.2 to 1.00 $\mu \ m$ the energy distribution broadened, though for 1.00 there were much fewer muons making it through the degrader. This follows what was expected because as the degrader thickness was increased fewer muons make through with a high energy and so a distribution of energies begins. But as the thickness was increased too much fewer muons made it through and so past 1.00 $\mu \ m$ only a few of the high energy muons made it through. 
+The following simulations were just the cell but the thickness of the degrader was altered, the following plots show the energy versus time gifs as a function of z for thicknesses between 0.2 mm and 1.40 mm in steps of 0.2 mm the plot for 0.88 mm was also made as this thickness was used in previous simulations. As the thickness of the degrader was increased from 0.2 to 1.00 mm the energy distribution broadened, though for 1.00 there were much fewer muons making it through the degrader. This follows what was expected because as the degrader thickness was increased fewer muons make through with a high energy and so a distribution of energies begins. But as the thickness was increased too much fewer muons made it through and so past 1.00 $\mu \ m$ only a few of the high energy muons made it through. 
 <details>
 <summary>cell_and_degrader.g4bl</summary>
 
@@ -221,44 +221,44 @@ enddo
 
 </details>
 
-## Thickness = 0.20 $\mu \ m$
+## Thickness = 0.20 mm
 ![energy_v_time_log](https://github.com/user-attachments/assets/0c621a48-b4b3-4067-be0e-015c1789ba1b)
 
 
-## Thickness = 0.40 $\mu \ m$
+## Thickness = 0.40 mm
 ![energy_v_time_log](https://github.com/user-attachments/assets/deb85f75-2bfc-4c2e-bfcc-daac3226af1b)
 
 
 
-## Thickness = 0.60 $\mu \ m$
+## Thickness = 0.60 mm
 ![energy_v_time_log](https://github.com/user-attachments/assets/91804149-64db-499a-9661-b5ea733a5450)
 
 
 
-## Thickness = 0.80 $\mu \ m$
+## Thickness = 0.80 mm
 ![energy_v_time_log](https://github.com/user-attachments/assets/d8d4e9c9-a1dc-4c4a-967c-fd7072b61ea8)
 
 
 
-## Thickness = 0.88 $\mu \ m$
+## Thickness = 0.88 mm
 ![energy_v_time_log](https://github.com/user-attachments/assets/24082def-ebd6-4fe4-aed1-405714aa6d5b)
 
 
 
-## Thickness = 0.90 $\mu \ m$
+## Thickness = 0.90 mm
 ![energy_v_time_log](https://github.com/user-attachments/assets/1cf2a5cd-923f-41e8-8e41-047bbf33527e)
 
 
 
-## Thickness = 1.00 $\mu \ m$
+## Thickness = 1.00 mm
 ![energy_v_time_log](https://github.com/user-attachments/assets/ef0f1bbf-9951-4e47-ac3b-a9e8f10e70c2)
 
 
-## Thickness = 1.20 $\mu \ m$
+## Thickness = 1.20 mm
 ![energy_v_time_log](https://github.com/user-attachments/assets/49c74ee9-c973-4378-9db4-19f9cd804bbc)
 
 
-## Thickness = 1.40 $\mu \ m$
+## Thickness = 1.40 mm
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/83f10dc4-1eb7-445d-9ecc-98f8706895a9)
 
