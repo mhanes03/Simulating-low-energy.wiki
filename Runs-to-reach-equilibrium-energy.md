@@ -28,7 +28,14 @@
 
 ## Run three
 
+* Pressure = 5 mbar
+* Electric field = 6.25 kV/m 
+* Input energy = 100 eV
+* Temperature = 293 K
 
+<img width="386" height="286" alt="run_three_input_100" src="https://github.com/user-attachments/assets/2c7c5427-5d00-4b1d-9866-50cd1813929a" />
+
+The system did not reach equilibrium energy and muons 
 ## Run four 
 
 * Pressure = 5 mbar
