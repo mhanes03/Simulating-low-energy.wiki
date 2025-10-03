@@ -60,3 +60,5 @@ This run was for double the electric field than before and so a higher stopping 
 
 <img width="397" height="288" alt="quarter_run_6" src="https://github.com/user-attachments/assets/13272827-af76-4438-8b24-a54a9b2c1f5f" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/107bfb1e-5d36-4111-92a1-bfa43f5e6448)
+
