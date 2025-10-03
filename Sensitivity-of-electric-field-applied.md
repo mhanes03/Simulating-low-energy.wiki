@@ -51,3 +51,12 @@ This run was for double the electric field than before and so a higher stopping 
 ![energy_v_time_log](https://github.com/user-attachments/assets/227a93b3-0bf5-4d9e-ab76-28d62b575fe9)
 
 
+## Run six 
+
+* Pressure = 5 mbar 
+* Temperature = 293 K 
+* Electric field = 1.5625 kV/m
+* Input energy = 400 eV 
+
+<img width="397" height="288" alt="quarter_run_6" src="https://github.com/user-attachments/assets/13272827-af76-4438-8b24-a54a9b2c1f5f" />
+
