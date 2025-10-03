@@ -21,6 +21,106 @@ beam gaussian beamZ=-$cell_length+10 sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.
 
 ## Run one 
 
+<details>
+
+<summary>run_one.g4bl</summary>
+
+```
+physics muCool list=0 disable=Decay
+
+trackcuts keep=mu+ maxTime=1e+9 steppingVerbose=1
+
+param epsMax=1e-3
+
+**********************************Parameters******************************************
+
+param for_file=0
+
+************************************Gas cell*******************************************
+* cell dimensions in mm defined, and He-4 gas parameters defined
+
+# how far from the start of the world the gas cell will begin
+param cell_start=10.0
+
+# length and radius dimensions
+param -unset cell_length=1000.0
+param -unset cell_radius=40.0
+
+# Gas constant cm3*atm/K/mol
+param R=82.056
+
+# mass and temperature of He-4
+param MHe=4.002602
+param He_temp=293
+
+# 60 mbar, converted to atm 
+param -unset Pressure=5/1013 
+param He_density=($Pressure*$MHe)/($R*$He_temp)
+
+*****************************Fields*************************************************
+
+# magnetic fields
+param sol_inner_R=$cell_radius+0.1 
+param sol_outer_R=$sol_inner_R+2
+
+# electric field / MV/m
+param -unset E_field_magnitude=6.25e-3
+
+param -unset factor=0.0
+param -unset position=$cell_start+($cell_length*$factor)
+param -unset field_len=$cell_length-($position-$cell_start)
+
+****************************Placing the gas cell*************************************
+
+# define He-4 gas at some density and temperature
+material He Z=2 A=$MHe state=g density=$He_density temperature=$He_temp pressure=$Pressure
+
+# creating the gas cell and placing the cell
+tubs gas_cell outerRadius=$cell_radius length=$cell_length material=He color=0,1,0
+place gas_cell z=$cell_start+($cell_length/2) 
+
+*****************************Fields****************************************************
+
+************************Electric field*************************************************
+# want to have an artifical spike in the electric field at position along the cell
+
+fieldexpr E_forward length=$field_len+$cell_start radius=$cell_radius Ez=$E_field_magnitude 
+
+place E_forward z=$position+($field_len/2)
+
+********************************Setting up the beam************************************
+
+# mean momentum value chosen for Gaussian beam
+param Ek=5e-4 M=105.658
+param P=sqrt(($M+$Ek)*($M+$Ek)-$M*$M)
+
+beam gaussian beamZ=-$cell_length+10 sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.*$P nEvents=10000 particle=mu+
+
+************************Setting up the tuples*****************************************
+
+fieldntuple field file=field z=10,1010,10 format=ascii
+
+**************************zntuple*****************************************************
+
+zntuple zloop=$cell_start:($cell_start+$cell_length):10 format=asciiExtended
+
+***********************beamlossntuple trace profile***********************************
+
+beamlossntuple $He_density filename=beamloss require=(z>$cell_start&&z<$cell_start+$cell_length&&(Pz*Pz+Py*Py+Px*Px)<0.0000000001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
+
+profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start+$cell_length):10 coordinates=centerline
+
+*****************************timentuples***********************************************
+
+do tim 0 1000
+  timentuple time_output file=time_output time=$tim format=asciiExtended referenceParticle=1
+enddo 
+```
+
+
+
+</details>
+
 * Pressure = 5 mbar
 * Electric field = 6.25 kV/m 
 * Input energy of beam = 500 eV 
@@ -33,6 +133,18 @@ beam gaussian beamZ=-$cell_length+10 sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.
 From this run it looks as though the system is achieving an average energy of the equilibrium energy shown in the average energy versus position plot, with a constant average after approximately 150 mm. The energy versus time gif as a function of z along the gas cell shows that there is a spread of energy, especially at the start of the cell that narrows after 90 mm in. It looks from the gif that as it moves through the cell that muons are lost, there are no muons in the beamloss tuple. This suggests that they are not stopping completely but instead they are moving too slow to reach the end of the cell and so the only muons seen in the gif near the end of the cell are the high energy ones. Most of the muons appear to move together through the cell. 
 
 ## Run two 
+
+<details>
+
+<summary>run_two.g4bl</summary>
+
+```
+
+```
+
+
+
+</details>
 
 * Pressure = 5 mbar
 * Electric field = 6.25 kV/m 
@@ -47,6 +159,19 @@ Like run one this run was able to reach the equilibrium energy shown in the aver
 
 ## Run three
 
+<details>
+
+<summary>run_two.g4bl</summary>
+
+```
+
+```
+
+
+
+</details>
+
+
 * Pressure = 5 mbar
 * Electric field = 6.25 kV/m 
 * Input energy = 100 eV
@@ -56,7 +181,20 @@ Like run one this run was able to reach the equilibrium energy shown in the aver
 
 The system did not reach equilibrium energy and muons seemed to stop 10 mm into the cell as shown in the plot above of the average energy versus position in the cell. This suggests this input energy was too low and the muons could not gain enough energy to reach approximately 300 eV. 
 
-## Run four 
+## Run four
+
+<details>
+
+<summary>run_two.g4bl</summary>
+
+```
+
+```
+
+
+
+</details>
+ 
 
 * Pressure = 5 mbar
 * Electric field = 6.25 kV/m 
@@ -68,6 +206,19 @@ The system did not reach equilibrium energy and muons seemed to stop 10 mm into 
 ![energy_v_time_log](https://github.com/user-attachments/assets/3f080ea4-14d1-4feb-8163-4ec80e0e70ba)
 
 ## Run five 
+
+<details>
+
+<summary>run_two.g4bl</summary>
+
+```
+
+```
+
+
+
+</details>
+
 
 * Pressure = 60 mbar
 * Electric field = 7.5 E-2 MV/m 
@@ -82,6 +233,18 @@ This run was the parameters used previously but scaled so that the pressure was 
 
 ## Run Six
 
+<details>
+
+<summary>run_two.g4bl</summary>
+
+```
+
+```
+
+
+
+</details>
+
 * Pressure = 5 mbar
 * Electric field = 6.25 kV/m 
 * Input energy = 900 eV
@@ -92,6 +255,18 @@ This run was the parameters used previously but scaled so that the pressure was 
 ![energy_v_time_log](https://github.com/user-attachments/assets/c21f10d9-d631-4a6c-9798-ede75ae5ea46)
 
 ## Run seven 
+
+<details>
+
+<summary>run_two.g4bl</summary>
+
+```
+
+```
+
+
+
+</details>
 
 * Pressure = 5 mbar
 * Electric field = 6.25 kV/m 
@@ -104,6 +279,18 @@ This run was the parameters used previously but scaled so that the pressure was 
 
 ## Run eight 
 
+<details>
+
+<summary>run_two.g4bl</summary>
+
+```
+
+```
+
+
+
+</details>
+
 * Pressure = 5 mbar
 * Electric field = 6.25 kV/m 
 * Input energy = 1100 eV
@@ -113,6 +300,17 @@ This run was the parameters used previously but scaled so that the pressure was 
 
 ## Run nine 
 
+<details>
+
+<summary>run_two.g4bl</summary>
+
+```
+
+```
+
+
+
+</details>
 * Pressure = 5 mbar
 * Electric field = 6.25 kV/m 
 * Input energy = 10 keV
