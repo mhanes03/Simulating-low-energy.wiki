@@ -233,3 +233,20 @@ enddo
 
 
 <img width="402" height="282" alt="higher_press_25%" src="https://github.com/user-attachments/assets/93c2bf08-f977-4571-8a89-6a95d0abf8fd" />
+
+
+## Different equilibrium energy 
+
+## Run one 
+
+In [1] they described a frictional cooling scheme that used the parameters below, these aimed to achieve a higher equilibrium energy of 1 keV. In the simulations run they used a gaussian beam with a mean input energy of 5 keV with a 20 % spread and 20 mm x and y sigmas. Aim is to first simulate this with a monochromatic beam at the same mean kinetic energy and then introduce the spread. 
+
+* Pressure = 5 mbar
+* Temperature = 290 K 
+* Electric field = 32 kV/m  
+* Input beam = 5 keV
+
+<img width="502" height="350" alt="diff_eqm_energy" src="https://github.com/user-attachments/assets/a46b5cc8-4685-423f-a72f-02d8a57e4f3d" />
+
+
+1. Li Y, Bao Y, Fan R, Li X, Ning C, Tong X, et al. Moderation of Positive Muons by Helium Gas. 10th Int Particle Accelerator Conf (IPAC’19), Melbourne, Australia, 19-24 May 2019. 2019 Nov 1;1350(1):3667–9.
