@@ -111,6 +111,12 @@ enddo
 
 
 </details>
+
+* Pressure = 5 mbar
+* Temperature = 293 K 
+* Electric field = 6.25 kV/m  
+* Input beam = 500 eV
+
 <img width="393" height="277" alt="25%_width" src="https://github.com/user-attachments/assets/289094a0-4aed-437a-a715-a4b70022e5f0" />
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/a73ef508-6f2d-4036-8838-69ac52af1693)
@@ -215,6 +221,11 @@ enddo
 
 
 </details>
+
+* Pressure = 60 mbar
+* Temperature = 293 K 
+* Electric field = 75.4 kV/m  
+* Input beam = 500 eV
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/a34b4298-2d6e-4605-bd8f-3d10e65c128b)
 
