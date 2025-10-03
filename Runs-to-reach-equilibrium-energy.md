@@ -19,6 +19,8 @@ param P=sqrt(($M+$Ek)*($M+$Ek)-$M*$M)
 beam gaussian beamZ=-$cell_length+10 sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.*$P nEvents=10000 particle=mu+
 ```
 
+Overall, the parameters P = 5 mbar E = 62.5 V/cm which correspond to a stopping power of approximately 76 $MeV cm^2/g$ were able to reach equilibrium if the input energy was between 200 eV and 10 keV. This suggested that for the parameters of the cell the muons couldn't reach equilibrium if their energy was past the Bragg peak. But before the peak was still able to reach equilibrium with the electric field because the muons would lose energy due to the stopping power and then meet the electric field after losing energy and be able to reach equilibrium. This suggests may need a larger stopping power to reach the equilibrium past the Bragg peak. 
+
 ## Run one 
 
 <details>
@@ -583,7 +585,9 @@ enddo
 
 This run was the parameters used previously but scaled so that the pressure was 60 mbar, and so the electric field was also scaled by 12. This was able to reach an equilibrium energy, the energy loss though seems more dramatic than lower pressure which may be because it is a higher density for muons to move through. This created a larger energy spread for the first 100 mm than the other runs seen in the energy versus time gif above. The average energy that the muons achieve seems to be lower than what was expected for this stopping power not sure why that is.
 
-## Run Six
+## Run six
+
+Runs six to 13 saw the input energy increased to find the upper limit of that would still reach equilibrium, and from each of the energy versus time gifs as a function of z an increase in energy spread was seen as input energy increased. The time spread seemed to increase as the energy increased, this may be because of how the stopping power changed for each of the input energies, and so the muon may have had more interactions with helium and so took longer in the cell than previous runs.
 
 <details>
 
@@ -807,6 +811,8 @@ enddo
 
 ## Run eight 
 
+This run did reach the expected equilibrium energy value when looking at the values from the zntuples, but when using the data from the profile ntuple the average momentum was calculated as not a number, not clear why. But as shown from the energy versus time gif below most muons sit in the correct energy region above $10^2$ after approximately 140 mm. 
+
 <details>
 
 <summary>run_eight.g4bl</summary>
@@ -1015,6 +1021,7 @@ enddo
 
 
 </details>
+
 * Pressure = 5 mbar
 * Electric field = 6.25 kV/m 
 * Input energy = 10 keV
@@ -1026,6 +1033,8 @@ enddo
 
 
 ## Run ten 
+
+This run shown by the plots below was not able to reach the equilibrium energy and instead seems to lose energy to the helium, this may be because the stopping power at this energy is much higher than the electric field and to get to energy range where the electric field is comparable it would need to pass the Bragg peak at 10 keV. 
 
 <details>
 
@@ -1138,6 +1147,8 @@ enddo
 
 
 ## Run 11
+
+This run was also unable to reach the equilibrium energy and from the average energy versus position plot below loses energy and appears to gain energy after 700 mm. But looking at the energy versus time gif this may be because between 500 and 600 mm there are many low energy muons with energy ranges ~ $10^1 \ - \ 10^0 \ eV$ that are not present in later z slices and so could be dragging the average down, making it look like the muons gained energy when instead they are high energy muons that reached the end of the cell with few interactions with the helium. 
 
 <details>
 
