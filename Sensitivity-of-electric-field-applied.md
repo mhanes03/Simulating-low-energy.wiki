@@ -13,14 +13,25 @@
 
 ## Run two 
 
+* Pressure = 5 mbar 
+* Temperature = 293 K 
+* Electric field = 12.5 kV/m
+* Input energy = 10 eV 
+
 ## Run three 
+
+* Pressure = 5 mbar 
+* Temperature = 293 K 
+* Electric field = 12.5 kV/m
+* Input energy = 1 eV 
 
 ## Run four 
 
 * Pressure = 5 mbar 
 * Temperature = 293 K 
 * Electric field = 12.5 kV/m
-* Input energy = 400 eV 
+* Input energy = 5 eV 
+
 ## Run five
 
 * Pressure = 5 mbar 
