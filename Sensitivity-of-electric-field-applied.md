@@ -1,5 +1,6 @@
 # Changing the electric field
 
+To see how changing the electric field impacts how the muons reach an equilibrium decided to use the P = 5 mbar and E = 62.5 V/cm case as this was well behaved in the reaching equilibrium page. Plan to first half the electric field and then double to see if this changes the equilibrium as predicted from the graph of stopping power versus energy.
 
 ## Run one 
 
@@ -11,6 +12,8 @@
 <img width="407" height="281" alt="run_one_half" src="https://github.com/user-attachments/assets/392fa0b7-268b-4938-81e5-dac7924c6553" />
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/feecba40-cb3c-4478-ab6e-b50a78a253cb)
+
+Halving the electric field also halves the stopping power and so to try and see if can get the muons to reach the lower equilibrium energies tried sampling different input energies that were closer to the values runs two to four were done. However, none of these runs were able to reach an energy and instead got stuck 10 mm into the cell, this may be because at lower input energies the muons interact with the helium more and so need the input energies to be very close to the equilibrium energy. 
 
 ## Run two 
 
@@ -34,6 +37,8 @@
 * Input energy = 5 eV 
 
 ## Run five
+
+This run was for double the electric field than before and so a higher stopping power, this was able to equilibrate to a higher energy as shown in the plot shown below. 
 
 * Pressure = 5 mbar 
 * Temperature = 293 K 
