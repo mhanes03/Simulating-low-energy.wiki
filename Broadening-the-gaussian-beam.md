@@ -360,7 +360,7 @@ beam gaussian beamZ=-$cell_length+10 sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/7519ec52-822c-4b7c-a9db-21dd1c0d1ca4)
 
-
+<img width="411" height="285" alt="50%_width" src="https://github.com/user-attachments/assets/75a8f31c-306c-4077-859c-d1403bf20ca6" />
 
 ## Different equilibrium energy 
 
