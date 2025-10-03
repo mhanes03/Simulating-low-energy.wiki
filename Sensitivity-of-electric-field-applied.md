@@ -71,3 +71,6 @@ This run was for double the electric field than before and so a higher stopping 
 
 <img width="397" height="283" alt="75%_run_7" src="https://github.com/user-attachments/assets/cece8cc7-1ce7-494e-ab1c-b07fb5e74fb9" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/ab866632-9234-4f7f-9f6a-f2cf5f39d54d)
+
+
