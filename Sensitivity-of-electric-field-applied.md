@@ -10,6 +10,7 @@
 
 <img width="407" height="281" alt="run_one_half" src="https://github.com/user-attachments/assets/392fa0b7-268b-4938-81e5-dac7924c6553" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/feecba40-cb3c-4478-ab6e-b50a78a253cb)
 
 ## Run two 
 
@@ -41,4 +42,7 @@
 
 
 <img width="387" height="283" alt="run_5" src="https://github.com/user-attachments/assets/7910e1bd-e040-4b96-bb6b-acbca38d4855" />
+
+![energy_v_time_log](https://github.com/user-attachments/assets/227a93b3-0bf5-4d9e-ab76-28d62b575fe9)
+
 
