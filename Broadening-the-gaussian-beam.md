@@ -115,4 +115,8 @@ enddo
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/a73ef508-6f2d-4036-8838-69ac52af1693)
 
+## Run two 
+
+![energy_v_time_log](https://github.com/user-attachments/assets/a34b4298-2d6e-4605-bd8f-3d10e65c128b)
+
 
