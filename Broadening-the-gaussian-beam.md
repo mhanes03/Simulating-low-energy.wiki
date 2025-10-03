@@ -123,6 +123,8 @@ enddo
 
 ## Run two 
 
+From the average energy versus position plot can see that the equilibrium energy reached was lower than the energy reached in run one, from the energy versus time gif can see that there are muons at approximately 300 eV later into the cell but there was a spread of energy below 100 eV, and so these may be dragging the average energy down. 
+
 <details>
 
 <summary>input.g4bl</summary>
