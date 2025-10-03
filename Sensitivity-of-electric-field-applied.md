@@ -19,21 +19,21 @@ Halving the electric field also halves the stopping power and so to try and see 
 
 * Pressure = 5 mbar 
 * Temperature = 293 K 
-* Electric field = 12.5 kV/m
+* Electric field = 3.125 kV/m
 * Input energy = 10 eV 
 
 ## Run three 
 
 * Pressure = 5 mbar 
 * Temperature = 293 K 
-* Electric field = 12.5 kV/m
+* Electric field = 3.125 kV/m
 * Input energy = 1 eV 
 
 ## Run four 
 
 * Pressure = 5 mbar 
 * Temperature = 293 K 
-* Electric field = 12.5 kV/m
+* Electric field = 3.125 kV/m
 * Input energy = 5 eV 
 
 ## Run five
