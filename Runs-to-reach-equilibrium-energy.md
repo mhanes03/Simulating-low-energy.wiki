@@ -1,6 +1,6 @@
 # Equilibrium energy 
 
-To reach equilibrium energy using frictional cooling wanted to use the parameters identified in [1,2] shown in the plot below from these sources. Chose to do the 5 mbar and 62.5 V/cm parameters first, shown in blue below, because these would reach an equilibrium closer to what is wanted. 
+To reach equilibrium energy using frictional cooling wanted to use the parameters identified in [1,2] and shown in the plot below from these sources. Chose to do the 5 mbar and 62.5 V/cm parameters first, shown in blue below, because these would reach an equilibrium energy closer to what is wanted.
 
 <img width="827" height="555" alt="plot_from_yu_bau" src="https://github.com/user-attachments/assets/5332d687-9e03-48dd-9f2e-4b6c28b547fd" />
 
@@ -132,7 +132,7 @@ enddo
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/2d3719a9-9d7d-4f34-af0d-724ba6731733)
 
-From this run it looks as though the system is achieving an average energy of the equilibrium energy shown in the average energy versus position plot, with a constant average after approximately 150 mm. The energy versus time gif as a function of z along the gas cell shows that there is a spread of energy, especially at the start of the cell that narrows after 90 mm in. It looks from the gif that as it moves through the cell that muons are lost, there are no muons in the beamloss tuple. This suggests that they are not stopping completely but instead they are moving too slow to reach the end of the cell and so the only muons seen in the gif near the end of the cell are the high energy ones. Most of the muons appear to move together through the cell. 
+From this run it looks as though the system is achieving an average energy that matches the equilibrium energy shown in the average energy versus position plot, with a constant average after approximately 150 mm. The energy versus time gif as a function of z along the gas cell shows that there is a spread of energy, especially at the start of the cell that narrows after 90 mm in. It looks from the gif that as it moves through the cell that muons are lost, there are no muons in the beamloss tuple. This suggests that they are not stopping completely but instead they are moving too slow to reach the end of the cell and so the only muons seen in the gif near the end of the cell are the high energy ones. Most of the muons appear to move together through the cell. 
 
 ## Run two 
 
