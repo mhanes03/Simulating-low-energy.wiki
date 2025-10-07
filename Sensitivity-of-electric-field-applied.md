@@ -22,6 +22,8 @@ Halving the electric field also halves the stopping power and so to try and see 
 * Electric field = 3.125 kV/m
 * Input energy = 10 eV 
 
+No equilibrium reached stopped after 10 mm in the cell
+
 ## Run three 
 
 * Pressure = 5 mbar 
@@ -29,12 +31,16 @@ Halving the electric field also halves the stopping power and so to try and see 
 * Electric field = 3.125 kV/m
 * Input energy = 1 eV 
 
+No equilibrium reached stopped after 10 mm in the cell
+
 ## Run four 
 
 * Pressure = 5 mbar 
 * Temperature = 293 K 
 * Electric field = 3.125 kV/m
 * Input energy = 5 eV 
+
+No equilibrium reached stopped after 10 mm in the cell
 
 ## Run five
 
@@ -44,6 +50,7 @@ This run was for double the electric field than before and so a higher stopping 
 * Temperature = 293 K 
 * Electric field = 12.5 kV/m
 * Input energy = 400 eV 
+
 
 
 <img width="387" height="283" alt="run_5" src="https://github.com/user-attachments/assets/7910e1bd-e040-4b96-bb6b-acbca38d4855" />
