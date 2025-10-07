@@ -2,7 +2,7 @@
 
 Wanted to see how changing the electric field and density of the helium impacted how equilibrium was reached and so from source [1] wanted to recreate the plot shown below for different densities and electric fields. 
 
-<img width="997" height="808" alt="image" src="https://github.com/user-attachments/assets/d1ada082-ec98-416c-a13c-0b7243475246" />
+<img width="600" height="480" alt="image" src="https://github.com/user-attachments/assets/d1ada082-ec98-416c-a13c-0b7243475246" />
 
 
 
@@ -164,7 +164,7 @@ T = 10 K
 * Pressures = 6, 60, 18, 42 mbar
 * Input energy = 500 eV 
 
-<img width="521" height="352" alt="image" src="https://github.com/user-attachments/assets/9b1c27f2-e4be-4d60-acc0-9c61b351fd36" />
+<img width="501" height="370" alt="image" src="https://github.com/user-attachments/assets/c522b8c9-52e6-4e49-8b65-a7573438bd75" />
 
 
 ## Run two 
