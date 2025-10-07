@@ -164,7 +164,7 @@ T = 10 K
 * Pressures = 6, 60, 18, 42 mbar
 * Input energy = 500 eV 
 
-<img width="515" height="361" alt="image" src="https://github.com/user-attachments/assets/258f930c-0b4f-4c7e-a8bd-227999422e30" />
+<img width="521" height="352" alt="image" src="https://github.com/user-attachments/assets/9b1c27f2-e4be-4d60-acc0-9c61b351fd36" />
 
 
 ## Run two 
@@ -325,7 +325,7 @@ T = 290 K
 * Pressures = 0.2, 2, 0.6, 1.5 mbar
 * Input energy = 500 eV 
 
-<img width="510" height="355" alt="image" src="https://github.com/user-attachments/assets/044251cc-f60d-4aa5-869c-b8918fcdab74" />
+<img width="513" height="378" alt="image" src="https://github.com/user-attachments/assets/dc22185f-6551-4e5c-89a8-b93702c84556" />
 
 
 
