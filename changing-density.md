@@ -168,6 +168,72 @@ For run one the following pressures corresponded to the densities specified in t
 
 <img width="501" height="370" alt="image" src="https://github.com/user-attachments/assets/c522b8c9-52e6-4e49-8b65-a7573438bd75" />
 
+The scripts used for plotting are shown below 
+
+<details>
+<summary>find_energy.sh</summary>
+
+```
+# !/bin/sh
+
+for i in $(seq 20 20 100)
+do 
+
+   cd $i 
+	
+   sed 's/change_this/'"$i"'/g' ../../avg_energy.py > ./avg_energy.py 
+
+   pressures="0.2 2 0.6 1.5"
+
+   for pressure in $pressures
+   do  
+
+      cd $pressure
+
+      sed 's/and_this/'"$pressure"'/g' ../avg_energy.py > ./avg_energy.py
+
+      python3 avg_energy.py >> ../../energy.txt
+
+      cd ..
+
+    done 
+
+    cd ..
+
+done 
+
+awk '$3 == 0.2' energy.txt > 0.2.txt 
+
+awk '$3 == 2' energy.txt > 2.txt 
+
+awk '$3 == 0.6' energy.txt > 0.6.txt 
+
+awk '$3 == 1.5' energy.txt > 1.5.txt 
+
+```
+
+</details>
+
+
+<details>
+<summary>avg_energy.py</summary>
+
+```
+import numpy as np 
+
+volt = change_this
+
+P = and_this
+
+Z,N,meanX,sigmaX,meanY,sigmaY,emitX,emitY,emitTrans,betaX,betaY,betaTrans,alphaX,alphaY,alphaTrans,meanP= np.loadtxt('profile.txt', unpack=True)
+
+E = (meanP[-1]**2)/(2*105.66)
+
+print(E, volt, P)
+```
+
+
+</details>
 
 ## Run two 
 
