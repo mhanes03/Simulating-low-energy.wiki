@@ -111,7 +111,7 @@ enddo
 <details>
 <summary>sample_val.sh</summary>
 
-```
+```bash
 # !/bin/sh
 
 
@@ -173,7 +173,7 @@ The scripts used for plotting are shown below
 <details>
 <summary>find_energy.sh</summary>
 
-```
+```bash
 # !/bin/sh
 
 for i in $(seq 20 20 100)
@@ -218,7 +218,7 @@ awk '$3 == 1.5' energy.txt > 1.5.txt
 <details>
 <summary>avg_energy.py</summary>
 
-```
+```python
 import numpy as np 
 
 volt = change_this
@@ -340,7 +340,7 @@ enddo
 <details>
 <summary>sample_val.sh</summary>
 
-```
+```bash
 # !/bin/sh
 
 
