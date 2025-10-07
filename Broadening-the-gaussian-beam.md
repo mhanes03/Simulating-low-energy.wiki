@@ -497,5 +497,8 @@ beam gaussian beamZ=-$cell_length+10 sigmaX=20 sigmaY=20 meanMomentum=$P sigmaP=
 
 <img width="478" height="356" alt="image" src="https://github.com/user-attachments/assets/119c783e-ff78-4327-81ae-406c7f020a61" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/621e60f5-9b1b-4235-8df3-061da2ed394c)
+
+
 
 1. Li Y, Bao Y, Fan R, Li X, Ning C, Tong X, et al. Moderation of Positive Muons by Helium Gas. 10th Int Particle Accelerator Conf (IPAC’19), Melbourne, Australia, 19-24 May 2019. 2019 Nov 1;1350(1):3667–9.
