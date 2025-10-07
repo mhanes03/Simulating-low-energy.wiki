@@ -117,6 +117,8 @@ enddo
 
 <img width="402" height="287" alt="image" src="https://github.com/user-attachments/assets/84c46ed7-c5c7-4da7-b213-ac438f107601" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/acfc3bf1-aca5-4bd1-829a-28891e0b8e41)
+
 
 ## Run two 
 
@@ -227,6 +229,9 @@ enddo
 * Input energy = 10 keV
 
 <img width="389" height="282" alt="image" src="https://github.com/user-attachments/assets/e08283bf-ad7f-44ad-91da-3a89bebf8c99" />
+
+![energy_v_time_log](https://github.com/user-attachments/assets/b37454b7-3359-4947-a5d7-4b74192c99f2)
+
 
 
 ## Run three
@@ -339,4 +344,5 @@ enddo
 
 <img width="412" height="279" alt="image" src="https://github.com/user-attachments/assets/f4eef0df-1b5f-4e62-8f5f-99ead4799db7" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/22188c3f-d483-487a-a83a-22f1adea1041)
 
