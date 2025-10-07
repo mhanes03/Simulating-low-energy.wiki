@@ -1,6 +1,6 @@
 # Changing density and electric field 
 
-Wanted to see how changing the electric field and density of the helium impacted how equilibrium was reached and so from source [1] wanted to recreate the plot shown below for different densities and electric fields. 
+Wanted to see how changing the electric field and density of the helium impacted how the equilibrium energy was reached and so from source [1] wanted to recreate the plot shown below for different densities and electric fields. This source was about a frictional cooling demonstration performed on protons and so the energy value reached for these densities and electric field will be larger than what the muons will achieve in runs one and two. Run one and two are the same except they are run at two different temperatures - run one being 10 K and run two being 290 K- this was to see if changing the temperature changed the results.
 
 <img width="600" height="480" alt="image" src="https://github.com/user-attachments/assets/d1ada082-ec98-416c-a13c-0b7243475246" />
 
@@ -161,7 +161,9 @@ done
 
 T = 10 K 
 
-* Pressures = 6, 60, 18, 42 mbar
+For run one the following pressures corresponded to the densities specified in the plot shown above from [1], these values were used to create the plot shown below. The plot shows the same trend as above that as the density of the helium increases the equilibrium energy reached for the same electric field is lowered. This may be because the stopping power of the gas is inversely proportional to the density of the gas and so for the same electric field two densities experience different stopping powers which may be lower if the density is high. 
+
+* Pressures = 0.2, 2, 0.6, 1.5 mbar
 * Input energy = 500 eV 
 
 <img width="501" height="370" alt="image" src="https://github.com/user-attachments/assets/c522b8c9-52e6-4e49-8b65-a7573438bd75" />
@@ -322,8 +324,11 @@ done
 
 T = 290 K 
 
-* Pressures = 0.2, 2, 0.6, 1.5 mbar
+* Pressures = 6, 60, 18, 42 mbar
 * Input energy = 500 eV 
+
+
+The plot of the electric field applied versus mean equilibrium reached for different densities for higher temperature demonstrates the same behaviour as 10 K, with only small deviations at the higher density values. But the plot also shows that as the density increases the equilibrium energy reached decreases. 
 
 <img width="513" height="378" alt="image" src="https://github.com/user-attachments/assets/dc22185f-6551-4e5c-89a8-b93702c84556" />
 
