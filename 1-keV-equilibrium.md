@@ -1,12 +1,13 @@
 # 1 keV equilibrium 
 
-Chose to try and reach the equilibrium energy values identified in the plot shown below from [1] 
+Chose to try and reach the equilibrium energy values identified in the plot shown below from [1]. For runs one and two tried to reach the stable equilibrium at 1 keV and then for run three changed the input energy to be 50 keV as this was closer to the unstable equilibrium at 42 keV. 
 
 <img width="646" height="497" alt="image" src="https://github.com/user-attachments/assets/b02cd23b-c1f0-4654-8049-68c7acd8b5a6" />
 
 
 ## Run one 
 
+In this run the equilibrium value of approximately 1 keV was reached
 
 <details>
 <summary>input.g4bl</summary>
@@ -119,6 +120,7 @@ enddo
 
 ## Run two 
 
+In this run the equilibrium energy of 1 keV was reached 
 
 <details>
 
@@ -228,6 +230,8 @@ enddo
 
 
 ## Run three
+
+From this run below it looks as though the muons quickly reached the unstable equilibrium and remained at this energy throughout the cell as there looks to be little deviation in the plot. 
 
 <details>
 
