@@ -19,20 +19,30 @@ After looking at the results from run one of the parameter set one realised that
 
 ## Run one 
 
+
+
 ## Run two 
 
 With the magnetic field 
 
+<img width="363" height="256" alt="image" src="https://github.com/user-attachments/assets/1958e81c-40d0-436d-a750-7dc6a030f1b3" />
 
 
 # Parameter set two 
 
 ## Run one 
 
-<img width="360" height="250" alt="image" src="https://github.com/user-attachments/assets/0f15c178-8b96-40ad-a79d-44a205948879" />
+<img width="366" height="300" alt="image" src="https://github.com/user-attachments/assets/0daafb0a-8dad-4cea-ae00-a91669437492" />
 
 
 # Parameter set three
 
+## Run one 
+
+<img width="376" height="270" alt="image" src="https://github.com/user-attachments/assets/e7d9c8c6-12e7-4743-bb57-5db3c756a407" />
+
+
 # Parameter set four 
+
+<img width="372" height="300" alt="image" src="https://github.com/user-attachments/assets/a65712f9-3229-4c99-924a-2640dd2a02cb" />
 
