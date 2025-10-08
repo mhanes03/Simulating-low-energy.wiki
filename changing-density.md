@@ -399,4 +399,11 @@ The plot of the electric field applied versus mean equilibrium reached for diffe
 <img width="513" height="378" alt="image" src="https://github.com/user-attachments/assets/dc22185f-6551-4e5c-89a8-b93702c84556" />
 
 
+## Run three
 
+As the previous runs used the values for protons decided to try using values that may get higher kinetic energy values for muons and so sampled the pressures : 0.5, 5, 50, 100 mbar for electric fields 20 to 100 kV/m in steps of 20 kV/m.
+
+<img width="410" height="289" alt="image" src="https://github.com/user-attachments/assets/db6834d4-55fd-4313-add4-b46b08e320b8" />
+
+
+<img width="398" height="287" alt="image" src="https://github.com/user-attachments/assets/0ffc4fd0-3326-4927-a015-00ceb4630f79" />
