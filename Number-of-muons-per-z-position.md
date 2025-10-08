@@ -14,11 +14,23 @@ The plots shown below show the results for the four parameter sets specified abo
 <img width="686" height="500" alt="image" src="https://github.com/user-attachments/assets/fe68d1e2-c498-4512-84cb-40ba8aed68dd" />
 
 After looking at the results from run one of the parameter set one realised that the magnetic field was not put into the helium cell and so the next runs were with the magnetic field turned on to see how this changed how the muons reached equilibrium 
+
 # Parameter set one 
+
+## Run one 
+
+## Run two 
+
+With the magnetic field 
 
 
 
 # Parameter set two 
+
+## Run one 
+
+<img width="360" height="250" alt="image" src="https://github.com/user-attachments/assets/0f15c178-8b96-40ad-a79d-44a205948879" />
+
 
 # Parameter set three
 
