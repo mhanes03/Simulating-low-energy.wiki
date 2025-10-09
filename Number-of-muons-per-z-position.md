@@ -194,12 +194,14 @@ Below shows the
 
 # Sampling between 20 - 50 kV/m
 
+From the simulations above the most promising parameter sets were the 45.6 kV/m and the 32 kV/m and so decided to simulate the electric fields between 20 and 50 kV/m in steps of 10 kV/m for the same density. This was to see how the equilibrium energy changed but also how many muons remained for each electric field. Below shows the plots of the number of muons at each z position divided by the number of muons put into the simulation. From this it is clear that 20 kV/m retains the most muons over the whole cell, with the number of muons remaining constant over most of the cell at approximately 0.6 of the starting muons. The lowest that it falls is 0.5 at 1000 mm. The number of muons for the other electric fields each decrease as the z position increases, the rate at which this happens increasing with the field. 
+
 <img width="340" height="259" alt="image" src="https://github.com/user-attachments/assets/0d1aeafb-0637-4089-ae19-dfab838b666c" />
 
 <img width="489" height="349" alt="image" src="https://github.com/user-attachments/assets/48d692b9-33a9-4344-aa9f-87b00bdad967" />
 
 
-
+Below shows the energy versus time gifs as a function of z for each of the electric fields simulated, from these it is evident that the time spread seems to decrease as the field increases but the energy spread remains relativity the same. This may be because a lower field accelerates the muons less and so they would move slower than a higher electric field and so take longer to move through the cell. The main difference between the plots is the number of muons that are retained in the gif as there are more for the lower fields than the larger as indicated by the plots shown above. 
 
 ## E = 20 kV/m 
 
