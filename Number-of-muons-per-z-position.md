@@ -101,6 +101,8 @@ exit
 
 
 </details>
+
+
 The plot shown below shows the percentage of muons that reach each z position, this was calculated using the number of muons at each zntuple divided by the initial number of muons put into the simulation - 10 000. This shows that for the low electric fields - 1.56 and 6.25 kV/m - there appears to be muons back scattering and being in the early z positions as the percent is greater than one. Whereas the higher electric field values - 32 and 45.6 kV/m - remain constant until 200 mm this suggests the muons are moving more into the cell. 
 
 <img width="407" height="300" alt="image" src="https://github.com/user-attachments/assets/a2749d19-1ffc-4620-b7d5-7b913fe10e93" />
@@ -165,15 +167,24 @@ The energy versus z plots shown below indicate that more muons are remaining for
 
 ![x_y_one](https://github.com/user-attachments/assets/48d0c6a3-a3c2-4b78-87e9-e938b84ea42c)
 
-The time spread seems to be small like for 45.6 kV/m in comparison to the lower electric fields 
+The time spread seems to be small like for 45.6 kV/m in comparison to the lower electric fields (6.25 and 1.56 kV/m) this suggests that higher energy input and higher equilibrium energy means that the muons can move through the cell faster. This may be because a lower energy means that there will be more interactions and so will take the muons longer to leave the cell. 
+
 ![energy_v_time_log](https://github.com/user-attachments/assets/56fcda45-40c4-46f3-b43e-1c618ccf3425)
 
 
 # Parameter set four 
 
-## Run one
+* Pressure = 5 mbar 
+* Temperature = 290 K 
+* Electric field = 1.56 kV/m 
+* Input energy = 500 eV
+
+Below shows the 
 
 <img width="372" height="300" alt="image" src="https://github.com/user-attachments/assets/a65712f9-3229-4c99-924a-2640dd2a02cb" />
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/c2a7aa5a-6356-44d0-b733-7d7805beae0c" />
+
 
 ![x_y_one](https://github.com/user-attachments/assets/3c038cf2-ddb1-438e-a081-c1a05573e7ea)
 
