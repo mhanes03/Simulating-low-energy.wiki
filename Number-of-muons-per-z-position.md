@@ -13,12 +13,18 @@ The plots shown below show the results for the four parameter sets specified abo
 
 <img width="686" height="500" alt="image" src="https://github.com/user-attachments/assets/fe68d1e2-c498-4512-84cb-40ba8aed68dd" />
 
+After looking at how the mean was calculated and calculating it from gnuplot for each of the zntuples realised that the mean was being calculated slightly wrong by the python script and now the values agree
+
+<img width="630" height="459" alt="image" src="https://github.com/user-attachments/assets/356665a8-1b9c-4224-948d-4782b06ed8c6" />
+
+
 After looking at the results from run one of the parameter set one realised that the magnetic field was not put into the helium cell and so the next runs were with the magnetic field turned on to see how this changed how the muons reached equilibrium 
 
 <img width="512" height="333" alt="image" src="https://github.com/user-attachments/assets/f0412b04-6ae9-4053-9b10-bfa718557d7c" />
 
 
-<img width="621" height="454" alt="image" src="https://github.com/user-attachments/assets/7b46300a-de71-419c-a49c-71802096ecd8" />
+<img width="623" height="457" alt="image" src="https://github.com/user-attachments/assets/f074f6f3-de1f-49ba-b077-2aa448e15ee8" />
+
 
 <img width="532" height="333" alt="image" src="https://github.com/user-attachments/assets/b7ec49f5-a52c-43a2-9b7e-a5c60bc1797f" />
 
