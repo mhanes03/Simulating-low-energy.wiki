@@ -192,4 +192,25 @@ Below shows the
 ![energy_v_time_log](https://github.com/user-attachments/assets/79d5c54b-c3a8-4e34-b373-62078212543a)
 
 
+# Sampling between 20 - 50 kV/m
+
+## E = 20 kV/m 
+
+![energy_v_time_log](https://github.com/user-attachments/assets/1386cb11-ea48-484b-87b2-dcb0a3eb46ca)
+
+## E = 30 kV/m
+
+![energy_v_time_log](https://github.com/user-attachments/assets/de0b02f1-8510-4641-95dc-f4c7b9e426ec)
+
+
+## E = 40 kV/m
+
+![energy_v_time_log](https://github.com/user-attachments/assets/34df2da7-4429-4e65-8872-c7c16b0625c6)
+
+
+
+## E = 50 kV/m
+
+![energy_v_time_log](https://github.com/user-attachments/assets/6029da2b-f530-49b8-9410-9d211ff93076)
+
 
