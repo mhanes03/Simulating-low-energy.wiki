@@ -43,13 +43,16 @@ The plot shown below shows the percentage of muons that reach each z position, t
 * Electric field = 45.6 kV/m 
 * Input energy = 10 keV
 
-This shows the average energy as a function of z for the parameter set one, the expected equilibrium energy was approximately 1 keV which the average get very close to at between 800 and 900 eV. The 
+This shows the average energy as a function of z for the parameter set one, the expected equilibrium energy was approximately 1 keV which the average get very close to at between 800 and 900 eV. The plot is smooth up until approximately 300 mm where it appears there are less muons at that position and so the average is very unstable. This can be seen in the average energy versus z position with the colour bar below, the colour bar indicates how many muons there were for each average energy and z position. This plot shows that the number of muons drops below 5000 
 
 <img width="363" height="256" alt="image" src="https://github.com/user-attachments/assets/1958e81c-40d0-436d-a750-7dc6a030f1b3" />
+
+<img width="485" height="315" alt="image" src="https://github.com/user-attachments/assets/c2d57908-4d2c-4671-a34f-2c638dc56930" />
 
 ![x_y_one](https://github.com/user-attachments/assets/98a6b347-7ee0-460a-a3dd-b322d80c78f8)
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/3a21e846-0e07-4872-b4e5-af9124f8f5cd)
+
 
 
 # Parameter set two 
