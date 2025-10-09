@@ -13,12 +13,12 @@ The plots shown below show the results for the four parameter sets specified abo
 
 <img width="686" height="500" alt="image" src="https://github.com/user-attachments/assets/fe68d1e2-c498-4512-84cb-40ba8aed68dd" />
 
-After looking at how the mean was calculated and calculating it from gnuplot for each of the zntuples realised that the mean was being calculated slightly wrong by the python script and now the values agree
+After looking at how the mean was calculated and calculating it from gnuplot for each of the zntuples realised that the mean was being calculated slightly wrong by the python script and now the values agree. This agreement is shown below, from these plots can see that more muons are being retained in the higher voltage parameter sets - 32 kV/m and 45.6 kV/m - this may be because the equilibrium is higher on the stopping power curve and is near the stable equilibrium of 1 keV. The lower voltages may also have more low energy mechanisms happening that do not occur for the higher as they are close to where elastic scattering is dominant. 
 
 <img width="630" height="459" alt="image" src="https://github.com/user-attachments/assets/356665a8-1b9c-4224-948d-4782b06ed8c6" />
 
 
-After looking at the results from run one of the parameter set one realised that the magnetic field was not put into the helium cell and so the next runs were with the magnetic field turned on to see how this changed how the muons reached equilibrium 
+After looking at the results from run one of the parameter set one realised that the magnetic field was not put into the helium cell and so the next runs were with the magnetic field turned on to see how this changed how the muons reached equilibrium. As shown below the equilibriums are reached differently when the magnetic field is switched on, this would be because the muons are now remaining in the helium much longer than previously. The difference between the low and high electric fields are more evident in these plots, with the low electric fields being unable to reach the end of the cell. The number of muons reaching past 200 mm drops more for the lower electric fields. 
 
 <img width="512" height="333" alt="image" src="https://github.com/user-attachments/assets/f0412b04-6ae9-4053-9b10-bfa718557d7c" />
 
@@ -26,14 +26,17 @@ After looking at the results from run one of the parameter set one realised that
 <img width="623" height="457" alt="image" src="https://github.com/user-attachments/assets/f074f6f3-de1f-49ba-b077-2aa448e15ee8" />
 
 
-<img width="532" height="333" alt="image" src="https://github.com/user-attachments/assets/b7ec49f5-a52c-43a2-9b7e-a5c60bc1797f" />
+# Comparing number of muons at each z position for parameter sets
+
+The plot shown below shows the percentage of muons that reach each z position, this was calculated using the number of muons at each zntuple divided by the initial number of muons put into the simulation - 10 000. This shows that for the low electric fields - 1.56 and 6.25 kV/m - there appears to be muons back scattering and being in the early z positions as the percent is greater than one. Whereas the higher electric field values - 32 and 45.6 kV/m - remain constant until 200 mm this suggests the muons are moving more into the cell. 
+
+<img width="407" height="300" alt="image" src="https://github.com/user-attachments/assets/a2749d19-1ffc-4620-b7d5-7b913fe10e93" />
+
+<img width="627" height="442" alt="image" src="https://github.com/user-attachments/assets/ad0b723d-3a17-44de-9ffa-72779fd99382" />
+
 
 
 # Parameter set one 
-
-## Run one 
-
-
 
 ## Run two 
 
@@ -70,9 +73,4 @@ With the magnetic field
 <img width="372" height="300" alt="image" src="https://github.com/user-attachments/assets/a65712f9-3229-4c99-924a-2640dd2a02cb" />
 
 ![x_y_one](https://github.com/user-attachments/assets/3c038cf2-ddb1-438e-a081-c1a05573e7ea)
-
-
-# Comparing number of muons at each z position for parameter sets
-
-<img width="407" height="300" alt="image" src="https://github.com/user-attachments/assets/a2749d19-1ffc-4620-b7d5-7b913fe10e93" />
 
