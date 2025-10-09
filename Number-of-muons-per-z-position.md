@@ -66,3 +66,7 @@ With the magnetic field
 ![x_y_one](https://github.com/user-attachments/assets/3c038cf2-ddb1-438e-a081-c1a05573e7ea)
 
 
+# Comparing number of muons at each z position for parameter sets
+
+<img width="407" height="300" alt="image" src="https://github.com/user-attachments/assets/a2749d19-1ffc-4620-b7d5-7b913fe10e93" />
+
