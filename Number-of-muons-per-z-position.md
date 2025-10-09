@@ -28,6 +28,79 @@ After looking at the results from run one of the parameter set one realised that
 
 # Comparing number of muons at each z position for parameter sets
 
+
+<details>
+
+<summary>how_many_muons.gpl</summary>
+
+```
+# Load styles
+load "~/gpls/nature.journal"
+load "~/gpls/bluegold-sl.colour"
+
+set format x '%1.0f'
+
+set term pngcairo
+set key top right
+
+#set cblabel 'Number of muons'
+
+
+set output 'number_of_muons_zntuples_palette.png'
+
+set multiplot layout 2,2 columns
+set key samplen 2 spacing .5 font ",10"
+
+set cblabel font ",11"
+
+#set ylabel font ",11"
+
+set xtics (0,300,600,900)
+
+set logscale cb
+set format cb "10^{%T}"
+set cbrange [1e0:1e4]
+set cblabel '<E> (eV)'
+set cblabel offset 1.25 font ',10'
+
+# Set axis labels
+set ylabel "Mean energy (eV)"
+set xlabel "z (mm)"
+
+set palette rgb 10,12,14
+set palette rgb 33,13,10
+set colorbox
+
+# Set axis labels
+set xlabel "z (mm)"
+set ylabel "N/N_{total}"
+
+p[-10:1010][0:2] 'param_one/run_four/E_mean_no_muons_z.txt' u 1:($3/10000):($2*1e6) w l palette title 'E = 45.6 kV/m'
+
+p[-10:1010][0:2] 'param_two/run_three/E_mean_no_muons_z.txt' u 1:($3/10000):($2*1e6) w l palette title 'E = 6.25 kV/m'
+
+p[-10:1010][0:2] 'param_three/run_three/E_mean_no_muons_z.txt' u 1:($3/10000):($2*1e6) w l palette title 'E = 32 kV/m'
+
+p[-10:1010][0:2] 'param_four/run_twoo/E_mean_no_muons_z.txt' u 1:($3/10000):($2*1e6) w l palette title 'E = 1.56 kV/m'
+
+unset multiplot
+
+set key samplen 2 spacing 1 font ",12"
+
+set xtics (0,200,400,600,800,1000)
+
+set output 'number_of_muons_zntuples_one_plot.png'
+
+p[-10:1010][0:2] 'param_one/run_four/E_mean_no_muons_z.txt' u 1:($3/10000) w l title 'E = 45.6 kV/m', \
+  'param_two/run_three/E_mean_no_muons_z.txt' u 1:($3/10000) w l title 'E = 6.25 kV/m', \
+  'param_three/run_three/E_mean_no_muons_z.txt' u 1:($3/10000) w l title 'E = 32 kV/m' ,\
+  'param_four/run_twoo/E_mean_no_muons_z.txt' u 1:($3/10000) w l title 'E = 1.56 kV/m'
+
+exit 
+```
+
+
+</details>
 The plot shown below shows the percentage of muons that reach each z position, this was calculated using the number of muons at each zntuple divided by the initial number of muons put into the simulation - 10 000. This shows that for the low electric fields - 1.56 and 6.25 kV/m - there appears to be muons back scattering and being in the early z positions as the percent is greater than one. Whereas the higher electric field values - 32 and 45.6 kV/m - remain constant until 200 mm this suggests the muons are moving more into the cell. 
 
 <img width="407" height="300" alt="image" src="https://github.com/user-attachments/assets/a2749d19-1ffc-4620-b7d5-7b913fe10e93" />
@@ -79,10 +152,20 @@ The energy versus time shown below suggests that the lower electric field has a 
 
 # Parameter set three
 
+* Pressure = 5 mbar 
+* Temperature = 290 K 
+* Electric field = 32 kV/m 
+* Input energy = 10 keV
+
+The energy versus z plots shown below indicate that more muons are remaining for this electric field, the convergence to the average equilibrium looks more stable and close to the expectation. From the plot with the colour bar of the number muons can see that by the end of cell 2000 muons remain so 0.2. 
+
 <img width="376" height="270" alt="image" src="https://github.com/user-attachments/assets/e7d9c8c6-12e7-4743-bb57-5db3c756a407" />
+
+<img width="468" height="300" alt="image" src="https://github.com/user-attachments/assets/9d4dfade-ef29-4c8e-9fc5-847be9a997e4" />
 
 ![x_y_one](https://github.com/user-attachments/assets/48d0c6a3-a3c2-4b78-87e9-e938b84ea42c)
 
+The time spread seems to be small like for 45.6 kV/m in comparison to the lower electric fields 
 ![energy_v_time_log](https://github.com/user-attachments/assets/56fcda45-40c4-46f3-b43e-1c618ccf3425)
 
 
