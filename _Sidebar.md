@@ -24,3 +24,4 @@
   * [Changing electric](https://github.com/mhanes03/Simulating-low-energy/wiki/Sensitivity-of-electric-field-applied)
   * [Changing density](https://github.com/mhanes03/Simulating-low-energy/wiki/changing-density)
   * [1 keV equilibrium](https://github.com/mhanes03/Simulating-low-energy/wiki/1-keV-equilibrium)
+  * [Number of muons](https://github.com/mhanes03/Simulating-low-energy/wiki/Number-of-muons-per-z-position)
