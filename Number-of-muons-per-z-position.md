@@ -222,4 +222,4 @@ Below shows the energy versus time gifs as a function of z for each of the elect
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/6029da2b-f530-49b8-9410-9d211ff93076)
 
-
+From this can see that to keep more muons should keep the density and electric field so that the stopping power is in the region between 240 - 600 $MeV \ cm^2/g$ with a higher stopping reducing the time spread of the muons but also decreasing the number of muons that are able to reach the end of the cell. 
