@@ -20,6 +20,9 @@ After looking at the results from run one of the parameter set one realised that
 
 <img width="621" height="454" alt="image" src="https://github.com/user-attachments/assets/7b46300a-de71-419c-a49c-71802096ecd8" />
 
+<img width="532" height="333" alt="image" src="https://github.com/user-attachments/assets/b7ec49f5-a52c-43a2-9b7e-a5c60bc1797f" />
+
+
 # Parameter set one 
 
 ## Run one 
