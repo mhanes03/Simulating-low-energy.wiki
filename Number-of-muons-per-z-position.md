@@ -179,6 +179,7 @@ The time spread seems to be small like for 45.6 kV/m in comparison to the lower 
 * Electric field = 1.56 kV/m 
 * Input energy = 500 eV
 
+From the plots below it is clear that the muons 
 Below shows the 
 
 <img width="372" height="300" alt="image" src="https://github.com/user-attachments/assets/a65712f9-3229-4c99-924a-2640dd2a02cb" />
