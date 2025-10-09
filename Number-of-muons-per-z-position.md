@@ -43,38 +43,47 @@ The plot shown below shows the percentage of muons that reach each z position, t
 * Electric field = 45.6 kV/m 
 * Input energy = 10 keV
 
-This shows the average energy as a function of z for the parameter set one, the expected equilibrium energy was approximately 1 keV which the average get very close to at between 800 and 900 eV. The plot is smooth up until approximately 300 mm where it appears there are less muons at that position and so the average is very unstable. This can be seen in the average energy versus z position with the colour bar below, the colour bar indicates how many muons there were for each average energy and z position. This plot shows that the number of muons drops below 5000 
+This shows the average energy as a function of z for the parameter set one, the expected equilibrium energy was approximately 1 keV which the average get very close to at between 800 and 900 eV. The plot is smooth up until approximately 300 mm where it appears there are less muons at that position and so the average is very unstable. This can be seen in the average energy versus z position with the colour bar below, the colour bar indicates how many muons there were for each average energy and z position. This plot shows that the number of muons drops to half the starting amount after 200 mm and decreases steadily as they move through the cell. 
 
 <img width="363" height="256" alt="image" src="https://github.com/user-attachments/assets/1958e81c-40d0-436d-a750-7dc6a030f1b3" />
 
 <img width="485" height="315" alt="image" src="https://github.com/user-attachments/assets/c2d57908-4d2c-4671-a34f-2c638dc56930" />
 
+Below shows the x versus y plot to show that applying the magnetic field ensures that the muons stay in the helium 
+
 ![x_y_one](https://github.com/user-attachments/assets/98a6b347-7ee0-460a-a3dd-b322d80c78f8)
+
+The energy versus time gif shown below indicates a narrow time spread of the muons that appears to remain relatively constant. In the first 500 ns the muons seem to lose enough energy that they are all below 1 keV, the expected equilibrium, by 200 mm into the cell. In these first 500 ns the energy spread is the largest and then reduces to a constant spread between 300 and 500 mm with a clump forming close to the equilibrium energy for the rest of the cell, with a few lower muons appearing. 
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/3a21e846-0e07-4872-b4e5-af9124f8f5cd)
 
 
-
 # Parameter set two 
 
-## Run one 
+* Pressure = 5 mbar 
+* Temperature = 290 K 
+* Electric field = 6.25 kV/m 
+* Input energy = 500 eV
+
+From the average energy versus z position plot below it is clear that this parameter set was unable to move through the entire 1000 mm cell and that many of the muons appear to not move further past 200 mm, as the smoothest of the plot decreases from here. This is also seen in the plot below which indicates the number of muons for each position. 
 
 <img width="366" height="300" alt="image" src="https://github.com/user-attachments/assets/0daafb0a-8dad-4cea-ae00-a91669437492" />
 
+<img width="670" height="393" alt="image" src="https://github.com/user-attachments/assets/ab162119-00a6-454f-8ed4-bcae055a0984" />
+
 ![x_y_one](https://github.com/user-attachments/assets/1b9f05cd-7685-46ce-8682-7cf2e31337c9)
+
+The energy versus time shown below suggests that the lower electric field has a larger time and energy spread, this may be because this parameter set had a lower input energy of 500 eV and so would be approaching the region where elastic scattering dominates. 
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/c47a3323-f0a1-4dac-a866-50e4286d8504)
 
 # Parameter set three
-
-## Run one 
 
 <img width="376" height="270" alt="image" src="https://github.com/user-attachments/assets/e7d9c8c6-12e7-4743-bb57-5db3c756a407" />
 
 ![x_y_one](https://github.com/user-attachments/assets/48d0c6a3-a3c2-4b78-87e9-e938b84ea42c)
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/56fcda45-40c4-46f3-b43e-1c618ccf3425)
-
 
 
 # Parameter set four 
