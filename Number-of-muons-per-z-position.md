@@ -194,6 +194,13 @@ Below shows the
 
 # Sampling between 20 - 50 kV/m
 
+<img width="340" height="259" alt="image" src="https://github.com/user-attachments/assets/0d1aeafb-0637-4089-ae19-dfab838b666c" />
+
+<img width="489" height="349" alt="image" src="https://github.com/user-attachments/assets/48d692b9-33a9-4344-aa9f-87b00bdad967" />
+
+
+
+
 ## E = 20 kV/m 
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/1386cb11-ea48-484b-87b2-dcb0a3eb46ca)
