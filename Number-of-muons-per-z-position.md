@@ -35,12 +35,16 @@ With the magnetic field
 
 <img width="363" height="256" alt="image" src="https://github.com/user-attachments/assets/1958e81c-40d0-436d-a750-7dc6a030f1b3" />
 
+![x_y_one](https://github.com/user-attachments/assets/98a6b347-7ee0-460a-a3dd-b322d80c78f8)
 
 # Parameter set two 
 
 ## Run one 
 
 <img width="366" height="300" alt="image" src="https://github.com/user-attachments/assets/0daafb0a-8dad-4cea-ae00-a91669437492" />
+
+![x_y_one](https://github.com/user-attachments/assets/1b9f05cd-7685-46ce-8682-7cf2e31337c9)
+
 
 
 # Parameter set three
@@ -49,8 +53,16 @@ With the magnetic field
 
 <img width="376" height="270" alt="image" src="https://github.com/user-attachments/assets/e7d9c8c6-12e7-4743-bb57-5db3c756a407" />
 
+![x_y_one](https://github.com/user-attachments/assets/48d0c6a3-a3c2-4b78-87e9-e938b84ea42c)
+
+
 
 # Parameter set four 
 
+## Run one
+
 <img width="372" height="300" alt="image" src="https://github.com/user-attachments/assets/a65712f9-3229-4c99-924a-2640dd2a02cb" />
+
+![x_y_one](https://github.com/user-attachments/assets/3c038cf2-ddb1-438e-a081-c1a05573e7ea)
+
 
