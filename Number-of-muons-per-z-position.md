@@ -179,8 +179,7 @@ The time spread seems to be small like for 45.6 kV/m in comparison to the lower 
 * Electric field = 1.56 kV/m 
 * Input energy = 500 eV
 
-From the plots below it is clear that the muons 
-Below shows the 
+From the plots below it is clear that the muons do not make it through the cell and the number of muons falls off before they can reach the equilibrium energy of approximately 200 eV. After 320 mm no muons move through the cell 
 
 <img width="372" height="300" alt="image" src="https://github.com/user-attachments/assets/a65712f9-3229-4c99-924a-2640dd2a02cb" />
 
@@ -188,6 +187,9 @@ Below shows the
 
 
 ![x_y_one](https://github.com/user-attachments/assets/3c038cf2-ddb1-438e-a081-c1a05573e7ea)
+
+
+From energy versus time gif as a function of z shown below can see that the time spread is much larger than for the other parameter sets shown above, the energy spread is also much larger than the other parameter sets. 
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/79d5c54b-c3a8-4e34-b373-62078212543a)
 
