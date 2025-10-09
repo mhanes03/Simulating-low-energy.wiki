@@ -69,7 +69,7 @@ From the average energy versus z position plot below it is clear that this param
 
 <img width="366" height="300" alt="image" src="https://github.com/user-attachments/assets/0daafb0a-8dad-4cea-ae00-a91669437492" />
 
-<img width="670" height="393" alt="image" src="https://github.com/user-attachments/assets/ab162119-00a6-454f-8ed4-bcae055a0984" />
+<img width="470" height="300" alt="image" src="https://github.com/user-attachments/assets/ab162119-00a6-454f-8ed4-bcae055a0984" />
 
 ![x_y_one](https://github.com/user-attachments/assets/1b9f05cd-7685-46ce-8682-7cf2e31337c9)
 
