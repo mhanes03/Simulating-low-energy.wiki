@@ -18,7 +18,7 @@ After looking at how the mean was calculated and calculating it from gnuplot for
 <img width="630" height="459" alt="image" src="https://github.com/user-attachments/assets/356665a8-1b9c-4224-948d-4782b06ed8c6" />
 
 
-After looking at the results from run one of the parameter set one realised that the magnetic field was not put into the helium cell and so the next runs were with the magnetic field turned on to see how this changed how the muons reached equilibrium. As shown below the equilibriums are reached differently when the magnetic field is switched on, this would be because the muons are now remaining in the helium much longer than previously. The difference between the low and high electric fields are more evident in these plots, with the low electric fields being unable to reach the end of the cell. The number of muons reaching past 200 mm drops more for the lower electric fields. 
+After looking at the results from run one of the parameter set one realised that the magnetic field was not put into the helium cell and so the next runs were with the magnetic field turned on to see how this changed how the muons reached equilibrium. As shown below the equilibriums are reached differently when the magnetic field is switched on, this would be because the muons are now remaining in the helium much longer than previously. The difference between the low and high electric fields are more evident in these plots, with the low electric fields being unable to reach the end of the cell. The number of muons reaching past 200 mm drops more for the lower electric fields. This may be because for these lower fields - 6.25 and 1.56 kV/m - the dominant energy loss mechanisms is elastic and so there may be muons back scattering and so they cannot move forward through the cell. This is supported by the plots shown below in comparing number of muons at each z position for parameter sets.
 
 <img width="512" height="333" alt="image" src="https://github.com/user-attachments/assets/f0412b04-6ae9-4053-9b10-bfa718557d7c" />
 
@@ -201,6 +201,8 @@ From the simulations above the most promising parameter sets were the 45.6 kV/m 
 <img width="340" height="259" alt="image" src="https://github.com/user-attachments/assets/0d1aeafb-0637-4089-ae19-dfab838b666c" />
 
 <img width="489" height="349" alt="image" src="https://github.com/user-attachments/assets/48d692b9-33a9-4344-aa9f-87b00bdad967" />
+
+From the plot shown below, that shows the average energy versus z position with the colour bar indicating how many muons are at each point, you can see that the higher electric fields, 40 and 50 kV/m, lose the most muons over the cell both dropping below 100 muons this may be because for these electric fields the charge exchange cross section is larger. This means that more muons may be lost to muonium formation than the lower electric fields as they are further from an equilibrium 1 keV which is close to the peak of muonium formation. 
 
 <img width="631" height="464" alt="image" src="https://github.com/user-attachments/assets/d04913d5-2d48-4e23-aa12-68da9c9e2738" />
 
