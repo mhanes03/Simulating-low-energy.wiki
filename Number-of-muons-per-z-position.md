@@ -202,6 +202,8 @@ From the simulations above the most promising parameter sets were the 45.6 kV/m 
 
 <img width="489" height="349" alt="image" src="https://github.com/user-attachments/assets/48d692b9-33a9-4344-aa9f-87b00bdad967" />
 
+<img width="631" height="464" alt="image" src="https://github.com/user-attachments/assets/d04913d5-2d48-4e23-aa12-68da9c9e2738" />
+
 
 Below shows the energy versus time gifs as a function of z for each of the electric fields simulated, from these it is evident that the time spread seems to decrease as the field increases but the energy spread remains relativity the same. This may be because a lower field accelerates the muons less and so they would move slower than a higher electric field and so take longer to move through the cell. The main difference between the plots is the number of muons that are retained in the gif as there are more for the lower fields than the larger as indicated by the plots shown above. 
 
