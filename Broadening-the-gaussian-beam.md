@@ -121,6 +121,13 @@ enddo
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/a73ef508-6f2d-4036-8838-69ac52af1693)
 
+
+### With magnetic field 
+
+![energy_v_time_log](https://github.com/user-attachments/assets/a9649899-122e-4a7d-b3a8-4e1e1800c239)
+
+
+
 ## Run two 
 
 From the average energy versus position plot can see that the equilibrium energy reached was lower than the energy reached in run one, from the energy versus time gif can see that there are muons at approximately 300 eV later into the cell but there was a spread of energy below 100 eV, and so these may be dragging the average energy down. 
