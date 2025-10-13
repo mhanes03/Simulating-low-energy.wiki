@@ -56,7 +56,35 @@ To see the higher electric field strengths plotted between 24 and 30 kV/m and as
 <img width="640" height="480" alt="number_of_muons_zntuples_one_plot_24_to_30" src="https://github.com/user-attachments/assets/a7255a37-987d-4625-9244-43458f29e5d9" />
 
 
+# Energy versus time 
+
+## E = 15 kV/m
+
+![energy_v_time_log](https://github.com/user-attachments/assets/a10dcb09-fc83-4528-ad13-c805faf0878e)
 
 
+## E = 20 kV/m
+
+![energy_v_time_log](https://github.com/user-attachments/assets/007099f2-9807-419c-9d71-597bcf77bc89)
+
+
+## E = 23 kV/m
+
+![energy_v_time_log](https://github.com/user-attachments/assets/4c8f1241-e75f-421d-be94-e783cdc4da1c)
+
+
+## E = 24 kV/m 
+
+![energy_v_time_log](https://github.com/user-attachments/assets/5bfdb758-2c4e-479f-9654-8ab4e9482179)
+
+
+## E = 26 kV/m 
+
+![energy_v_time_log](https://github.com/user-attachments/assets/33d80358-d2eb-4229-a00f-88a5bc60cec9)
+
+
+## E = 30 kV/m 
+
+![energy_v_time_log](https://github.com/user-attachments/assets/e6dd63fc-c548-4637-96ef-b49ed4da3d46)
 
 
