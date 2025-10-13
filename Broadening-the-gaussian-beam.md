@@ -244,11 +244,9 @@ enddo
 
 ## With magnetic field 
 
-
-
 ![energy_v_time_log](https://github.com/user-attachments/assets/7f43ed3e-a70c-4d37-a18b-fd2d89d09423)
 
-
+<img width="382" height="267" alt="image" src="https://github.com/user-attachments/assets/6e9d6b46-ce73-43e1-a5c2-94fc1da7c472" />
 
 
 ## Run three 
