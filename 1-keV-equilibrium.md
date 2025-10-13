@@ -123,6 +123,9 @@ enddo
 
 <img width="454" height="341" alt="image" src="https://github.com/user-attachments/assets/4f2a1692-a00d-411f-9c1f-ef69239dd1c6" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/7b2c5424-52ff-4596-ac72-1573d10edd2e)
+
+
 
 ## Run two 
 
@@ -239,6 +242,9 @@ enddo
 ## With magnetic field 
 
 <img width="482" height="345" alt="image" src="https://github.com/user-attachments/assets/dd9622e7-205a-4f77-b45f-66feb6011c7b" />
+
+![energy_v_time_log](https://github.com/user-attachments/assets/1035a88f-389c-43dd-bf2d-0d3f2d6ea0f8)
+
 
 
 ## Run three
@@ -358,4 +364,5 @@ enddo
 
 <img width="482" height="350" alt="image" src="https://github.com/user-attachments/assets/351dc953-fe55-4f82-b673-8cc152c97613" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/065caef6-36a8-4aa5-bf1d-e5408415e97c)
 
