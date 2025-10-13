@@ -242,6 +242,15 @@ enddo
 <img width="402" height="282" alt="higher_press_25%" src="https://github.com/user-attachments/assets/93c2bf08-f977-4571-8a89-6a95d0abf8fd" />
 
 
+## With magnetic field 
+
+
+
+![energy_v_time_log](https://github.com/user-attachments/assets/7f43ed3e-a70c-4d37-a18b-fd2d89d09423)
+
+
+
+
 ## Run three 
 
 This run introduced a 50 % spread for the momentum to see how the muons were captured, it was defined as shown in the snippet below.
@@ -368,6 +377,10 @@ beam gaussian beamZ=-$cell_length+10 sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.
 ![energy_v_time_log](https://github.com/user-attachments/assets/7519ec52-822c-4b7c-a9db-21dd1c0d1ca4)
 
 <img width="411" height="285" alt="50%_width" src="https://github.com/user-attachments/assets/75a8f31c-306c-4077-859c-d1403bf20ca6" />
+
+
+## With magnetic field 
+
 
 ## Different equilibrium energy 
 
