@@ -39,10 +39,17 @@ done
 </details>
 
 
+<img width="640" height="480" alt="number_of_muons_zntuples_one_plot_15_20_26_30" src="https://github.com/user-attachments/assets/ee8f8030-3fb0-4df8-9d5b-1ba164474c8f" />
+
+
+<img width="640" height="480" alt="number_of_muons_zntuples_one_plot_15_to_20" src="https://github.com/user-attachments/assets/7778bcaa-de0a-4b63-88c4-b51a7c526acb" />
+
+
+<img width="640" height="480" alt="number_of_muons_zntuples_one_plot_20_to_24" src="https://github.com/user-attachments/assets/a45e5cca-9886-4bd7-82e0-73d4a7769e55" />
+
+
 <img width="640" height="480" alt="number_of_muons_zntuples_one_plot_24_to_30" src="https://github.com/user-attachments/assets/a7255a37-987d-4625-9244-43458f29e5d9" />
 
-
-<img width="640" height="480" alt="number_of_muons_zntuples_one_plot_20_to_24" src="https://github.com/user-attachments/assets/65b3066f-4cca-43ea-8017-34dc7ab01dbf" />
 
 
 
