@@ -126,7 +126,7 @@ enddo
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/a9649899-122e-4a7d-b3a8-4e1e1800c239)
 
-
+<img width="471" height="344" alt="image" src="https://github.com/user-attachments/assets/ed7c3abc-e631-409c-adca-e52d8a3d714c" />
 
 ## Run two 
 
