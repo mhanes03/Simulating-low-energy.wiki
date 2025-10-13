@@ -364,5 +364,6 @@ enddo
 
 <img width="482" height="350" alt="image" src="https://github.com/user-attachments/assets/351dc953-fe55-4f82-b673-8cc152c97613" />
 
-![energy_v_time_log](https://github.com/user-attachments/assets/065caef6-36a8-4aa5-bf1d-e5408415e97c)
+![energy_v_time_log](https://github.com/user-attachments/assets/019ce042-0b85-40de-9512-a88b5bcd849c)
+
 
