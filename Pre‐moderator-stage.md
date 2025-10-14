@@ -95,6 +95,17 @@ Aim was to get the muons to be at an average energy of approximately 10 keV from
 
 <img width="490" height="216" alt="image" src="https://github.com/user-attachments/assets/8715f70d-181f-4872-82c4-1cf077544371" />
 
+### E = -3.99 MV/m 
+
+<img width="734" height="503" alt="image" src="https://github.com/user-attachments/assets/aebfa184-3044-413b-92da-67717149c62e" />
+
+
+### E = -7.98 MV/m
+
+<img width="720" height="486" alt="image" src="https://github.com/user-attachments/assets/f9a02d7b-be0d-4af3-bf02-a9432b128dfe" />
+
+
+
 ## Helium 
 
 <img width="480" height="198" alt="image" src="https://github.com/user-attachments/assets/2f436aca-49d0-4b74-b81b-0387141c4b84" />
