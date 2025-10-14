@@ -91,6 +91,8 @@ To slow the initial muon beam to the correct energy regime so that frictional co
 
 ## No degrader or helium 
 
+Aim was to get the muons to be at an average energy of approximately 10 keV from initial 4 MeV using only the electric field to slow them down, decided to do it in 500 mm. And so first applied an electric field strength of -3.99 MV/m and then -7.98 MV/m 
+
 <img width="490" height="216" alt="image" src="https://github.com/user-attachments/assets/8715f70d-181f-4872-82c4-1cf077544371" />
 
 ## Helium 
