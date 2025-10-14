@@ -23,6 +23,8 @@ To see how much energy can lose from degraders decided to
 
 ## Silver 
 
+<img width="832" height="303" alt="image" src="https://github.com/user-attachments/assets/9df05a7f-d189-4606-8ac8-725413e4c4d8" />
+
 
 ## Helium
 
