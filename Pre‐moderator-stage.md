@@ -108,10 +108,79 @@ Though this gets the muons to a correct energy scheme the muons seem to turn aro
 
 <img width="628" height="436" alt="image" src="https://github.com/user-attachments/assets/edb8a1b8-72d7-434c-99b4-0989a8531489" />
 
+## Lower electric fields
+
+Chose to see the energy loss for lower electric fields and so sampled between 1 MV/m and 3 MV/m in steps of 0.5 MV/m using the bash script shown below 
+
+<details>
+
+<summary>change_elec_field.sh</summary>
+
+
+```bash
+# !/bin/sh
+
+
+for electric in $(seq 1 0.5 3)
+do 
+
+   mkdir $electric 
+   cd $electric
+
+   cp ../input.g4bl . 
+
+   # prints which thickness the simulation is being run with 
+   echo "Running simulation for an E-field =" $electric 'kV/m'
+
+   pwd 
+
+   apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 input.g4bl E_field_magnitude=$electric > g4_out.txt
+
+   mkdir zntuples
+   mv Z* zntuples
+
+   cd ..
+
+done 
+
+
+```
+
+
+
+</details>
+
+For each of the electric fields shown below the energy loss expected was seen and the number of muons for each of them remained at 10 000 at all z positions, suggesting that none turned around. This was with a monochromatic beam which may be why no muons turned around 
+## E = -1.0 MV/m 
+
+<img width="576" height="407" alt="image" src="https://github.com/user-attachments/assets/9bddccec-df1d-41ef-b997-85b2cab7cf2d" />
+
+
+## E = -1.5 MV/m
+
+<img width="591" height="412" alt="image" src="https://github.com/user-attachments/assets/f37b9673-d016-49bb-986d-3f710767102b" />
+
+## E = -2.0 MV/m
+
+
+<img width="551" height="375" alt="image" src="https://github.com/user-attachments/assets/63079018-ff85-4ac7-9261-c243fffc27e5" />
+
+
+## E = -2.5 MV/m 
+
+<img width="597" height="411" alt="image" src="https://github.com/user-attachments/assets/09ad5cb6-5659-41b9-9dd0-a96d1f402489" />
+
+
+## E = -3.0 MV/m 
+
+<img width="483" height="350" alt="image" src="https://github.com/user-attachments/assets/d94baa9e-ea05-44b0-b856-b63d1b7b1094" />
+
 
 ## Helium 
 
 <img width="480" height="198" alt="image" src="https://github.com/user-attachments/assets/2f436aca-49d0-4b74-b81b-0387141c4b84" />
+
+
 
 
 ## Degrader and vacuum 
