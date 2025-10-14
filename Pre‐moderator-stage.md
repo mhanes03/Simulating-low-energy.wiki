@@ -5,7 +5,9 @@
 To see how much energy can lose from degraders decided to
 
 <img width="559" height="271" alt="image" src="https://github.com/user-attachments/assets/c205d140-fcc3-4b26-bf3c-c8ea7d54938b" />
- 
+
+<img width="834" height="313" alt="image" src="https://github.com/user-attachments/assets/d0fdbd2c-9ea0-4c27-9db0-017a1588b458" />
+
 
 ## Mylar
 
@@ -15,6 +17,8 @@ To see how much energy can lose from degraders decided to
 
 
 ## Graphite
+
+<img width="824" height="303" alt="image" src="https://github.com/user-attachments/assets/9ad84c23-adcc-4820-a0bd-771994e57978" />
 
 
 ## Silver 
