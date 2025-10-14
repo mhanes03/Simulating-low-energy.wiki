@@ -104,6 +104,9 @@ Aim was to get the muons to be at an average energy of approximately 10 keV from
 
 <img width="716" height="474" alt="image" src="https://github.com/user-attachments/assets/3c272421-3271-4d57-9f0f-a8e4c822d1ba" />
 
+Though this gets the muons to a correct energy scheme the muons seem to turn around and gain the energy back and exit the front of the cell as shown by the plot shown below, where the number of muons remains constant at 20 000. This suggests they have turned around because this is double the number of muons put into the simulation. 
+
+<img width="628" height="436" alt="image" src="https://github.com/user-attachments/assets/edb8a1b8-72d7-434c-99b4-0989a8531489" />
 
 
 ## Helium 
