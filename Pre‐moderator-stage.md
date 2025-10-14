@@ -102,7 +102,7 @@ Aim was to get the muons to be at an average energy of approximately 10 keV from
 
 ### E = -7.98 MV/m
 
-<img width="720" height="486" alt="image" src="https://github.com/user-attachments/assets/f9a02d7b-be0d-4af3-bf02-a9432b128dfe" />
+<img width="716" height="474" alt="image" src="https://github.com/user-attachments/assets/3c272421-3271-4d57-9f0f-a8e4c822d1ba" />
 
 
 
