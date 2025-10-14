@@ -60,7 +60,7 @@ done
 </details>
 
 
-The plots shown below demonstrate the percent of energy lost from the initial energy - 3.71 MeV - and the percent of muons that made it through the degrader just after the degrader at Z = 10 mm. The degrader was placed at 9 mm and the cell begins at 10 mm and so this would be number of muons and their energy just as they enter the cell. From below can see that for mylar more
+The plots shown below demonstrate the percent of energy lost from the initial energy - 3.71 MeV - and the percent of muons that made it through the degrader just after the degrader at Z = 10 mm. The degrader was placed at 9 mm and the cell begins at 10 mm and so this would be number of muons and their energy just as they enter the cell. From below can see that for mylar the number of muons making it through the degrader remains constant until the thickness was increased above 0.8 mm, for graphite this happened at above 0.5 mm and silver was above 0.1 mm. For each of the degraders the percent of muons decreases rapidly to zero after. Comparing these thickness regions to the energy plot can see that above these thicknesses the energy of muons making it through drops below 10 % of the original energy so approximately 1 MeV. 
 
 <img width="834" height="313" alt="image" src="https://github.com/user-attachments/assets/d0fdbd2c-9ea0-4c27-9db0-017a1588b458" />
 
