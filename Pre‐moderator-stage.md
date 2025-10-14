@@ -2,9 +2,65 @@
 
 # Degraders
 
-To see how much energy can lose from degraders decided to
+To see how much energy can lose from degraders decided to vary the thickness for mylar, silver and graphite degraders and see how this impacted the mean energy of the muons that passed through. Chose to have the cell to be vacuum as shown in the diagram below so that the energy loss from just the degrader could be observed. The beam was defined as shown in the snippet below, with a mean momentum of $28 \ MeV/c$, and monochromatic so that the spread introduced by the degrader could be seen. 
 
 <img width="559" height="271" alt="image" src="https://github.com/user-attachments/assets/c205d140-fcc3-4b26-bf3c-c8ea7d54938b" />
+
+```
+# mean momentum value chosen for Gaussian beam
+param Ek=3.71 M=105.658
+param P=sqrt(($M+$Ek)*($M+$Ek)-$M*$M)
+
+beam gaussian beamZ=-$cell_start sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.*$P nEvents=10000 particle=mu+
+```
+
+The thickness of the degraders was sampled between 0.1 and 1.5 mm in steps of 0.1 mm using the bash script shown below 
+
+<details>
+
+<summary>sample_val.sh</summary>
+
+```bash
+# !/bin/sh
+# this bash script samples the thickness of the degrader between 0.01 mm and 1 mmm in
+# steps of 0.01 mm
+
+for thickness in $(seq 0.1 0.1 1.5)
+do 
+    # makes directory for thickness
+    mkdir $thickness
+
+    # coping the input file into the directory corresponds to thickness being run
+    cp -r ./input.g4bl ./$thickness
+
+    # moves into the directory for thickness being sampled
+    cd $thickness
+
+    # prints the current working directory
+    pwd 
+
+    # prints which thickness the simulation is being run with 
+    echo "Running simulation for thickness = "$thickness 'mm'
+
+    # runs simulation in the correct thickness directory
+    apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 input.g4bl degrader_thickness=$thickness > g4_out.txt
+
+    mkdir zntuples
+    mv Z* ./zntuples
+
+    # move to previous directory
+    cd ..
+
+done 
+
+```
+
+
+
+</details>
+
+
+The plots shown below demonstrate the percent of energy lost from the initial energy - 3.71 MeV - and the percent of muons that made it through the degrader just after the degrader at Z = 10 mm. The degrader was placed at 9 mm and the cell begins at 10 mm and so this would be number of muons and their energy just as they enter the cell. From below can see that for mylar more
 
 <img width="834" height="313" alt="image" src="https://github.com/user-attachments/assets/d0fdbd2c-9ea0-4c27-9db0-017a1588b458" />
 
