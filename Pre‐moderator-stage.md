@@ -180,6 +180,16 @@ For each of the electric fields shown below the energy loss expected was seen an
 
 <img width="480" height="198" alt="image" src="https://github.com/user-attachments/assets/2f436aca-49d0-4b74-b81b-0387141c4b84" />
 
+## E = -3.0 MV/m 
+
+Number of muons kept constant at 10 000, suggests no muons turned around 
+
+<img width="561" height="393" alt="image" src="https://github.com/user-attachments/assets/439cc5e4-f16d-47b4-82cd-ef30e6fe999c" />
+
+
+## E = -1.0 MV/m 
+
+<img width="561" height="400" alt="image" src="https://github.com/user-attachments/assets/046f532e-263c-4bf1-8166-2c95ff5ad090" />
 
 
 
