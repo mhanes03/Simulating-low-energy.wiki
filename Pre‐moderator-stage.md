@@ -105,6 +105,20 @@ The plots shown below demonstrate the percent of energy lost from the initial en
 
 <img width="832" height="303" alt="image" src="https://github.com/user-attachments/assets/9df05a7f-d189-4606-8ac8-725413e4c4d8" />
 
+### 0.1 mm
+
+![energy_v_time_log](https://github.com/user-attachments/assets/3a1313e9-3095-4e67-90a3-d0c8cb0b70d7)
+
+### 0.2 mm
+
+![energy_v_time_log](https://github.com/user-attachments/assets/fd27f63b-14bb-470f-a9b4-496c2d34cbbe)
+
+
+### 0.3 mm
+
+![energy_v_time_log](https://github.com/user-attachments/assets/d7e50357-179b-4353-812d-50aba759ad7e)
+
+
 
 ## Helium
 
