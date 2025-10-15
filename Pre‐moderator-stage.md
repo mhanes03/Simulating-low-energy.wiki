@@ -216,6 +216,21 @@ Number of muons kept constant at 10 000, suggests no muons turned around
 <img width="487" height="240" alt="image" src="https://github.com/user-attachments/assets/88f00d29-6755-4f9c-b5ea-004f2961a859" />
  
 
+## E = -3.0 MV/m 
+
+<img width="566" height="403" alt="image" src="https://github.com/user-attachments/assets/987409b4-39dd-43af-8d57-c794eb6cf880" />
+
+<img width="591" height="407" alt="image" src="https://github.com/user-attachments/assets/7c71bd97-641c-46ed-8265-44cbed20b107" />
+
+## E = -1.0 MV/m
+
+<img width="586" height="402" alt="image" src="https://github.com/user-attachments/assets/1f02ccab-9fd1-473e-808c-4b1537fd4364" />
+
+<img width="587" height="408" alt="image" src="https://github.com/user-attachments/assets/8ace1740-1606-4afa-918a-e8b6b9a3b068" />
+
+
+
+
 
 
 
