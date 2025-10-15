@@ -197,6 +197,19 @@ Number of muons kept constant at 10 000, suggests no muons turned around
 
 <img width="479" height="217" alt="image" src="https://github.com/user-attachments/assets/09de6918-830d-4aea-ad33-e485064a96df" />
 
+## E = -3.0 MV/m 
+
+<img width="568" height="403" alt="image" src="https://github.com/user-attachments/assets/60d1965a-32e7-4b1e-9c22-a24b74c4c8d0" />
+
+<img width="588" height="406" alt="image" src="https://github.com/user-attachments/assets/d700a020-47d3-4766-aace-1a535967aebb" />
+
+
+## E = -1.0 MV/m 
+
+<img width="586" height="412" alt="image" src="https://github.com/user-attachments/assets/0c6ba3fa-4091-49a6-bc8c-266d77fe23a7" />
+
+<img width="578" height="407" alt="image" src="https://github.com/user-attachments/assets/faece90a-cede-4cd8-95bc-4b40b0fe9792" />
+
 
 ## Helium and degrader 
 
