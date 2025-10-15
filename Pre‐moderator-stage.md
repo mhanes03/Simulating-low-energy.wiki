@@ -282,6 +282,14 @@ When the helium was added as shown in the diagram above the average energy reach
 * Degrader = Mylar, 0.8 mm
 
 
+## Forward and backward electric field 
+
+<img width="748" height="282" alt="image" src="https://github.com/user-attachments/assets/4d432c48-448d-4552-b9c2-8fa9f377c419" />
+
+
+## With degraders
+
+
 
 
 
