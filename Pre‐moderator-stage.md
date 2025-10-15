@@ -67,8 +67,6 @@ The plots shown below demonstrate the percent of energy lost from the initial en
 
 ## Mylar
 
-<img width="640" height="480" alt="number_of_muons_zntuples_one_plot" src="https://github.com/user-attachments/assets/0bfa4d6c-1166-49c0-b833-b902c2cd2738" />
-
 <img width="804" height="295" alt="image" src="https://github.com/user-attachments/assets/27cd6a51-d2c3-4a5c-90e7-87d43164da84" />
 
 
