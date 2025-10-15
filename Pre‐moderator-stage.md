@@ -69,17 +69,17 @@ The plots shown below demonstrate the percent of energy lost from the initial en
 
 <img width="804" height="295" alt="image" src="https://github.com/user-attachments/assets/27cd6a51-d2c3-4a5c-90e7-87d43164da84" />
 
-### 0.8 mm
+### Thickness = 0.8 mm
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/b58190c5-fe8e-4f11-8eee-15108868e116)
 
 
-### 0.9 mm
+### Thickness = 0.9 mm
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/f98e45db-ee01-442b-884c-f1f63bf03613)
 
 
-### 1.0 mm  
+### Thickness = 1.0 mm  
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/6b3030cf-3606-4a14-a3ba-2a450216cf03)
 
@@ -88,15 +88,15 @@ The plots shown below demonstrate the percent of energy lost from the initial en
 
 <img width="824" height="303" alt="image" src="https://github.com/user-attachments/assets/9ad84c23-adcc-4820-a0bd-771994e57978" />
 
-## 0.5 mm
+### Thickness = 0.5 mm
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/bb55c35e-1bb1-4930-9d0c-83d942330e2c)
 
-## 0.6 mm
+### Thickness = 0.6 mm
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/bddeaa8b-c3bc-4cb9-9248-c83a62fa60e9)
 
-## 0.7 mm
+### Thickness = 0.7 mm
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/977428a2-d1ff-4d1f-93e6-b5369086b61f)
 
@@ -105,16 +105,16 @@ The plots shown below demonstrate the percent of energy lost from the initial en
 
 <img width="832" height="303" alt="image" src="https://github.com/user-attachments/assets/9df05a7f-d189-4606-8ac8-725413e4c4d8" />
 
-### 0.1 mm
+### Thickness = 0.1 mm
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/3a1313e9-3095-4e67-90a3-d0c8cb0b70d7)
 
-### 0.2 mm
+### Thickness = 0.2 mm
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/fd27f63b-14bb-470f-a9b4-496c2d34cbbe)
 
 
-### 0.3 mm
+### Thickness = 0.3 mm
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/d7e50357-179b-4353-812d-50aba759ad7e)
 
