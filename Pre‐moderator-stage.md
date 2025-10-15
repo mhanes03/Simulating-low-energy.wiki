@@ -88,6 +88,18 @@ The plots shown below demonstrate the percent of energy lost from the initial en
 
 <img width="824" height="303" alt="image" src="https://github.com/user-attachments/assets/9ad84c23-adcc-4820-a0bd-771994e57978" />
 
+## 0.5 mm
+
+![energy_v_time_log](https://github.com/user-attachments/assets/bb55c35e-1bb1-4930-9d0c-83d942330e2c)
+
+## 0.6 mm
+
+![energy_v_time_log](https://github.com/user-attachments/assets/bddeaa8b-c3bc-4cb9-9248-c83a62fa60e9)
+
+## 0.7 mm
+
+![energy_v_time_log](https://github.com/user-attachments/assets/977428a2-d1ff-4d1f-93e6-b5369086b61f)
+
 
 ## Silver 
 
