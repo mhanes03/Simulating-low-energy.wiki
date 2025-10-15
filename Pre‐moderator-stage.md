@@ -289,6 +289,7 @@ When the helium was added as shown in the diagram above the average energy reach
 
 ## With degraders
 
+<img width="796" height="277" alt="image" src="https://github.com/user-attachments/assets/4cbaa2e3-0f1f-4c15-9c81-e016dcce28c0" />
 
 
 
