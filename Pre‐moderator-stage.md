@@ -69,6 +69,20 @@ The plots shown below demonstrate the percent of energy lost from the initial en
 
 <img width="804" height="295" alt="image" src="https://github.com/user-attachments/assets/27cd6a51-d2c3-4a5c-90e7-87d43164da84" />
 
+### 0.8 mm
+
+![energy_v_time_log](https://github.com/user-attachments/assets/b58190c5-fe8e-4f11-8eee-15108868e116)
+
+
+### 0.9 mm
+
+![energy_v_time_log](https://github.com/user-attachments/assets/f98e45db-ee01-442b-884c-f1f63bf03613)
+
+
+### 1.0 mm  
+
+![energy_v_time_log](https://github.com/user-attachments/assets/6b3030cf-3606-4a14-a3ba-2a450216cf03)
+
 
 ## Graphite
 
