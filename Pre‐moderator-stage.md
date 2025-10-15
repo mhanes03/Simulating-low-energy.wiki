@@ -150,7 +150,8 @@ done
 
 </details>
 
-For each of the electric fields shown below the energy loss expected was seen and the number of muons for each of them remained at 10 000 at all z positions, suggesting that none turned around. This was with a monochromatic beam which may be why no muons turned around 
+For each of the electric fields shown below the energy loss expected was seen and the number of muons for each of them remained at 10 000 at all z positions, suggesting that none turned around. This may be because the beam was monochromatic so there would be less low energy muons and so less likely to have muons being turned around by the field. Will simulate 1 MV/m as this is the most achievable field for the cell and up to 3 MV/m to see how a larger field will impact the slowing of the muons. 
+
 ## E = -1.0 MV/m 
 
 <img width="576" height="407" alt="image" src="https://github.com/user-attachments/assets/9bddccec-df1d-41ef-b997-85b2cab7cf2d" />
@@ -180,9 +181,10 @@ For each of the electric fields shown below the energy loss expected was seen an
 
 <img width="480" height="198" alt="image" src="https://github.com/user-attachments/assets/2f436aca-49d0-4b74-b81b-0387141c4b84" />
 
-## E = -3.0 MV/m 
 
-Number of muons kept constant at 10 000, suggests no muons turned around 
+For both of the fields sampled below the number of muons remained at 10 000 and so suggests that the fields are not too strong that they slow the muons too much that they turn around at the moment. Comparing the plots shown below to without the helium above the energy reached by the end of the cell is the same this suggests that the muons are at too high of an energy to interact with this density of helium, as the density is very low at ~ 8 $\times \ 10^{-7} \ g/cm^{3}$. This will be because the muons are still in the part of the stopping curve where the stopping power decreases as the kinetic energy increases, and so the stopping power will be low especially in comparison to the electric field which is impacting their average energy more. This suggests may need a higher density of helium in this section of the cell so that the helium has an impact. 
+
+## E = -3.0 MV/m 
 
 <img width="561" height="393" alt="image" src="https://github.com/user-attachments/assets/439cc5e4-f16d-47b4-82cd-ef30e6fe999c" />
 
@@ -196,6 +198,8 @@ Number of muons kept constant at 10 000, suggests no muons turned around
 ## Degrader and vacuum 
 
 <img width="479" height="217" alt="image" src="https://github.com/user-attachments/assets/09de6918-830d-4aea-ad33-e485064a96df" />
+
+From the plots shown below the degrader has lowered the initial average energy to approximately 1.7 MeV and so the electric fields are able to lower the average energy to a lower energy. This does mean that for E = -3.0 MV/m that some of the muons are beginning to turn around as their energy is lower but there are still approximately 9000 at 500 mm. 
 
 ## E = -3.0 MV/m 
 
