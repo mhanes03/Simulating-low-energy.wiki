@@ -295,7 +295,9 @@ When the helium was added as shown in the diagram above the average energy reach
 
 ## E = -1.0 MV/m and E = 24 kV/m
 
+<img width="446" height="332" alt="image" src="https://github.com/user-attachments/assets/70ad2ed9-d40f-464c-bfce-8fc046380c9d" />
 
+<img width="516" height="333" alt="image" src="https://github.com/user-attachments/assets/2179057c-c374-4cfa-a566-86cd78fbf124" />
 
 
 ## With two degraders
