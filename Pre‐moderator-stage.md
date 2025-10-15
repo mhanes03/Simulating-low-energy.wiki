@@ -219,6 +219,14 @@ From the plots shown below the degrader has lowered the initial average energy t
 
 <img width="487" height="240" alt="image" src="https://github.com/user-attachments/assets/88f00d29-6755-4f9c-b5ea-004f2961a859" />
  
+When the helium was added as shown in the diagram above the average energy reached by the end of the cell seemed to be unaffected, this suggests that the density is too low for this energy range and so will not have an appreciable impact on the energy loss of the muons. 
+
+## Run one 
+
+* Pressure = 5 mbar
+* Temperature = 290 K
+* Input energy = 4 MeV 
+* Degrader = Mylar, 0.8 mm
 
 ## E = -3.0 MV/m 
 
@@ -231,6 +239,13 @@ From the plots shown below the degrader has lowered the initial average energy t
 <img width="586" height="402" alt="image" src="https://github.com/user-attachments/assets/1f02ccab-9fd1-473e-808c-4b1537fd4364" />
 
 <img width="587" height="408" alt="image" src="https://github.com/user-attachments/assets/8ace1740-1606-4afa-918a-e8b6b9a3b068" />
+
+## Run two 
+
+* Pressure = 50 mbar
+* Temperature = 10 K
+* Input energy = 4 MeV 
+* Degrader = Mylar, 0.8 mm
 
 
 
