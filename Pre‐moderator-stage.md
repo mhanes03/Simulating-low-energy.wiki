@@ -119,10 +119,6 @@ The plots shown below demonstrate the percent of energy lost from the initial en
 ![energy_v_time_log](https://github.com/user-attachments/assets/d7e50357-179b-4353-812d-50aba759ad7e)
 
 
-
-## Helium
-
-
 # Electric field 
 
 To slow the initial muon beam to the correct energy regime so that frictional cooling can take place which is below 50 keV will try using a constant electric field that acts in the negative z direction. First ran the simulations with just the electric field acting on the muon beam to see how much energy would be lost to the electric field alone. Then added the helium into the cell, at first with the same density that gave the best results in the frictional cooling section - $8.30 \ \times 10^{-7} \ g/cm^{3}$ to see how this affected the energy loss of the muons. 
