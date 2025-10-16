@@ -213,6 +213,14 @@ To see how the low energy muons were distributed to check if they were reaching 
 * Backwards E-field = -3.0 MV/m
 * Forwards E-field = 24 kV/m
 
+<img width="370" height="262" alt="image" src="https://github.com/user-attachments/assets/53aedb33-148a-4a4c-a465-30416209f371" />
+
+<img width="370" height="262" alt="image" src="https://github.com/user-attachments/assets/5c39f619-34a6-4088-ade3-8e87dc9f775b" />
+
+
+![energy_v_time_log](https://github.com/user-attachments/assets/e2055ae2-9dd6-4faa-a363-7c036cc2520a)
+
+
 ### Z = 520 mm
 
 <img width="498" height="348" alt="image" src="https://github.com/user-attachments/assets/e5e29246-3e17-4799-ba9f-356d81361d48" />
