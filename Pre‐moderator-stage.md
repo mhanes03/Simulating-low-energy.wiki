@@ -638,3 +638,13 @@ enddo
 
 <img width="398" height="292" alt="image" src="https://github.com/user-attachments/assets/adece061-7132-4ea4-8e49-8ae9ddb77b65" />
 
+
+## Run three 
+
+Used five microns to see if could keep more muons but lose some energy 
+
+<img width="366" height="267" alt="image" src="https://github.com/user-attachments/assets/5a5fa2a5-25b9-4a2d-b74e-ac90b160c785" />
+
+<img width="366" height="267" alt="image" src="https://github.com/user-attachments/assets/9b1e56ac-5ffa-4a4c-8357-04873dcd9d84" />
+
+
