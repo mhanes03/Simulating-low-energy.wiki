@@ -662,6 +662,10 @@ Saw that the backwards E field was acting while the muons were going through the
 ## Run five
 This was the same but with one micron instead of five microns as done in run four
 
+<img width="370" height="265" alt="image" src="https://github.com/user-attachments/assets/737934e9-86d1-464d-8deb-577d9e290a19" />
+
+<img width="370" height="265" alt="image" src="https://github.com/user-attachments/assets/3237dcf1-97a3-4d75-acf7-7f5d506b92c6" />
+
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/e203981c-833a-493e-830c-149eb91b2cda)
 
