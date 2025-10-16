@@ -648,9 +648,13 @@ Used five microns to see if could keep more muons but lose some energy
 <img width="366" height="267" alt="image" src="https://github.com/user-attachments/assets/9b1e56ac-5ffa-4a4c-8357-04873dcd9d84" />
 
 
-## Run three
+## Run four
 
 Saw that the backwards E field was acting while the muons were going through the mylar and so have it that the positive e field starts while they go through the mylar. From the average it looks that the muons are not reaching low enough energy but from the energy versus time gif it seems that some of the muons are reaching equilibrium just after a while
+
+<img width="370" height="262" alt="image" src="https://github.com/user-attachments/assets/53aedb33-148a-4a4c-a465-30416209f371" />
+
+<img width="370" height="262" alt="image" src="https://github.com/user-attachments/assets/5c39f619-34a6-4088-ade3-8e87dc9f775b" />
 
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/e2055ae2-9dd6-4faa-a363-7c036cc2520a)
