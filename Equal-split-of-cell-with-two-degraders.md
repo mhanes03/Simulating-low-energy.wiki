@@ -1,1 +1,235 @@
 # Equal split of cell with two degraders 
+
+<img width="796" height="277" alt="image" src="https://github.com/user-attachments/assets/4cbaa2e3-0f1f-4c15-9c81-e016dcce28c0" />
+
+<details>
+
+<summary>input.g4bl</summary>
+
+```
+physics muCool list=0 disable=Decay
+
+trackcuts keep=mu+ maxTime=1e+9 steppingVerbose=1
+
+param epsMax=1e-3
+
+**********************************Parameters******************************************
+
+param for_file=0
+
+************************************Gas cell*******************************************
+* cell dimensions in mm defined, and He-4 gas parameters defined
+
+# how far from the start of the world the gas cell will begin
+param cell_start=10.0
+
+# length and radius dimensions
+param -unset cell_length=1000.0
+param -unset cell_radius=40.0
+
+# Gas constant cm3*atm/K/mol
+param R=82.056
+
+# mass and temperature of He-4
+param MHe=4.002602
+param He_temp=290
+
+# 60 mbar, converted to atm 
+param -unset Pressure=5/1013 
+param He_density=($Pressure*$MHe)/($R*$He_temp)
+
+*****************************Fields*************************************************
+
+# magnetic fields
+param sol_inner_R=$cell_radius+0.1 
+param sol_outer_R=$sol_inner_R+2
+
+# electric field / MV/m
+param -unset E_field_magnitude_back=3
+
+param -unset factor_back=0.5
+param -unset position_back=$cell_start+($cell_length*$factor_back)
+param -unset field_len_back=$cell_length-($position_back-$cell_start)
+
+# electric field / MV/m
+param -unset E_field_magnitude_for=0.024
+
+param -unset factor_for=0.5
+param -unset position_for=$cell_start+($cell_length*$factor_for)
+param -unset field_len_for=$cell_length-($position_for-$cell_start)
+
+****************************Placing the gas cell*************************************
+
+# define He-4 gas at some density and temperature
+material He Z=2 A=$MHe state=g density=$He_density temperature=$He_temp pressure=$Pressure
+
+# creating the gas cell and placing the cell
+tubs gas_cell outerRadius=$cell_radius length=$cell_length*0.5 material=He color=0,1,0
+place gas_cell z=$cell_start+($cell_length*0.5)/2
+
+# creating the gas cell and placing the cell
+tubs gas_cell_two outerRadius=$cell_radius length=$cell_length*0.5 material=He color=0,0,1
+place gas_cell_two z=$cell_start*1.2+($cell_length)*0.75
+
+*******************************Degrader parameters**************************************
+* degrader thickness in mm
+
+# in mm
+param -unset degrader_thickness=0.80
+
+param -unset degrader2_thickness=0.001
+
+# in K
+param degrader_temp=298
+
+# defining the degrader and placing the degrader
+tubs degrader outerRadius=$cell_radius length=$degrader_thickness material=MYLAR color=1,0,0 
+place degrader z=0.9*$cell_start
+
+# defining the degrader and placing the degrader
+tubs degrader_two outerRadius=$cell_radius length=$degrader2_thickness material=MYLAR color=1,0,0 
+place degrader_two z=$cell_start*1.1+$cell_length*0.5
+
+*****************************Fields****************************************************
+
+************************Electric field*************************************************
+# want to have an artifical spike in the electric field at position along the cell
+
+fieldexpr E_backward length=$cell_length*0.5 radius=$cell_radius Ez=-$E_field_magnitude_back 
+
+
+fieldexpr E_forward length=$cell_start+$cell_length*0.5 radius=$cell_radius Ez=$E_field_magnitude_for 
+
+place E_forward z=$cell_start*1.2+($cell_length)*0.75
+place E_backward z=$cell_start+($cell_length*0.5)/2
+
+
+*****************************Magnetic field********************************************
+
+# defines the solenoidal field parameters, small offset used so that particle trakcs that 
+# die on the solenoid are not included in the beamlossntuple
+
+coil default material=Cu 
+
+solenoid default alternate=1 color=0,1,0 kill=1
+
+coil Focus1 innerRadius=$sol_inner_R outerRadius=$sol_outer_R length=$cell_length*2
+
+# need a coil and current, coil defined above as Focus1
+solenoid USFocus coilName=Focus1 current=1990 
+
+# field lines shown in visualisation
+fieldlines exit=1 center=0,0,$cell_start nLines=100
+
+# adds the solenoid to the world
+place USFocus z=($cell_length/2)+$cell_start
+
+
+********************************Setting up the beam************************************
+
+# mean momentum value chosen for Gaussian beam
+param Ek=4 M=105.658
+param P=sqrt(($M+$Ek)*($M+$Ek)-$M*$M)
+
+beam gaussian beamZ=-$cell_start sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.*$P nEvents=10000 particle=mu+
+
+************************Setting up the tuples*****************************************
+
+fieldntuple field file=field z=-10,1010,10 format=ascii
+
+**************************zntuple*****************************************************
+
+zntuple zloop=$cell_start:($cell_start+$cell_length):10 format=asciiExtended
+
+***********************beamlossntuple trace profile***********************************
+
+beamlossntuple $He_density filename=beamloss require=(z>$cell_start&&z<$cell_start+$cell_length&&(Pz*Pz+Py*Py+Px*Px)<0.0000000001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
+
+profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start+$cell_length):10 coordinates=centerline
+
+*****************************timentuples***********************************************
+
+do tim 0 2500
+  timentuple time_output file=time_output time=$tim format=asciiExtended referenceParticle=1
+enddo 
+
+```
+
+
+
+</details>
+
+* Pressure = 5 mbar 
+* Temperature = 290 K
+* Input energy = 4 MeV monochromatic 
+* First degrader = 0.8 mm Mylar
+* Second degrader = 0.001 mm Mylar 
+* Backwards E-field = -3.0 MV/m
+* Forwards E-field = 24 kV/m
+
+
+From the plots below it looks as though the muons were not slowed enough for the frictional cooling section of the cell to work, as the average energy remains constant at 0.2 MeV after the degrader. The number of muons plot suggests that very few are lost to the second mylar degrader, with it remaining at just below 9000. 
+ 
+<img width="370" height="265" alt="image" src="https://github.com/user-attachments/assets/737934e9-86d1-464d-8deb-577d9e290a19" />
+
+<img width="370" height="265" alt="image" src="https://github.com/user-attachments/assets/3237dcf1-97a3-4d75-acf7-7f5d506b92c6" />
+
+However, from the energy versus time gif shown below it looks as though the average may have been skewed higher due to the high energy muons that do not lose much energy due to the electric field or degraders and so when they go through the accelerating field in the second half of the cell they just exit in the first 100 ns. 
+
+![energy_v_time_log](https://github.com/user-attachments/assets/e203981c-833a-493e-830c-149eb91b2cda)
+
+Chose to see how the energy distributions looked for the end of the cell, and after the second degrader and middle of the frictional cooling cell. 
+
+
+
+### Z = 520 mm
+
+
+<img width="501" height="361" alt="image" src="https://github.com/user-attachments/assets/4d504f66-5d12-4cc8-82e5-eb40b1c8d950" />
+
+
+### Z = 750 mm 
+
+<img width="501" height="355" alt="image" src="https://github.com/user-attachments/assets/68e28e54-29af-4b76-bb9d-82d2901dc8b9" />
+
+### Z = 1010 mm 
+
+<img width="537" height="373" alt="image" src="https://github.com/user-attachments/assets/c0fac1b6-b37c-4623-8b74-26fa38f16fa2" />
+
+To see how the low energy muons were distributed to check if they were reaching close to the equilibrium plotted them separately 
+
+<img width="492" height="363" alt="image" src="https://github.com/user-attachments/assets/d65a66ba-7619-43e7-8a63-b5e148a221ff" />
+
+<img width="502" height="360" alt="image" src="https://github.com/user-attachments/assets/7de94655-c6a3-4ff1-b199-71db9b78f9be" />
+
+
+## With five microns of mylar in the middle 
+
+* Pressure = 5 mbar 
+* Temperature = 290 K
+* Input energy = 4 MeV monochromatic 
+* First degrader = 0.8 mm Mylar
+* Second degrader = 0.005 mm Mylar 
+* Backwards E-field = -3.0 MV/m
+* Forwards E-field = 24 kV/m
+
+### Z = 520 mm
+
+<img width="498" height="348" alt="image" src="https://github.com/user-attachments/assets/e5e29246-3e17-4799-ba9f-356d81361d48" />
+
+
+### Z = 750 mm 
+
+<img width="500" height="357" alt="image" src="https://github.com/user-attachments/assets/14c907c5-0957-428d-9b81-d0925a0cbd56" />
+
+
+## Z = 1010 mm 
+
+
+<img width="501" height="353" alt="image" src="https://github.com/user-attachments/assets/562600f0-748f-4bfd-ba01-4d4a7f436812" />
+
+
+<img width="493" height="360" alt="image" src="https://github.com/user-attachments/assets/153f04be-ea56-4c25-912e-2335c34af334" />
+
+<img width="500" height="355" alt="image" src="https://github.com/user-attachments/assets/5c7600b4-9000-4ae5-b871-9876ba5813de" />
+
