@@ -180,9 +180,33 @@ Chose to use 10 microns as this was an order of magnitude lower than the initial
 <img width="495" height="345" alt="image" src="https://github.com/user-attachments/assets/b8101bb9-4419-4cbb-a33b-f797e2703f76" />
 
 
+Below shows the number of muons for each z position and the average energy versus z for when the third degrader was one micron, can see that the one micron seems to be having a larger impact on the average
+
 <img width="397" height="267" alt="image" src="https://github.com/user-attachments/assets/5acd5d0a-d737-4178-a9da-ef33f7318a2f" />
 
 <img width="397" height="267" alt="image" src="https://github.com/user-attachments/assets/92166251-b346-442b-b904-ac6cb65d41d4" />
 
+
+Below shows the same but for five microns which shows the same trend with a larger drop in the average energy 
+
+<img width="392" height="267" alt="image" src="https://github.com/user-attachments/assets/74694e1a-7a54-4f5e-ba04-566bdc691c85" />
+
+<img width="392" height="267" alt="image" src="https://github.com/user-attachments/assets/8baac2ba-0ab8-4dd6-af46-b7a0c286c84a" />
+
+
+## With 80 microns 
+
+### z = 100 mm (behind the degrader)
+
+<img width="507" height="357" alt="image" src="https://github.com/user-attachments/assets/4aa5a9cb-268f-4488-9676-3523a3b914f4" />
+
+### z = 120 mm (after the degrader)
+
+<img width="505" height="352" alt="image" src="https://github.com/user-attachments/assets/fcafd1bb-e3d3-4ba3-a50b-698fc881252a" />
+
+
+<img width="373" height="267" alt="image" src="https://github.com/user-attachments/assets/524ab196-92d2-4b1c-b0e7-c4a2a1e34aac" />
+
+<img width="373" height="267" alt="image" src="https://github.com/user-attachments/assets/b810267e-babd-49cb-9913-844967e2deb8" />
 
 
