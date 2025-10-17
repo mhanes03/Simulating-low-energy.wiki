@@ -163,4 +163,19 @@ Planning to have the degrader every 100 mm first and so the first one would be a
 <img width="496" height="362" alt="image" src="https://github.com/user-attachments/assets/f7e9355c-509d-4d09-913c-219f899c27a3" />
 
 
+### z = 120 mm (after the degrader)
+
+<img width="496" height="351" alt="image" src="https://github.com/user-attachments/assets/8df7f25a-9407-4d73-8540-fe4c331120d4" />
+
+
+### z = 100 mm (before the degrader)
+
+<img width="495" height="345" alt="image" src="https://github.com/user-attachments/assets/b8101bb9-4419-4cbb-a33b-f797e2703f76" />
+
+
+<img width="397" height="267" alt="image" src="https://github.com/user-attachments/assets/5acd5d0a-d737-4178-a9da-ef33f7318a2f" />
+
+<img width="397" height="267" alt="image" src="https://github.com/user-attachments/assets/92166251-b346-442b-b904-ac6cb65d41d4" />
+
+
 
