@@ -245,6 +245,38 @@ To see how the low energy muons were distributed to check if they were reaching 
 
 <img width="500" height="355" alt="image" src="https://github.com/user-attachments/assets/5c7600b4-9000-4ae5-b871-9876ba5813de" />
 
+## With three microns 
+
+* Pressure = 5 mbar 
+* Temperature = 290 K
+* Input energy = 4 MeV monochromatic 
+* First degrader = 0.8 mm Mylar
+* Second degrader = 0.003 mm Mylar 
+* Backwards E-field = -3.0 MV/m
+* Forwards E-field = 24 kV/m
+
+<img width="375" height="267" alt="image" src="https://github.com/user-attachments/assets/91c8c300-0619-4761-9c00-0e8f65d32f7d" />
+
+<img width="375" height="267" alt="image" src="https://github.com/user-attachments/assets/4f15e1a1-4af3-4c83-aef7-b2c9ca5baffe" />
+
+### Z = 520 mm (after the second degrader)
+
+<img width="497" height="352" alt="image" src="https://github.com/user-attachments/assets/2f5de27e-1029-4a45-92eb-90f62fa85d3f" />
+
+### Z = 750 mm (middle of frictional cooling cell)
+
+<img width="506" height="350" alt="image" src="https://github.com/user-attachments/assets/925b0624-7da3-4f77-9ed3-7d7ecc116a6b" />
+
+
+### Z = 1010 mm (end of cell)
+
+<img width="500" height="348" alt="image" src="https://github.com/user-attachments/assets/ee818511-7a0b-4181-b78d-ab94b0c9d719" />
+
+<img width="492" height="360" alt="image" src="https://github.com/user-attachments/assets/20abdaf1-373d-4f2a-83cb-73e0accc4423" />
+
+<img width="501" height="355" alt="image" src="https://github.com/user-attachments/assets/d87ab1cd-6ec1-4413-98dd-15a697a24622" />
+
+
 # Number of muons reaching equilibrium 
 
 For the end of the cell sorted the zntuple for z = 1010 mm to extract the muons with energy less than 1 keV, less than 50 keV and greater than 50 keV using the commands shown in the snippet below. This allowed for the distributions of the low energy muons (less than 50 keV and less than 1 keV) to be plotted separately as they were lost in the whole energy distribution. 
