@@ -496,6 +496,11 @@ beam gaussian beamZ=-$cell_start sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.02*$
 
 ```
 
+When this beam goes through the first degrader the distribution changes, as there are more high energy muons 
+
+<img width="502" height="355" alt="image" src="https://github.com/user-attachments/assets/775169b6-15d3-4c2d-840f-4a8c23fb0e7a" />
+
+
 <img width="393" height="263" alt="image" src="https://github.com/user-attachments/assets/3b21d918-2a72-4ba2-9d84-574756b3a102" />
 
 <img width="393" height="263" alt="image" src="https://github.com/user-attachments/assets/36d8d671-03dd-4cf8-9fac-aa24d729e0ca" />
