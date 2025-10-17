@@ -529,6 +529,6 @@ When this beam goes through the first degrader the distribution changes, as ther
 | Thickness of second degrader (microns) | Energy range | Number of entries in file |
 | --------------------------------------- | ------------ | ------------------------- |
 | 1.0 | E < 1 keV | 579 |
-| 1.0 | E < 50 keV | 579 |
+| 1.0 | E < 50 keV | 727 |
 | 1.0 | E > 50 keV | 6485 |
 
