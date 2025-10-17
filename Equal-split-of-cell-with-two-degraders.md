@@ -259,6 +259,10 @@ To see how the low energy muons were distributed to check if they were reaching 
 
 <img width="375" height="267" alt="image" src="https://github.com/user-attachments/assets/4f15e1a1-4af3-4c83-aef7-b2c9ca5baffe" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/79f8c0dd-c394-409e-91ea-d15aca7745a8)
+
+
+
 ### Z = 520 mm (after the second degrader)
 
 <img width="497" height="352" alt="image" src="https://github.com/user-attachments/assets/2f5de27e-1029-4a45-92eb-90f62fa85d3f" />
