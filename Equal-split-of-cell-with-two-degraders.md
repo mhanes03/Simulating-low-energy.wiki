@@ -2,6 +2,11 @@
 
 <img width="796" height="277" alt="image" src="https://github.com/user-attachments/assets/4cbaa2e3-0f1f-4c15-9c81-e016dcce28c0" />
 
+After the initial degrader of 800 microns of mylar the distribution looked as shown below, demonstrating that from the initial monochromatic 4 MeV beam half the energy was lost to the degrader.
+
+<img width="512" height="352" alt="image" src="https://github.com/user-attachments/assets/0ae35b4d-298b-4c47-8b70-8ed8bdf8adf8" />
+
+
 <details>
 
 <summary>input.g4bl</summary>
@@ -182,17 +187,17 @@ Chose to see how the energy distributions looked for the end of the cell, and af
 
 
 
-### Z = 520 mm
+### Z = 520 mm (after the second degrader)
 
 
 <img width="501" height="361" alt="image" src="https://github.com/user-attachments/assets/4d504f66-5d12-4cc8-82e5-eb40b1c8d950" />
 
 
-### Z = 750 mm 
+### Z = 750 mm (middle of frictional cooling cell)
 
 <img width="501" height="355" alt="image" src="https://github.com/user-attachments/assets/68e28e54-29af-4b76-bb9d-82d2901dc8b9" />
 
-### Z = 1010 mm 
+### Z = 1010 mm (end of cell)
 
 <img width="537" height="373" alt="image" src="https://github.com/user-attachments/assets/c0fac1b6-b37c-4623-8b74-26fa38f16fa2" />
 
@@ -221,18 +226,17 @@ To see how the low energy muons were distributed to check if they were reaching 
 ![energy_v_time_log](https://github.com/user-attachments/assets/e2055ae2-9dd6-4faa-a363-7c036cc2520a)
 
 
-### Z = 520 mm
+### Z = 520 mm (after the second degrader)
 
 <img width="498" height="348" alt="image" src="https://github.com/user-attachments/assets/e5e29246-3e17-4799-ba9f-356d81361d48" />
 
 
-### Z = 750 mm 
+### Z = 750 mm (middle of frictional cooling cell)
 
 <img width="500" height="357" alt="image" src="https://github.com/user-attachments/assets/14c907c5-0957-428d-9b81-d0925a0cbd56" />
 
 
-## Z = 1010 mm 
-
+### Z = 1010 mm (end of cell)
 
 <img width="501" height="353" alt="image" src="https://github.com/user-attachments/assets/562600f0-748f-4bfd-ba01-4d4a7f436812" />
 
