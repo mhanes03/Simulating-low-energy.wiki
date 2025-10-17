@@ -331,4 +331,25 @@ beam gaussian beamZ=-$cell_start sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.02*$
 
 <img width="393" height="263" alt="image" src="https://github.com/user-attachments/assets/36d8d671-03dd-4cf8-9fac-aa24d729e0ca" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/4cc4aa60-dc08-46be-92b6-c8b44a6ab5f6)
+
+### Z = 520 mm (after second degrader)
+
+<img width="640" height="480" alt="z_520" src="https://github.com/user-attachments/assets/2a9fbdf8-0fb6-4338-9e90-6a0586447c10" />
+
+### Z = 750 mm (middle of frictional cell)
+
+<img width="640" height="480" alt="z_750" src="https://github.com/user-attachments/assets/9ffdad30-ad24-487f-a120-5a3b7d9f76e8" />
+
+
+### Z = 1010 mm (end of cell)
+
+
+<img width="640" height="480" alt="z_1010" src="https://github.com/user-attachments/assets/59728b94-636a-403c-9657-55c7b969cfaa" />
+
+<img width="640" height="480" alt="z_1010_below_1kev" src="https://github.com/user-attachments/assets/d2abdf4a-db71-4ce3-b296-e9ef32e51a0d" />
+
+<img width="640" height="480" alt="z_1010_below_50keV" src="https://github.com/user-attachments/assets/5d1e93de-5869-4e3a-b53b-7aeac6f18408" />
+
+
 
