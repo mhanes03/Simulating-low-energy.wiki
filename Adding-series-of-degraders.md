@@ -163,6 +163,13 @@ Planning to have the degrader every 100 mm first and so the first one would be a
 <img width="496" height="362" alt="image" src="https://github.com/user-attachments/assets/f7e9355c-509d-4d09-913c-219f899c27a3" />
 
 
+## Using 10 microns 
+
+<img width="720" height="256" alt="image" src="https://github.com/user-attachments/assets/172d6374-7e79-40ab-bbf3-36ce6db06f65" />
+
+
+Chose to use 10 microns as this was an order of magnitude lower than the initial degrader which was able to lower the average energy by approximately half. The degrader was placed 100 mm into the cell 
+
 ### z = 120 mm (after the degrader)
 
 <img width="496" height="351" alt="image" src="https://github.com/user-attachments/assets/8df7f25a-9407-4d73-8540-fe4c331120d4" />
