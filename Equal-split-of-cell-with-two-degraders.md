@@ -269,6 +269,9 @@ Separating into files also meant that could count how many entries the files had
 | 1.0 | E < 1 keV | 606 |
 | 1.0 | E < 50 keV | 775 |
 | 1.0 | E > 50 keV | 8160 |
+| 3.0 | E < 1 keV | 1605 |
+| 3.0 | E < 50 keV | 1796 |
+| 3.0 | E > 50 keV | 7171 |
 | 5.0 | E < 1 keV | 2611 |
 | 5.0 | E < 50 keV | 2797 |
 | 5.0 | E > 50 keV | 6156 |
