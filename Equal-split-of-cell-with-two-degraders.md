@@ -311,3 +311,24 @@ Separating into files also meant that could count how many entries the files had
 | 5.0 | E < 1 keV | 2611 |
 | 5.0 | E < 50 keV | 2797 |
 | 5.0 | E > 50 keV | 6156 |
+
+
+# Adding width to the beam 
+
+```
+
+********************************Setting up the beam************************************
+
+# mean momentum value chosen for Gaussian beam
+param Ek=4 M=105.658
+param P=sqrt(($M+$Ek)*($M+$Ek)-$M*$M)
+
+beam gaussian beamZ=-$cell_start sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.02*$P nEvents=10000 particle=mu+
+
+```
+
+<img width="393" height="263" alt="image" src="https://github.com/user-attachments/assets/3b21d918-2a72-4ba2-9d84-574756b3a102" />
+
+<img width="393" height="263" alt="image" src="https://github.com/user-attachments/assets/36d8d671-03dd-4cf8-9fac-aa24d729e0ca" />
+
+
