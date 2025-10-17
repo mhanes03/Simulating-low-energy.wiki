@@ -158,6 +158,9 @@ enddo
 
 </details>
 
-Planning to have the degrader every 100 mm first and so the first one would be added after 100 mm into the first cell to choose a thickness decided to look at the distribution at this length. It looks as though most muons are between 
+Planning to have the degrader every 100 mm first and so the first one would be added after 100 mm into the first cell to choose a thickness decided to look at the distribution at this length. It looks as though most muons are between 1 and 1.6 MeV with a spike at about 1.2 MeV. 
 
 <img width="496" height="362" alt="image" src="https://github.com/user-attachments/assets/f7e9355c-509d-4d09-913c-219f899c27a3" />
+
+
+
