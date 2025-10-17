@@ -245,3 +245,30 @@ To see how the low energy muons were distributed to check if they were reaching 
 
 <img width="500" height="355" alt="image" src="https://github.com/user-attachments/assets/5c7600b4-9000-4ae5-b871-9876ba5813de" />
 
+# Number of muons reaching equilibrium 
+
+For the end of the cell sorted the zntuple for z = 1010 mm to extract the muons with energy less than 1 keV, less than 50 keV and greater than 50 keV using the commands shown in the snippet below. This allowed for the distributions of the low energy muons (less than 50 keV and less than 1 keV) to be plotted separately as they were lost in the whole energy distribution. 
+
+```
+
+# for below 1 keV
+awk '((($4**2)+($5**2)+($6**2))/(2*105.66)) <= 0.001' Z1010.txt > less_1keV_1010.txt
+
+# below 50 keV
+awk '((($4**2)+($5**2)+($6**2))/(2*105.66)) <= 0.05' Z1010.txt > less_50keV_1010.txt
+
+# above 50 keV
+awk '((($4**2)+($5**2)+($6**2))/(2*105.66)) >= 0.05' Z1010.txt > above_50keV_1010.txt
+
+```
+
+Separating into files also meant that could count how many entries the files had, and so would give an indication of how many muons have this energy at the end of the cell. 
+
+| Thickness of second degrader (microns) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 1.0 | E < 1 keV | 606 |
+| 1.0 | E < 50 keV | 775 |
+| 1.0 | E > 50 keV | 8160 |
+| 5.0 | E < 1 keV | 2611 |
+| 5.0 | E < 50 keV | 2797 |
+| 5.0 | E > 50 keV | 6156 |
