@@ -1068,4 +1068,10 @@ Chose to lower the field after the second 50 micron degrader and so lowered it t
 
 ![energy_v_time_log_coded](https://github.com/user-attachments/assets/07309703-5619-4805-a147-da08161fd3d5)
 
+## Between 0.5 and 1.5 MeV
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c8f17433-17b8-43c9-9c7d-b7858d858c98" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/58790168-400e-43e9-b2e1-dccbc1d02c86" />
+
 
