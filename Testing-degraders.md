@@ -546,6 +546,9 @@ From the plots shown below, can see that the input beam of 1 MeV follows a diffe
 
 ## Run one 
 
+<img width="522" height="244" alt="image" src="https://github.com/user-attachments/assets/d84d8690-b8ee-41c1-91dd-54b841bfbaff" />
+
+
 <details>
 
 <summary>input.g4bl</summary>
@@ -713,7 +716,7 @@ enddo
 </details>
 
 
-Using the plots shown above decided to use 50 microns after 100 mm in the cell with -3.0 MV/m acting only on the first 100 mm this was so could see the impact of the degrader on the beam after it had been slowed by the electric field and the initial degrader. 
+Using the plots shown above decided to use 50 microns, simulating the cell shown above the opposing electric field was left at -3.0 MV/m, and the initial degrader left at 800 microns. The 
 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/07e1e40b-3f70-496b-b85c-9e1c9746e873" />
