@@ -29,8 +29,14 @@ beam gaussian beamZ=-$cell_start sigmaX=5 sigmaY=5 meanMomentum=$P sigmaP=0.*$P 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/516d93dc-e75a-48a4-9c16-062827eadd97" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4d82473d-2f1a-4a66-adc7-9d2eb815e3be" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/468bca44-db83-4381-8ece-3b9446928f1c" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9baeb531-df32-4973-8a7e-d74182f577c3" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2cab3292-16e0-406e-a73b-562aa159e82e" />
+
 
 
 
