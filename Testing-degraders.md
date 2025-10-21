@@ -10,7 +10,7 @@ The distributions shown below are for the beam as defined in the snippet below, 
 param Ek=4 M=105.658
 param P=sqrt(($M+$Ek)*($M+$Ek)-$M*$M)
 
-beam gaussian beamZ=-$cell_start sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.*$P nEvents=10000 particle=mu+
+beam gaussian beamZ=-$cell_start sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.02*$P nEvents=10000 particle=mu+
 
 ```
 
@@ -27,20 +27,20 @@ The distributions shown below are for when the x and y sigmas were set to 5 mm, 
 param Ek=4 M=105.658
 param P=sqrt(($M+$Ek)*($M+$Ek)-$M*$M)
 
-beam gaussian beamZ=-$cell_start sigmaX=5 sigmaY=5 meanMomentum=$P sigmaP=0.*$P nEvents=10000 particle=mu+
+beam gaussian beamZ=-$cell_start sigmaX=5 sigmaY=5 meanMomentum=$P sigmaP=0.02*$P nEvents=10000 particle=mu+
 ```
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/68df9a44-3dbe-4118-b65e-a3367398847c" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b7efe1b8-e350-405b-8f68-2d98fbaffd51" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/516d93dc-e75a-48a4-9c16-062827eadd97" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/25e04e77-3703-4481-9bb6-aad6becdaa01" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4d82473d-2f1a-4a66-adc7-9d2eb815e3be" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7014b78e-0352-4acc-8172-d573ccae2093" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/468bca44-db83-4381-8ece-3b9446928f1c" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d9516934-6db9-443d-9ff2-41676d12537c" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9baeb531-df32-4973-8a7e-d74182f577c3" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f8a9406e-356e-4030-a4d8-c913f6c53f61" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2cab3292-16e0-406e-a73b-562aa159e82e" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d090376f-646f-453e-b42f-587edc158ca3" />
 
 ![energy_dist](https://github.com/user-attachments/assets/ad362fd4-8f5c-4230-bba6-b0dd56790873)
 
@@ -728,7 +728,9 @@ Using the plots shown above decided to use 50 microns, simulating the cell shown
 
 ### Without 50 microns
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4d82473d-2f1a-4a66-adc7-9d2eb815e3be" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7014b78e-0352-4acc-8172-d573ccae2093" />
+
+
 
 ## Run two 
 
