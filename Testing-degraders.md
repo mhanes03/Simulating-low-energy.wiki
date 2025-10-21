@@ -217,6 +217,11 @@ Using the plots shown above decided to use 50 microns after 100 mm in the cell w
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/25a8218a-3a1b-4138-9da7-4043dc6bda69" />
 
+
+### Without 50 microns
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4d82473d-2f1a-4a66-adc7-9d2eb815e3be" />
+
 ## Run two 
 
 Chose to lower the field after the second 50 micron degrader and so lowered it to -2 MV/m so that the muons lose approximately 0.2 MeV 
