@@ -721,10 +721,15 @@ enddo
 
 Using the plots shown above decided to use 50 microns, simulating the cell shown above the opposing electric field was left at -3.0 MV/m, and the initial degrader left at 800 microns. The impact of the degrader was shown in the distribution for z = 120 mm, and distribution at z = 100 mm shows how it was right before the degrader placed at 111 mm. The distribution as expected was broadened by the degrader, and the mean energy shifted to a lower value at approximately 1.2 MeV from 1.5 MeV. The distribution at z = 120 mm without the second degrader is also shown below to show how the distribution has shifted due to the degrader and electric field. 
 
+### z = 100 mm (before second degrader)
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/07e1e40b-3f70-496b-b85c-9e1c9746e873" />
 
+### z = 120 mm (just after second degrader)
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4454bdab-cb4e-4090-a8ff-da1b28632b98" />
+
+### z = 10 mm (after first degrader)
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/25a8218a-3a1b-4138-9da7-4043dc6bda69" />
 
@@ -733,7 +738,9 @@ Using the plots shown above decided to use 50 microns, simulating the cell shown
 
 
 
-### Without 50 microns
+### Without 50 microns at z = 120 mm 
+
+This shows the distribution at z = 120 mm for the cell without the second degrader at z = 111 mm and instead only has the electric field to slow it down until it reaches the degrader half way down the cell. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7014b78e-0352-4acc-8172-d573ccae2093" />
 
@@ -918,9 +925,16 @@ enddo
 
 Chose to lower the field after the second 50 micron degrader and so lowered it to -2 MV/m so that the muons lose approximately 0.2 MeV, this was to shift the mean energy to approximately 1 MeV, which looks to have been achieved in the distribution shown for z = 220 mm. 
 
+
+### z = 100 mm (before the second degrader)
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/26254e4f-2ad0-439f-9ac8-6fb00c5b81a4" />
 
+### z = 120 mm (just after second degrader)
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8c556654-ea1a-4be2-89c6-a1a6ac1b1a91" />
+
+### z = 220 mm (after -2 MV/m field)
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8bc279d1-f79b-4da3-b4f3-bcd0d702775b" />
 
