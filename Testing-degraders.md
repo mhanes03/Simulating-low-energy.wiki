@@ -1,5 +1,9 @@
 # Changing degrader thicknesses 
-To see how thick to make each degrader after each 100 mm gas cell
+To see how thick to make each degrader after each 100 mm gas cell will first look at how the distribution changes through the cell when it is simulated as shown below, a degrader at the start of the cell, and another in the middle.
+
+<img width="721" height="250" alt="image" src="https://github.com/user-attachments/assets/89fe228a-288f-4f29-ba39-d773dff744fd" />
+
+The distributions shown below are for the beam as defined in the snippet below, without sigmaX and sigmaY, this is to compare to when they are set to 5 mm shown after. 
 
 ```
 # mean momentum value chosen for Gaussian beam
@@ -16,6 +20,7 @@ beam gaussian beamZ=-$cell_start sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.*$P 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f7e9355c-509d-4d09-913c-219f899c27a3" />
 
+The distributions shown below are for when the x and y sigmas were set to 5 mm, the main difference to without is the initial distribution at z = 10 mm looks narrower and shifted towards lower energy values. This is advantageous for lowering the energy of the beam. A gif is shown below to show how the distribution changes as a function of z, the distribution appears to remain constant for a majority of the first half of the cell, keeping a similar width but moving to lower energy values. Until after 300 mm when the distribution moves to lower energy values, the energy is lost quicker when the muon energy falls below 1 MeV this may be because the electric field was having a larger impact. 
 
 ```
 # mean momentum value chosen for Gaussian beam
@@ -201,6 +206,338 @@ enddo
 
 
 ## Between 1 MeV and 2.5 MeV
+
+<img width="504" height="286" alt="image" src="https://github.com/user-attachments/assets/6c66cd6c-c9ef-4587-9124-7d18a6c6b94f" />
+
+To see what impact different degrader thicknesses had on various input energies sampled the thickness of the of the degrader shown in the diagram above, kept the negative electric field to see how the energies how were affected by the e-field after being lowered by the degrader. The beam was defined with a 2 % momentum, and 5 mm sigma x and y. The values used in the plots shown below were taken from the zntuple at z = 10 mm. The average values were calculated using the python script shown below, and written to file using the bash script get_vals.sh. 
+
+<details>
+
+<summary>sample_thickness_energy.sh</summary>
+
+
+```bash
+
+# !/bin/sh
+# this bash script samples the thickness of the degrader between 0.01 mm and 1 mmm in
+# steps of 0.01 mm
+
+for energy in $(seq 1 0.5 2.5)
+do 
+
+  mkdir $energy
+  cd $energy
+
+  for thickness in $(seq 0.01 0.01 0.1)
+  do 
+      # makes directory for thickness
+      mkdir $thickness
+
+      # coping the input file into the directory corresponds to thickness being run
+      cp -r ../input.g4bl ./$thickness
+
+      # moves into the directory for thickness being sampled
+      cd $thickness
+
+      # prints the current working directory
+      pwd 
+
+      # prints which thickness the simulation is being run with 
+      echo "Running simulation for thickness = "$thickness 'mm'
+
+      # runs simulation in the correct thickness directory
+      apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 input.g4bl degrader_thickness=$thickness Ek=$energy > g4_out.txt
+
+      mkdir zntuples
+      mv Z* ./zntuples
+
+      cd zntuples
+      bash ~/sort_by_energy.sh
+
+      cd ..
+
+      gnuplot ~/gpls/energy_plot.gpl
+
+      # move to previous directory
+      cd ..
+
+  done 
+
+  cd ..
+
+done 
+
+```
+
+
+</details>
+
+<details>
+
+<summary>input.g4bl</summary>
+
+
+```
+physics muCool list=0 disable=Decay
+
+trackcuts keep=mu+ maxTime=1e+9 steppingVerbose=1
+
+param epsMax=1e-3
+
+**********************************Parameters******************************************
+
+param for_file=0
+
+************************************Gas cell*******************************************
+* cell dimensions in mm defined, and He-4 gas parameters defined
+
+# how far from the start of the world the gas cell will begin
+param cell_start=10.0
+
+# length and radius dimensions
+param -unset cell_length=1000.0
+param -unset cell_radius=40.0
+
+# Gas constant cm3*atm/K/mol
+param R=82.056
+
+# mass and temperature of He-4
+param MHe=4.002602
+param He_temp=290
+
+# 60 mbar, converted to atm 
+param -unset Pressure=5/1013 
+param He_density=($Pressure*$MHe)/($R*$He_temp)
+
+*****************************Fields*************************************************
+
+# magnetic fields
+param sol_inner_R=$cell_radius+0.1 
+param sol_outer_R=$sol_inner_R+2
+
+# electric field / MV/m
+param -unset E_field_magnitude_back=3
+
+param -unset factor_back=0.5
+param -unset position_back=$cell_start+($cell_length*$factor_back)
+param -unset field_len_back=$cell_length-($position_back-$cell_start)
+
+# electric field / MV/m
+param -unset E_field_magnitude_for=0.024
+
+param -unset factor_for=0.5
+param -unset position_for=$cell_start+($cell_length*$factor_for)
+param -unset field_len_for=$cell_length-($position_for-$cell_start)
+
+****************************Placing the gas cell*************************************
+
+# define He-4 gas at some density and temperature
+material He Z=2 A=$MHe state=g density=$He_density temperature=$He_temp pressure=$Pressure
+
+# creating the gas cell and placing the cell
+tubs gas_cell outerRadius=$cell_radius length=$cell_length*0.1 material=He color=0,1,0
+place gas_cell z=$cell_start+(($cell_length*0.1)*0.5)
+
+# creating the gas cell and placing the cell
+#tubs gas_cell_three outerRadius=$cell_radius length=$cell_length*0.4 material=He color=0,1,0
+#place gas_cell_three z=312
+
+# creating the gas cell and placing the cell
+#tubs gas_cell_two outerRadius=$cell_radius length=$cell_length*0.5 material=He color=0,0,1
+#place gas_cell_two z=764
+
+*******************************Degrader parameters**************************************
+* degrader thickness in mm
+
+# in mm
+param -unset degrader_thickness=0.80
+
+param -unset degrader2_thickness=0.001
+
+param -unset degrader3_thickness=0.010
+
+# in K
+param degrader_temp=298
+
+# defining the degrader and placing the degrader
+tubs degrader outerRadius=$cell_radius length=$degrader_thickness material=MYLAR color=1,0,0 
+place degrader z=0.9*$cell_start
+
+# defining the degrader and placing the degrader
+tubs degrader_three outerRadius=$cell_radius length=$degrader3_thickness material=MYLAR color=1,0,0 
+#place degrader_three z=111
+
+
+# defining the degrader and placing the degrader
+tubs degrader_two outerRadius=$cell_radius length=$degrader2_thickness material=MYLAR color=1,0,0 
+#place degrader_two z=513
+
+*****************************Fields****************************************************
+
+************************Electric field*************************************************
+# want to have an artifical spike in the electric field at position along the cell
+
+fieldexpr E_backward length=$cell_length*0.1 radius=$cell_radius Ez=-$E_field_magnitude_back 
+
+
+#fieldexpr E_forward length=$cell_start+$cell_length*0.5 radius=$cell_radius Ez=$E_field_magnitude_for 
+
+#place E_forward z=$cell_start*1.2+($cell_length)*0.75
+place E_backward z=$cell_start+($cell_length*0.1)/2
+
+*****************************Magnetic field********************************************
+
+# defines the solenoidal field parameters, small offset used so that particle trakcs that 
+# die on the solenoid are not included in the beamlossntuple
+
+coil default material=Cu 
+
+solenoid default alternate=1 color=0,1,0 kill=1
+
+coil Focus1 innerRadius=$sol_inner_R outerRadius=$sol_outer_R length=$cell_length*2
+
+# need a coil and current, coil defined above as Focus1
+solenoid USFocus coilName=Focus1 current=1990 
+
+# field lines shown in visualisation
+fieldlines exit=1 center=0,0,$cell_start nLines=100
+
+# adds the solenoid to the world
+place USFocus z=($cell_length/2)+$cell_start
+
+
+
+********************************Setting up the beam************************************
+
+# mean momentum value chosen for Gaussian beam
+param -unset Ek=4 
+param M=105.658
+param P=sqrt(($M+$Ek)*($M+$Ek)-$M*$M)
+
+beam gaussian beamZ=-$cell_start sigmaX=5 sigmaY=5 meanMomentum=$P sigmaP=0.02*$P nEvents=10000 particle=mu+
+
+************************Setting up the tuples*****************************************
+
+fieldntuple field file=field z=-10,1010,10 format=ascii
+
+**************************zntuple*****************************************************
+
+zntuple zloop=$cell_start:($cell_start+$cell_length):10 format=asciiExtended
+
+***********************beamlossntuple trace profile***********************************
+
+beamlossntuple $He_density filename=beamloss require=(z>$cell_start&&z<$cell_start+$cell_length&&(Pz*Pz+Py*Py+Px*Px)<0.0001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
+
+profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start+$cell_length):10 coordinates=centerline
+
+*****************************timentuples***********************************************
+
+do tim 0 2500
+  timentuple time_output file=time_output time=$tim format=asciiExtended referenceParticle=1
+enddo 
+
+```
+
+
+</details>
+
+<details>
+
+<summary>get_val.sh</summary>
+
+```bash
+
+
+for energy in $(seq 1 0.5 2.5)
+do 
+
+  cd $energy
+
+  rm values.txt
+  
+  for thickness in $(seq 0.01 0.01 0.1)
+  do 
+
+
+      # moves into the directory for thickness being sampled
+      cd $thickness
+
+      # prints the current working directory
+      pwd 
+
+      cd zntuples
+
+      python3 ~/python/energy_no_muon.py
+
+     (echo $thickness ; sed '1!d' E_mean_no_muons_z.txt ) >> ../../values.txt
+
+
+      cd ../..
+
+  done 
+
+  cd ..
+
+done 
+
+```
+
+
+</details>
+
+<details>
+
+<summary>energy_no_muon.py</summary>
+
+```python
+
+# extracts all the parameters from the zntuple 
+# calculates the mean value of magnitude of the momentum and writes them to a text file 
+# for plotting 
+
+import numpy as np 
+
+# parameters of the cell ran by simulation 
+cell_length = 1000
+cell_start = 10
+step = 0.1
+N = 100 
+
+# opens new file for data to be written to 
+open('E_mean_no_muons_z.txt', 'x')
+
+# loops over each of the zntuples files and extracts the momentum and finds the mean
+for i in range (10, 1010, 10):
+  file = 'Z' + str(int(i)) + '.txt'
+  x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight,Bx,By,Bz,Ex,Ey,Ez,ProperTime,PathLength,PolX,PolY,PolZ,InitX,InitY,InitZ,InitT,InitKE= np.loadtxt(file, unpack=True)
+  
+  # finds the mean and the average value 
+  P = (Px**2 + Py**2 + Pz**2)
+  #np.delete(P, np.where(P == nan))
+
+  P = P[~np.isnan(P)]
+  P_mean = np.mean(P)
+  E_mean = P_mean/(2*105.66)
+  z = z[~np.isnan(z)]
+  number_of_muons = len(z)
+  z = np.mean(z)
+
+
+  t = t[~np.isnan(t)]
+  time = np.mean(t)
+
+  # writes the values to file
+  with open('E_mean_no_muons_z.txt', 'a') as f:
+  	f.write(str(z) + ' ' + str(E_mean)+ ' ' + str(number_of_muons) +' ' + str(time) + '\n')
+
+  f.close()
+```
+
+</details>
+
+
+From the plots shown below, can see that the input beam of 1 MeV follows a different trend than the other input energies over the same range of thicknesses, with the number of muons making it through and the energy they have dropping quickly for thicknesses greater than 50 microns. Want to keep as many muons as possible and so will pick a thickness below 50 microns. 
+
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0a7626a8-4347-4c00-8caa-9e556597eec3" />
 
