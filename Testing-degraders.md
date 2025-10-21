@@ -734,6 +734,7 @@ Using the plots shown above decided to use 50 microns, simulating the cell shown
 
 <img width="745" height="281" alt="image" src="https://github.com/user-attachments/assets/45501a57-a747-4a18-bba2-1903a56fbbcf" />
 
+Due to the previous degrader the distribution is lower than without, and so decided to lower the electric field after the degrader and simulated the cell shown in the diagram above. 
 
 <details>
 
@@ -906,7 +907,7 @@ enddo
 
 </details>
 
-Chose to lower the field after the second 50 micron degrader and so lowered it to -2 MV/m so that the muons lose approximately 0.2 MeV 
+Chose to lower the field after the second 50 micron degrader and so lowered it to -2 MV/m so that the muons lose approximately 0.2 MeV, this was to shift the mean energy to approximately 1 MeV, which looks to have been achieved in the distribution shown for z = 220 mm. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/26254e4f-2ad0-439f-9ac8-6fb00c5b81a4" />
 
