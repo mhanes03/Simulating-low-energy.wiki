@@ -45,6 +45,8 @@ beam gaussian beamZ=-$cell_start sigmaX=5 sigmaY=5 meanMomentum=$P sigmaP=0.02*$
 
 ![energy_dist](https://github.com/user-attachments/assets/8d76bb10-7caa-4ed3-a6a2-dba9963c48e6)
 
+![energy_v_time_log_coded](https://github.com/user-attachments/assets/f6d402e5-837c-4fc7-a871-a477376878cb)
+
 
 
 <details>
@@ -726,6 +728,10 @@ Using the plots shown above decided to use 50 microns, simulating the cell shown
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/25a8218a-3a1b-4138-9da7-4043dc6bda69" />
 
+![energy_v_time_log_coded](https://github.com/user-attachments/assets/aaacaf2e-60ab-4365-b7da-dec159a58141)
+
+
+
 
 ### Without 50 microns
 
@@ -918,5 +924,6 @@ Chose to lower the field after the second 50 micron degrader and so lowered it t
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8bc279d1-f79b-4da3-b4f3-bcd0d702775b" />
 
+![energy_v_time_log_coded](https://github.com/user-attachments/assets/07309703-5619-4805-a147-da08161fd3d5)
 
 
