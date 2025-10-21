@@ -207,7 +207,7 @@ enddo
 
 ## Between 1 MeV and 2.5 MeV
 
-<img width="504" height="286" alt="image" src="https://github.com/user-attachments/assets/6c66cd6c-c9ef-4587-9124-7d18a6c6b94f" />
+<img width="484" height="224" alt="image" src="https://github.com/user-attachments/assets/8c7e1855-4ebd-4a73-9059-f6510742692f" />
 
 To see what impact different degrader thicknesses had on various input energies sampled the thickness of the of the degrader shown in the diagram above, kept the negative electric field to see how the energies how were affected by the e-field after being lowered by the degrader. The beam was defined with a 2 % momentum, and 5 mm sigma x and y. The values used in the plots shown below were taken from the zntuple at z = 10 mm. The average values were calculated using the python script shown below, and written to file using the bash script get_vals.sh. 
 
@@ -546,7 +546,7 @@ From the plots shown below, can see that the input beam of 1 MeV follows a diffe
 
 ## Run one 
 
-<img width="522" height="244" alt="image" src="https://github.com/user-attachments/assets/d84d8690-b8ee-41c1-91dd-54b841bfbaff" />
+<img width="544" height="278" alt="image" src="https://github.com/user-attachments/assets/61be4fd1-1166-4985-a5ea-3c9d0cffcb2e" />
 
 
 <details>
@@ -716,7 +716,7 @@ enddo
 </details>
 
 
-Using the plots shown above decided to use 50 microns, simulating the cell shown above the opposing electric field was left at -3.0 MV/m, and the initial degrader left at 800 microns. The 
+Using the plots shown above decided to use 50 microns, simulating the cell shown above the opposing electric field was left at -3.0 MV/m, and the initial degrader left at 800 microns. The impact of the degrader was shown in the distribution for z = 120 mm, and distribution at z = 100 mm shows how it was right before the degrader placed at 111 mm. The distribution as expected was broadened by the degrader, and the mean energy shifted to a lower value at approximately 1.2 MeV from 1.5 MeV. The distribution at z = 120 mm without the second degrader is also shown below to show how the distribution has shifted due to the degrader and electric field. 
 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/07e1e40b-3f70-496b-b85c-9e1c9746e873" />
@@ -731,6 +731,9 @@ Using the plots shown above decided to use 50 microns, simulating the cell shown
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4d82473d-2f1a-4a66-adc7-9d2eb815e3be" />
 
 ## Run two 
+
+<img width="745" height="281" alt="image" src="https://github.com/user-attachments/assets/45501a57-a747-4a18-bba2-1903a56fbbcf" />
+
 
 <details>
 
