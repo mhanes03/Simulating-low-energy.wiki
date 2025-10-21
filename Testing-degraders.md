@@ -670,8 +670,7 @@ for i in range (10, 1010, 10):
 
 From the plots shown below, can see that the input beam of 1 MeV follows a different trend than the other input energies over the same range of thicknesses, with the number of muons making it through and the energy they have dropping quickly for thicknesses greater than 50 microns. Want to keep as many muons as possible and so will pick a thickness below 50 microns. 
 
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0a7626a8-4347-4c00-8caa-9e556597eec3" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/56e6370e-ef83-4b2c-b849-1155e71709c8" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/77d5625b-2a92-4beb-91dc-bfdbd21b7af4" />
 
