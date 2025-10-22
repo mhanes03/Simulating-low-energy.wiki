@@ -1280,3 +1280,27 @@ enddo
 ![energy_distr_colour_coded](https://github.com/user-attachments/assets/df4287d0-14db-408b-a88f-aaf6ad66e9d7)
 
 
+## Run two 
+
+<img width="964" height="250" alt="image" src="https://github.com/user-attachments/assets/5758302b-bdc4-4722-8900-46c4ccac0976" />
+
+### z = 120 mm (after the second degrader) 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/10802655-8665-41e4-9969-227e1cf4d73c" />
+
+### z = 210 mm (before the third degrader)
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/35a9c1f2-07a8-4fea-b85c-c7759e9dbfdf" />
+
+
+### z = 220 mm (after the third degrader)
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/07978c75-085d-4174-9958-ede992c41fdd" />
+
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b37cc423-e252-42c0-979b-5e001c6b6888" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f383d016-feb9-433a-bbbd-fe7326872a1d" />
+
+
+
