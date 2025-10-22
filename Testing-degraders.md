@@ -1297,6 +1297,13 @@ enddo
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/07978c75-085d-4174-9958-ede992c41fdd" />
 
+![energy_distr_colour_coded](https://github.com/user-attachments/assets/3279bbe1-b926-402d-9d7c-fbfbe8d85787)
+
+
+
+![energy_v_time_log_coded](https://github.com/user-attachments/assets/02446640-ec28-434e-8a8d-894d8674ca58)
+
+
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b37cc423-e252-42c0-979b-5e001c6b6888" />
 
