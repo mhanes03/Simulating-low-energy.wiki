@@ -1270,6 +1270,7 @@ enddo
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/35388c7c-a32c-4b1e-b5b1-8b4175053bc7" />
 
+![energy_v_time_log_coded](https://github.com/user-attachments/assets/b69ded27-c89a-4944-a4e0-32e95307c3ca)
 
 
 
