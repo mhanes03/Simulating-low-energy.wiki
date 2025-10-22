@@ -1275,4 +1275,6 @@ enddo
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/dc1d395c-85ea-4491-b1f0-e791237da4b6" />
 
+![energy_distr_colour_coded](https://github.com/user-attachments/assets/df4287d0-14db-408b-a88f-aaf6ad66e9d7)
+
 
