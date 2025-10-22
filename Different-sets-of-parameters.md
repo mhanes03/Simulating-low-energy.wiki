@@ -37,9 +37,6 @@
 
 ## Parameter set two 
 
-* Electric fields = -3, -1, -1 MV/m 
-* Degraders = 800, 120, 50 microns 
-
 <details>
 
 <summary>input.g4bl</summary>
@@ -215,6 +212,10 @@ enddo
 
 </details>
 
+## Run one 
+
+* Electric fields = -3, -1, -1 MV/m 
+* Degraders = 800, 120, 50 microns 
 
 ## z = 10 mm (after first degrader)
 
@@ -238,5 +239,29 @@ enddo
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ba06e329-24b8-492a-86a9-4eccb91949c6" />
 
+## Run two 
+
+* Electric fields = -3, -1, -1 MV/m and 24 kV/m
+* Degraders = 800, 120, 50, 5 microns 
+
+## z = 10 mm (after first degrader)
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/68aa3bf4-5175-497e-99fd-f6c776e33574" />
+
+## z = 120 mm (after second degrader)
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b97f0528-fc54-4b71-b10f-f2694995c4e6" />
+
+## z = 220 mm (after third degrader)
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/07a75c54-c96b-4bf1-8d0e-750f34678692" />
+
+## z = 300 mm (after the -1 MV/m)
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7ea6a889-d544-4435-ba6e-9d715790b226" />
+
+## z = 320 mm (after fourth degrader)
+
+<img width="623" height="448" alt="image" src="https://github.com/user-attachments/assets/f620e2c2-18a9-4995-bb76-ed812da9fd72" />
 
 
