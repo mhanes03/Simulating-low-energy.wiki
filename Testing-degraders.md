@@ -1283,6 +1283,7 @@ enddo
 
 After looking at the run below wanted to see why the distribution for after the degrader has a large spike in the lowest energy bin, and so decided to extend the energy axis to see if there are low energy muons that are stopped. 
 
+![energy_v_time_log_coded](https://github.com/user-attachments/assets/31a17ae6-b4c0-41d3-be88-9b29a01a682c)
 
 
 ## Run two 
@@ -1307,6 +1308,7 @@ After looking at the run below wanted to see why the distribution for after the 
 
 ![energy_v_time_log_coded](https://github.com/user-attachments/assets/2908a022-f1da-4eac-980e-a932c80056e6)
 
+![energy_v_time_log_coded](https://github.com/user-attachments/assets/e8649097-643b-427a-8de9-4edfbcf30f27)
 
 
 
