@@ -1518,4 +1518,3 @@ As shown in the plots above decided to try a thinner degrader, after calculating
 
 
 
-
