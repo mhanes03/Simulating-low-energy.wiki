@@ -1509,3 +1509,13 @@ As shown in the plots above decided to try a thinner degrader, after calculating
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d3b2f684-d405-45df-a970-8dca86233fff" />
 
+
+### Number of muons and average energy 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f3761839-d5ce-46a0-b354-269760d9ecb8" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e36c3727-7446-42db-868e-bd12c7f734a7" />
+
+
+
+
