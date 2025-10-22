@@ -262,6 +262,6 @@ enddo
 
 ## z = 320 mm (after fourth degrader)
 
-<img width="623" height="448" alt="image" src="https://github.com/user-attachments/assets/f620e2c2-18a9-4995-bb76-ed812da9fd72" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f620e2c2-18a9-4995-bb76-ed812da9fd72" />
 
 
