@@ -1487,5 +1487,25 @@ After looking at the gif below compared to the previous run can see that the low
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f383d016-feb9-433a-bbbd-fe7326872a1d" />
 
+## Run three 
 
+<img width="938" height="217" alt="image" src="https://github.com/user-attachments/assets/dbf6b7bf-f439-43ab-a167-b658fdf0bd5e" />
+
+As shown in the plots above decided to try a thinner degrader, after calculating that want to lose approximately 0.2 MeV for the muons with energies approximately 0.7 MeV as this looked to be the middle energy muons. From this calculated to be approximately 50 microns 
+
+### z = 10 mm (after first degrader)
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f3213d52-e5aa-4669-a935-6973435c0c91" />
+
+### z = 120 mm (after second degrader)
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/753640af-827d-4195-9409-263fd32b9e8e" />
+
+### z = 220 mm (after third degrader)
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c43864fb-f8b8-4469-9db8-0179cf6b6983" />
+
+### z = 320 mm (end of third cell)
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d3b2f684-d405-45df-a970-8dca86233fff" />
 
