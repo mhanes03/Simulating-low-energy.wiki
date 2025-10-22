@@ -217,6 +217,10 @@ enddo
 * Electric fields = -3, -1, -1 MV/m 
 * Degraders = 800, 120, 50 microns 
 
+![energy_distr_colour_coded](https://github.com/user-attachments/assets/ff2b4e9f-f27d-4758-84c3-ce0087f36993)
+
+
+
 ## z = 10 mm (after first degrader)
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/48f99bca-80a5-418b-8241-94b3cd31e4c3" />
@@ -243,6 +247,13 @@ enddo
 
 * Electric fields = -3, -1, -1 MV/m and 24 kV/m
 * Degraders = 800, 120, 50, 5 microns 
+
+
+![energy_distr_colour_coded](https://github.com/user-attachments/assets/ba87fbe7-a001-47b0-9bdd-0b9ef0d9011d)
+
+![energy_v_time_log](https://github.com/user-attachments/assets/01f0b4bc-16d2-46ae-8d23-c5e29dd9599d)
+
+
 
 ## z = 10 mm (after first degrader)
 
