@@ -1248,6 +1248,7 @@ enddo
 
 </details>
 
+<img width="953" height="247" alt="image" src="https://github.com/user-attachments/assets/6987af93-5fcc-43f0-8faa-b8bfada4fa6d" />
 
 * First degrader = 800 microns 
 * Second and third degrader = 120 microns 
