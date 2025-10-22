@@ -1300,8 +1300,9 @@ enddo
 ![energy_distr_colour_coded](https://github.com/user-attachments/assets/3279bbe1-b926-402d-9d7c-fbfbe8d85787)
 
 
+![energy_v_time_log_coded](https://github.com/user-attachments/assets/2908a022-f1da-4eac-980e-a932c80056e6)
 
-![energy_v_time_log_coded](https://github.com/user-attachments/assets/02446640-ec28-434e-8a8d-894d8674ca58)
+
 
 
 
