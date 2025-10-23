@@ -3,6 +3,8 @@
 * Parameter set one : degraders = 800, 120, 50 microns, electric fields = -3, -2, -1 MV/m
 * Parameter set two : degraders = 800, 120, 50 microns, electric fields = -3, -1, -1 MV/m
 
+The plot below is for the stopping power of muons in copper, decided to use this plot to estimate for stopping power in mylar because the mass densities are of the same order of magnitude. 
+
 <img width="673" height="463" alt="image" src="https://github.com/user-attachments/assets/da8bb0be-9445-4b42-98af-f3b86aa9ad99" />
 
 Chose 120 microns because was trying to target the muons with approximately 1.5 MeV to lose about 0.5 MeV, and so using the stopping power curve above for copper was able to estimate the thickness needed to achieve this energy loss. Using the equation shown below, where S is the stopping power $\rho$ is the mass density and $\frac{dE}{dx}$ was the energy loss per unit length, for an energy of about 1.5 MeV estimated the stopping power to be approximately 20 $MeV \ cm^2/g$, this led to a thickness of 120 microns for energy loss of 0.5 MeV. 
@@ -49,18 +51,60 @@ This distribution shows the impact of the final electric field on the cell, and 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e95a0853-0fd9-4061-841c-4a74fc099517" />
 
+From this gif below can see that most muons are going in the correct z direction, but can see that the low energy muons, below 0.25 MeV seem to be lost from turning around after the degraders are introduced, may need a forward electric field here to push them through the degrader. 
+
 ![energy_distr_colour_coded](https://github.com/user-attachments/assets/80fbe0f0-b0c0-4a08-b58c-0a98c5d996b7)
 
 
 ## Number of muons and average energy
 
+From the number of muons plot, can see that there is a drastic drop in the number of muons after 200 mm, suggesting the degrader here is too thick. 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2db4f050-1793-46a5-8203-e68ce4e8e17c" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6f773467-170b-4f0b-9b61-242c25ccfe24" />
 
+## Run two 
+
+Decided to sample different thickness values between 10 microns and 40 microns to see if a better thickness is in this range that keeps more of the low energy muons.
+
+### 10 microns 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/72df53f2-adf9-4202-92c0-3daa0bc91b2b" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5861d758-b0f6-4264-a16d-6efd862888b6" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/390403a9-844c-4041-a35c-e83af41828e2" />
+
+### 20 microns 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/daa21b17-2d4e-4a52-88af-343536417596" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3efe4b50-16e7-49a4-853e-b609f0101529" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/64cf60c9-cd0c-4333-98d5-0ca1f06d4c3a" />
+
+### 30 microns 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/beac1e44-69a3-413b-a8cb-7d18aaa89014" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6050066e-5b93-48e3-997f-9260c2edcf69" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5c938d3f-cc90-4d14-8ab9-a832d7eb54dc" />
+
+
+### 40 microns
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/73d0480c-755b-4756-9b4f-f39699d5eb6c" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/69621731-e8bc-47a9-b09b-2a19cea27879" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/690206d6-7849-4e9b-9f77-d316ffda3a32" />
 
 
 ## Parameter set two 
+
+<img width="929" height="279" alt="image" src="https://github.com/user-attachments/assets/52160435-6ec5-478a-ac0d-206fcc362c48" />
 
 <details>
 
@@ -239,6 +283,7 @@ enddo
 
 ## Run one 
 
+This parameter set is very similar to above except it has a lower field after the second degrader, keeping it at -1 
 * Electric fields = -3, -1, -1 MV/m 
 * Degraders = 800, 120, 50 microns 
 
