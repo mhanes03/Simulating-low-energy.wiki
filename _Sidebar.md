@@ -32,3 +32,4 @@
   * [Equal split of cell](https://github.com/mhanes03/Simulating-low-energy/wiki/Equal-split-of-cell-with-two-degraders)
   * [Series of degraders](https://github.com/mhanes03/Simulating-low-energy/wiki/Adding-series-of-degraders)
   * [Testing degraders](https://github.com/mhanes03/Simulating-low-energy/wiki/Testing-degraders)
+  * [Setting up with cooling](https://github.com/mhanes03/Simulating-low-energy/wiki/Different-sets-of-parameters)
