@@ -3,9 +3,13 @@
 * Parameter set one : degraders = 800, 120, 50 microns, electric fields = -3, -2, -1 MV/m
 * Parameter set two : degraders = 800, 120, 50 microns, electric fields = -3, -1, -1 MV/m
 
-<img width="1297" height="842" alt="image" src="https://github.com/user-attachments/assets/da8bb0be-9445-4b42-98af-f3b86aa9ad99" />
+<img width="673" height="463" alt="image" src="https://github.com/user-attachments/assets/da8bb0be-9445-4b42-98af-f3b86aa9ad99" />
 
-Chose 120 microns because was trying to target the middle 
+Chose 120 microns because was trying to target the muons with approximately 1.5 MeV to lose about 0.5 MeV, and so using the stopping power curve above for copper was able to estimate the thickness needed to achieve this energy loss. Using the equation shown below, where S is the stopping power $\rho$ is the mass density and $\frac{dE}{dx}$ was the energy loss per unit length, for an energy of about 1.5 MeV estimated the stopping power to be approximately 20 $MeV \ cm^2/g$, this led to a thickness of 120 microns for energy loss of 0.5 MeV. 
+
+$\frac{dE}{dx} = S \rho$
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/556b2f64-b841-499f-adf1-a9cf33c60acd" />
 
 ## Parameter set one 
 
@@ -21,14 +25,27 @@ Chose 120 microns because was trying to target the middle
 
 ## z = 120 mm (after second degrader)
 
+This shows the distribution after the 120 micron degrader, which seems to have targeted the distribution as expected, and from the number of muons plot it appears that only 3000 muons were lost, and so still have approximately 70 % of the muons. 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c9c9e6ac-c7aa-41d3-965f-9b9ad1950206" />
+
+Before the degrader, at z = 100 mm  
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/556b2f64-b841-499f-adf1-a9cf33c60acd" />
 
 
 ## z = 220 mm (after third degrader)
 
+For this degrader chose to have 50 microns as this was hoping to target the muons at approximately 0.75 MeV and cause them to lose approximately 0.2 MeV, but from this it looks as though may have been too thick as many muons were lost at this degrader than the previous. Chose to target 0.75 MeV muons because from the distribution at z = 210 mm it looks like these were the middle energy muons. 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9b38c495-83d4-434a-bb2d-196258ec2d62" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/21cb7ee3-b4be-459f-9be1-d9f9ec669ab7" />
+
+
 ## z = 320 mm (end of the third cell)
+
+This distribution shows the impact of the final electric field on the cell, and it seems to have slightly moved the energies down. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e95a0853-0fd9-4061-841c-4a74fc099517" />
 
