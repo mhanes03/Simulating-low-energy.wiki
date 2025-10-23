@@ -68,6 +68,9 @@ From the number of muons plot, can see that there is a drastic drop in the numbe
 
 Decided to sample different thickness values between 10 microns and 40 microns to see if a better thickness is in this range that keeps more of the low energy muons.
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d6c21a2a-16da-467e-9ffb-ae66aeb5f6fd" />
+
+
 ### 10 microns 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/72df53f2-adf9-4202-92c0-3daa0bc91b2b" />
