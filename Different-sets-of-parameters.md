@@ -68,41 +68,12 @@ From the number of muons plot, can see that there is a drastic drop in the numbe
 
 Decided to sample different thickness values between 10 microns and 40 microns to see if a better thickness is in this range that keeps more of the low energy muons.
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d6c21a2a-16da-467e-9ffb-ae66aeb5f6fd" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2d44a0ac-c2b5-485a-b7a8-482286bec171" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d8c65995-b4da-4d8e-b566-42703a4684c9" />
 
-### 10 microns 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/81ea72d4-8ad2-4937-91b5-aad75164cdda" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/72df53f2-adf9-4202-92c0-3daa0bc91b2b" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5861d758-b0f6-4264-a16d-6efd862888b6" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/390403a9-844c-4041-a35c-e83af41828e2" />
-
-### 20 microns 
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/daa21b17-2d4e-4a52-88af-343536417596" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3efe4b50-16e7-49a4-853e-b609f0101529" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/64cf60c9-cd0c-4333-98d5-0ca1f06d4c3a" />
-
-### 30 microns 
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/beac1e44-69a3-413b-a8cb-7d18aaa89014" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6050066e-5b93-48e3-997f-9260c2edcf69" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5c938d3f-cc90-4d14-8ab9-a832d7eb54dc" />
-
-
-### 40 microns
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/73d0480c-755b-4756-9b4f-f39699d5eb6c" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/69621731-e8bc-47a9-b09b-2a19cea27879" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/690206d6-7849-4e9b-9f77-d316ffda3a32" />
 
 
 ## Parameter set two 
