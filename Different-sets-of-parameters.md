@@ -3,7 +3,13 @@
 * Parameter set one : degraders = 800, 120, 50 microns, electric fields = -3, -2, -1 MV/m
 * Parameter set two : degraders = 800, 120, 50 microns, electric fields = -3, -1, -1 MV/m
 
+<img width="1297" height="842" alt="image" src="https://github.com/user-attachments/assets/da8bb0be-9445-4b42-98af-f3b86aa9ad99" />
+
+Chose 120 microns because was trying to target the middle 
+
 ## Parameter set one 
+
+<img width="929" height="279" alt="image" src="https://github.com/user-attachments/assets/52160435-6ec5-478a-ac0d-206fcc362c48" />
 
 * Electric fields = -3, -2, -1 MV/m 
 * Degraders = 800, 120, 50 microns 
