@@ -100,6 +100,20 @@ To evaluate these better decided to run it with the frictional cooling cell to s
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5fab4c76-90c2-483d-a1d4-4dff3000ff3d" />
 
 
+| Thickness of third degrader (microns) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 10 | E < 1 keV | 614 |
+| 10 | E < 50 keV | 673 |
+| 10 | E > 50 keV |  5256 |
+| 20 | E < 1 keV | 562 |
+| 20 | E < 50 keV | 624 |
+| 20 | E > 50 keV | 4554 |
+| 30 | E < 1 keV | 534 |
+| 30 | E < 50 keV | 583 |
+| 30 | E > 50 keV | 3878 |
+| 40 | E < 1 keV | 502 |
+| 40 | E < 50 keV | 552 |
+| 40 | E > 50 keV | 3257 |
 ### Forward field between degraders
  
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2536c791-610a-4849-8fd0-73836b9c3ef7" />
@@ -108,6 +122,21 @@ To evaluate these better decided to run it with the frictional cooling cell to s
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/12a7e70f-1e74-4f32-9fcc-e2860608e521" />
 
+
+| Thickness of second degrader (microns) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 10 | E < 1 keV | 605 |
+| 10 | E < 50 keV | 647 |
+| 10 | E > 50 keV |  5410 |
+| 20 | E < 1 keV | 534 |
+| 20 | E < 50 keV | 582 |
+| 20 | E > 50 keV | 4731 |
+| 30 | E < 1 keV | 540 |
+| 30 | E < 50 keV | 590 |
+| 30 | E > 50 keV | 4050 |
+| 40 | E < 1 keV | 468 |
+| 40 | E < 50 keV | 513 |
+| 40 | E > 50 keV | 3438 |
 
 ## Parameter set two 
 
