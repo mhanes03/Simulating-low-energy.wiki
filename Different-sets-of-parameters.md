@@ -49,6 +49,8 @@ This distribution shows the impact of the final electric field on the cell, and 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e95a0853-0fd9-4061-841c-4a74fc099517" />
 
+![energy_distr_colour_coded](https://github.com/user-attachments/assets/80fbe0f0-b0c0-4a08-b58c-0a98c5d996b7)
+
 
 ## Number of muons and average energy
 
