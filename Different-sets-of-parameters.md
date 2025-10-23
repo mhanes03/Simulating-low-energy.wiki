@@ -76,6 +76,8 @@ Decided to sample different thickness values between 10 microns and 40 microns t
 
 ## With forward field 
 
+This has a small electric field, 24 kV/m, over where the degraders are in an attempt to move some of the lower energy muons along in case more can be captured to reach the cooling cell. 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3c312c6c-0602-4a3a-8d50-219b3174292c" />
 
 
@@ -84,6 +86,27 @@ Decided to sample different thickness values between 10 microns and 40 microns t
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/eca99989-c33b-4dd5-ba73-3da78611ccc3" />
 
+
+## Adding the frictional cooling cell 
+
+To evaluate these better decided to run it with the frictional cooling cell to see how many muons actually make it to the equilibrium energy for each of the thicknesses with and without the forward field between the degraders. 
+
+### No forward field between degraders 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/465e9f06-8ebd-46fc-bc95-760e45207a22" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a54bf6c8-7949-4a16-92ce-40ddc944540e" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5fab4c76-90c2-483d-a1d4-4dff3000ff3d" />
+
+
+### Forward field between degraders
+ 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2536c791-610a-4849-8fd0-73836b9c3ef7" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8d870f65-100e-428a-bc83-bb94a4f32d0b" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/12a7e70f-1e74-4f32-9fcc-e2860608e521" />
 
 
 ## Parameter set two 
@@ -328,5 +351,11 @@ This parameter set is very similar to above except it has a lower field after th
 ## z = 320 mm (after fourth degrader)
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f620e2c2-18a9-4995-bb76-ed812da9fd72" />
+
+
+## z = 420 mm (end of cooling cell)
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bb287e58-5bf8-42c7-ba30-4f94076f479f" />
+
 
 
