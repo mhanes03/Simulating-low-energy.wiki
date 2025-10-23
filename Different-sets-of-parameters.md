@@ -166,6 +166,8 @@ From results above decided to increase the negative e-field between the degrader
 | 40 | E < 50 keV | 718 |
 | 40 | E > 50 keV | 2121 |
 
+
+
 ## Parameter set two 
 
 <img width="929" height="279" alt="image" src="https://github.com/user-attachments/assets/52160435-6ec5-478a-ac0d-206fcc362c48" />
