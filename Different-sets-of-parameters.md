@@ -123,7 +123,7 @@ To evaluate these better decided to run it with the frictional cooling cell to s
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/12a7e70f-1e74-4f32-9fcc-e2860608e521" />
 
 
-| Thickness of second degrader (microns) | Energy range | Number of entries in file |
+| Thickness of third degrader (microns) | Energy range | Number of entries in file |
 | --------------------------------------- | ------------ | ------------------------- |
 | 10 | E < 1 keV | 605 |
 | 10 | E < 50 keV | 647 |
@@ -137,6 +137,34 @@ To evaluate these better decided to run it with the frictional cooling cell to s
 | 40 | E < 1 keV | 468 |
 | 40 | E < 50 keV | 513 |
 | 40 | E > 50 keV | 3438 |
+
+
+### Higher e-field between the cells 
+
+From results above decided to increase the negative e-field between the degraders, keeping the forward between the degraders because it may be relevant with higher fields. It did also increase the number of total muons even if the ones below 1 keV decreased. The field between each degrader is -3 MV/m
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/159270ba-9259-4e56-aae4-21ce1ab4ec9f" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6fac1204-bd02-483e-9b3b-129e5a67b5a4" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9268edb1-c086-4c2c-ba55-16c66841cd57" />
+
+
+
+| Thickness of third degrader (microns) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 10 | E < 1 keV | 955 |
+| 10 | E < 50 keV | 1049 |
+| 10 | E > 50 keV | 3865 |
+| 20 | E < 1 keV | 842 |
+| 20 | E < 50 keV | 914 |
+| 20 | E > 50 keV | 3218 |
+| 30 | E < 1 keV | 747 |
+| 30 | E < 50 keV | 814 |
+| 30 | E > 50 keV | 2637 |
+| 40 | E < 1 keV | 661 |
+| 40 | E < 50 keV | 718 |
+| 40 | E > 50 keV | 2121 |
 
 ## Parameter set two 
 
