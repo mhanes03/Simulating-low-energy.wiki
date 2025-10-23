@@ -166,6 +166,8 @@ From results above decided to increase the negative e-field between the degrader
 | 40 | E < 50 keV | 718 |
 | 40 | E > 50 keV | 2121 |
 
+![energy_v_time_log_coded](https://github.com/user-attachments/assets/aebf568b-b030-45b0-ae0c-5995b053a712)
+
 
 
 ## Parameter set two 
