@@ -76,6 +76,8 @@ Decided to sample different thickness values between 10 microns and 40 microns t
 
 ## With forward field 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3c312c6c-0602-4a3a-8d50-219b3174292c" />
+
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/fd0da3f1-8279-4892-bb8a-74267c5a0097" />
 
