@@ -168,6 +168,20 @@ From results above decided to increase the negative e-field between the degrader
 
 ![energy_v_time_log_coded](https://github.com/user-attachments/assets/aebf568b-b030-45b0-ae0c-5995b053a712)
 
+## Thinner degraders 
+
+From above can see that the 10 micron degrader gives the best results, as it can keep more of the muons. First will run the cell without the five microns of mylar at the end to see if this degrader is necessary to achieve the frictional cooling. 
+
+## Run one 
+
+<img width="1159" height="219" alt="image" src="https://github.com/user-attachments/assets/c56bd7e7-4e9a-4d0a-939c-182de436b5ac" />
+
+Has the negative E-field until the frictional cooling cell, as shown above in the diagram 
+
+## Run two 
+
+<img width="940" height="223" alt="image" src="https://github.com/user-attachments/assets/a7e80a80-d13d-4b04-8574-af03440c43b0" />
+
 
 
 ## Parameter set two 
