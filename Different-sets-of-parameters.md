@@ -209,6 +209,7 @@ Has the negative E-field until the frictional cooling cell, as shown above in th
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/258010c1-6f67-4abe-983b-8681142dcc5e" />
 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/046141cc-c6c0-4462-8148-73d5084465b4" />
 
 
 ## Parameter set two 
