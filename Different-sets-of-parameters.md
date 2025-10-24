@@ -197,19 +197,26 @@ Has the negative E-field until the frictional cooling cell, as shown above in th
 
 ### Before and after the 120 micron degrader 
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2b1851df-cbc0-4688-9843-31eba48d78e9" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/162e8536-7353-42e6-a2c0-50254458c96b" />
 
 
 ### Before and after the 50 micron degrader entering frictional cell
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/664b48f5-3ef2-44be-ad52-3a4da40fea35" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/62add7e8-446f-46c3-b4cf-0c97ff2b36f6" />
 
 ### End of frictional cooling cell 
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/258010c1-6f67-4abe-983b-8681142dcc5e" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8c7e6760-7c2b-4d77-8a3c-653b7150aa33" />
+
+
 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/046141cc-c6c0-4462-8148-73d5084465b4" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c729397c-e306-4618-8c4c-532d740fb99c" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e80dd617-de20-4b42-a364-2b88ba38b39b" />
+
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/acbe51e3-ebd4-488a-a582-10cbf1953411)
 
