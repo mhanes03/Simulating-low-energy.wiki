@@ -176,11 +176,38 @@ From above can see that the 10 micron degrader gives the best results, as it can
 
 <img width="1159" height="219" alt="image" src="https://github.com/user-attachments/assets/c56bd7e7-4e9a-4d0a-939c-182de436b5ac" />
 
-Has the negative E-field until the frictional cooling cell, as shown above in the diagram 
+Has the negative E-field until the frictional cooling cell, as shown above in the diagram with the five micron degrader removed 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/55642a91-ce37-4d5a-a4a1-1315c8a97a11" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0b16fab6-9ab3-449b-b72f-053fd07aa90b" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ae0b94d0-afdd-422c-8e77-f6bcd4474592" />
+
+
+
 
 ## Run two 
 
-<img width="940" height="223" alt="image" src="https://github.com/user-attachments/assets/a7e80a80-d13d-4b04-8574-af03440c43b0" />
+<img width="932" height="224" alt="image" src="https://github.com/user-attachments/assets/13cdc8d5-0414-4f3f-ab2f-ff6963ca438b" />
+
+
+### 50 microns 
+
+
+### Before and after the 120 micron degrader 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2b1851df-cbc0-4688-9843-31eba48d78e9" />
+
+
+### Before and after the 50 micron degrader entering frictional cell
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/664b48f5-3ef2-44be-ad52-3a4da40fea35" />
+
+### End of frictional cooling cell 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/258010c1-6f67-4abe-983b-8681142dcc5e" />
+
 
 
 
