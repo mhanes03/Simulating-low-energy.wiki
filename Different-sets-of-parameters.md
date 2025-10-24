@@ -259,6 +259,18 @@ The data used to get the number of entries shown in the table below are for the 
 
 
 
+
+| Thickness of third degrader (microns) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 10 | E < 1 keV | 1142 |
+| 10 | E < 50 keV | 1203 |
+| 10 | E > 50 keV | 5669 |
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4e846a83-edf2-42f8-a629-4d633bfa0e04" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f18bfc60-dea9-436a-b074-fb5c7f717114" />
+
+
 ## Parameter set two 
 
 <img width="929" height="279" alt="image" src="https://github.com/user-attachments/assets/52160435-6ec5-478a-ac0d-206fcc362c48" />
