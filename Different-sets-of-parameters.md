@@ -215,6 +215,7 @@ Has the negative E-field until the frictional cooling cell, as shown above in th
 
 ![energy_v_time_log_coded](https://github.com/user-attachments/assets/317ba9cf-7265-45ec-91d0-20d6d92f6f65)
 
+The data used to get the number of entries shown in the table below are for the z position 520 mm as this was the end of the cooling cell. 
 
 | Thickness of third degrader (microns) | Energy range | Number of entries in file |
 | --------------------------------------- | ------------ | ------------------------- |
@@ -222,6 +223,10 @@ Has the negative E-field until the frictional cooling cell, as shown above in th
 | 50 | E < 50 keV | 4011 |
 | 50 | E > 50 keV | 2796 |
 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/16ceff49-e686-47d8-80c7-a1348d359a2a" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/95204b75-c063-4209-9374-2f648f14396a" />
 
 ## Parameter set two 
 
