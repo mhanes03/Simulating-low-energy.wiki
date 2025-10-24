@@ -208,11 +208,6 @@ Has the negative E-field until the frictional cooling cell, as shown above in th
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8c7e6760-7c2b-4d77-8a3c-653b7150aa33" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a42038e6-e6fb-4c08-a319-49c60c32258b" />
-
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a55f9d0c-df40-4607-9fb5-935dee090335" />
-
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/046141cc-c6c0-4462-8148-73d5084465b4" />
 
@@ -246,7 +241,7 @@ The data used to get the number of entries shown in the table below are for the 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/dd02b883-1507-4473-8945-4188526cb225" />
 
 
-### Before and after the 50 micron degrader entering frictional cell
+### Before and after the 10 micron degrader entering frictional cell
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/93c2d534-3c0c-48b0-96f2-d8a07ca75991" />
 
@@ -255,7 +250,10 @@ The data used to get the number of entries shown in the table below are for the 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6744ab59-b6c0-456d-b380-bdf10d13d0be" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a42038e6-e6fb-4c08-a319-49c60c32258b" />
 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a55f9d0c-df40-4607-9fb5-935dee090335" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/61245fe7-1cb7-4439-bbff-b16b3d7f40dc" />
 
