@@ -257,6 +257,10 @@ The data used to get the number of entries shown in the table below are for the 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/61245fe7-1cb7-4439-bbff-b16b3d7f40dc" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/bc30363b-37ba-4f57-9e2e-2a8b2e28f6c5)
+
+![energy_v_time_log_coded](https://github.com/user-attachments/assets/f18190c0-56c2-4c2e-8bbc-cbaafaa9592c)
+
 
 
 
