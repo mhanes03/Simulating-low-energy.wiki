@@ -15,19 +15,25 @@ $\frac{dE}{dx} = S \rho$
 
 ## Parameter set one 
 
+This first parameter set tried to scale the electric field down as it went through each degrader, so that the lower energy muons wouldn't be turned around by the strong backwards field. 
+
 <img width="929" height="279" alt="image" src="https://github.com/user-attachments/assets/52160435-6ec5-478a-ac0d-206fcc362c48" />
 
 * Electric fields = -3, -2, -1 MV/m 
 * Degraders = 800, 120, 50 microns 
+* Pressure = 5 mbar
+* Temperature = 290 K 
 
 ## z = 10 mm (after first degrader)
+
+This distribution shows the distribution after the 800 micron degrader, that will then have the -3 MV/M electric field applied to it in an attempt to reduce the energy so that the mean energy is closer to 1.5 MeV. This is so that the 120 micron degrader will impact the mean to lower it by approximately 0.5 MeV. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/fd77fed0-2346-40f8-8e51-30ed33053017" />
 
 
 ## z = 120 mm (after second degrader)
 
-This shows the distribution after the 120 micron degrader, which seems to have targeted the distribution as expected, and from the number of muons plot it appears that only 3000 muons were lost, and so still have approximately 70 % of the muons. 
+This shows the distribution after the 120 micron degrader, which seems to have targeted the distribution as expected, and from the number of muons plot it appears that only 3000 muons were lost, and so still have approximately 70 % of the muons. For muons with energy close to 0.5 MeV this thickness of degrader was too thick and would have stopped them and so these 3000 muons could be muons with this energy range because after estimating how much energy they would lose in a degrader this thick from the stopping curve it was approximately 0.66 MeV. Some of these muons may have made it through but were affected by the e-field and so are going backwards, as there is a smaller peak for energies less than 0.25 MeV. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c9c9e6ac-c7aa-41d3-965f-9b9ad1950206" />
 
@@ -47,11 +53,11 @@ For this degrader chose to have 50 microns as this was hoping to target the muon
 
 ## z = 320 mm (end of the third cell)
 
-This distribution shows the impact of the final electric field on the cell, and it seems to have slightly moved the energies down. 
+This distribution shows the impact of the final electric field on the cell, and it seems to have slightly moved the energies down, but it looks as those some of the lower energy muons have been lost as their amplitudes seemed to have decreased, this suggests this is too much e-field at this point in the cell. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e95a0853-0fd9-4061-841c-4a74fc099517" />
 
-From this gif below can see that most muons are going in the correct z direction, but can see that the low energy muons, below 0.25 MeV seem to be lost from turning around after the degraders are introduced, may need a forward electric field here to push them through the degrader. 
+From this gif below can see that most muons are going in the correct z direction, but can see that the low energy muons, below 0.25 MeV seem to be lost from turning around after the degraders are introduced, may need a forward electric field here to push them through the degrader. Or apply a field to increase their energy so they are not lost after going through the degrader. 
 
 ![energy_distr_colour_coded](https://github.com/user-attachments/assets/80fbe0f0-b0c0-4a08-b58c-0a98c5d996b7)
 
@@ -66,7 +72,7 @@ From the number of muons plot, can see that there is a drastic drop in the numbe
 
 ## Run two 
 
-Decided to sample different thickness values between 10 microns and 40 microns to see if a better thickness is in this range that keeps more of the low energy muons.
+Decided to sample different thickness values between 10 microns and 40 microns to see if a better thickness is in this range that keeps more of the low energy muons. From this can see that 10 and 20 microns keep more of the muons and have more low energy ones for both thicknesses compared to 50 microns. As the thickness was increased, can see that number of muons dropped more for each, so 10 microns kept the most microns, this may have to do with the negative e-field right after the degrader and so may need to remove this. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2d44a0ac-c2b5-485a-b7a8-482286bec171" />
 
@@ -75,6 +81,7 @@ Decided to sample different thickness values between 10 microns and 40 microns t
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/81ea72d4-8ad2-4937-91b5-aad75164cdda" />
 
 ## With forward field 
+
 
 This has a small electric field, 24 kV/m, over where the degraders are in an attempt to move some of the lower energy muons along in case more can be captured to reach the cooling cell. 
 
