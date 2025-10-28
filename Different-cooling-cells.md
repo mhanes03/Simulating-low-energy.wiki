@@ -2,6 +2,183 @@
  
 ## Momentum before and after the degraders 
 
+The plots shown below show the momentum before the degrader on the y axis and the momentum after on the x axis, with each point corresponding to a particular muon kept track using the event ID. To create the plots first needed to extract the event IDs of each muon and their corresponding momentum value. This was carried using the bash script below that utilised the command awk.
+
+<details>
+
+<summary>sort_by_event_id.sh</summary>
+
+```bash
+
+for event_id in $(seq 1 1 10000)
+do 
+	awk -v id=$event_id '{if ($9 == id) print $9,$6} ' Z100.txt >> pz_before_and_after_100.txt
+	awk -v id=$event_id '{if ($9 == id) print $9,$6} ' Z120.txt >> pz_before_and_after_120.txt
+
+
+done
+
+
+for event_id in $(seq 1 1 10000)
+do 
+	awk -v id=$event_id '{if ($9 == id) print $9,$6} ' Z210.txt >> pz_before_and_after_210.txt
+	awk -v id=$event_id '{if ($9 == id) print $9,$6} ' Z220.txt >> pz_before_and_after_220.txt
+
+
+done
+
+```
+
+
+</details>
+
+Then to sort the values in these files into the format needed for plotting, decided to remove the duplicates and keep the first momentum value that had the earliest time, because wanted to see what the impact of the degrader was to the muon initially. This was done by running the command shown below in the snippet 
+
+```bash
+unique -w 3 file.txt > file.txt
+``` 
+
+Then python was used to sort the files to match the IDs and their before and after momentum values 
+
+<details>
+
+<summary>match_pz_values.py</summary>
+
+```python
+import numpy as np 
+
+Event_id_100, Pz_100 = np.loadtxt('pz_before_and_after_210.txt',  unpack=True)
+Event_id_120, Pz_120 = np.loadtxt('pz_before_and_after_220.txt',  unpack=True)
+
+#open('pz_before_and_After.txt', 'x')
+
+f = open('pz_before_and_After_50.txt', 'a' )
+
+for event_id in range (1, 10001, 1):
+
+  if event_id != Event_id_120[event_id-1] :
+    print('event not equal to array', event_id, Event_id_120[event_id-1])
+    if event_id-1 == Event_id_120[event_id-1]:
+      print('duplicate event id', event_id-1)
+
+      Event_id_120 = np.delete(Event_id_120, event_id-1)
+      Pz_120 = np.delete(Pz_120, event_id-1)
+
+      if event_id-1 != Event_id_120[event_id-1] :
+        print('insert', event_id, Event_id_120[event_id-1])
+        Event_id_120 = np.insert(Event_id_120, event_id-1, event_id)
+        Pz_120 = np.insert(Pz_120, event_id-1, 0)
+
+      elif event_id-1 == Event_id_120[event_id-1]:
+        print('duplicate event id', event_id-1)
+
+        Event_id_120 = np.delete(Event_id_120, event_id-1)
+        Pz_120 = np.delete(Pz_120, event_id-1)
+
+        if event_id != Event_id_120[event_id-1] :
+          print('insert', event_id, Event_id_120[event_id-1])
+          Event_id_120 = np.insert(Event_id_120, event_id-1, event_id)
+          Pz_120 = np.insert(Pz_120, event_id-1, 0)
+
+        elif event_id == Event_id_120[event_id-1] :
+          print(Event_id_120[event_id-1], Pz_120[event_id-1],  'match')
+
+      elif event_id == Event_id_120[event_id-1] :
+        print(Event_id_120[event_id-1], Pz_120[event_id-1],  'match')
+
+
+    else :
+      missing_positions = int(Event_id_120[event_id-1]) - event_id
+
+      for insert in range (event_id, missing_positions+event_id, 1):
+        print('insert',insert, event_id)
+        Event_id_120 = np.insert(Event_id_120, insert-1, insert)
+        Pz_120 = np.insert(Pz_120, insert-1, 0)
+
+       # print(Event_id_120[insert-1], Pz_120[insert-1])
+        #print(Event_id_120[0:insert+4])
+
+  else :
+    print(Event_id_120[event_id-1], Pz_120[event_id-1],  'match')
+   # print(Event_id_120[0:event_id])
+
+
+for event_id in range (1, 10001, 1):
+
+  if event_id != Event_id_100[event_id-1] :
+    print('event not equal to array', event_id, Event_id_100[event_id-1])
+    if event_id-1 == Event_id_100[event_id-1]:
+      print('duplicate event id', event_id-1)
+      Event_id_100 = np.delete(Event_id_100, event_id-1)
+
+      Pz_100 = np.delete(Pz_100, event_id-1)
+
+      if event_id != Event_id_100[event_id-1] :
+        print('insert', event_id, Event_id_100[event_id-1])
+        Event_id_100 = np.insert(Event_id_100, event_id-1, event_id)
+        Pz_100 = np.insert(Pz_100, event_id-1, 0)
+      elif event_id == Event_id_100[event_id-1] :
+        print(Event_id_100[event_id-1], Pz_100[event_id-1],  'match')
+
+    else :
+      missing_positions = int(Event_id_100[event_id-1]) - event_id
+
+      for insert in range (event_id, missing_positions+event_id, 1):
+        print('insert',insert, event_id)
+        Event_id_100 = np.insert(Event_id_100, insert-1, insert)
+        Pz_100 = np.insert(Pz_100, insert-1, 0)
+
+       # print(Event_id_120[insert-1], Pz_120[insert-1])
+        #print(Event_id_120[0:insert+4])
+
+  else :
+    print(Event_id_100[event_id-1], Pz_100[event_id-1],  'match')
+
+for event_id in range (1, 10001, 1):
+  f.write(str(event_id) + ' ' + str(Pz_100[event_id-1])+ ' ' + str(event_id) +' ' + str(Pz_120[event_id-1]) + '\n')
+
+
+f.close()
+
+```
+
+
+</details>
+
+Then the gpl script shown below was used to create the actual plot
+
+<details>
+
+<summary>momentum_before_and_after.gpl</summary>
+
+```
+# Load styles
+load "~/gpls/nature.journal"
+load "~/gpls/bluegold-sl.colour"
+
+set term pngcairo
+set key top right
+
+set xlabel "P'_{z} MeV/c"
+
+set ylabel "P_{z} MeV/c"
+
+set key left
+
+set output 'pz_sorted_120.png'
+
+p[][] 'zntuples/pz_before_and_After_120.txt' u 4:2 notitle
+
+set output 'pz_sorted_50.png'
+
+p[][] 'zntuples/pz_before_and_After_50.txt' u 4:2 notitle
+
+```
+
+
+</details>
+
+
 ### 120 microns 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2c1d66e6-7aa2-4b18-aff1-120d0e57d481" />
