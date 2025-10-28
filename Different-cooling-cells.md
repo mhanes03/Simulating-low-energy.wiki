@@ -178,10 +178,11 @@ p[][] 'zntuples/pz_before_and_After_50.txt' u 4:2 notitle
 
 </details>
 
+<img width="957" height="237" alt="image" src="https://github.com/user-attachments/assets/a7ed6880-2e9f-487b-82ea-f3996e16feb7" />
 
 ### 120 microns 
 
-
+The plot below corresponds to the 120 micron degrader, that was placed as the second degrader in the cooling cell shown in the diagram above. For this degrader it appears that the muons with momentum below approximately 15 MeV/c all have their momentum close to zero, whereas above the values seem to remain very close to their initial value. With an approximately linear relationship above 20 MeV/c for most muons. This could be because as the momentum decreases the stopping power from the mylar increases, for example for the muons with momentum approximately 15 MeV/c correspond to a stopping power of approximately 30 MeV cm^2/g which means they should lose about 0.5 MeV of energy for 120 microns of mylar and so have momentum values approximately 10 MeV/c. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2c1d66e6-7aa2-4b18-aff1-120d0e57d481" />
 
