@@ -261,4 +261,23 @@ Due to no negative e-field wanted to see if adding some thickness to the second 
 
 ![energy_v_time_log_coded](https://github.com/user-attachments/assets/530f900a-3aea-486a-bed2-683bdfd4c158)
 
+## 60 microns instead of 50 microns 
+
+| Thickness of second degrader (microns) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 60 | E < 1 keV | 1783 |
+| 60 | E < 50 keV | 1825 |
+| 60 | E > 50 keV | 7336 |
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/de5a2095-e1f1-4dea-a619-94e504d732f8" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2af3556c-8f06-45b0-bd99-0f6f9638f572" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5ba4fe2f-00ea-4cee-9ff4-41ef83e425a5" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/872f2767-2ff7-4885-a350-cc14cf2b8c9a" />
+
+
+
+
 
