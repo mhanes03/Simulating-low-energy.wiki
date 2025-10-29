@@ -197,3 +197,13 @@ The plot below corresponds to the 120 micron degrader, that was placed as the se
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/94191d75-14ee-436a-9149-7356da8c29dd" />
 
 
+## 100 microns instead of 120 microns 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/55235211-14d5-498b-b2a7-2ad61e033e39" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cef910d5-4950-461f-8cc8-73096df450e3" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/680ad4e4-ff84-4790-ba1d-99020856dc50" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cff9bd68-0d39-4375-8890-03579ee02043" />
+
