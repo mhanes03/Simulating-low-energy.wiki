@@ -232,7 +232,9 @@ The plot below corresponds to the 120 micron degrader, that was placed as the se
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/09ebafc6-3107-46a0-80b4-a629e51d1526" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/6abf7150-365e-4381-a57a-62db5b925b70)
 
+![energy_v_time_log_coded](https://github.com/user-attachments/assets/0ae20baa-2d2b-4915-b44f-75209c528a19)
 
 
 
