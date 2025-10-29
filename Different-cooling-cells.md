@@ -215,3 +215,20 @@ The plot below corresponds to the 120 micron degrader, that was placed as the se
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cff9bd68-0d39-4375-8890-03579ee02043" />
 
+## No negative E-field
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8c5816a9-e8d9-4b66-950b-c8e89bc5004c" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/21942b00-e002-4938-802c-ced585e6d6ef" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c431d645-8a01-4c32-9abc-5425b0a32671" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/09ebafc6-3107-46a0-80b4-a629e51d1526" />
+
+
+
+
+
+
+
+
