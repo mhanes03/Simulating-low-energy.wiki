@@ -35,7 +35,7 @@ done
 Then to sort the values in these files into the format needed for plotting, decided to remove the duplicates and keep the first momentum value that had the earliest time, because wanted to see what the impact of the degrader was to the muon initially. This was done by running the command shown below in the snippet 
 
 ```bash
-unique -w 3 file.txt > file.txt
+uniq -w 3 file.txt > file.txt
 ``` 
 
 Then python was used to sort the files to match the IDs and their before and after momentum values 
