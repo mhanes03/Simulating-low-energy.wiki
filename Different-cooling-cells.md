@@ -201,11 +201,11 @@ The plot below corresponds to the 120 micron degrader, that was placed as the se
 ## 100 microns instead of 120 microns 
 
 
-| Thickness of third degrader (microns) | Energy range | Number of entries in file |
+| Thickness of second degrader (microns) | Energy range | Number of entries in file |
 | --------------------------------------- | ------------ | ------------------------- |
-| 120 | E < 1 keV | 3966 |
-| 120 | E < 50 keV | 4094 |
-| 120 | E > 50 keV | 3750 |
+| 100 | E < 1 keV | 3966 |
+| 100 | E < 50 keV | 4094 |
+| 100 | E > 50 keV | 3750 |
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/55235211-14d5-498b-b2a7-2ad61e033e39" />
 
@@ -220,11 +220,11 @@ The plot below corresponds to the 120 micron degrader, that was placed as the se
 <img width="988" height="270" alt="image" src="https://github.com/user-attachments/assets/7028cbd6-4ece-4bb5-9ecb-c76d91abbb0e" />
 
 
-| Thickness of third degrader (microns) | Energy range | Number of entries in file |
+| Thickness of second degrader (microns) | Energy range | Number of entries in file |
 | --------------------------------------- | ------------ | ------------------------- |
-| 100 | E < 1 keV | 1388 |
-| 100 | E < 50 keV | 1424 |
-| 100 | E > 50 keV | 7739 |
+| 120 | E < 1 keV | 1388 |
+| 120 | E < 50 keV | 1424 |
+| 120 | E > 50 keV | 7739 |
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8c5816a9-e8d9-4b66-950b-c8e89bc5004c" />
 
@@ -239,6 +239,12 @@ The plot below corresponds to the 120 micron degrader, that was placed as the se
 ![energy_v_time_log_coded](https://github.com/user-attachments/assets/0ae20baa-2d2b-4915-b44f-75209c528a19)
 
 ## 130 microns instead of 120 microns 
+
+| Thickness of second degrader (microns) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 130 | E < 1 keV | 1548 |
+| 130 | E < 50 keV | 1604 |
+| 130 | E > 50 keV | 7342 |
 
 Due to no negative e-field wanted to see if adding some thickness to the second degrader would cause more to be captured and reach equilibrium 
 
