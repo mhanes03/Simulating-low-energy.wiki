@@ -217,6 +217,8 @@ The plot below corresponds to the 120 micron degrader, that was placed as the se
 
 ## No negative E-field
 
+<img width="988" height="270" alt="image" src="https://github.com/user-attachments/assets/7028cbd6-4ece-4bb5-9ecb-c76d91abbb0e" />
+
 
 | Thickness of third degrader (microns) | Energy range | Number of entries in file |
 | --------------------------------------- | ------------ | ------------------------- |
