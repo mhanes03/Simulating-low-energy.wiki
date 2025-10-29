@@ -217,6 +217,13 @@ The plot below corresponds to the 120 micron degrader, that was placed as the se
 
 ## No negative E-field
 
+
+| Thickness of third degrader (microns) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 100 | E < 1 keV | 1388 |
+| 100 | E < 50 keV | 1424 |
+| 100 | E > 50 keV | 7739 |
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8c5816a9-e8d9-4b66-950b-c8e89bc5004c" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/21942b00-e002-4938-802c-ced585e6d6ef" />
