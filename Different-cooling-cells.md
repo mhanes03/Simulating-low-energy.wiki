@@ -250,7 +250,9 @@ Due to no negative e-field wanted to see if adding some thickness to the second 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cc99a917-2334-4388-b638-ca38ecb841b5" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/8550d03b-9a70-4dd6-8ebf-940cd9ffbff9)
 
 
+![energy_v_time_log_coded](https://github.com/user-attachments/assets/530f900a-3aea-486a-bed2-683bdfd4c158)
 
 
