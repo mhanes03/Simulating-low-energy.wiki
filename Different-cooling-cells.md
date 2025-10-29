@@ -203,9 +203,9 @@ The plot below corresponds to the 120 micron degrader, that was placed as the se
 
 | Thickness of third degrader (microns) | Energy range | Number of entries in file |
 | --------------------------------------- | ------------ | ------------------------- |
-| 100 | E < 1 keV | 3966 |
-| 100 | E < 50 keV | 4094 |
-| 100 | E > 50 keV | 3750 |
+| 120 | E < 1 keV | 3966 |
+| 120 | E < 50 keV | 4094 |
+| 120 | E > 50 keV | 3750 |
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/55235211-14d5-498b-b2a7-2ad61e033e39" />
 
