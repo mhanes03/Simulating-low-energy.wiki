@@ -238,6 +238,17 @@ The plot below corresponds to the 120 micron degrader, that was placed as the se
 
 ![energy_v_time_log_coded](https://github.com/user-attachments/assets/0ae20baa-2d2b-4915-b44f-75209c528a19)
 
+## 130 microns instead of 120 microns 
+
+Due to no negative e-field wanted to see if adding some thickness to the second degrader would cause more to be captured and reach equilibrium 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/eaa27411-5e91-404e-9447-93c79b6dd13a" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/41ce6b7e-bb65-4038-818c-b8906adf625f" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6e68d3b5-6768-47a5-a353-33eebb9bac19" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cc99a917-2334-4388-b638-ca38ecb841b5" />
 
 
 
