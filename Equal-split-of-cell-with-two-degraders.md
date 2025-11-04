@@ -183,25 +183,28 @@ However, from the energy versus time gif shown below it looks as though the aver
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/e203981c-833a-493e-830c-149eb91b2cda)
 
-Chose to see how the energy distributions looked for the end of the cell, and after the second degrader and middle of the frictional cooling cell. 
-
-
+Chose to see how the energy distributions looked for the end of the cell, and after the second degrader and middle of the frictional cooling cell. From the distributions below can see that there are some muons that are reaching the correct energy regime. 
 
 ### Z = 520 mm (after the second degrader)
 
+After the second degrader the distribution below shows that there are muons with very low energy as there is a spike below 0.1 MeV, this suggests these are the muons that are seen in the energy versus time gif that are below 1 keV. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4d504f66-5d12-4cc8-82e5-eb40b1c8d950" />
 
 
 ### Z = 750 mm (middle of frictional cooling cell)
 
+Compared to the distribution right after the second degrader the distribution seems to be the same this may be because the muons low enough in energy have reached equilibrium and so move through the cell unchanged, and those that are not able to be frictionally cooled are not affected by the low field. 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/68e28e54-29af-4b76-bb9d-82d2901dc8b9" />
 
 ### Z = 1010 mm (end of cell)
 
+This is seen again below, as the distribution looks very similar, and the amplitude of the low energy spike seems to be constant.
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c0fac1b6-b37c-4623-8b74-26fa38f16fa2" />
 
-To see how the low energy muons were distributed to check if they were reaching close to the equilibrium plotted them separately 
+To see how the low energy spike seen in the distribution was distribution plotted them separately, extracting only the muons with less than 1 keV and less than 50 keV. From the plots can see that most of the muons in this spike are most like below 1 keV, as there are very few muons seen in other bins when looking at every less than or equal to 50 keV. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d65a66ba-7619-43e7-8a63-b5e148a221ff" />
 
