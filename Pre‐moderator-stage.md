@@ -638,7 +638,7 @@ In an attempt to lower the energy further will now add a degrader in between the
 
 ## Run one 
 
-First will try with a micron of mylar in between the fields. 
+* Degrader two = 1 micron 
 
 <details>
 
@@ -805,7 +805,7 @@ enddo
 
 ## Run two 
 
-To see the upper limit of the degrader will jump to 10 microns 
+* Degrader two = 10 microns 
 
 <details>
 
@@ -970,7 +970,7 @@ enddo
 
 ## Run three 
 
-Used five microns to see if could keep more muons but lose some energy 
+* Degrader two = 5 microns 
 
 <img width="366" height="267" alt="image" src="https://github.com/user-attachments/assets/5a5fa2a5-25b9-4a2d-b74e-ac90b160c785" />
 
@@ -978,6 +978,8 @@ Used five microns to see if could keep more muons but lose some energy
 
 
 ## Run four
+
+* Degrader two = 5 microns 
 
 Saw that the backwards E field was acting while the muons were going through the mylar and so have it that the positive e field starts while they go through the mylar. From the average it looks that the muons are not reaching low enough energy but from the energy versus time gif it seems that some of the muons are reaching equilibrium just after a while
 
@@ -989,7 +991,8 @@ Saw that the backwards E field was acting while the muons were going through the
 ![energy_v_time_log](https://github.com/user-attachments/assets/e2055ae2-9dd6-4faa-a363-7c036cc2520a)
 
 ## Run five
-This was the same but with one micron instead of five microns as done in run four
+
+* Degrader two = 1 micron 
 
 <img width="370" height="265" alt="image" src="https://github.com/user-attachments/assets/737934e9-86d1-464d-8deb-577d9e290a19" />
 
