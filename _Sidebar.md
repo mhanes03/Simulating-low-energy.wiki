@@ -33,3 +33,4 @@
   * [Series of degraders](https://github.com/mhanes03/Simulating-low-energy/wiki/Adding-series-of-degraders)
   * [Testing degraders](https://github.com/mhanes03/Simulating-low-energy/wiki/Testing-degraders)
   * [Setting up with cooling](https://github.com/mhanes03/Simulating-low-energy/wiki/Different-sets-of-parameters)
+  * [Different cooling cells](https://github.com/mhanes03/Simulating-low-energy/wiki/Different-cooling-cells)
