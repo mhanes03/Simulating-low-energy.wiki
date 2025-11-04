@@ -4,7 +4,7 @@ The aim of this section of the cooling cell is to prepare the beam for the frict
 
 # Degraders
 
-To see how much energy can lose from degraders decided to vary the thickness for mylar, silver and graphite degraders and see how this impacted the mean energy of the muons that passed through. Chose to have the cell to be vacuum as shown in the diagram below so that the energy loss from just the degrader could be observed. The beam was defined as shown in the snippet below, with a mean momentum of $28 \ MeV/c$, and monochromatic so that the spread introduced by the degrader could be seen. 
+To see how much energy the muons can lose from degraders decided to vary the thickness for mylar, silver and graphite degraders and see how this impacted the mean energy of the muons that passed through. Chose to have the cell to be vacuum as shown in the diagram below so that the energy loss from just the degrader could be observed. The beam was defined as shown in the snippet below, with a mean momentum of $28 \ MeV/c$, and monochromatic so that the spread introduced by the degrader could be seen. 
 
 <img width="559" height="271" alt="image" src="https://github.com/user-attachments/assets/c205d140-fcc3-4b26-bf3c-c8ea7d54938b" />
 
@@ -24,15 +24,15 @@ The thickness of the degraders was sampled between 0.1 and 1.5 mm in steps of 0.
 
 ```bash
 # !/bin/sh
-# this bash script samples the thickness of the degrader between 0.01 mm and 1 mmm in
-# steps of 0.01 mm
+# this bash script samples the thickness of the degrader between 0.1 mm and 1.5 mmm in
+# steps of 0.1 mm
 
 for thickness in $(seq 0.1 0.1 1.5)
 do 
     # makes directory for thickness
     mkdir $thickness
 
-    # coping the input file into the directory corresponds to thickness being run
+    # copying the input file into the directory that corresponds to thickness being run
     cp -r ./input.g4bl ./$thickness
 
     # moves into the directory for thickness being sampled
@@ -62,12 +62,118 @@ done
 </details>
 
 
-The plots shown below demonstrate the percent of energy lost from the initial energy - 3.71 MeV - and the percent of muons that made it through the degrader just after the degrader at Z = 10 mm. The degrader was placed at 9 mm and the cell begins at 10 mm and so this would be number of muons and their energy just as they enter the cell. From below can see that for mylar the number of muons making it through the degrader remains constant until the thickness was increased above 0.8 mm, for graphite this happened at above 0.5 mm and silver was above 0.1 mm. For each of the degraders the percent of muons decreases rapidly to zero after. Comparing these thickness regions to the energy plot can see that above these thicknesses the energy of muons making it through drops below 10 % of the original energy so approximately 1 MeV. 
+The plots shown below demonstrate the percent of energy lost from the initial energy - 3.71 MeV - and the percent of muons that made it through the degrader just after the degrader at Z = 10 mm. The degrader was placed at 9 mm and the cell begins at 10 mm and so this would be number of muons and their energy just as they enter the cell. From below can see that for mylar the number of muons making it through the degrader remains constant until the thickness was increased above 0.8 mm, for graphite this happened at above 0.5 mm and silver was above 0.1 mm. For each of the degraders the percent of muons decreases rapidly to zero after. Comparing these thickness regions to the energy plot can see that above these thicknesses the energy of muons making it through drops below 10 % of the original energy so approximately 1 MeV. This suggests that a mylar thickness between 0.8 and 0.9 mm would be the most suitable because it keeps almost all the muons but decreases the beam energy to approximately 30 % of the original value, this is a larger than silver (~70 % for 0.1 mm thickness) and graphite (~35 % for 0.5 mm thickness) can provide while keeping the same number of muons. 
 
 <img width="823" height="302" alt="image" src="https://github.com/user-attachments/assets/0987ca5d-4d2c-48c0-b587-bd7580c3eeda" />
 
+Below shows the plots of how much energy and the number of muons for each of the degraders individually. Along with the energy versus time gif for each degrader for last thickness value mostly all muons are kept, and then the two following the drop. 
 
 ## Mylar
+
+<details>
+
+<summary>input.g4bl</summary>
+
+
+```
+physics muCool list=0 disable=Decay
+
+trackcuts keep=mu+ maxTime=1e+9 steppingVerbose=1
+
+param epsMax=1e-3
+
+**********************************Parameters******************************************
+
+************************************Gas cell*******************************************
+* cell dimensions in mm defined
+
+# how far from the start of the world the gas cell will begin
+param cell_start=10.0
+
+# length and radius dimensions
+param -unset cell_length=1000.0
+param -unset cell_radius=40.0
+
+*****************************Fields*************************************************
+
+# magnetic fields
+param sol_inner_R=$cell_radius+0.1 
+param sol_outer_R=$sol_inner_R+2
+
+****************************Placing the gas cell*************************************
+
+# creating the gas cell and placing the cell
+tubs cell outerRadius=$cell_radius length=$cell_length material=Vacuum color=0,1,0
+place cell z=$cell_start+($cell_length/2)  
+
+*******************************Degrader parameters**************************************
+* degrader thickness in mm
+
+# in mm
+param -unset degrader_thickness=0.88
+
+# in K
+param degrader_temp=298
+
+# defining the degrader and placing the degrader
+tubs degrader outerRadius=$cell_radius length=$degrader_thickness material=MYLAR color=1,0,0 
+place degrader z=0.9*$cell_start
+
+*****************************Fields****************************************************
+
+*****************************Magnetic field********************************************
+
+# defines the solenoidal field parameters, small offset used so that particle trakcs that 
+# die on the solenoid are not included in the beamlossntuple
+
+
+coil default material=Cu 
+
+solenoid default alternate=1 color=0,1,0 kill=1
+
+coil Focus1 innerRadius=$sol_inner_R outerRadius=$sol_outer_R length=$cell_length*2
+
+# need a coil and current, coil defined above as Focus1
+solenoid USFocus coilName=Focus1 current=1990 
+
+# field lines shown in visualisation
+fieldlines exit=1 center=0,0,$cell_start nLines=100
+
+# adds the solenoid to the world
+place USFocus z=($cell_length/2)+$cell_start
+
+********************************Setting up the beam************************************
+
+# mean momentum value chosen for Gaussian beam
+param Ek=3.71 M=105.658
+param P=sqrt(($M+$Ek)*($M+$Ek)-$M*$M)
+
+beam gaussian beamZ=-$cell_start sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.*$P nEvents=10000 particle=mu+
+
+************************Setting up the tuples*****************************************
+
+fieldntuple field file=field z=-10,1010,10 format=ascii
+
+**************************zntuple*****************************************************
+
+zntuple zloop=-$cell_start:($cell_start+$cell_length):10 format=asciiExtended
+
+***********************beamlossntuple trace profile***********************************
+
+beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+$cell_length&&(Pz*Pz+Py*Py+Px*Px)<0.001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
+
+profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start+$cell_length):10 coordinates=centerline
+
+*****************************timentuples***********************************************
+
+do tim 0 2500
+  timentuple time_output file=time_output time=$tim format=asciiExtended referenceParticle=1
+enddo 
+
+```
+
+
+</details>
 
 <img width="804" height="295" alt="image" src="https://github.com/user-attachments/assets/27cd6a51-d2c3-4a5c-90e7-87d43164da84" />
 
@@ -88,6 +194,110 @@ The plots shown below demonstrate the percent of energy lost from the initial en
 
 ## Graphite
 
+<details>
+
+<summary>input.g4bl</summary>
+
+```
+physics muCool list=0 disable=Decay
+
+trackcuts keep=mu+ maxTime=1e+9 steppingVerbose=1
+
+param epsMax=1e-3
+
+**********************************Parameters******************************************
+
+************************************Gas cell*******************************************
+* cell dimensions in mm defined
+
+# how far from the start of the world the gas cell will begin
+param cell_start=10.0
+
+# length and radius dimensions
+param -unset cell_length=1000.0
+param -unset cell_radius=40.0
+
+*****************************Fields*************************************************
+
+# magnetic fields
+param sol_inner_R=$cell_radius+0.1 
+param sol_outer_R=$sol_inner_R+2
+
+****************************Placing the gas cell*************************************
+
+# creating the gas cell and placing the cell
+tubs cell outerRadius=$cell_radius length=$cell_length material=Vacuum color=0,1,0
+place cell z=$cell_start+($cell_length/2)  
+
+*******************************Degrader parameters**************************************
+* degrader thickness in mm
+
+# in mm
+param -unset degrader_thickness=0.88
+
+# in K
+param degrader_temp=298
+
+# defining the degrader and placing the degrader
+tubs degrader outerRadius=$cell_radius length=$degrader_thickness material=GRAPHITE color=1,0,0 
+place degrader z=0.9*$cell_start
+
+*****************************Fields****************************************************
+
+*****************************Magnetic field********************************************
+
+# defines the solenoidal field parameters, small offset used so that particle trakcs that 
+# die on the solenoid are not included in the beamlossntuple
+
+
+coil default material=Cu 
+
+solenoid default alternate=1 color=0,1,0 kill=1
+
+coil Focus1 innerRadius=$sol_inner_R outerRadius=$sol_outer_R length=$cell_length*2
+
+# need a coil and current, coil defined above as Focus1
+solenoid USFocus coilName=Focus1 current=1990 
+
+# field lines shown in visualisation
+fieldlines exit=1 center=0,0,$cell_start nLines=100
+
+# adds the solenoid to the world
+place USFocus z=($cell_length/2)+$cell_start
+
+********************************Setting up the beam************************************
+
+# mean momentum value chosen for Gaussian beam
+param Ek=3.71 M=105.658
+param P=sqrt(($M+$Ek)*($M+$Ek)-$M*$M)
+
+beam gaussian beamZ=-$cell_start sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.*$P nEvents=10000 particle=mu+
+
+************************Setting up the tuples*****************************************
+
+fieldntuple field file=field z=-10,1010,10 format=ascii
+
+**************************zntuple*****************************************************
+
+zntuple zloop=-$cell_start:($cell_start+$cell_length):10 format=asciiExtended
+
+***********************beamlossntuple trace profile***********************************
+
+beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+$cell_length&&(Pz*Pz+Py*Py+Px*Px)<0.001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
+
+profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start+$cell_length):10 coordinates=centerline
+
+*****************************timentuples***********************************************
+
+do tim 0 2500
+  timentuple time_output file=time_output time=$tim format=asciiExtended referenceParticle=1
+enddo 
+
+```
+
+
+</details>
+
 <img width="824" height="303" alt="image" src="https://github.com/user-attachments/assets/9ad84c23-adcc-4820-a0bd-771994e57978" />
 
 ### Thickness = 0.5 mm
@@ -105,6 +315,108 @@ The plots shown below demonstrate the percent of energy lost from the initial en
 
 ## Silver 
 
+<details>
+
+<summary>input.g4bl</summary>
+
+```
+physics muCool list=0 disable=Decay
+
+trackcuts keep=mu+ maxTime=1e+9 steppingVerbose=1
+
+param epsMax=1e-3
+
+**********************************Parameters******************************************
+
+************************************Gas cell*******************************************
+* cell dimensions in mm defined
+
+# how far from the start of the world the gas cell will begin
+param cell_start=10.0
+
+# length and radius dimensions
+param -unset cell_length=1000.0
+param -unset cell_radius=40.0
+
+*****************************Fields*************************************************
+
+# magnetic fields
+param sol_inner_R=$cell_radius+0.1 
+param sol_outer_R=$sol_inner_R+2
+
+****************************Placing the gas cell*************************************
+
+# creating the gas cell and placing the cell
+tubs cell outerRadius=$cell_radius length=$cell_length material=Vacuum color=0,1,0
+place cell z=$cell_start+($cell_length/2)  
+
+*******************************Degrader parameters**************************************
+* degrader thickness in mm
+
+# in mm
+param -unset degrader_thickness=0.88
+
+# in K
+param degrader_temp=298
+
+# defining the degrader and placing the degrader
+tubs degrader outerRadius=$cell_radius length=$degrader_thickness material=Ag color=1,0,0 
+place degrader z=0.9*$cell_start
+
+*****************************Fields****************************************************
+
+*****************************Magnetic field********************************************
+
+# defines the solenoidal field parameters, small offset used so that particle trakcs that 
+# die on the solenoid are not included in the beamlossntuple
+
+
+coil default material=Cu 
+
+solenoid default alternate=1 color=0,1,0 kill=1
+
+coil Focus1 innerRadius=$sol_inner_R outerRadius=$sol_outer_R length=$cell_length*2
+
+# need a coil and current, coil defined above as Focus1
+solenoid USFocus coilName=Focus1 current=1990 
+
+# field lines shown in visualisation
+fieldlines exit=1 center=0,0,$cell_start nLines=100
+
+# adds the solenoid to the world
+place USFocus z=($cell_length/2)+$cell_start
+
+********************************Setting up the beam************************************
+
+# mean momentum value chosen for Gaussian beam
+param Ek=3.71 M=105.658
+param P=sqrt(($M+$Ek)*($M+$Ek)-$M*$M)
+
+beam gaussian beamZ=-$cell_start sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.*$P nEvents=10000 particle=mu+
+
+************************Setting up the tuples*****************************************
+
+fieldntuple field file=field z=-10,1010,10 format=ascii
+
+**************************zntuple*****************************************************
+
+zntuple zloop=-$cell_start:($cell_start+$cell_length):10 format=asciiExtended
+
+***********************beamlossntuple trace profile***********************************
+
+beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+$cell_length&&(Pz*Pz+Py*Py+Px*Px)<0.001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
+
+profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start+$cell_length):10 coordinates=centerline
+
+*****************************timentuples***********************************************
+
+do tim 0 2500
+  timentuple time_output file=time_output time=$tim format=asciiExtended referenceParticle=1
+enddo 
+```
+
+
+</details>
 <img width="832" height="303" alt="image" src="https://github.com/user-attachments/assets/9df05a7f-d189-4606-8ac8-725413e4c4d8" />
 
 ### Thickness = 0.1 mm
