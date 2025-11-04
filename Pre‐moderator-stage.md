@@ -451,16 +451,16 @@ Aim was to get the muons to be at an average energy of approximately 10 keV from
 
 ### E = -3.99 MV/m 
 
-<img width="734" height="503" alt="image" src="https://github.com/user-attachments/assets/aebfa184-3044-413b-92da-67717149c62e" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/aebfa184-3044-413b-92da-67717149c62e" />
 
 
 ### E = -7.98 MV/m
 
-<img width="716" height="474" alt="image" src="https://github.com/user-attachments/assets/3c272421-3271-4d57-9f0f-a8e4c822d1ba" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3c272421-3271-4d57-9f0f-a8e4c822d1ba" />
 
 Though this gets the muons to a correct energy scheme the muons seem to turn around and gain the energy back and exit the front of the cell as shown by the plot shown below, where the number of muons remains constant at 20 000. This suggests they have turned around because this is double the number of muons put into the simulation. 
 
-<img width="628" height="436" alt="image" src="https://github.com/user-attachments/assets/edb8a1b8-72d7-434c-99b4-0989a8531489" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/edb8a1b8-72d7-434c-99b4-0989a8531489" />
 
 ## Lower electric fields
 
@@ -508,27 +508,27 @@ For each of the electric fields shown below the energy loss expected was seen an
 
 ## E = -1.0 MV/m 
 
-<img width="576" height="407" alt="image" src="https://github.com/user-attachments/assets/9bddccec-df1d-41ef-b997-85b2cab7cf2d" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9bddccec-df1d-41ef-b997-85b2cab7cf2d" />
 
 
 ## E = -1.5 MV/m
 
-<img width="591" height="412" alt="image" src="https://github.com/user-attachments/assets/f37b9673-d016-49bb-986d-3f710767102b" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f37b9673-d016-49bb-986d-3f710767102b" />
 
 ## E = -2.0 MV/m
 
 
-<img width="551" height="375" alt="image" src="https://github.com/user-attachments/assets/63079018-ff85-4ac7-9261-c243fffc27e5" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/63079018-ff85-4ac7-9261-c243fffc27e5" />
 
 
 ## E = -2.5 MV/m 
 
-<img width="597" height="411" alt="image" src="https://github.com/user-attachments/assets/09ad5cb6-5659-41b9-9dd0-a96d1f402489" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/09ad5cb6-5659-41b9-9dd0-a96d1f402489" />
 
 
 ## E = -3.0 MV/m 
 
-<img width="483" height="350" alt="image" src="https://github.com/user-attachments/assets/d94baa9e-ea05-44b0-b856-b63d1b7b1094" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d94baa9e-ea05-44b0-b856-b63d1b7b1094" />
 
 
 ## Helium 
@@ -540,12 +540,12 @@ For both of the fields sampled below the number of muons remained at 10 000 and 
 
 ## E = -3.0 MV/m 
 
-<img width="561" height="393" alt="image" src="https://github.com/user-attachments/assets/439cc5e4-f16d-47b4-82cd-ef30e6fe999c" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/439cc5e4-f16d-47b4-82cd-ef30e6fe999c" />
 
 
 ## E = -1.0 MV/m 
 
-<img width="561" height="400" alt="image" src="https://github.com/user-attachments/assets/046f532e-263c-4bf1-8166-2c95ff5ad090" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/046f532e-263c-4bf1-8166-2c95ff5ad090" />
 
 
 
@@ -557,16 +557,16 @@ From the plots shown below the degrader has lowered the initial average energy t
 
 ## E = -3.0 MV/m 
 
-<img width="568" height="403" alt="image" src="https://github.com/user-attachments/assets/60d1965a-32e7-4b1e-9c22-a24b74c4c8d0" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/60d1965a-32e7-4b1e-9c22-a24b74c4c8d0" />
 
-<img width="588" height="406" alt="image" src="https://github.com/user-attachments/assets/d700a020-47d3-4766-aace-1a535967aebb" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d700a020-47d3-4766-aace-1a535967aebb" />
 
 
 ## E = -1.0 MV/m 
 
-<img width="586" height="412" alt="image" src="https://github.com/user-attachments/assets/0c6ba3fa-4091-49a6-bc8c-266d77fe23a7" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0c6ba3fa-4091-49a6-bc8c-266d77fe23a7" />
 
-<img width="578" height="407" alt="image" src="https://github.com/user-attachments/assets/faece90a-cede-4cd8-95bc-4b40b0fe9792" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/faece90a-cede-4cd8-95bc-4b40b0fe9792" />
 
 
 ## Helium and degrader 
@@ -584,15 +584,15 @@ When the helium was added as shown in the diagram above the average energy reach
 
 ## E = -3.0 MV/m 
 
-<img width="566" height="403" alt="image" src="https://github.com/user-attachments/assets/987409b4-39dd-43af-8d57-c794eb6cf880" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/987409b4-39dd-43af-8d57-c794eb6cf880" />
 
-<img width="591" height="407" alt="image" src="https://github.com/user-attachments/assets/7c71bd97-641c-46ed-8265-44cbed20b107" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7c71bd97-641c-46ed-8265-44cbed20b107" />
 
 ## E = -1.0 MV/m
 
-<img width="586" height="402" alt="image" src="https://github.com/user-attachments/assets/1f02ccab-9fd1-473e-808c-4b1537fd4364" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1f02ccab-9fd1-473e-808c-4b1537fd4364" />
 
-<img width="587" height="408" alt="image" src="https://github.com/user-attachments/assets/8ace1740-1606-4afa-918a-e8b6b9a3b068" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8ace1740-1606-4afa-918a-e8b6b9a3b068" />
 
 ## Run two 
 
@@ -608,16 +608,16 @@ When the helium was added as shown in the diagram above the average energy reach
 
 ## E = -3.0 MV/m and E = 24 kV/m
 
-<img width="551" height="412" alt="image" src="https://github.com/user-attachments/assets/f6e99537-509b-427e-8601-a5325f5e15f6" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f6e99537-509b-427e-8601-a5325f5e15f6" />
 
-<img width="613" height="406" alt="image" src="https://github.com/user-attachments/assets/b75c087b-ec54-41c3-9658-ac99ae188f32" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b75c087b-ec54-41c3-9658-ac99ae188f32" />
 
 
 ## E = -1.0 MV/m and E = 24 kV/m
 
-<img width="446" height="332" alt="image" src="https://github.com/user-attachments/assets/70ad2ed9-d40f-464c-bfce-8fc046380c9d" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/70ad2ed9-d40f-464c-bfce-8fc046380c9d" />
 
-<img width="516" height="333" alt="image" src="https://github.com/user-attachments/assets/2179057c-c374-4cfa-a566-86cd78fbf124" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2179057c-c374-4cfa-a566-86cd78fbf124" />
 
 
 ## With two degraders
