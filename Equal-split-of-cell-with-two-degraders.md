@@ -213,6 +213,8 @@ To see how the low energy spike seen in the distribution was distribution plotte
 
 ## With five microns of mylar in the middle 
 
+To see if can get more low energy muons increased the second degrader to five microns. 
+
 * Pressure = 5 mbar 
 * Temperature = 290 K
 * Input energy = 4 MeV monochromatic 
@@ -231,24 +233,31 @@ To see how the low energy spike seen in the distribution was distribution plotte
 
 ### Z = 520 mm (after the second degrader)
 
+From the distribution below it looks as though there are more low energy muons as the spike below 0.1 MeV is much bigger compared to when only one micron was being used. With the spike being close to 2800 with five microns but close to 600 with one micron. 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e5e29246-3e17-4799-ba9f-356d81361d48" />
 
 
 ### Z = 750 mm (middle of frictional cooling cell)
+
+Once again the distribution seems to have remained constant through the cell. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/14c907c5-0957-428d-9b81-d0925a0cbd56" />
 
 
 ### Z = 1010 mm (end of cell)
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/562600f0-748f-4bfd-ba01-4d4a7f436812" />
+Looking at the extracted values shown below can see by the end of the frictional cooling cell there is a distribution of muons between 0.3 keV and 1 keV compared to one micron the distribution seems to more symmetrical and at greater amplitudes, suggesting there are more muons in this system that reach the equilibrium energy. 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/562600f0-748f-4bfd-ba01-4d4a7f436812" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/153f04be-ea56-4c25-912e-2335c34af334" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5c7600b4-9000-4ae5-b871-9876ba5813de" />
 
 ## With three microns 
+
+To check between one micron and five microns sampled three microns to see how the distributions compared 
 
 * Pressure = 5 mbar 
 * Temperature = 290 K
@@ -264,7 +273,7 @@ To see how the low energy spike seen in the distribution was distribution plotte
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/79f8c0dd-c394-409e-91ea-d15aca7745a8)
 
-
+As expected the distributions look the same but there are less muons reaching the equilibrium energy than five microns, but more muons than when one micron was used. This suggests from the three degraders sampled thicknesses closer to five microns have a greater yield of low energy muons. 
 
 ### Z = 520 mm (after the second degrader)
 
@@ -301,7 +310,7 @@ awk '((($4**2)+($5**2)+($6**2))/(2*105.66)) >= 0.05' Z1010.txt > above_50keV_101
 
 ```
 
-Separating into files also meant that could count how many entries the files had, and so would give an indication of how many muons have this energy at the end of the cell. 
+Separating into files also meant that could count how many entries the files had, and so would give an indication of how many muons have this energy at the end of the cell. Though there may be duplicates in the file and so the number will not be exact. 
 
 | Thickness of second degrader (microns) | Energy range | Number of entries in file |
 | --------------------------------------- | ------------ | ------------------------- |
@@ -499,7 +508,15 @@ beam gaussian beamZ=-$cell_start sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.02*$
 
 ```
 
-When this beam goes through the first degrader the distribution changes, as there are more high energy muons 
+The distribution after the first degrader, shown below, seems to have changed with more muons with energies less than 1.5 MeV, this will be because there now some muons with energy less than 4 MeV. Apart from this there seems to little change the distributions compared to because, but there is a slight decrease in the number of muons that reach equilibrium energy as shown in the table. 
+
+
+| Thickness of second degrader (microns) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 1.0 | E < 1 keV | 579 |
+| 1.0 | E < 50 keV | 727 |
+| 1.0 | E > 50 keV | 6485 |
+
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/775169b6-15d3-4c2d-840f-4a8c23fb0e7a" />
 
@@ -527,11 +544,4 @@ When this beam goes through the first degrader the distribution changes, as ther
 <img width="473" height="363" alt="z_1010_below_1kev" src="https://github.com/user-attachments/assets/d2abdf4a-db71-4ce3-b296-e9ef32e51a0d" />
 
 <img width="473" height="363" alt="z_1010_below_50keV" src="https://github.com/user-attachments/assets/5d1e93de-5869-4e3a-b53b-7aeac6f18408" />
-
-
-| Thickness of second degrader (microns) | Energy range | Number of entries in file |
-| --------------------------------------- | ------------ | ------------------------- |
-| 1.0 | E < 1 keV | 579 |
-| 1.0 | E < 50 keV | 727 |
-| 1.0 | E > 50 keV | 6485 |
 
