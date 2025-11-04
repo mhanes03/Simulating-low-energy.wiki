@@ -519,11 +519,11 @@ When this beam goes through the first degrader the distribution changes, as ther
 ### Z = 1010 mm (end of cell)
 
 
-<img width="373" height="263" alt="z_1010" src="https://github.com/user-attachments/assets/59728b94-636a-403c-9657-55c7b969cfaa" />
+<img width="473" height="363" alt="z_1010" src="https://github.com/user-attachments/assets/59728b94-636a-403c-9657-55c7b969cfaa" />
 
-<img width="373" height="263" alt="z_1010_below_1kev" src="https://github.com/user-attachments/assets/d2abdf4a-db71-4ce3-b296-e9ef32e51a0d" />
+<img width="473" height="363" alt="z_1010_below_1kev" src="https://github.com/user-attachments/assets/d2abdf4a-db71-4ce3-b296-e9ef32e51a0d" />
 
-<img width="373" height="263" alt="z_1010_below_50keV" src="https://github.com/user-attachments/assets/5d1e93de-5869-4e3a-b53b-7aeac6f18408" />
+<img width="473" height="363" alt="z_1010_below_50keV" src="https://github.com/user-attachments/assets/5d1e93de-5869-4e3a-b53b-7aeac6f18408" />
 
 
 | Thickness of second degrader (microns) | Energy range | Number of entries in file |
