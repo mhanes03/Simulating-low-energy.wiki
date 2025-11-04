@@ -1,4 +1,6 @@
-# Pre moderator stage 
+# Pre-moderator stage 
+
+The aim of this section of the cooling cell is to prepare the beam for the frictional cooling section, this is because for the frictional cooling scheme to work the muons need to have kinetic energy in the region of the stopping power curve where the stopping power in helium increases as kinetic energy increases. For muons in helium this energy range is below 50 keV. 
 
 # Degraders
 
