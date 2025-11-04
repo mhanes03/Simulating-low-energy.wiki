@@ -604,7 +604,11 @@ When the helium was added as shown in the diagram above the average energy reach
 
 ## Forward and backward electric field 
 
+Have now added a forward field as shown in the diagram below as this will be the frictional cooling part of the cell, this is too see if just using the electric field if can get muons into the frictional regime. 
+
 <img width="748" height="282" alt="image" src="https://github.com/user-attachments/assets/4d432c48-448d-4552-b9c2-8fa9f377c419" />
+
+Below shows the diagram above implemented but for two different magnitudes of backwards field, -3 and -1 MV/m this is to see if can achieve any success using a lower electric field as -3 MV/m is not feasible. From the average energy plots it does not look as though the majority of muons have reached the equilibrium energy. But this is to be expected because the average before they enter the frictional regime at 500 mm is not less than 50 keV. 
 
 ## E = -3.0 MV/m and E = 24 kV/m
 
@@ -623,6 +627,11 @@ When the helium was added as shown in the diagram above the average energy reach
 ## With two degraders
 
 In an attempt to lower the energy further will now add a degrader in between the fields that will hopefully lower the energy further to reach the energy regime needed for frictional cooling. 
+
+* Pressure = 50 mbar
+* Temperature = 10 K
+* Input energy = 4 MeV 
+* Degrader one = Mylar, 0.8 mm
 
 <img width="796" height="277" alt="image" src="https://github.com/user-attachments/assets/4cbaa2e3-0f1f-4c15-9c81-e016dcce28c0" />
 
