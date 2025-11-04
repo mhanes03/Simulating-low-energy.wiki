@@ -228,22 +228,22 @@ To see how the low energy muons were distributed to check if they were reaching 
 
 ### Z = 520 mm (after the second degrader)
 
-<img width="498" height="348" alt="image" src="https://github.com/user-attachments/assets/e5e29246-3e17-4799-ba9f-356d81361d48" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e5e29246-3e17-4799-ba9f-356d81361d48" />
 
 
 ### Z = 750 mm (middle of frictional cooling cell)
 
-<img width="500" height="357" alt="image" src="https://github.com/user-attachments/assets/14c907c5-0957-428d-9b81-d0925a0cbd56" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/14c907c5-0957-428d-9b81-d0925a0cbd56" />
 
 
 ### Z = 1010 mm (end of cell)
 
-<img width="501" height="353" alt="image" src="https://github.com/user-attachments/assets/562600f0-748f-4bfd-ba01-4d4a7f436812" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/562600f0-748f-4bfd-ba01-4d4a7f436812" />
 
 
-<img width="493" height="360" alt="image" src="https://github.com/user-attachments/assets/153f04be-ea56-4c25-912e-2335c34af334" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/153f04be-ea56-4c25-912e-2335c34af334" />
 
-<img width="500" height="355" alt="image" src="https://github.com/user-attachments/assets/5c7600b4-9000-4ae5-b871-9876ba5813de" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5c7600b4-9000-4ae5-b871-9876ba5813de" />
 
 ## With three microns 
 
@@ -265,20 +265,20 @@ To see how the low energy muons were distributed to check if they were reaching 
 
 ### Z = 520 mm (after the second degrader)
 
-<img width="497" height="352" alt="image" src="https://github.com/user-attachments/assets/2f5de27e-1029-4a45-92eb-90f62fa85d3f" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2f5de27e-1029-4a45-92eb-90f62fa85d3f" />
 
 ### Z = 750 mm (middle of frictional cooling cell)
 
-<img width="506" height="350" alt="image" src="https://github.com/user-attachments/assets/925b0624-7da3-4f77-9ed3-7d7ecc116a6b" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/925b0624-7da3-4f77-9ed3-7d7ecc116a6b" />
 
 
 ### Z = 1010 mm (end of cell)
 
-<img width="500" height="348" alt="image" src="https://github.com/user-attachments/assets/ee818511-7a0b-4181-b78d-ab94b0c9d719" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ee818511-7a0b-4181-b78d-ab94b0c9d719" />
 
-<img width="492" height="360" alt="image" src="https://github.com/user-attachments/assets/20abdaf1-373d-4f2a-83cb-73e0accc4423" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/20abdaf1-373d-4f2a-83cb-73e0accc4423" />
 
-<img width="501" height="355" alt="image" src="https://github.com/user-attachments/assets/d87ab1cd-6ec1-4413-98dd-15a697a24622" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d87ab1cd-6ec1-4413-98dd-15a697a24622" />
 
 
 # Number of muons reaching equilibrium 
@@ -498,32 +498,32 @@ beam gaussian beamZ=-$cell_start sigmaX=0 sigmaY=0 meanMomentum=$P sigmaP=0.02*$
 
 When this beam goes through the first degrader the distribution changes, as there are more high energy muons 
 
-<img width="502" height="355" alt="image" src="https://github.com/user-attachments/assets/775169b6-15d3-4c2d-840f-4a8c23fb0e7a" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/775169b6-15d3-4c2d-840f-4a8c23fb0e7a" />
 
 
-<img width="393" height="263" alt="image" src="https://github.com/user-attachments/assets/3b21d918-2a72-4ba2-9d84-574756b3a102" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3b21d918-2a72-4ba2-9d84-574756b3a102" />
 
-<img width="393" height="263" alt="image" src="https://github.com/user-attachments/assets/36d8d671-03dd-4cf8-9fac-aa24d729e0ca" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/36d8d671-03dd-4cf8-9fac-aa24d729e0ca" />
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/4cc4aa60-dc08-46be-92b6-c8b44a6ab5f6)
 
 ### Z = 520 mm (after second degrader)
 
-<img width="640" height="480" alt="z_520" src="https://github.com/user-attachments/assets/2a9fbdf8-0fb6-4338-9e90-6a0586447c10" />
+<img width="373" height="263" alt="z_520" src="https://github.com/user-attachments/assets/2a9fbdf8-0fb6-4338-9e90-6a0586447c10" />
 
 ### Z = 750 mm (middle of frictional cell)
 
-<img width="640" height="480" alt="z_750" src="https://github.com/user-attachments/assets/9ffdad30-ad24-487f-a120-5a3b7d9f76e8" />
+<img width="373" height="263" alt="z_750" src="https://github.com/user-attachments/assets/9ffdad30-ad24-487f-a120-5a3b7d9f76e8" />
 
 
 ### Z = 1010 mm (end of cell)
 
 
-<img width="640" height="480" alt="z_1010" src="https://github.com/user-attachments/assets/59728b94-636a-403c-9657-55c7b969cfaa" />
+<img width="373" height="263" alt="z_1010" src="https://github.com/user-attachments/assets/59728b94-636a-403c-9657-55c7b969cfaa" />
 
-<img width="640" height="480" alt="z_1010_below_1kev" src="https://github.com/user-attachments/assets/d2abdf4a-db71-4ce3-b296-e9ef32e51a0d" />
+<img width="373" height="263" alt="z_1010_below_1kev" src="https://github.com/user-attachments/assets/d2abdf4a-db71-4ce3-b296-e9ef32e51a0d" />
 
-<img width="640" height="480" alt="z_1010_below_50keV" src="https://github.com/user-attachments/assets/5d1e93de-5869-4e3a-b53b-7aeac6f18408" />
+<img width="373" height="263" alt="z_1010_below_50keV" src="https://github.com/user-attachments/assets/5d1e93de-5869-4e3a-b53b-7aeac6f18408" />
 
 
 | Thickness of second degrader (microns) | Energy range | Number of entries in file |
