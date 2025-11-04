@@ -4,7 +4,7 @@
 
 After the initial degrader of 800 microns of mylar the distribution looked as shown below, demonstrating that from the initial monochromatic 4 MeV beam half the energy was lost to the degrader.
 
-<img width="512" height="352" alt="image" src="https://github.com/user-attachments/assets/0ae35b4d-298b-4c47-8b70-8ed8bdf8adf8" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0ae35b4d-298b-4c47-8b70-8ed8bdf8adf8" />
 
 
 <details>
@@ -190,22 +190,22 @@ Chose to see how the energy distributions looked for the end of the cell, and af
 ### Z = 520 mm (after the second degrader)
 
 
-<img width="501" height="361" alt="image" src="https://github.com/user-attachments/assets/4d504f66-5d12-4cc8-82e5-eb40b1c8d950" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4d504f66-5d12-4cc8-82e5-eb40b1c8d950" />
 
 
 ### Z = 750 mm (middle of frictional cooling cell)
 
-<img width="501" height="355" alt="image" src="https://github.com/user-attachments/assets/68e28e54-29af-4b76-bb9d-82d2901dc8b9" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/68e28e54-29af-4b76-bb9d-82d2901dc8b9" />
 
 ### Z = 1010 mm (end of cell)
 
-<img width="537" height="373" alt="image" src="https://github.com/user-attachments/assets/c0fac1b6-b37c-4623-8b74-26fa38f16fa2" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c0fac1b6-b37c-4623-8b74-26fa38f16fa2" />
 
 To see how the low energy muons were distributed to check if they were reaching close to the equilibrium plotted them separately 
 
-<img width="492" height="363" alt="image" src="https://github.com/user-attachments/assets/d65a66ba-7619-43e7-8a63-b5e148a221ff" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d65a66ba-7619-43e7-8a63-b5e148a221ff" />
 
-<img width="502" height="360" alt="image" src="https://github.com/user-attachments/assets/7de94655-c6a3-4ff1-b199-71db9b78f9be" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7de94655-c6a3-4ff1-b199-71db9b78f9be" />
 
 
 ## With five microns of mylar in the middle 
