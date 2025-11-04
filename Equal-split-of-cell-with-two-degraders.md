@@ -509,11 +509,11 @@ When this beam goes through the first degrader the distribution changes, as ther
 
 ### Z = 520 mm (after second degrader)
 
-<img width="373" height="263" alt="z_520" src="https://github.com/user-attachments/assets/2a9fbdf8-0fb6-4338-9e90-6a0586447c10" />
+<img width="473" height="363" alt="z_520" src="https://github.com/user-attachments/assets/2a9fbdf8-0fb6-4338-9e90-6a0586447c10" />
 
 ### Z = 750 mm (middle of frictional cell)
 
-<img width="373" height="263" alt="z_750" src="https://github.com/user-attachments/assets/9ffdad30-ad24-487f-a120-5a3b7d9f76e8" />
+<img width="473" height="363" alt="z_750" src="https://github.com/user-attachments/assets/9ffdad30-ad24-487f-a120-5a3b7d9f76e8" />
 
 
 ### Z = 1010 mm (end of cell)
