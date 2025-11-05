@@ -23,9 +23,9 @@ First attempted to match the areal densities of each of the degraders this was c
 
 From these results attempted to calculate the stopping powers as shown below 
 
-| Degrader | Thickness ($mm$) | Energy loss ($MeV$) | Stopping power ($MeV \ cm^2/g$) | 
-| --------------------------------------- | ------------ | ------------------------- | --------- |
-| Mylar | 0.80 | 2.8 | 25.3 |
-| Graphite | 0.50 | 2.6 | 23.0 |
-| Silver | 0.10 | 1.4 | 13.3 |
-| Tungsten | 0.057 | 1.25 | 11.7|
+| Degrader | Thickness ($mm$) | Energy loss ($MeV$) | Stopping power ($MeV \ cm^2/g$) | Mass density ($g/cm^3$)
+| --------------------------------------- | ------------ | ------------------------- | --------- | ----- |
+| Mylar | 0.80 | 2.8 | 25.3 | 1.38 |
+| Graphite | 0.50 | 2.6 | 23.0 | 2.26 |
+| Silver | 0.10 | 1.4 | 13.3 | 10.49 |
+| Tungsten | 0.057 | 1.25 | 11.7| 19.20 |
