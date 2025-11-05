@@ -1,6 +1,6 @@
 # Degraders 
 
-From the simulations done in the first pre-moderation page where the different degraders are sampled for different thicknesses (https://github.com/mhanes03/Simulating-low-energy/wiki/Pre%E2%80%90moderator-stage) noticed that the different degraders gave different energy spreads. To investigate this further plotted the energy distributions of mylar, graphite, silver and now tungsten for chosen thicknesses. The thicknesses chosen for mylar (0.8 mm), silver (0.1 mm) and graphite (0.5 mm) were because these were the largest thicknesses sampled because that kept the most muons above these the number of muons surviving began to drop. For tungsten chose to start with 0.05 mm because it has a large mass density of 19.2 $g/cm^3$ which is approximately double the mass density of silver - 10.49 $g/cm^3$ - and so decided to half the thickness used for silver. 
+From the simulations done in the first pre-moderation page where the different degraders are sampled for different thicknesses (https://github.com/mhanes03/Simulating-low-energy/wiki/Pre%E2%80%90moderator-stage) noticed that the different degraders gave different energy spreads. To investigate this further plotted the energy distributions of mylar, graphite, silver and now tungsten for chosen thicknesses. The thicknesses chosen for mylar (0.8 mm), silver (0.1 mm) and graphite (0.5 mm) were because these were the largest thicknesses sampled because that kept the most muons above these the number of muons surviving began to drop. For tungsten chose to start with 0.05 mm because it has a large mass density of $19.2 \ g/cm^3$ which is approximately double the mass density of silver - $10.49\ g/cm^3$ - and so decided to half the thickness used for silver. 
 
 This produced the distributions shown below, the distributions seem to similar for mylar and graphite with graphite being narrower and centred on a higher energy, and the for tungsten and silver they are also. This may because of the stopping powers for the materials at the initial energy of 4 MeV. 
 
@@ -29,3 +29,6 @@ From these results attempted to calculate the stopping powers as shown below
 | Graphite | 0.50 | 2.6 | 23.0 | 2.26 |
 | Silver | 0.10 | 1.4 | 13.3 | 10.49 |
 | Tungsten | 0.057 | 1.25 | 11.7| 19.20 |
+
+## Matching energy loss 
+
