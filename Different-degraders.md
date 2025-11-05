@@ -15,7 +15,17 @@ This produced the distributions shown below, the distributions seem to similar f
 
 ## Matching areal densities 
 
+First attempted to match the areal densities of each of the degraders this was calculated using $dx \times \rho$ where $dx$ was the thickness of the degrader and $\rho$ was the mass density. Wanted to match the areal densities to the density used for mylar which was 0.11 $g/cm^2$ for the degraders this was already matched for graphite and silver but for tungsten a larger thickness was needed of 0.57 mm. From the distributions shown below can see that the distributions seem to be similar for the two sets of degraders again, with mylar and graphite being similar and silver and tungsten. The distribution of tungsten for this larger thickness seems to match the silver distribution more only being slightly higher mean energy value than silver. 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1d1ffe3c-5b67-44a1-81f8-151f3212a5e8" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8543ff7f-0e4a-475a-a164-76b48874f72d" />
 
+From these results attempted to calculate the stopping powers as shown below 
+
+| Degrader | Thickness ($mm$) | Energy loss ($MeV$) | Stopping power ($MeV \ cm^2/g$) | 
+| --------------------------------------- | ------------ | ------------------------- | --------- |
+| Mylar | 0.80 | 2.8 | 25.3 |
+| Graphite | 0.50 | 2.6 | 23.0 |
+| Silver | 0.10 | 1.4 | 13.3 |
+| Tungsten | 0.057 | 1.25 | 11.7|
