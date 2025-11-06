@@ -199,7 +199,9 @@ To see the length of the bunch of muons that reach the equilibrium energy plotte
 
 ![energy_v_z_log](https://github.com/user-attachments/assets/2c68cfbe-8316-40db-acb9-ca0cdbe79057)
 
-### First 100 ns 
+### First 100 ns
+
+Below shows the same gif but for the first 100 ns of the simulation starting from 1 ns, and so it misses the muons initially entering the cell between 0 and 1 ns, will need to run the simulation again and sample timentuples from 0 and in smaller steps. 
 
 ![energy_v_z_log](https://github.com/user-attachments/assets/854bd8b5-b51b-47fe-ba1f-3aa38230f275)
 
