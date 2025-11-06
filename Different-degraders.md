@@ -48,4 +48,4 @@ To see if the distributions for silver and tungsten will remain narrower if the 
 | Tungsten | 0.11 | 0.21 | 11.7| 19.20 |
 | Tungsten | 0.1 | 0.19 | 11.7| 19.20 |
 
-
+This suggests that mylar and graphite lost more energy and had a broader energy distribution for the same areal density compared to silver and tungsten because they had approximately double the stopping power than silver and tungsten. When the energy loss was matched to the graphite and mylar shown above, and so increasing the areal density for mylar and graphite can see that the distribution lowers and broadens.
