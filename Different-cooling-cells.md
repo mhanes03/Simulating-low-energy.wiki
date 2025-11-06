@@ -205,6 +205,10 @@ Below shows the same gif but for the first 100 ns of the simulation starting fro
 
 ![energy_v_z_log](https://github.com/user-attachments/assets/854bd8b5-b51b-47fe-ba1f-3aa38230f275)
 
+### Between 100 and 200 ns
+
+![energy_v_z_log_100_to_200](https://github.com/user-attachments/assets/c52d5b9f-1a5d-4cbd-939f-260a742901f3)
+
 
 ### 10 microns 
 
