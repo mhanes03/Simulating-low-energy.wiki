@@ -193,6 +193,9 @@ The plot below corresponds to the 120 micron degrader, that was placed as the se
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8f2ff46d-336d-4e44-b15c-5d2d7f0deac2" />
 
 
+## Energy versus z as a function of time 
+
+
 ### 10 microns 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a9b9b40c-dfd0-46fc-8def-79e8ae5853f9" />
