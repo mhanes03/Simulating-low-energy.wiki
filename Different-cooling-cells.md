@@ -195,6 +195,8 @@ The plot below corresponds to the 120 micron degrader, that was placed as the se
 
 ## Energy versus z as a function of time 
 
+To see the length of the bunch of muons that reach the equilibrium energy plotted the energy versus z as a function of time, shown below for the first 1000 ns. 
+
 ![energy_v_z_log](https://github.com/user-attachments/assets/2c68cfbe-8316-40db-acb9-ca0cdbe79057)
 
 
