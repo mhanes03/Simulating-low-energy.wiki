@@ -21,7 +21,7 @@ First attempted to match the areal densities of each of the degraders this was c
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8543ff7f-0e4a-475a-a164-76b48874f72d" />
 
-From these results attempted to calculate the stopping powers as shown below 
+From these results attempted to calculate the stopping powers as shown below, using the equation $S = \frac{1}{\rho} \frac{dE}{dx}$ where $\rho$ was the mass density ($g/cm^3$), $dE$ is the energy loss (MeV) and $dx$ was the thickness used for the simulation. The energy loss was calculated by estimating the average energy after the degrader from the distributions and subtracting from the initial energy of 3.71 MeV. 
 
 | Degrader | Thickness ($mm$) | Energy loss ($MeV$) | Stopping power ($MeV \ cm^2/g$) | Mass density ($g/cm^3$)
 | --------------------------------------- | ------------ | ------------------------- | --------- | ----- |
