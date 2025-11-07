@@ -561,7 +561,7 @@ For both of the fields sampled below the number of muons remained at 10 000 and 
 
 <img width="479" height="217" alt="image" src="https://github.com/user-attachments/assets/09de6918-830d-4aea-ad33-e485064a96df" />
 
-From the plots shown below the degrader has lowered the initial average energy to approximately 1.7 MeV and so the electric fields are able to lower the average energy to a lower energy. This does mean that for E = -3.0 MV/m that some of the muons are beginning to turn around as their energy is lower but there are still approximately 9000 at 500 mm. 
+From the plots shown below the degrader has lowered the initial average energy to approximately 1.7 MeV and so the electric fields are able to lower the average energy to a lower energy. This does mean that for E = -3.0 MV/m that some of the muons are beginning to turn around as their energy is lower but there are still approximately 9000 at 500 mm. However, it suggests that only approximately 1000 muons have turned around, and so still has a 90 % efficiency. 
 
 ## E = -3.0 MV/m 
 
@@ -572,6 +572,8 @@ From the plots shown below the degrader has lowered the initial average energy t
 
 ## E = -1.0 MV/m 
 
+For the lower field though the number of muons remains relatively constant only with some lost to the degrader, this will be because unlike -3 MV/m the energy is not lowered enough. The expected amount of energy was lost, 0.5 MeV, as shown in the average energy versus z plot below. 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0c6ba3fa-4091-49a6-bc8c-266d77fe23a7" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/faece90a-cede-4cd8-95bc-4b40b0fe9792" />
@@ -581,7 +583,7 @@ From the plots shown below the degrader has lowered the initial average energy t
 
 <img width="487" height="240" alt="image" src="https://github.com/user-attachments/assets/88f00d29-6755-4f9c-b5ea-004f2961a859" />
  
-When the helium was added as shown in the diagram above the average energy reached by the end of the cell seemed to be unaffected, this suggests that the density is too low for this energy range and so will not have an appreciable impact on the energy loss of the muons. 
+This run involved adding helium to the degrader and electric field simulated above, but as shown in the average energy versus z position the average energy has not changed. This suggests that the density may be too low to have an impact of the majority of muons, instead only affecting the low energy muons, and so not changing the average much. 
 
 ## Run one 
 
@@ -604,11 +606,12 @@ When the helium was added as shown in the diagram above the average energy reach
 
 ## Run two 
 
+This run involved adding a forward field to the second half of the cell, with helium throughout, as this is needed for the frictional cooling section with the forward field. 
+
 * Pressure = 50 mbar
 * Temperature = 10 K
 * Input energy = 4 MeV 
 * Degrader = Mylar, 0.8 mm
-
 
 ## Forward and backward electric field 
 
