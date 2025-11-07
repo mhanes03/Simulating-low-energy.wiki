@@ -54,6 +54,22 @@ This suggests that mylar and graphite lost more energy and had a broader energy 
 
 ### With 3.71 MeV energy 
 
+Using the stopping powers calculated with an initial energy of 3.71 MeV for each of the degraders then attempted to match the energy loss by setting $dE$ to 2.31 MeV hoping the average energy would close to 1.4 MeV for silver and tungsten. But as shown in the distributions below the thicknesses seem to have been too large as the distributions are mostly below 1 MeV and are much lower in amplitude than graphite and mylar, suggesting most muons were lost to the degrader. 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0ff2f402-5aec-4219-819d-8ee417945632" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9c012089-df9a-4b32-a77c-492b1d82863d" />
+
+| Degrader | Thickness ($mm$) | Areal density ($g/cm^2$) | Stopping power ($MeV \ cm^2/g$) | Mass density ($g/cm^3$) |
+| --------------------------------------- | ------------ | ------------------------- | --------- | ----- |
+| Mylar | 0.80 | 0.11 | 22.7 | 1.38 |
+| Graphite | 0.50 | 0.11 | 20.4 | 2.26 |
+| Silver | 0.20 | 0.21 | 10.6| 10.49 |
+| Silver | 0.208 | 0.22 | 10.6 | 10.49 |
+| Tungsten | 0.137 | 0.26 | 8.77 | 19.20 |
+| Tungsten | 0.13 | 0.25 | 8.77 | 19.20 |
+
+
 
 ## Making stopping power curves for each material 
 
