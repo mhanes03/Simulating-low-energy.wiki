@@ -74,16 +74,13 @@ Using the stopping powers calculated with an initial energy of 3.71 MeV for each
 
 ## Thinner mylar and graphite 
 
-Wanted to see if changing the areal density of the graphite and mylar so that it was half of what silver and tungsten were if this would make the distributions narrower and in the same energy range. Chose to use areal thickness of 0.11 $g/cm^2$ for silver and tungsten and then calculate the thicknesses for mylar and graphite that correspond to half the areal thickness - 0.055 $g/cm^2$. Decided to half the areal density because the stopping power of mylar and graphite for this initial energy - 3.71 MeV - was approximately double that for silver and tungsten. These are the distributions shown below. 
+Wanted to see if changing the areal density of the graphite and mylar so that it was half of what silver and tungsten were if this would make the distributions narrower and in the same energy range. Chose to use areal thickness of 0.11 $g/cm^2$ for silver and tungsten and then calculate the thicknesses for mylar and graphite that correspond to half the areal thickness - 0.055 $g/cm^2$. Decided to half the areal density because the stopping power of mylar and graphite for this initial energy - 3.71 MeV - was approximately double that for silver and tungsten. These are the distributions shown below, and as seen the distributions are all in the same energy range between 2.25 and 3 MeV. The energy spreads for the silver and tungsten seem to be the same, approximately 0.75 MeV, but with silver being shifted to a lower energy. The same behaviour seems to be seen for graphite and mylar with approximately 0.5 MeV spread, and silver shifted to a lower energy. This suggests that matching the areal density for materials that have similar stopping powers matches the energy spread and position. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1921ff91-37fa-4412-821c-df6912bca3ce" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e64b8fef-9110-49f1-934f-4391c30c5db8" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/357cae10-f232-4cd7-9e64-e77fa76a2064" />
-
-
-
 
 
 ## Making stopping power curves for each material 
