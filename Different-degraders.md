@@ -60,14 +60,14 @@ Using the stopping powers calculated with an initial energy of 3.71 MeV for each
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9c012089-df9a-4b32-a77c-492b1d82863d" />
 
-| Degrader | Thickness ($mm$) | Areal density ($g/cm^2$) | Stopping power ($MeV \ cm^2/g$) | Mass density ($g/cm^3$) |
-| --------------------------------------- | ------------ | ------------------------- | --------- | ----- |
-| Mylar | 0.80 | 0.11 | 22.7 | 1.38 |
-| Graphite | 0.50 | 0.11 | 20.4 | 2.26 |
-| Silver | 0.20 | 0.21 | 10.6| 10.49 |
-| Silver | 0.208 | 0.22 | 10.6 | 10.49 |
-| Tungsten | 0.137 | 0.26 | 8.77 | 19.20 |
-| Tungsten | 0.13 | 0.25 | 8.77 | 19.20 |
+| Degrader | Thickness ($mm$) | Areal density ($g/cm^2$) | Stopping power ($MeV \ cm^2/g$) | Mass density ($g/cm^3$) | Number of muons |
+| --------------------------------------- | ------------ | ------------------------- | --------- | ----- | ---- |
+| Mylar | 0.80 | 0.11 | 22.7 | 1.38 | 9955 |
+| Graphite | 0.50 | 0.11 | 20.4 | 2.26 | 9986 |
+| Silver | 0.20 | 0.21 | 10.6| 10.49 | 4172 |
+| Silver | 0.208 | 0.22 | 10.6 | 10.49 | 1350 |
+| Tungsten | 0.137 | 0.26 | 8.77 | 19.20 | 633 |
+| Tungsten | 0.13 | 0.25 | 8.77 | 19.20 | 3110 |
 
 
 
