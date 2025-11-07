@@ -72,6 +72,17 @@ Using the stopping powers calculated with an initial energy of 3.71 MeV for each
 | Tungsten | 0.13 | 0.25 | 8.77 | 19.20 | 3110 |
 
 
+## Thinner mylar and graphite 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1921ff91-37fa-4412-821c-df6912bca3ce" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e64b8fef-9110-49f1-934f-4391c30c5db8" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/357cae10-f232-4cd7-9e64-e77fa76a2064" />
+
+
+
+
 
 ## Making stopping power curves for each material 
 
