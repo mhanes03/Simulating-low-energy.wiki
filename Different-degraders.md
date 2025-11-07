@@ -21,9 +21,9 @@ First attempted to match the areal densities of each of the degraders this was c
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8543ff7f-0e4a-475a-a164-76b48874f72d" />
 
-From these results attempted to calculate the stopping powers as shown below, using the equation $S = \frac{1}{\rho} \frac{dE}{dx}$ where $\rho$ was the mass density ($g/cm^3$), $dE$ is the energy loss (MeV) and $dx$ was the thickness used for the simulation. The energy loss was calculated by estimating the average energy after the degrader from the distributions and subtracting from the initial energy of 3.71 MeV. 
+From these results attempted to calculate the stopping powers as shown below, using the equation $S = \frac{1}{\rho} \frac{dE}{dx}$ where $\rho$ was the mass density ($g/cm^3$), $dE$ is the energy loss (MeV) and $dx$ was the thickness (cm) of the degrader used for the simulation. The energy loss was calculated by estimating the average energy after the degrader from the distributions and subtracting from the initial energy of 3.71 MeV. 
 
-| Degrader | Thickness ($mm$) | Energy loss ($MeV$) | Stopping power ($MeV \ cm^2/g$) | Mass density ($g/cm^3$)
+| Degrader | Thickness ($mm$) | Energy loss ($MeV$) | Stopping power ($MeV \ cm^2/g$) | Mass density ($g/cm^3$)|
 | --------------------------------------- | ------------ | ------------------------- | --------- | ----- |
 | Mylar | 0.80 | 2.51 | 22.7 | 1.38 |
 | Graphite | 0.50 | 2.31 | 20.4 | 2.26 |
@@ -31,6 +31,8 @@ From these results attempted to calculate the stopping powers as shown below, us
 | Tungsten | 0.057 | 0.96 | 8.77| 19.20 |
 
 ## Matching energy loss 
+
+Initially thought the initial energy of the beam was 4 MeV and so the calculated values for the distributions shown below were using an initial energy of 4 MeV, and so repeated this but with the correct initial energy after. 
 
 To see if the distributions for silver and tungsten will remain narrower if the energy loss was higher tried to calculate the thickness that would be needed to have the distributions centred about 1.4 MeV. This corresponds to an energy loss of 2.6 MeV and so silver and tungsten the corresponding thicknesses were 0.18 mm and 0.11 mm, this produced the first distribution shown below. From mentions of a 100 microns of tungsten being used in schemes described in sources such as [4] decided to see what energy distribution this produced, this is seen in the second energy distribution. 
 
@@ -41,14 +43,17 @@ To see if the distributions for silver and tungsten will remain narrower if the 
 
 | Degrader | Thickness ($mm$) | Areal density ($g/cm^2$) | Stopping power ($MeV \ cm^2/g$) | Mass density ($g/cm^3$)
 | --------------------------------------- | ------------ | ------------------------- | --------- | ----- |
-| Mylar | 0.80 | 0.11 | 22.7 | 1.38 |
-| Graphite | 0.50 | 0.11 | 20.4 | 2.26 |
-| Silver | 0.18 | 0.19 | 10.6 | 10.49 |
-| Silver | 0.16 | 0.17 | 10.6 | 10.49 |
-| Tungsten | 0.11 | 0.21 | 8.77| 19.20 |
-| Tungsten | 0.1 | 0.19 | 8.77| 19.20 |
+| Mylar | 0.80 | 0.11 | 25.3 | 1.38 |
+| Graphite | 0.50 | 0.11 | 23.0 | 2.26 |
+| Silver | 0.18 | 0.19 | 13.3| 10.49 |
+| Silver | 0.16 | 0.17 | 13.3 | 10.49 |
+| Tungsten | 0.11 | 0.21 | 11.7 | 19.20 |
+| Tungsten | 0.1 | 0.19 | 11.7 | 19.20 |
 
 This suggests that mylar and graphite lost more energy and had a broader energy distribution for the same areal density compared to silver and tungsten because they had approximately double the stopping power than silver and tungsten. When the energy loss was matched to the graphite and mylar shown above, and so increasing the areal density for mylar and graphite can see that the distribution lowers and broadens.
+
+### With 3.71 MeV energy 
+
 
 ## Making stopping power curves for each material 
 
