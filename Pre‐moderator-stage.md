@@ -179,6 +179,8 @@ enddo
 
 The energy versus time gifs as a function of z shown below for thicknesses 0.8, 0.9 and 1.0 mm show that as soon as the degrader is introduced an energy spread is introduced into the system. For thickness of 0.8 mm the energy spread seems to be between 2 MeV and 0.1 MeV with a few muons at a lower energy. For 0.9 mm the distribution is much larger between 2 MeV and 10 keV, though this gets more much muons to a lower energy the spread is very large, and from the percent of number of muons kept approximately half have been lost from just this degrader. Though from thickness of 1 mm can see that very few make it through, only some of the high energy muons remaining between 0.1 MeV and 1 MeV. This suggests out of the three that 0.8 mm gives a fair energy spread and crucially keeps more muons, a thickness between 0.8 mm and 0.9 mm may be better but in the interest of keeping as many muons as possible at the first degrader will pick 0.8 mm. 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c97aec5a-f31e-463c-8576-8f41e9b3a0b7" />
+
 ### Thickness = 0.8 mm
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/b58190c5-fe8e-4f11-8eee-15108868e116)
@@ -304,6 +306,9 @@ enddo
 
 Below shows the energy versus time gifs as a function of z for graphite degrader thicknesses between 0.5 mm and 0.7 mm. Compared to the mylar the energy spread for 0.5 mm is much narrower with most muons between 2 MeV and 0.6 MeV. Then compared to a higher thickness of graphite the energy spread is very large for 0.6 mm between 1 MeV and 10 keV, for 0.7 mm very few muons make it through and are at very low energies. If picking graphite 0.5 mm seems like the most suitable because it is able to decrease the average energy of the beam to 35 % of its original energy and has a narrower energy spread than 0.6 mm of graphite and 0.8 mm of mylar. 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/26c40fad-5142-4a98-90ac-22ab3b54f3cd" />
+
+
 ### Thickness = 0.5 mm
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/bb55c35e-1bb1-4930-9d0c-83d942330e2c)
@@ -424,6 +429,9 @@ enddo
 <img width="832" height="303" alt="image" src="https://github.com/user-attachments/assets/9df05a7f-d189-4606-8ac8-725413e4c4d8" />
 
 The energy versus time gifs as a function of z are shown below for thicknesses 0.1, 0.2 and 0.3 mm for silver. From these can see than 0.1 mm has a narrow energy spread between 3 MeV and 1 MeV with a few below this, but as the thickness increases the energy spread increases along with the time spread dramatically for 0.2 mm thickness, with no muons surviving past the degrader. None of the thicknesses sampled for silver seem to suitable because 0.1 mm though it has a narrow energy and time spread it does not lower the energy of the muons enough. Whereas 0.2 mm does lower the energy of the muons more the energy spread and time spread is very large, with only 40 % of the original muons surviving the degrader, and 0.3 mm is way too thick as none of the muons are able to get through. 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5a0151ee-566a-433d-a69a-d870fa0cad4f" />
+
 
 ### Thickness = 0.1 mm
 
