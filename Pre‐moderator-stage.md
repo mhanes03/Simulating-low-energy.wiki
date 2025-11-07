@@ -453,7 +453,7 @@ To slow the initial muon beam to the correct energy regime so that frictional co
 
 ## No degrader or helium 
 
-Aim was to get the muons to be at an average energy of approximately 10 keV from initial 4 MeV using only the electric field to slow them down, decided to do it in 500 mm. And so first applied an electric field strength of -3.99 MV/m and then -7.98 MV/m 
+Aim was to get the muons to be at an average energy of approximately 10 keV from initial 4 MeV using only the electric field to slow them down, decided to do it in 500 mm, because planned for the frictional section to be approximately 500 mm and the whole cell to be a metre. And so first applied an electric field strength of -3.99 MV/m, which would have been enough to do it in a metre, and then -7.98 MV/m which should do it over the 500 mm. The average energy versus z position along the cell are shown below, for both the plots the average energy is as expected. 
 
 <img width="490" height="216" alt="image" src="https://github.com/user-attachments/assets/8715f70d-181f-4872-82c4-1cf077544371" />
 
@@ -466,13 +466,13 @@ Aim was to get the muons to be at an average energy of approximately 10 keV from
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3c272421-3271-4d57-9f0f-a8e4c822d1ba" />
 
-Though this gets the muons to a correct energy scheme the muons seem to turn around and gain the energy back and exit the front of the cell as shown by the plot shown below, where the number of muons remains constant at 20 000. This suggests they have turned around because this is double the number of muons put into the simulation. 
+Though this gets the muons to a correct energy scheme the muons seem to turn around and gain the energy back and exit the front of the cell as shown by the plot shown below, where the number of muons remains constant at 20 000. This suggests they have turned around because this is double the number of muons put into the simulation. This suggests that this large of a field would not be suitable for the pre-moderator section because the muons would not make it to the frictional section, and even though they lost the energy they gain it back after turning around. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/edb8a1b8-72d7-434c-99b4-0989a8531489" />
 
 ## Lower electric fields
 
-Chose to see the energy loss for lower electric fields and so sampled between 1 MV/m and 3 MV/m in steps of 0.5 MV/m using the bash script shown below 
+Chose to see the energy loss for lower electric fields and so sampled between 1 MV/m and 3 MV/m in steps of 0.5 MV/m using the bash script shown below, as the fields used before were too high. 
 
 <details>
 
