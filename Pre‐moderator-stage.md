@@ -608,8 +608,8 @@ This run involved adding helium to the degrader and electric field simulated abo
 
 This run involved adding a forward field to the second half of the cell, with helium throughout, as this is needed for the frictional cooling section with the forward field. 
 
-* Pressure = 50 mbar
-* Temperature = 10 K
+* Pressure = 5 mbar
+* Temperature = 290 K
 * Input energy = 4 MeV 
 * Degrader = Mylar, 0.8 mm
 
@@ -639,8 +639,8 @@ Below shows the diagram above implemented but for two different magnitudes of ba
 
 In an attempt to lower the energy further will now add a degrader in between the fields that will hopefully lower the energy further to reach the energy regime needed for frictional cooling. 
 
-* Pressure = 50 mbar
-* Temperature = 10 K
+* Pressure = 5 mbar
+* Temperature = 290 K
 * Input energy = 4 MeV 
 * Degrader one = Mylar, 0.8 mm
 
