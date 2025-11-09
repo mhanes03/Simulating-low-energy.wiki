@@ -177,9 +177,11 @@ enddo
 
 <img width="804" height="295" alt="image" src="https://github.com/user-attachments/assets/27cd6a51-d2c3-4a5c-90e7-87d43164da84" />
 
-The energy versus time gifs as a function of z shown below for thicknesses 0.8, 0.9 and 1.0 mm show that as soon as the degrader is introduced an energy spread is introduced into the system. For thickness of 0.8 mm the energy spread seems to be between 2 MeV and 0.1 MeV with a few muons at a lower energy. For 0.9 mm the distribution is much larger between 2 MeV and 10 keV, though this gets more much muons to a lower energy the spread is very large, and from the percent of number of muons kept approximately half have been lost from just this degrader. Though from thickness of 1 mm can see that very few make it through, only some of the high energy muons remaining between 0.1 MeV and 1 MeV. This suggests out of the three that 0.8 mm gives a fair energy spread and crucially keeps more muons, a thickness between 0.8 mm and 0.9 mm may be better but in the interest of keeping as many muons as possible at the first degrader will pick 0.8 mm. 
+The distributions shown below are for the thicknesses 0.7, 0.8 and 0.9 mm to show that as the thickness was increased the distribution energy spread increased and moved further left. The lowest energy spread was for 0.7 mm, between 1 MeV and 2 MeV centred on 1.6 MeV and so in the interest of keeping a narrower energy spread 0.7 mm may be better than 0.8 mm because they have the same efficiency. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c97aec5a-f31e-463c-8576-8f41e9b3a0b7" />
+
+Below are the energy versus time gifs as a function of z for thicknesses 0.8, 0.9, and 1.0 mm to demonstrate that when a degrader was used an energy spread was introduced into the system. The largest spread was for a thickness of 0.9 mm between just above 1 MeV to 10 keV with the smallest spread being for 1.0 mm due to less muons making it through the degrader (less than 10 %). This suggests that the thickness should not be increased above 0.9 mm for this energy as the muons struggle to make it through. For a thickness of 0.8 mm the spread was between 0.1 MeV and 1.75 MeV. In the interest of keeping as many muons as possible 0.8 mm is the best out of these three thicknesses, because only half make it through for 0.9 mm and less than 10 % for 1 mm, and it lowers the energy to an average value of 1.2 MeV. 
 
 ### Thickness = 0.8 mm
 
