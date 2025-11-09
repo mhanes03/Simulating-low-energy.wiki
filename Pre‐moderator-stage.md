@@ -306,9 +306,11 @@ enddo
 
 <img width="824" height="303" alt="image" src="https://github.com/user-attachments/assets/9ad84c23-adcc-4820-a0bd-771994e57978" />
 
-Below shows the energy versus time gifs as a function of z for graphite degrader thicknesses between 0.5 mm and 0.7 mm. Compared to the mylar the energy spread for 0.5 mm is much narrower with most muons between 2 MeV and 0.6 MeV. Then compared to a higher thickness of graphite the energy spread is very large for 0.6 mm between 1 MeV and 10 keV, for 0.7 mm very few muons make it through and are at very low energies. If picking graphite 0.5 mm seems like the most suitable because it is able to decrease the average energy of the beam to 35 % of its original energy and has a narrower energy spread than 0.6 mm of graphite and 0.8 mm of mylar. 
+Below are the distributions for between 0.4 mm and 0.6 mm to show how the energy spread changes as the thickness of the degrader was increased. The narrowest energy distribution being for 0.4 mm between 1.4 MeV and 2.4 MeV, compared to 0.5 mm which was 0.6 MeV up to 1.9 MeV. Though 0.4 mm gave a narrower spread it may not be the most suitable because the average energy is still quite high at 2 MeV, and the energy spread is not significantly lower. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6096e66c-6e11-4273-a9fc-8e8a9e82d920" />
+
+Below shows the energy versus time gifs as a function of z for graphite degrader thicknesses between 0.5 mm and 0.7 mm. Compared to the mylar the energy spread for 0.5 mm is much narrower with most muons between 2 MeV and 0.6 MeV. Then compared to a higher thickness of graphite the energy spread is very large for 0.6 mm between 1 MeV and 10 keV, for 0.7 mm very few muons make it through and are at very low energies. If picking graphite 0.5 mm seems like the most suitable because it is able to decrease the average energy of the beam to 35 % of its original energy and has a narrower energy spread than 0.6 mm of graphite and 0.8 mm of mylar. 
 
 
 ### Thickness = 0.5 mm
