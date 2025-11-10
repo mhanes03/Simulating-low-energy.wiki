@@ -598,6 +598,8 @@ This run involved adding helium to the degrader and electric field simulated abo
 * Input energy = 4 MeV 
 * Degrader = Mylar, 0.8 mm
 
+From the plots below for both -3 MV/m and -1 MV/m can see that the helium added hasn't had an impact on the average as these are showing the same results as the vacuum above. This suggests that the helium is too low a density to lose energy. 
+
 ## E = -3.0 MV/m 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/987409b4-39dd-43af-8d57-c794eb6cf880" />
@@ -612,7 +614,7 @@ This run involved adding helium to the degrader and electric field simulated abo
 
 ## Run two 
 
-This run involved adding a forward field to the second half of the cell, with helium throughout, as this is needed for the frictional cooling section with the forward field. 
+This run involved adding a forward field to the second half of the cell, with helium throughout, as this is needed for the frictional cooling section with the forward field. This was to see how effective the two cells would be with just a degrader at the start and a negative electric field. To assess this 
 
 * Pressure = 5 mbar
 * Temperature = 290 K
@@ -628,6 +630,7 @@ Have now added a forward field as shown in the diagram below as this will be the
 Below shows the diagram above implemented but for two different magnitudes of backwards field, -3 and -1 MV/m this is to see if can achieve any success using a lower electric field as -3 MV/m is not feasible. From the average energy plots it does not look as though the majority of muons have reached the equilibrium energy. But this is to be expected because the average before they enter the frictional regime at 500 mm is not less than 50 keV. 
 
 ## E = -3.0 MV/m and E = 24 kV/m
+
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f6e99537-509b-427e-8601-a5325f5e15f6" />
 
