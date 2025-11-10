@@ -663,7 +663,7 @@ After sorting the entries of the zntuples using the bash script below, was able 
 
 ### Impact of the E-fields
 
-The distributions below 
+The distributions below show first the impact of the -3 MV/m field over the first half the cell, showing how the electric field shifts the distribution to a lower average energy and decreases the energy spread that was introduced by the initial degrader. As the spread after the degrader at z = 10 mm was just over 1 MeV but decreases a little bit to just below 0.75 MeV. The next distribution across shows the impact of the frictional cooling, so the positive field 24 kV/m, from this can see that the distribution doesn't change much except there is a slight shift to a lower average and the bars below 0.1 MeV seem to have increased in amplitude slightly. The last two distributions first show all the muons with less than or equal to 1 keV of energy at 520 mm (start of frictional cooling cell) and 1010 mm (end of frictional cooling cell), the change in these distributions highlights the increase in the number of muons within this energy range, most being between 0.4 MeV and 0.9 MeV. The last distribution shows all the muons with less than or equal to 50 keV which is the energy below which the muons could reach equilibrium energy, it is clear that as the cell continues more are able to fall down to a lower energy shown by the spike below 5 keV. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/068720d7-f8d8-40b9-8155-c49cf5ad9c05" />
 
