@@ -880,8 +880,30 @@ enddo
 
 <img width="396" height="267" alt="image" src="https://github.com/user-attachments/assets/eb17733e-66ac-4805-939e-f8ed96565c65" />
 
+| Thickness of second degrader (microns) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 0.001 | E < 1 keV | 0 |
+|0.001 | E < 50 keV | 249 |
+| 0.001 | E > 50 keV | 7925 |
+
+at z = 520 mm 
+
+| Thickness of second degrader (microns) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 0.001 | E < 1 keV | 5 |
+|0.001 | E < 50 keV | 321 |
+| 0.001 | E > 50 keV | 7880 |
 
 
+### Impact of E-fields and one micron degrader placed at 510 mm 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/43176a95-03b7-43a6-9b8d-c4bc9916129a" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f27ac1f4-cef1-470d-8ec0-5daf6bda4b4c" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/22cc70aa-1389-4aa0-8680-fd050153d76b" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/317d1c9c-2275-49a4-8304-325fb025c1f0" />
 
 
 ## Run two 
