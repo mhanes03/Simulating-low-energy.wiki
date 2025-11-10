@@ -631,6 +631,12 @@ Below shows the diagram above implemented but for two different magnitudes of ba
 
 ## E = -3.0 MV/m and E = 24 kV/m
 
+| Thickness of first degrader (microns) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 0.8 | E < 1 keV | 105 |
+|0.8 | E < 50 keV | 355 |
+| 0.8 | E > 50 keV | 8062 |
+
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f6e99537-509b-427e-8601-a5325f5e15f6" />
 
