@@ -1098,7 +1098,8 @@ To check whether a smaller thickness would be better chose to do five microns be
 
 <img width="366" height="267" alt="image" src="https://github.com/user-attachments/assets/5a5fa2a5-25b9-4a2d-b74e-ac90b160c785" />
 
-<img width="366" height="267" alt="image" src="https://github.com/user-attachments/assets/9b1e56ac-5ffa-4a4c-8357-04873dcd9d84" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cab3c9aa-e8b0-4115-8d94-01ffd7c3b5ed" />
+
 
 This did not increase the number of muons that were able to get to less than 1 keV, but looking at how the field was defined there is a negative field over the degrader into the frictional section, and so muons may be losing more energy from this field and not being able to make it through. And so will run again but with a positive field over the degrader. 
 
