@@ -685,6 +685,14 @@ The distributions below show first the impact of the -3 MV/m field over the firs
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2179057c-c374-4cfa-a566-86cd78fbf124" />
 
 
+### Impact of electric fields
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e843dea3-b56f-4373-a008-a0b718471fcc" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1f9b75f2-0a88-4070-90fb-78d3c807144a" />
+
+
+
 ## With two degraders
 
 In an attempt to lower the energy further will now add a degrader in between the fields that will hopefully lower the energy further to reach the energy regime needed for frictional cooling. 
