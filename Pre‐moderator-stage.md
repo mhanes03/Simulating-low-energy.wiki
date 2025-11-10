@@ -644,6 +644,8 @@ Below shows the diagram above implemented but for two different magnitudes of ba
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/2acf578a-7cca-49fa-9c26-6ba3c6547803)
 
+![energy_v_time_log_coded](https://github.com/user-attachments/assets/f6052c71-5c88-4de5-a67e-2c7a6706cec6)
+
 
 ## E = -1.0 MV/m and E = 24 kV/m
 
