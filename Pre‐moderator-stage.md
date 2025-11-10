@@ -1072,6 +1072,10 @@ enddo
 
 <img width="398" height="292" alt="image" src="https://github.com/user-attachments/assets/adece061-7132-4ea4-8e49-8ae9ddb77b65" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/0c39ba34-c5c0-4983-860b-91f4053a178a)
+
+![energy_v_time_log_coded](https://github.com/user-attachments/assets/ef376657-fba9-4040-b4be-75b329af5296)
+
 
 ### Impact of e-field and 10 micron degrader
 
