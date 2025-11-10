@@ -1156,6 +1156,29 @@ Saw that the backwards E field was acting while the muons were going through the
 
 <img width="370" height="265" alt="image" src="https://github.com/user-attachments/assets/3237dcf1-97a3-4d75-acf7-7f5d506b92c6" />
 
+## At z = 520 mm 
+
+| Thickness of second degrader (microns) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 0.001 | E < 1 keV | 588 |
+|0.001 | E < 50 keV | 775 |
+| 0.001 | E > 50 keV | 6554 |
+
+## At z = 770 mm 
+
+| Thickness of second degrader (microns) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 0.001 | E < 1 keV | 607 |
+|0.001 | E < 50 keV | 764 |
+| 0.001 | E > 50 keV | 6523 |
+
+## At z = 1010 mm 
+
+| Thickness of second degrader (microns) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 0.001 | E < 1 keV | 579 |
+|0.001 | E < 50 keV | 727 |
+| 0.001 | E > 50 keV | 6485  |
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/e203981c-833a-493e-830c-149eb91b2cda)
 
