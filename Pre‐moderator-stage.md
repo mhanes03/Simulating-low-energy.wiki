@@ -657,7 +657,11 @@ After sorting the entries of the zntuples using the bash script below, was able 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b75c087b-ec54-41c3-9658-ac99ae188f32" />
 
+The gifs below demonstrate how some muons are able to reach the equilibrium energy which is approximately 0.9 MeV, shown by the clump of muons that form after 510 mm below 1 keV. 
+
 ![energy_v_time_log](https://github.com/user-attachments/assets/2acf578a-7cca-49fa-9c26-6ba3c6547803)
+
+This gif below was used to see how many muons are going in the opposite direction and where in the cell this happens the most, and as shown below it is within the large negative e-field that muons start to turn around. However, once in the frictional cooling section of the cell there are very few muons moving backwards. 
 
 ![energy_v_time_log_coded](https://github.com/user-attachments/assets/f6052c71-5c88-4de5-a67e-2c7a6706cec6)
 
