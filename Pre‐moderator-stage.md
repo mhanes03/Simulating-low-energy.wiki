@@ -680,15 +680,21 @@ The distributions below show first the impact of the -3 MV/m field over the firs
 
 ## E = -1.0 MV/m and E = 24 kV/m
 
+From the average plots can see that the average energy was not lowered as much as -3 MV/m as expected, though from the number of muons plot it is suggested that less muons didn't turn around.
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/70ad2ed9-d40f-464c-bfce-8fc046380c9d" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2179057c-c374-4cfa-a566-86cd78fbf124" />
+
+The gifs below demonstrate that no muons were able to lose enough energy to enter the frictional cooling regime, as they were not low enough in energy instead they just went through the cell unaffected. 
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/d7433c5e-0bb6-41d5-888c-1cf24987c573)
 
 ![energy_v_time_log_coded](https://github.com/user-attachments/assets/37f0a091-fbf8-4a01-9176-25460e6b1af6)
 
 ### Impact of electric fields
+
+The distributions shown below further illustrate that the first section of the whole cell had an impact shifting the distribution to a lower average value but the frictional cooling section had no impact on the muons and they went through the cell mostly unaffected. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e843dea3-b56f-4373-a008-a0b718471fcc" />
 
