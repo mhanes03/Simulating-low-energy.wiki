@@ -1156,6 +1156,17 @@ Saw that the backwards E field was acting while the muons were going through the
 
 <img width="370" height="265" alt="image" src="https://github.com/user-attachments/assets/3237dcf1-97a3-4d75-acf7-7f5d506b92c6" />
 
+
+### Distributions over the cell 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/dea7a3a4-5457-46dc-b55a-f2e0abe8bfc4" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/69915216-5010-4061-95fe-c946d01f4947" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/aad044ef-c168-4f15-a1e0-bd093d9568e8" />
+
+
+
 ## At z = 520 mm 
 
 | Thickness of second degrader (microns) | Energy range | Number of entries in file |
