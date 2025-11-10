@@ -880,6 +880,8 @@ enddo
 
 <img width="396" height="267" alt="image" src="https://github.com/user-attachments/assets/eb17733e-66ac-4805-939e-f8ed96565c65" />
 
+After separating the muons by energy can see that the introduction of the one micron degrader has stopped the muons that were previously reaching below 1 keV, this suggests to capture more muons will need a thicker degrader that can slow more of the high energy muons to below 50 keV so they can be captured. 
+
 | Thickness of second degrader (microns) | Energy range | Number of entries in file |
 | --------------------------------------- | ------------ | ------------------------- |
 | 0.001 | E < 1 keV | 0 |
@@ -1069,6 +1071,15 @@ enddo
 <img width="398" height="292" alt="image" src="https://github.com/user-attachments/assets/3ae70098-88c6-4af7-a8a4-2678c255e383" />
 
 <img width="398" height="292" alt="image" src="https://github.com/user-attachments/assets/adece061-7132-4ea4-8e49-8ae9ddb77b65" />
+
+
+### Impact of e-field and 10 micron degrader
+
+
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/02c854f9-d3ae-45a6-b5c9-32fac5cee668" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/37c8a2e9-6cc5-455c-beaf-a8ff09ca5b7a" />
 
 
 ## Run three 
