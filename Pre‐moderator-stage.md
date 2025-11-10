@@ -1075,7 +1075,9 @@ enddo
 
 ### Impact of e-field and 10 micron degrader
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d5e8930c-aa1f-465c-a266-2830843ced6e" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/95c2ccb1-4eaa-47d4-b46e-23fb87bb55f9" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/02c854f9-d3ae-45a6-b5c9-32fac5cee668" />
 
