@@ -631,7 +631,7 @@ Below shows the diagram above implemented but for two different magnitudes of ba
 
 ## E = -3.0 MV/m and E = 24 kV/m
 
-After sorting the entries of the zntuples using the bash script below, was able to see how many muons had made it to each energy range shown in the table below. The data in the table was taken from the 1010 mm zntuple as this was the end of the forward field section and from this can see that 105 muons were able to make it an energy less than 1 keV, with nearly three times the number of muons being less than 50 keV and so could have been able to reach equilibrium. 
+After sorting the entries of the zntuples using the bash script below, was able to see how many muons had made it to each energy range. The data in the table was taken from the 1010 mm zntuple as this was the end of the frictional cooling section of the cell and from this can see that 105 muons were able to make it an energy less than 1 keV, with over three times the number of muons being less than 50 keV and so could have been able to reach equilibrium. 
 
 <details>
 
@@ -663,11 +663,15 @@ After sorting the entries of the zntuples using the bash script below, was able 
 
 ### Impact of the E-fields
 
+The distributions below 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/068720d7-f8d8-40b9-8155-c49cf5ad9c05" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bea6806d-5a57-4fd1-a9f0-2cd5591f4f5f" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d04aa463-98dd-48f9-9985-f1fa4e7a71eb" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4739d261-39cd-4dea-9f97-bd2453adedbc" />
 
 
 ## E = -1.0 MV/m and E = 24 kV/m
