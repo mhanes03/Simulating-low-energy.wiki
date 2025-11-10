@@ -912,6 +912,8 @@ at z = 520 mm
 
 * Degrader two = 10 microns 
 
+This shows the results for 10 microns between the two cells, from these can see that very few muons are able to make it below 1 keV to the end of the cell at 1010 mm, there are some in the energy versus time gif that seem to be able to reach it but they stop before 1010 mm instead there seems to be a group that are just above 1 keV. This suggests this degrader is too thick, or that the frictional cell should start sooner. 
+
 <details>
 
 <summary>input.g4bl</summary>
@@ -1077,7 +1079,7 @@ enddo
 ![energy_v_time_log_coded](https://github.com/user-attachments/assets/ef376657-fba9-4040-b4be-75b329af5296)
 
 
-### Impact of e-field and 10 micron degrader
+### Impact of E-field and 10 micron degrader
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d5e8930c-aa1f-465c-a266-2830843ced6e" />
 
@@ -1090,12 +1092,15 @@ enddo
 
 ## Run three 
 
+To check whether a smaller thickness would be better chose to do five microns between the two cells to see if the number of muons at the equilibrium energy increased. 
+
 * Degrader two = 5 microns 
 
 <img width="366" height="267" alt="image" src="https://github.com/user-attachments/assets/5a5fa2a5-25b9-4a2d-b74e-ac90b160c785" />
 
 <img width="366" height="267" alt="image" src="https://github.com/user-attachments/assets/9b1e56ac-5ffa-4a4c-8357-04873dcd9d84" />
 
+This did not increase the number of muons that were able to get to less than 1 keV, but looking at how the field was defined there is a negative field over the degrader into the frictional section, and so muons may be losing more energy from this field and not being able to make it through. And so will run again but with a positive field over the degrader. 
 
 ## Run four
 
@@ -1106,6 +1111,15 @@ Saw that the backwards E field was acting while the muons were going through the
 <img width="370" height="262" alt="image" src="https://github.com/user-attachments/assets/53aedb33-148a-4a4c-a465-30416209f371" />
 
 <img width="370" height="262" alt="image" src="https://github.com/user-attachments/assets/5c39f619-34a6-4088-ade3-8e87dc9f775b" />
+
+
+### Distributions over the cell
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/20ff6181-e842-456f-a812-ef854d79a020" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e4df51cc-3e57-4546-b4a1-6b0ae26816d3" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/446ef9ac-dc40-489c-af56-7a432bc057fb" />
 
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/e2055ae2-9dd6-4faa-a363-7c036cc2520a)
