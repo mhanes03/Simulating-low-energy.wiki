@@ -684,6 +684,9 @@ The distributions below show first the impact of the -3 MV/m field over the firs
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2179057c-c374-4cfa-a566-86cd78fbf124" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/d7433c5e-0bb6-41d5-888c-1cf24987c573)
+
+![energy_v_time_log_coded](https://github.com/user-attachments/assets/37f0a091-fbf8-4a01-9176-25460e6b1af6)
 
 ### Impact of electric fields
 
