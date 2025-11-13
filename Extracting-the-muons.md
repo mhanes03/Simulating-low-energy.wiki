@@ -644,3 +644,15 @@ place E_extract z=270
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/358563b1-c633-4631-bd14-5ccac15a4618)
 
 
+## Run six
+
+Chose to look at the way that it was implemented in cooling.g4bl by Chris and ran the simulation with the field implemented as shown below. 
+
+```
+param -unset extraction_e_field=0.126
+
+fieldexpr E_extract length=$cell_length*0.1 radius=$cell_radius Ez=$extraction_e_field time=t tmin=0 tmax=1 timeOffset=40
+
+place E_extract z=270
+```
+
