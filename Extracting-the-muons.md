@@ -197,6 +197,11 @@ enddo
 
 </details>
 
+![energy_v_time_log](https://github.com/user-attachments/assets/18c67de9-7930-407e-8fe4-98eaf86f40f5)
+![energy_v_z_log](https://github.com/user-attachments/assets/a10e2337-64c5-43ad-8e07-2ce46bd96868)
+
+
+
 
 ## Run two 
 
@@ -395,6 +400,9 @@ enddo
 
 
 </details>
+
+![energy_v_z_log](https://github.com/user-attachments/assets/93e4ac0d-6f4c-4dca-8ce3-56de98ef3b2e)
+![energy_v_time_log](https://github.com/user-attachments/assets/17cc5e12-2fb7-486b-b81e-003f94ab2bab)
 
 
 
@@ -600,6 +608,10 @@ enddo
 </details>
 
 
+![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/e920a56c-035b-466c-afa2-dd7bbccd7145)
+![energy_v_time_log](https://github.com/user-attachments/assets/d1597fce-566a-4ba1-a9b5-998d246434ef)
+
+
 
 ## Run four 
 
@@ -611,6 +623,10 @@ fieldexpr E_extract length=$cell_length*0.1 radius=$cell_radius Ez=$extraction_e
 
 place E_extract z=270
 ```
+![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/3c9ddd58-28a8-45fc-ae29-086e7fc1916f)
+![energy_v_time_log](https://github.com/user-attachments/assets/847799a7-f6d8-4ddf-9da4-2b2b42ea2559)
+
+
 
 ## Run five
 
@@ -624,3 +640,7 @@ fieldexpr E_extract length=$cell_length*0.1 radius=$cell_radius Ez=$extraction_e
 place E_extract z=270
 
 ```
+![energy_v_time_log](https://github.com/user-attachments/assets/bf5c3bc8-2d10-4843-8197-3781188fe5a1)
+![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/358563b1-c633-4631-bd14-5ccac15a4618)
+
+
