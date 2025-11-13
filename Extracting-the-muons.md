@@ -655,4 +655,7 @@ fieldexpr E_extract length=$cell_length*0.1 radius=$cell_radius Ez=$extraction_e
 
 place E_extract z=270
 ```
+![energy_v_time_log](https://github.com/user-attachments/assets/97e09955-dec0-4b01-8d96-3a59998e34bd)
+![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/56c48e09-36a3-443b-a087-c5426e3dc85e)
+
 
