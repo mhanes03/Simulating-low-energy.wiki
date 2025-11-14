@@ -646,7 +646,7 @@ place E_extract z=270
 
 ## Run six
 
-Chose to look at the way that it was implemented in cooling.g4bl by Chris and ran the simulation with the field implemented as shown below. 
+Chose to look at the way that it was implemented in cooling.g4bl by Chris and ran the simulation with the field implemented as shown below. From the gifs it looks like the field is now turning on after 40 ns, the energy versus z plots show that the 
 
 ```
 param -unset extraction_e_field=0.126
@@ -657,5 +657,7 @@ place E_extract z=270
 ```
 ![energy_v_time_log](https://github.com/user-attachments/assets/97e09955-dec0-4b01-8d96-3a59998e34bd)
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/56c48e09-36a3-443b-a087-c5426e3dc85e)
+
+## Run seven 
 
 
