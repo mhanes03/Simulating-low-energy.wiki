@@ -38,4 +38,4 @@
 
 * [References](https://github.com/mhanes03/Simulating-low-energy/wiki/References)
 
-*[Extraction](https://github.com/mhanes03/Simulating-low-energy/wiki/Extracting-the-muons)
+* [Extraction](https://github.com/mhanes03/Simulating-low-energy/wiki/Extracting-the-muons)
