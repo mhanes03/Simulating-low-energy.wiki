@@ -645,7 +645,7 @@ place E_extract z=270
 
 ## Run six
 
-Chose to look at the way that it was implemented in cooling.g4bl by Chris and ran the simulation with the field implemented as shown below. From the gifs it looks like the field is now turning on after 40 ns, the energy versus z plots show that the 
+Chose to look at the way that it was implemented in cooling.g4bl by Chris and ran the simulation with the field implemented as shown below. From the gifs it looks like the field is now turning on after 40 ns, because the gifs look like they did before the extraction field was added before 40 ns. The muons enter vacuum without any field applied after 320 mm and so seem to carry on at the energy they reach by the end of the extraction field which is between 4 keV and 900 eV. To get them to a transport energy of 15 keV, will try extending the field over the vacuum section, and will need to add a more realistic ramp up of 10 ns instead of 1 ns. 
 
 ```
 param -unset extraction_e_field=0.126
@@ -659,7 +659,9 @@ place E_extract z=270
 
 ## Run seven 
 
-Extended the electric field over the whole 300 mm, with only helium in the first 100 mm after the pre-moderation section
+<img width="1068" height="240" alt="image" src="https://github.com/user-attachments/assets/bd0349d9-8d6a-446d-9d6f-30f3749f3ad5" />
+
+Extended the electric field over the whole 300 mm, with only helium in the first 100 mm after the pre-moderation section, and then 200 mm of the field and vacuum as indicated by the diagram above. The extraction field is set to 150 kV/m with a 1 ns ramp up. From the energy versus time gif it is clear to see there is a separation between the higher energy muons that were close to 1 keV in the frictional cooling section and the ones that were a few 100 keV. The time spread seems to remain constant once the muons reach the vacuum part of the cell staying at approximately 300 ns. But looking at the energy versus z gif can see that the z spread increases with time, but can also see the separation between the low energy muons and the higher energy ones, suggesting that it is more difficult to extract muons below 200 eV. 
 
 ```
 fieldexpr E_extract length=$cell_length*0.1 radius=$cell_radius Ez=$extraction_e_field time=t tmin=0 tmax=1 timeOffset=40
@@ -671,6 +673,9 @@ fieldexpr E_extract_2 length=$cell_length*0.2 radius=$cell_radius Ez=$extraction
 ![energy_v_time_log](https://github.com/user-attachments/assets/d6671da7-ed05-4fca-b4a6-9a0689a7a534)
 
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/5a065ea1-120a-4db2-a5c9-da45dde433a9)
+
+
+## Run eight 
 
 
 
