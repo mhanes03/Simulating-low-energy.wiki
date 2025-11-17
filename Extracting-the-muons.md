@@ -618,7 +618,6 @@ enddo
 Realised that the electric field is not actually timed but is just on from the start and so have tried to define the electric field as below. But with the field set to 0.126 MV/m it is producing a field of 5.064 MV/m. 
 
 ```
-
 fieldexpr E_extract length=$cell_length*0.1 radius=$cell_radius Ez=$extraction_e_field time=t tmin=40 tmax=1e9 timeOffset=2000
 
 place E_extract z=270
@@ -659,5 +658,16 @@ place E_extract z=270
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/56c48e09-36a3-443b-a087-c5426e3dc85e)
 
 ## Run seven 
+
+Extended the electric field over the whole 300 mm, with only helium in the first 100 mm after the pre-moderation section
+
+```
+fieldexpr E_extract length=$cell_length*0.1 radius=$cell_radius Ez=$extraction_e_field time=t tmin=0 tmax=1 timeOffset=40
+
+fieldexpr E_extract_2 length=$cell_length*0.2 radius=$cell_radius Ez=$extraction_e_field_full time=t tmin=0 tmax=1 timeOffset=40
+
+```
+
+
 
 
