@@ -282,21 +282,75 @@ The table below shows the time spread for each of the z position to see if the t
 
 ## t = 80 ns 
 
+| z (mm) | Time spread (ns) |
+| -------------- | ------------ |
+| 320 |  | 
+| 420 |  | 
+| 520 | | 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f123cb74-a44a-4d94-b52c-51490cbbbd3f" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b6e6bfaf-e552-4f81-b346-016d468ebf62" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4de5cb51-1983-4ca1-a619-413e4f1895f7" />
+
+
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/fcc76a70-142d-4e95-8afa-ca3acf31e61e)
 ![energy_v_time_log](https://github.com/user-attachments/assets/32476cf3-532e-439c-a060-75f38a082702)
 
 
 ## t = 100 ns
+
+| z (mm) | Time spread (ns) |
+| -------------- | ------------ |
+| 320 |  | 
+| 420 |  | 
+| 520 | | 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8d6d450c-e17e-4685-8d2d-351394be05d9" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3d3368de-97e4-4e5f-8f9d-9633286d71e1" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a72a3b3e-a675-4c0a-a57e-fc9ee3dda79d" />
+
+
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/c3ffa66e-69c8-4215-a0be-159513130b43)
 ![energy_v_time_log](https://github.com/user-attachments/assets/cdba3eca-6236-4c1b-8464-8d4f44f4b1cc)
 
 ## t = 120 ns 
+
+| z (mm) | Time spread (ns) |
+| -------------- | ------------ |
+| 320 |  | 
+| 420 |  | 
+| 520 | | 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3b569aec-7552-4d83-a64b-ba034c49f74b" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8b8eedfe-e6ff-428a-a939-034e4974436d" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/536f9852-859e-428f-a3a1-c7406742cd32" />
+
 
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/ebb2599a-0920-4ff7-889c-667d64e44bc7)
 ![energy_v_time_log](https://github.com/user-attachments/assets/5be04ccb-0086-48f6-a386-8bdeb0bfe4d7)
 
 
 ## t = 200 ns 
+
+| z (mm) | Time spread (ns) |
+| -------------- | ------------ |
+| 320 |  | 
+| 420 |  | 
+| 520 | | 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8f1f8513-ac1a-4aef-b7f9-c3420bf79b69" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c53114b1-74d4-4fce-b864-205599cbe710" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ab663cc3-6549-422f-be55-571aa4f5bcc8" />
+
+
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/9d0e9c0e-47f2-467b-a9c5-f9bb9215972f)
 ![energy_v_time_log](https://github.com/user-attachments/assets/079be062-3f7e-456c-9e28-9cd003e08596)
 
