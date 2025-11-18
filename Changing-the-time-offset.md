@@ -243,11 +243,39 @@ enddo
 
 ## t = 40 ns 
 
+The table below shows the time spread for each of the z position to see if the time spread will change depending on when the extraction electric field was turned on. The stills from the energy versus time gif for each corresponding position are shown below. 
+
+| z (mm) | Time spread (ns) |
+| -------------- | ------------ |
+| 320 | 200 | 
+| 420 | 200 | 
+| 520 | 200 | 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e4f69cc3-83d8-4854-a495-852572e4cc15" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d5a2687a-1784-4e5c-9cbe-1e3f19b09a99" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2b657ecf-bd61-4417-a3aa-a199cc80178f" />
+
+
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/1c03e74a-3d9c-479e-8673-f71a96f57a83)
 ![energy_v_time_log](https://github.com/user-attachments/assets/6b83cff0-82c3-4c40-81d0-1f78c82dd075)
 
 
 ## t = 60 ns 
+
+| z (mm) | Time spread (ns) |
+| -------------- | ------------ |
+| 320 |  | 
+| 420 |  | 
+| 520 | | 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b85b157a-3d40-439d-9748-bed451852a21" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/227ad648-dfb7-4ffb-9eb6-6beb7cf8f5c8" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8912018c-2435-4a86-ad4d-41ccd5a5a30a" />
+
 
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/e94e3629-792e-475c-a308-d72ecdf59950)
 ![energy_v_time_log](https://github.com/user-attachments/assets/b7b77f6a-7764-4aeb-9201-2312763f6be9)
