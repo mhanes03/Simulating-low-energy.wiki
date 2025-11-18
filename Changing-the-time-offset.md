@@ -4,6 +4,242 @@ Wanted to see how changing the time offset of when the field was turned on chang
 
 Used the bash script shown below 
 
+<details>
+
+<summary>change_time.sh</summary>
+
+
+```bash
+
+time="40 60 80 100 120 200"
+
+for starts in $time
+do 
+
+   mkdir $starts
+
+   cp input.g4bl ./$starts
+   
+   cd $starts
+
+    # prints which thickness the simulation is being run with 
+   echo "Running simulation start time = "$starts
+
+   # runs simulation in the correct thickness directory
+   apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 input.g4bl start_time=$starts > g4_out
+
+   mkdir zntuples
+   mv Z* ./zntuples
+
+   # move to previous directory   
+   cd ..
+
+done 
+
+```
+
+
+</details>
+
+
+<details>
+
+<summary>input.g4bl</summary>
+
+
+```
+physics muCool list=0 disable=Decay
+
+trackcuts keep=mu+ maxTime=1e+9 steppingVerbose=1
+
+param epsMax=1e-3
+
+**********************************Parameters******************************************
+
+param for_file=0
+
+************************************Gas cell*******************************************
+* cell dimensions in mm defined, and He-4 gas parameters defined
+
+# how far from the start of the world the gas cell will begin
+param cell_start=10.0
+
+# length and radius dimensions
+param -unset cell_length=1000.0
+param -unset cell_radius=40.0
+
+# Gas constant cm3*atm/K/mol
+param R=82.056
+
+# mass and temperature of He-4
+param MHe=4.002602
+param He_temp=290
+
+# 60 mbar, converted to atm 
+param -unset Pressure=5/1013 
+param He_density=($Pressure*$MHe)/($R*$He_temp)
+
+*****************************Fields*************************************************
+
+# magnetic fields
+param sol_inner_R=$cell_radius+0.1 
+param sol_outer_R=$sol_inner_R+2
+
+# electric field / MV/m
+param -unset E_field_magnitude_back=3
+param -unset E_field_magnitude_back2=3
+param -unset E_field_magnitude_back3=3
+
+param -unset extraction_e_field=0.126
+param -unset extraction_e_field_full=0.15
+
+param -unset factor_back=0.5
+param -unset position_back=$cell_start+($cell_length*$factor_back)
+param -unset field_len_back=$cell_length-($position_back-$cell_start)
+
+# electric field / MV/m
+param -unset E_field_magnitude_for=0.024
+
+param -unset factor_for=0.5
+param -unset position_for=$cell_start+($cell_length*$factor_for)
+param -unset field_len_for=$cell_length-($position_for-$cell_start)
+
+****************************Placing the gas cell*************************************
+
+# define He-4 gas at some density and temperature
+material He Z=2 A=$MHe state=g density=$He_density temperature=$He_temp pressure=$Pressure
+
+# creating the gas cell and placing the cell
+tubs gas_cell outerRadius=$cell_radius length=$cell_length*0.1 material=He color=0,1,0
+place gas_cell z=$cell_start+(($cell_length*0.1)*0.5)
+
+# creating the gas cell and placing the cell
+tubs gas_cell_three outerRadius=$cell_radius length=$cell_length*0.1 material=He color=0,1,0
+place gas_cell_three z=162
+
+# creating the gas cell and placing the cell
+tubs gas_cell_two outerRadius=$cell_radius length=$cell_length*0.1 material=He color=0,0,1
+place gas_cell_two z=264
+
+# creating the gas cell and placing the cell
+tubs gas_cell_two outerRadius=$cell_radius length=$cell_length*0.1 material=He color=0,0,1
+#place gas_cell_two z=365
+
+
+*******************************Degrader parameters**************************************
+* degrader thickness in mm
+
+# in mm
+param -unset degrader_thickness=0.80
+
+param -unset degrader2_thickness=0.05
+
+param -unset degrader3_thickness=0.12
+
+
+# in K
+param degrader_temp=298
+
+# defining the degrader and placing the degrader
+tubs degrader outerRadius=$cell_radius length=$degrader_thickness material=MYLAR color=1,0,0 
+place degrader z=0.9*$cell_start
+
+# defining the degrader and placing the degrader
+tubs degrader_three outerRadius=$cell_radius length=$degrader3_thickness material=MYLAR color=1,0,0 
+place degrader_three z=111
+
+
+# defining the degrader and placing the degrader
+tubs degrader_two outerRadius=$cell_radius length=$degrader2_thickness material=MYLAR color=1,0,0 
+place degrader_two z=213
+
+
+*****************************Fields****************************************************
+
+************************Electric field*************************************************
+
+fieldexpr E_backward length=$cell_length*0.1 radius=$cell_radius Ez=-$E_field_magnitude_back
+
+fieldexpr E_backward2 length=$cell_length*0.09 radius=$cell_radius Ez=-$E_field_magnitude_back2
+
+fieldexpr E_backward3 length=$cell_length*0.09 radius=$cell_radius Ez=-$E_field_magnitude_back3
+
+fieldexpr E_forward length=$cell_start+$cell_length*0.1 radius=$cell_radius Ez=$E_field_magnitude_for 
+
+fieldexpr E_forward_1 length=$cell_start radius=$cell_radius Ez=$E_field_magnitude_for 
+
+place E_forward_1 z=210
+place E_forward z=264
+place E_forward_1 z=110
+
+place E_backward z=$cell_start+($cell_length*0.1)/2
+place E_backward2 z=162
+#place E_backward3 z=264
+
+param -unset start_time=40
+
+fieldexpr E_extract length=$cell_length*0.1 radius=$cell_radius Ez=$extraction_e_field time=t tmin=0 tmax=1 timeOffset=$start_time
+
+fieldexpr E_extract_2 length=$cell_length*0.2 radius=$cell_radius Ez=$extraction_e_field_full time=t tmin=0 tmax=1 timeOffset=$start_time
+
+place E_extract z=270
+
+place E_extract_2 z=421
+
+
+*****************************Magnetic field********************************************
+
+# defines the solenoidal field parameters, small offset used so that particle trakcs that 
+# die on the solenoid are not included in the beamlossntuple
+
+coil default material=Cu 
+
+solenoid default alternate=1 color=0,1,0 kill=1
+
+coil Focus1 innerRadius=$sol_inner_R outerRadius=$sol_outer_R length=$cell_length*2
+
+# need a coil and current, coil defined above as Focus1
+solenoid USFocus coilName=Focus1 current=1990 
+
+# field lines shown in visualisation
+fieldlines exit=1 center=0,0,$cell_start nLines=100
+
+# adds the solenoid to the world
+place USFocus z=($cell_length/2)+$cell_start
+
+
+********************************Setting up the beam************************************
+
+# mean momentum value chosen for Gaussian beam
+param Ek=4 M=105.658
+param P=sqrt(($M+$Ek)*($M+$Ek)-$M*$M)
+
+beam gaussian beamZ=-$cell_start sigmaX=5 sigmaY=5 meanMomentum=$P sigmaP=0.02*$P nEvents=10000 particle=mu+
+
+************************Setting up the tuples*****************************************
+
+fieldntuple field file=field z=-10,1010,10 format=ascii
+
+**************************zntuple*****************************************************
+
+zntuple zloop=$cell_start:($cell_start+$cell_length):10 format=asciiExtended
+
+***********************beamlossntuple trace profile***********************************
+
+beamlossntuple $He_density filename=beamloss require=(z>$cell_start&&z<$cell_start+$cell_length&&(Pz*Pz+Py*Py+Px*Px)<0.0001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
+
+profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start+$cell_length):10 coordinates=centerline
+
+*****************************timentuples***********************************************
+
+do tim 0 2500
+  timentuple time_output file=time_output time=$tim format=asciiExtended referenceParticle=1
+enddo 
+
+```
+
+
+</details>
 
 ## t = 40 ns 
 
