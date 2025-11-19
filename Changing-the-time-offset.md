@@ -375,6 +375,9 @@ The table below shows the time spread for each of the z position to see if the t
 
 To find out why this is happening chose to look at 200 ns time offset because this had the largest gap and so thought it may be more obvious than the other time offsets. 
 
+* Decided to look at the x versus y because it looked as though the muons weren't gaining energy from the field as they should so suggested they were not in the field 
+* Can see from x versus y that the muons are still in the cell up to 520 mm, but there looks to be a scattering of the muons after 320 mm when they enter the vacuum 
+* Looked at Px versus Py to see if they were gaining energy transversely but the momentum values seem to remain quite constant after 320 mm 
 
 ### x versus y as a function of z
 
