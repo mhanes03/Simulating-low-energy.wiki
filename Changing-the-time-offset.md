@@ -250,6 +250,10 @@ enddo
 
 </details>
 
+
+* Each of the times seem to have a bunch of muons that have energy less than 1 keV which don't seem to be affected by the extraction electric field. The bunch seems to get larger as the time delay is increased 
+* It looks like the time spread is narrowing as the time delay is increased, may be because muons have longer to reach the equilibrium energy (~ 0.7 keV) and so when extraction field is applied they can move together
+
 ## t = 40 ns 
 
 The table below shows the time spread for each of the z position to see if the time spread will change depending on when the extraction electric field was turned on. The stills from the energy versus time gif for each corresponding position are shown below. 
@@ -366,4 +370,8 @@ The table below shows the time spread for each of the z position to see if the t
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/9d0e9c0e-47f2-467b-a9c5-f9bb9215972f)
 ![energy_v_time_log](https://github.com/user-attachments/assets/079be062-3f7e-456c-9e28-9cd003e08596)
 
+
+## Splitting of high and low energies
+
+To find out why this is happening chose to look at 200 ns time offset because this had the largest gap and so thought it may be more obvious than the other time offsets. 
 
