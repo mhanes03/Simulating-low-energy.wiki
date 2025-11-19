@@ -2,11 +2,11 @@
 
 ### Before extraction field is switched on 
 
-<img width="1473" height="419" alt="image" src="https://github.com/user-attachments/assets/462fa88c-3fdb-4e6d-b809-f5e11a41d88d" />
+<img width="1000" height="419" alt="image" src="https://github.com/user-attachments/assets/462fa88c-3fdb-4e6d-b809-f5e11a41d88d" />
 
 ### After extraction field is switched on 
 
-<img width="1409" height="437" alt="image" src="https://github.com/user-attachments/assets/ff680cc1-66b4-4026-8e9a-4e5c91274d43" />
+<img width="1000" height="437" alt="image" src="https://github.com/user-attachments/assets/ff680cc1-66b4-4026-8e9a-4e5c91274d43" />
 
 
 Wanted to see how changing the time offset of when the field was turned on changed how the muons were extracted. Ran the simulations varying the timed field from 40 ns to 120 ns in steps of 20 ns then 200 ns as well to see how later times behaved. 
