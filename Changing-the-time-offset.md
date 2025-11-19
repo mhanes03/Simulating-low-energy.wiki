@@ -375,3 +375,14 @@ The table below shows the time spread for each of the z position to see if the t
 
 To find out why this is happening chose to look at 200 ns time offset because this had the largest gap and so thought it may be more obvious than the other time offsets. 
 
+
+### x versus y as a function of z
+
+![x_y_one](https://github.com/user-attachments/assets/b38f2d49-7cd4-4795-babf-5a61c3c79e62)
+
+### Px versus Py as a function of z
+
+![px_py_two](https://github.com/user-attachments/assets/135c5113-7204-48e2-84c8-999cae999849)
+
+
+
