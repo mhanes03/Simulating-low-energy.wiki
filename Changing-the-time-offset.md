@@ -249,7 +249,7 @@ The table below shows the time spread for each of the z position to see if the t
 | -------------- | ------------ |
 | 320 | 200 | 
 | 420 | 200 | 
-| 520 | 200 | 
+| 520 | 300 | 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e4f69cc3-83d8-4854-a495-852572e4cc15" />
 
@@ -266,9 +266,9 @@ The table below shows the time spread for each of the z position to see if the t
 
 | z (mm) | Time spread (ns) |
 | -------------- | ------------ |
-| 320 |  | 
-| 420 |  | 
-| 520 | | 
+| 320 | 300 | 
+| 420 | 300 | 
+| 520 | 300 | 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b85b157a-3d40-439d-9748-bed451852a21" />
 
@@ -284,9 +284,9 @@ The table below shows the time spread for each of the z position to see if the t
 
 | z (mm) | Time spread (ns) |
 | -------------- | ------------ |
-| 320 |  | 
-| 420 |  | 
-| 520 | | 
+| 320 | 300 | 
+| 420 | 300 | 
+| 520 | 300 | 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f123cb74-a44a-4d94-b52c-51490cbbbd3f" />
 
@@ -303,9 +303,9 @@ The table below shows the time spread for each of the z position to see if the t
 
 | z (mm) | Time spread (ns) |
 | -------------- | ------------ |
-| 320 |  | 
-| 420 |  | 
-| 520 | | 
+| 320 | 200 | 
+| 420 | 200 | 
+| 520 | 200 | 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8d6d450c-e17e-4685-8d2d-351394be05d9" />
 
@@ -349,9 +349,6 @@ The table below shows the time spread for each of the z position to see if the t
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c53114b1-74d4-4fce-b864-205599cbe710" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ab663cc3-6549-422f-be55-571aa4f5bcc8" />
-
-![energy_v_z_log_upto_180_300](https://github.com/user-attachments/assets/96972afd-dee2-4ef6-bbe6-bd048be75e97)
-
 
 
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/9d0e9c0e-47f2-467b-a9c5-f9bb9215972f)
