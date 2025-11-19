@@ -350,6 +350,9 @@ The table below shows the time spread for each of the z position to see if the t
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ab663cc3-6549-422f-be55-571aa4f5bcc8" />
 
+![energy_v_z_log_upto_180_300](https://github.com/user-attachments/assets/3007eca4-a8ba-4046-a818-8d4a61da23ea)
+
+
 
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/9d0e9c0e-47f2-467b-a9c5-f9bb9215972f)
 ![energy_v_time_log](https://github.com/user-attachments/assets/079be062-3f7e-456c-9e28-9cd003e08596)
