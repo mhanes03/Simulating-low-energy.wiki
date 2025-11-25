@@ -334,11 +334,14 @@ The table below shows the time spread for each of the z position to see if the t
 
 ## t = 100 ns
 
-| z (mm) | Time spread (ns) |
-| -------------- | ------------ |
-| 320 | 200 | 
-| 420 | 200 | 
-| 520 | 200 | 
+* The swarm of muons reaching the transport energy ~ 15 keV had a time spread of 100 ns 
+* If all the muons in this energy range are included the time spread increases to 250 ns 
+
+| z (mm) | Time spread (ns) | Majority time spread (ns) |
+| -------------- | ------------ | ---- |
+| 320 | 250 | 100 |  
+| 420 | 250 | 100 | 
+| 520 | 250 | 100 |
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8d6d450c-e17e-4685-8d2d-351394be05d9" />
 
@@ -354,11 +357,14 @@ The table below shows the time spread for each of the z position to see if the t
 
 ## t = 120 ns 
 
-| z (mm) | Time spread (ns) |
-| -------------- | ------------ |
-| 320 |  | 
-| 420 |  | 
-| 520 | | 
+* The majority of muons approaching the transport energy ~ 15 keV had a time spread of ~ 100 ns 
+* When including all muons approaching the transport energy the time spread was ~ 225 - 300 ns 
+
+| z (mm) | Time spread (ns) | Majority time spread |
+| -------------- | ------------ | ---- |
+| 320 | 300 | 100 |
+| 420 | 225 | 100 |
+| 520 | 225 | 100 |
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3b569aec-7552-4d83-a64b-ba034c49f74b" />
 
@@ -375,11 +381,15 @@ The table below shows the time spread for each of the z position to see if the t
 
 ## t = 200 ns 
 
-| z (mm) | Time spread (ns) |
-| -------------- | ------------ |
-| 320 |  | 
-| 420 |  | 
-| 520 | | 
+* Time spread of the majority of the muons that were approaching the transport energy ~ 15 keV was ~ 150 - 175 ns
+* When considering all the muons that approached this energy though the time spread increased to ~ 300 ns 
+* The time spread for the majority of the muons was larger for this offset than earlier times, suggesting this is too late to turn the extraction field on for these parameters 
+
+| z (mm) | Time spread (ns) | Majority time spread (ns) |
+| -------------- | ------------ | --- |
+| 320 | 275 | 175 | 
+| 420 | 225 | 175 | 
+| 520 | 300 | 150 | 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8f1f8513-ac1a-4aef-b7f9-c3420bf79b69" />
 
