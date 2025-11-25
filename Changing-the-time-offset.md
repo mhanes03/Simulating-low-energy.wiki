@@ -252,7 +252,9 @@ enddo
 
 
 * Each of the times seem to have a bunch of muons that have energy less than 1 keV which don't seem to be affected by the extraction electric field. The bunch seems to get larger as the time delay is increased 
-* It looks like the time spread is narrowing as the time delay is increased, may be because muons have longer to reach the equilibrium energy (~ 0.7 keV) and so when extraction field is applied they can move together
+* It looks like the time spread is narrowing somewhat as the time delay is increased, may be because muons have longer to reach the equilibrium energy (~ 0.7 keV) and so when extraction field is applied they can move together
+* But for 200 ns offset the time spread of the majority of muons increases, compared to earlier times, suggesting that this is too late to turn the field on 
+* 80 - 120 ns show shorter and more consistent time spreads than other times for the majority of muons approaching the transport energy ~ 15 keV
 
 ## t = 40 ns 
 
