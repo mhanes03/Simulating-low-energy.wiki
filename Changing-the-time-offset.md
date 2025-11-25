@@ -426,6 +426,14 @@ The table below shows the time spread for each of the z position to see if the t
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d8cc181f-41bd-4fff-be22-62165b077658" />
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/5be04ccb-0086-48f6-a386-8bdeb0bfe4d7)
+
+### z spread 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3bf4cd9f-4210-44f2-8cb4-3a08f1ad8942" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e0ea3a76-fa0e-4f86-97dc-6fbe3a570005" />
+
+
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/ebb2599a-0920-4ff7-889c-667d64e44bc7)
 
 
@@ -435,6 +443,8 @@ The table below shows the time spread for each of the z position to see if the t
 * Time spread of the majority of the muons that were approaching the transport energy ~ 15 keV was ~ 150 - 175 ns
 * When considering all the muons that approached this energy though the time spread increased to ~ 300 ns 
 * The time spread for the majority of the muons was larger for this offset than earlier times, suggesting this is too late to turn the extraction field on for these parameters 
+
+### Time spread 
 
 | z (mm) | Time spread (ns) | Majority time spread (ns) |
 | -------------- | ------------ | --- |
@@ -450,13 +460,22 @@ The table below shows the time spread for each of the z position to see if the t
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8c34c8c0-1eed-403c-bfff-aeb9404219c6" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/079be062-3f7e-456c-9e28-9cd003e08596)
+
+### z spread 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/da6210d7-b093-468b-94b4-19d5a1dcb0f1" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/785035e2-3d96-4b6f-aed2-f4f05f291fd0" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ecac4bb4-ee71-4d2f-a4c9-64cc1cee6ea8" />
+
+
 
 ![energy_v_z_log_upto_180_300](https://github.com/user-attachments/assets/3007eca4-a8ba-4046-a818-8d4a61da23ea)
 
 
-
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/9d0e9c0e-47f2-467b-a9c5-f9bb9215972f)
-![energy_v_time_log](https://github.com/user-attachments/assets/079be062-3f7e-456c-9e28-9cd003e08596)
 
 
 ## Splitting of high and low energies
