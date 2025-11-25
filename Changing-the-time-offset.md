@@ -393,6 +393,10 @@ The table below shows the time spread for each of the z position to see if the t
 
 ### z spread 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/53163de9-74eb-4e88-b9fe-a0a3fa09f796" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1d772c80-bfc6-4b87-9b7a-b378dd5236e7" />
+
 
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/c3ffa66e-69c8-4215-a0be-159513130b43)
 
@@ -403,6 +407,9 @@ The table below shows the time spread for each of the z position to see if the t
 
 * The majority of muons approaching the transport energy ~ 15 keV had a time spread of ~ 100 ns 
 * When including all muons approaching the transport energy the time spread was ~ 225 - 300 ns 
+
+
+### Time spread 
 
 | z (mm) | Time spread (ns) | Majority time spread |
 | -------------- | ------------ | ---- |
@@ -418,9 +425,9 @@ The table below shows the time spread for each of the z position to see if the t
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d8cc181f-41bd-4fff-be22-62165b077658" />
 
-
-![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/ebb2599a-0920-4ff7-889c-667d64e44bc7)
 ![energy_v_time_log](https://github.com/user-attachments/assets/5be04ccb-0086-48f6-a386-8bdeb0bfe4d7)
+![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/ebb2599a-0920-4ff7-889c-667d64e44bc7)
+
 
 
 ## t = 200 ns 
