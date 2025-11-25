@@ -258,11 +258,17 @@ enddo
 
 The table below shows the time spread for each of the z position to see if the time spread will change depending on when the extraction electric field was turned on. The stills from the energy versus time gif for each corresponding position are shown below. 
 
+* The time distribution for the same z positions were plotted together to help work out the time spread for each z position 
+* From the energy versus time plots can see that the muons that are reaching ~ 15 keV are those that are after 100 ns, the time spread is estimated from points past 100 ns
+* The muons before 100 ns are the higher energy prompt muons that are not captured by the frictional cooling and so are not extracted
+* Time spread from both seems to be between 200 - 260 ns for t = 40 ns offset
+* The majority of muons arriving after 100 ns arrive with a time spread of ~ 100 - 150 ns 
+
 | z (mm) | Time spread (ns) |
 | -------------- | ------------ |
 | 320 | 200 | 
-| 420 | 200 | 
-| 520 | 300 | 
+| 420 | 260 | 
+| 520 | 250 | 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e4f69cc3-83d8-4854-a495-852572e4cc15" />
 
