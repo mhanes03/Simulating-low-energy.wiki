@@ -264,11 +264,11 @@ The table below shows the time spread for each of the z position to see if the t
 * Time spread from both seems to be between 200 - 260 ns for t = 40 ns offset
 * The majority of muons arriving after 100 ns arrive with a time spread of ~ 100 - 150 ns 
 
-| z (mm) | Time spread (ns) |
-| -------------- | ------------ |
-| 320 | 200 | 
-| 420 | 260 | 
-| 520 | 250 | 
+| z (mm) | Time spread (ns) | Majority time spread (ns)|
+| -------------- | ------------ | ---- |
+| 320 | 200 | 150 |
+| 420 | 260 | 100 |
+| 520 | 250 | 100 |
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e4f69cc3-83d8-4854-a495-852572e4cc15" />
 
@@ -286,11 +286,14 @@ The table below shows the time spread for each of the z position to see if the t
 
 ## t = 60 ns 
 
-| z (mm) | Time spread (ns) |
-| -------------- | ------------ |
-| 320 | 300 | 
-| 420 | 300 | 
-| 520 | 300 | 
+* Estimated the time spread after 100 ns because majority of muons that were captured by frictional cooling and so are the ones being extracted are after this time. Before 100 ns it is the prompt high energy muons. 
+* For t = 60 ns there are a few muons that are arriving after ~ 250 ns up to 500 ns but from distribution and energy versus time plot can see the majority are before this. So if they are excluded from the time spread estimates the estimates are between ~ 100 - 125 ns. 
+
+| z (mm) | Time spread (ns) | Majority time spread (ns) |
+| -------------- | ------------ | ---- |
+| 320 | 400 | 100 |
+| 420 | 275 | 125 |
+| 520 | 350 | 125 |
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b85b157a-3d40-439d-9748-bed451852a21" />
 
@@ -306,11 +309,15 @@ The table below shows the time spread for each of the z position to see if the t
 
 ## t = 80 ns 
 
-| z (mm) | Time spread (ns) |
-| -------------- | ------------ |
-| 320 | 300 | 
-| 420 | 300 | 
-| 520 | 300 | 
+* The majority of the muons that reach transport energy ~ 15 keV have a time spread ~ 100 ns
+* If all the muons that are in the right energy are included in the time spread estimate it increases ~ 300 ns 
+* The ones before are excluded because from energy versus time these are the higher energy prompt muons that cannot be captured 
+
+| z (mm) | Time spread (ns) | Majority time spread (ns)
+| -------------- | ------------ | ---- |
+| 320 | 300 | 100 |
+| 420 | 300 | 100 |
+| 520 | 300 | 75 | 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f123cb74-a44a-4d94-b52c-51490cbbbd3f" />
 
