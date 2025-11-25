@@ -270,6 +270,9 @@ The table below shows the time spread for each of the z position to see if the t
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2b657ecf-bd61-4417-a3aa-a199cc80178f" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/36cbc827-3d94-42c7-bc57-2be9c07f191d" />
+
+
 
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/1c03e74a-3d9c-479e-8673-f71a96f57a83)
 ![energy_v_time_log](https://github.com/user-attachments/assets/6b83cff0-82c3-4c40-81d0-1f78c82dd075)
@@ -289,6 +292,8 @@ The table below shows the time spread for each of the z position to see if the t
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8912018c-2435-4a86-ad4d-41ccd5a5a30a" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e8ba4c35-8fd8-4ae8-a264-701368541ded" />
+
 
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/e94e3629-792e-475c-a308-d72ecdf59950)
 ![energy_v_time_log](https://github.com/user-attachments/assets/b7b77f6a-7764-4aeb-9201-2312763f6be9)
@@ -306,6 +311,8 @@ The table below shows the time spread for each of the z position to see if the t
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b6e6bfaf-e552-4f81-b346-016d468ebf62" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4de5cb51-1983-4ca1-a619-413e4f1895f7" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/07437e30-f0c7-4a45-a1bd-e7092cecc0ae" />
 
 
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/fcc76a70-142d-4e95-8afa-ca3acf31e61e)
@@ -326,6 +333,8 @@ The table below shows the time spread for each of the z position to see if the t
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a72a3b3e-a675-4c0a-a57e-fc9ee3dda79d" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/fd7910e0-020a-4d0a-9255-f8fb30e55d6e" />
+
 
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/c3ffa66e-69c8-4215-a0be-159513130b43)
 ![energy_v_time_log](https://github.com/user-attachments/assets/cdba3eca-6236-4c1b-8464-8d4f44f4b1cc)
@@ -343,6 +352,8 @@ The table below shows the time spread for each of the z position to see if the t
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8b8eedfe-e6ff-428a-a939-034e4974436d" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/536f9852-859e-428f-a3a1-c7406742cd32" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d8cc181f-41bd-4fff-be22-62165b077658" />
 
 
 ![energy_v_z_log_upto_200](https://github.com/user-attachments/assets/ebb2599a-0920-4ff7-889c-667d64e44bc7)
@@ -362,6 +373,9 @@ The table below shows the time spread for each of the z position to see if the t
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c53114b1-74d4-4fce-b864-205599cbe710" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ab663cc3-6549-422f-be55-571aa4f5bcc8" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8c34c8c0-1eed-403c-bfff-aeb9404219c6" />
+
 
 ![energy_v_z_log_upto_180_300](https://github.com/user-attachments/assets/3007eca4-a8ba-4046-a818-8d4a61da23ea)
 
