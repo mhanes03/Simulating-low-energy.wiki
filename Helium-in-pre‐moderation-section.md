@@ -32,5 +32,6 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8a2f152c-447d-46a5-90fd-4f04fa405339" />
 
+![energy_dist](https://github.com/user-attachments/assets/798cb332-f5bd-448a-9768-27809e905f42)
 
 
