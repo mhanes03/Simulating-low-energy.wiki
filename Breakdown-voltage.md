@@ -28,6 +28,20 @@ To see if can achieve frictional cooling using helium will carry out below
 | 5 | 100 | 1442.3  | 14 |
 | 5 | 500 | 3048.6 | 6 |
 
+### 100 mm 
+
+![energy_v_time_log](https://github.com/user-attachments/assets/2ba83cae-9c51-40dc-83cb-0ccaa9da56f1)
+
+![energy_dist](https://github.com/user-attachments/assets/c2502d98-7592-4d5e-b891-c9f25e5cb66a)
+
+
+### 500 mm 
+
+![energy_v_time_log](https://github.com/user-attachments/assets/57a7342b-ae64-4324-8957-7f87f8ae5558)
+
+![energy_dist](https://github.com/user-attachments/assets/7d9cf3e9-b881-4e46-9920-ef1bc1fcf7ce)
+
+
 
 ### 10 mbar 
 
