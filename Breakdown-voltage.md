@@ -34,9 +34,9 @@ To see if can achieve frictional cooling using helium will carry out below
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5b1afe7d-7226-4073-b9af-595f703a09c1" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/630beeef-722e-48ec-a01d-ce9e61dd5989" />
-
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0a5e856e-64b5-4c7b-8e21-8ecd85809e77" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/630beeef-722e-48ec-a01d-ce9e61dd5989" />
 
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/2ba83cae-9c51-40dc-83cb-0ccaa9da56f1)
