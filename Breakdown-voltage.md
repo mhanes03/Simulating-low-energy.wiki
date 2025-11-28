@@ -30,6 +30,15 @@ To see if can achieve frictional cooling using helium will carry out below
 
 ### 100 mm 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/99523837-d7f1-4197-b1ff-1e9541c58410" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5b1afe7d-7226-4073-b9af-595f703a09c1" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/630beeef-722e-48ec-a01d-ce9e61dd5989" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0a5e856e-64b5-4c7b-8e21-8ecd85809e77" />
+
+
 ![energy_v_time_log](https://github.com/user-attachments/assets/2ba83cae-9c51-40dc-83cb-0ccaa9da56f1)
 
 ![energy_dist](https://github.com/user-attachments/assets/c2502d98-7592-4d5e-b891-c9f25e5cb66a)
