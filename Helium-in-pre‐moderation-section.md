@@ -3,9 +3,60 @@
 * Looked at losing energy using different densities of helium instead of a strong electric field 
 * Kept the 800 micron degrader to see how the muons with mean energy ~ 1.7 MeV behave
 * Sampled for T = 290 K at different pressures : 50, 500 mbar and 1 bar to see how many muons survived and how much energy was lost 
-* Densities : $8.30 \times 10^{-3}$, $8.30 \times 10^{-2}$ and $1.66 \times 10^{-1} \ g/cm^{3}$
+* Densities : $8.30 \times 10^{-6}$, $8.30 \times 10^{-5}$ and $1.66 \times 10^{-4} \ g/cm^{3}$
 
 <img width="1222" height="361" alt="image" src="https://github.com/user-attachments/assets/d7a05699-6339-4cd4-aae5-77ab40c55587" />
+
+
+* From graph below the energy loss for the different densities is very linear 
+* The gap between each of the pressures seems constant 
+* Each density kept nearly all the muons, the worst efficiency being ~ 90 % for 1 bar 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3dd0e801-def7-4708-9ce9-93e10325ca18" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/15bc2d13-c459-4914-9f09-e1b49c2c2600" />
+
+
+### 50 mbar 
+
+* Didn't change the mean energy, distribution looks unchanged by the helium 
+* Density is too low for this distribution of energies to have an appreciable impact 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e88858c9-2da0-417f-810b-3df2aeaac504" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1e9b58fa-389a-4444-86ec-f3736062b0b4" />
+
+
+### 500 mbar 
+
+* Looks like the mean energy changed to ~ 1.5 MeV after 1000 mm 
+* Suggests that a bar may be enough after 500 mm to lower the mean to 1.5 MeV
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9777248c-10b4-4a11-8ac4-439db7c4ef01" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d4e6f42b-c8e6-4021-9bf1-2125b57a9e84" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4f988448-6439-403b-b232-f84d3882f307" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9618f5c7-60f1-4e99-bea4-84fa9e08133b" />
+
+### 1000 mbar 
+
+* Lowers to mean 1.5 MeV after 500 mm suggests that 1.5 bar may do it in 250 mm 
+* Distribution starts to shift more to the left by 1000 mm which is desirable 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f4da0f9b-5b06-4914-b43e-4060dd79fe09" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6941f614-af9b-455a-bc43-c717f11fd529" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5951470d-f800-42e7-81da-7f37376804d9" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/34a7e59f-2dae-40aa-a258-b104574da6cf" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0e8dfc8f-a508-4a28-aa8f-37be1ee67dba" />
+
+
+## Higher pressures to see when will significantly impact energy loss 
 
 * As expected energy loss is quicker and more muons stopped for higher pressures as will have a higher stopping power 
 * Suggests with the 800 micron degrader above 50 bar is too high with temperature of 290 K
