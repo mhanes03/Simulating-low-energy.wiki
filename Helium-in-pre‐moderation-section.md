@@ -16,6 +16,18 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/15bc2d13-c459-4914-9f09-e1b49c2c2600" />
 
+### Checking energy loss by calculating with stopping power 
+
+* From the stopping power curve for muons in helium estimated the stopping power for 1.7 MeV muons to be $1.2 \ MeV cm^{2}/g$ 
+* Calculated how much energy would be lost for 1000 mm shown in the table below 
+* For 50 and 500 mbar the estimated final energies match well for the mean energy of the distributions 
+* 
+
+| Pressure (mbar) | Length (mm) | Estimated energy loss (MeV) | Estimated final energy (MeV) |
+| --------------------------------------- | ------------ | ------------------------- | ----- |
+| 50 | 1000 | $9.96 \times 10^{-4}$ | 1.699 |
+| 500 | 1000 |  $9.96 \times 10^{-3}$  | 1.690 |
+| 1000 | 1000 |  0.0199  | 1.680 |
 
 ### 50 mbar 
 
