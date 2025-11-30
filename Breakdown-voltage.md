@@ -62,6 +62,53 @@ To see if can achieve frictional cooling using helium will carry out below
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/086d3204-0c31-4f98-b0b9-49e619e7f593)
 
+### 10 mbar 
+
+| Pressure (mbar) | Length (mm) | Breakdown estimate (V) | Voltage to be used (kV/m) |
+| --------------------------------------- | ------------ | ------------------------- | ----- |
+| 10 | 100 | 1816.4 | 18 |
+| 10 | 500 | 4883.2 | 9.6 |
+
+### 100 mm 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e47df944-b5b3-4de0-93cb-f09dcbbd6a16" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b12593b9-3bc0-459c-82cc-eaac8d803fe9" />
+
+
+### 20 mbar 
+
+| Pressure (mbar) | Length (mm) | Breakdown estimate (V) | Voltage to be used (kV/m) |
+| --------------------------------------- | ------------ | ------------------------- | ----- |
+| 20 | 100 | 2651.1 | 26 |
+| 20 | 500 | 8144.8 | 16 |
+
+### 100 mm 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/498c8608-6410-4d04-b858-565b01c32267" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7fddabbc-84b7-49e5-863f-633b09222b16" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/43d892ad-09c2-4ce3-9a92-8c82b413ba82" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7ee307cf-eb78-44aa-a0dc-e461d275a755" />
+
+
+### 500 mm 
+
+
+
+
+### 50 mbar 
+
+| Pressure (mbar) | Length (mm) | Breakdown estimate (V) | Voltage to be used (kV/m) |
+| --------------------------------------- | ------------ | ------------------------- | ----- |
+| 50 | 100 | 4883.2 | 48 |
+| 50 | 500 | 16 697.0 | 32 |
+
+
+
+
 
 ### 5 mbar 
 
@@ -90,27 +137,3 @@ To see if can achieve frictional cooling using helium will carry out below
 
 ![energy_dist](https://github.com/user-attachments/assets/7d9cf3e9-b881-4e46-9920-ef1bc1fcf7ce)
 
-
-
-### 10 mbar 
-
-| Pressure (mbar) | Length (mm) | Breakdown estimate (V) | Voltage to be used (kV/m) |
-| --------------------------------------- | ------------ | ------------------------- | ----- |
-| 10 | 100 | 1816.4 | 18 |
-| 10 | 500 | 4883.2 | 9.6 |
-
-
-### 20 mbar 
-
-| Pressure (mbar) | Length (mm) | Breakdown estimate (V) | Voltage to be used (kV/m) |
-| --------------------------------------- | ------------ | ------------------------- | ----- |
-| 20 | 100 | 2651.1 | 26 |
-| 20 | 500 | 8144.8 | 16 |
-
-
-### 50 mbar 
-
-| Pressure (mbar) | Length (mm) | Breakdown estimate (V) | Voltage to be used (kV/m) |
-| --------------------------------------- | ------------ | ------------------------- | ----- |
-| 50 | 100 | 4883.2 | 48 |
-| 50 | 500 | 16 697.0 | 32 |
