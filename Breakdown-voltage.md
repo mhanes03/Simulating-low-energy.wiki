@@ -40,6 +40,8 @@ To see if can achieve frictional cooling using helium will carry out below
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/977a771c-a82e-4e1a-8eda-fbe2675ffd25" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/ea838fdc-7062-4532-9bef-bc2c08e1c47e)
+
 ### 500 mm 
 
 * Time spread increases a lot after 100 mm 
@@ -57,6 +59,8 @@ To see if can achieve frictional cooling using helium will carry out below
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/07f8381f-5cc3-424d-8326-7110a4a65bc9" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ad5f5a96-de36-424d-a8e1-2812edd2b65e" />
+
+![energy_v_time_log](https://github.com/user-attachments/assets/086d3204-0c31-4f98-b0b9-49e619e7f593)
 
 
 ### 5 mbar 
