@@ -19,14 +19,50 @@ To see if can achieve frictional cooling using helium will carry out below
 * Then evaluate whether equilibrium was reached 
 * Initially will keep T = 290 K 
 
-
 ### 5 mbar 
-
 
 | Pressure (mbar) | Length (mm) | Breakdown estimate (V) | Voltage to be used (kV/m) |
 | --------------------------------------- | ------------ | ------------------------- | ----- |
 | 5 | 100 | 1442.3  | 14 |
 | 5 | 500 | 3048.6 | 6 |
+
+### 100 mm 
+
+* Not all the muons reach the equilibrium energy estimated, looks like a small bunch exist 
+* The time spread by the end of the cell is ~ 50 ns
+* Majority muons are slowed from 10 keV to a distribution with mean energy ~ 3 keV most within 1 keV and 6 keV
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a2350c49-c280-4e89-a2b0-6d913102c3fe" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/fb7784f2-45dd-4f2e-8dc3-f7fce1c48c4d" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/29409a1a-336f-41d0-9cc3-bf5f4d43791c" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/977a771c-a82e-4e1a-8eda-fbe2675ffd25" />
+
+### 500 mm 
+
+* Time spread increases a lot after 100 mm 
+* Takes longer the muons to reach equilibrium time spread at 250 mm is 2000 ns
+*
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/df62b098-d0ce-4054-aebe-cccf1a976cc7" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d417118a-9f70-4f31-b492-b04cc4865e16" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f813732f-321e-4f85-888d-9478d0f07367" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a114d48c-7c15-4148-81ae-c1fc6ed121ce" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/07f8381f-5cc3-424d-8326-7110a4a65bc9" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ad5f5a96-de36-424d-a8e1-2812edd2b65e" />
+
+
+### 5 mbar 
+
+* When the input energy was 1 keV 
+* 
 
 ### 100 mm 
 
