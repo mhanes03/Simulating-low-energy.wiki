@@ -481,12 +481,24 @@ enddo
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0e8dfc8f-a508-4a28-aa8f-37be1ee67dba" />
 
+## Higher pressures 
+
+Saw from 1 bar that may need higher pressures to lower the average energy in smaller z, so estimated the energy loss for up to 2 bar of helium. The estimated energy loss and average final energy is shown below. 
+
+| Pressure (mbar) | Length (mm) | Estimated energy loss (MeV) | Estimated final energy (MeV) |
+| --------------------------------------- | ------------ | ------------------------- | ----- |
+| 50 | 1000 | $9.96 \times 10^{-4}$ | 1.699 |
+| 500 | 1000 |  $9.96 \times 10^{-3}$  | 1.690 |
+| 1000 | 1000 |  0.0199  | 1.680 |
+| 1500 | 1000 |  0.030  | 1.670 |
+| 2000 | 1000 |  0.040  | 1.660 |
 
 ### 1500 mbar 
 
 * The mean was lowered to ~ 1.5 MeV after 250 mm 
 * Then the mean was lowered to ~ 1.25 MeV after 500 mm 
 * By 750 mm the distribution began to lean left shifting more by 1000 mm 
+* Mean energy lowers to ~ 1 MeV after 1000 mm, this is more than expected
 
 
 <details>
