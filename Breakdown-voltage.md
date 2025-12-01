@@ -94,6 +94,8 @@ To see if can achieve frictional cooling using helium will carry out below
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d586859c-3fbd-4199-9c1f-f25c7f2f8a3f" />
 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9aa02648-5440-4e05-8421-52b777ec6188" />
+
 ### 500 mm 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/306edb5d-0a46-4905-9d54-800d7dd75608" />
@@ -107,6 +109,8 @@ To see if can achieve frictional cooling using helium will carry out below
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/99aee0e6-6459-4994-b3a0-a0b8d4a2da9b" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/95c469bf-0aa7-44e4-914d-e1db4261dcf5" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2e526bd8-68af-46ef-8837-5065d35a06d5" />
 
 
 ### 20 mbar 
