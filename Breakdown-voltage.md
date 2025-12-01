@@ -42,11 +42,18 @@ To see if can achieve frictional cooling using helium will carry out below
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/ea838fdc-7062-4532-9bef-bc2c08e1c47e)
 
+* Plot below shows the average energy versus z position, colour bar shows the number of muons
+* Initially 10 000 muons simulated 
+* These parameters have ~ 95 % efficiency 
+* Can see that the muons do not reach equilibrium 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/20a9b4e3-fabb-4620-adb6-4edfc6fdc4be" />
+
+
 ### 500 mm 
 
 * Time spread increases a lot after 100 mm 
 * Takes longer the muons to reach equilibrium time spread at 250 mm is 2000 ns
-*
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/df62b098-d0ce-4054-aebe-cccf1a976cc7" />
 
@@ -61,6 +68,13 @@ To see if can achieve frictional cooling using helium will carry out below
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ad5f5a96-de36-424d-a8e1-2812edd2b65e" />
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/086d3204-0c31-4f98-b0b9-49e619e7f593)
+
+* Shows average energy versus z position, colour bar shows the number of muons 
+* Muons reach equilibrium energy on average 
+* Has lower efficiency ~ 10 % 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/15c7ce19-3d4c-460e-9c02-2f0906065a17" />
+
 
 ### 10 mbar 
 
