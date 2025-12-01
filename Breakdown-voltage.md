@@ -209,15 +209,19 @@ To see if can achieve frictional cooling using helium will carry out below
 
 ### 500 mm 
 
-* 
+* Equilibrium is reached by 50 mm, distribution between 0 and 0.2 keV 
+* By 120 mm have lost some muons 
+* Time distribution is ~ 2000 ns at 50 mm 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0f55e23c-9313-4a02-ae08-5be723328e2e" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c08b8073-87b1-41a0-bd55-f0867825b59a" />
-
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bd4479c9-71ea-41ba-b095-6f1ffb638f06" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/11f47b07-1ccc-4ee4-a8be-be3638752358" />
 
+* Muons do not make it past 150 mm 
+* The muons reach equilibrium and efficiency is ~ 90 % until 100 mm 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/70241fe4-50a8-4cfd-b9d5-4900612466c3" />
