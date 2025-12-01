@@ -186,7 +186,38 @@ To see if can achieve frictional cooling using helium will carry out below
 | 50 | 500 | 16 697.0 | 32 |
 
 
+### 100 mm 
+
+* Energy distribution remains constant between 50 and 100 mm 
+* Energy between 0 and 0.3 keV 
+* Time distribution after 50 mm is ~ 525 ns for the bunch and up to 2000 ns for all muons 
+* After 100 mm the time spread is ~ 1000 ns 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a9f9c0eb-5a52-4a3a-b28c-339a6e50cefa" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/57ab4aed-45fc-4324-9dcd-2c2c1d4f809e" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/64c244dc-7f48-496b-a3d9-94480e244222" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a37325ff-6975-4d36-b2bb-40801ea1fd2d" />
 
 
+* On average reaches equilibrium after less than 25 mm 
+* Has high efficiency ~ 90 % 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d83da3d4-5e62-46c1-8203-13b02f228bfa" />
+
+### 500 mm 
+
+* 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0f55e23c-9313-4a02-ae08-5be723328e2e" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c08b8073-87b1-41a0-bd55-f0867825b59a" />
 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bd4479c9-71ea-41ba-b095-6f1ffb638f06" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/11f47b07-1ccc-4ee4-a8be-be3638752358" />
+
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/70241fe4-50a8-4cfd-b9d5-4900612466c3" />
