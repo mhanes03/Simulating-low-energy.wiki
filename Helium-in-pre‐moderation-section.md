@@ -485,8 +485,6 @@ enddo
 ### 1500 mbar 
 
 * 
-
-
 <details>
 
 <summary>input.g4bl</summary>
@@ -609,6 +607,10 @@ enddo
 
 
 </details>
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ff5ce65e-2b1c-4c00-8ef7-fb7ffdd636f5" />
+
+
 
 ## Higher pressures to see when will significantly impact energy loss 
 
