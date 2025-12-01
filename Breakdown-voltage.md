@@ -19,7 +19,7 @@ To see if can achieve frictional cooling using helium will carry out below
 * Then evaluate whether equilibrium was reached 
 * Initially will keep T = 290 K 
 
-### 5 mbar 
+## 5 mbar 
 
 | Pressure (mbar) | Length (mm) | Breakdown estimate (V) | Voltage to be used (kV/m) |
 | --------------------------------------- | ------------ | ------------------------- | ----- |
@@ -76,7 +76,7 @@ To see if can achieve frictional cooling using helium will carry out below
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/15c7ce19-3d4c-460e-9c02-2f0906065a17" />
 
 
-### 10 mbar 
+## 10 mbar 
 
 | Pressure (mbar) | Length (mm) | Breakdown estimate (V) | Voltage to be used (kV/m) |
 | --------------------------------------- | ------------ | ------------------------- | ----- |
@@ -123,7 +123,7 @@ To see if can achieve frictional cooling using helium will carry out below
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2e526bd8-68af-46ef-8837-5065d35a06d5" />
 
 
-### 20 mbar 
+## 20 mbar 
 
 | Pressure (mbar) | Length (mm) | Breakdown estimate (V) | Voltage to be used (kV/m) |
 | --------------------------------------- | ------------ | ------------------------- | ----- |
@@ -156,7 +156,7 @@ To see if can achieve frictional cooling using helium will carry out below
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8d69dd65-4274-4ccc-985d-8d5748834885" />
 
 
-### 50 mbar 
+## 50 mbar 
 
 | Pressure (mbar) | Length (mm) | Breakdown estimate (V) | Voltage to be used (kV/m) |
 | --------------------------------------- | ------------ | ------------------------- | ----- |
