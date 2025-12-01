@@ -485,6 +485,8 @@ enddo
 ### 1500 mbar 
 
 * 
+
+
 <details>
 
 <summary>input.g4bl</summary>
@@ -610,35 +612,15 @@ enddo
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ff5ce65e-2b1c-4c00-8ef7-fb7ffdd636f5" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cc1c99af-0caf-4381-b9c2-d434029b759d" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d75cb9f9-9179-44e7-84f9-05e932bc3dc2" />
 
-## Higher pressures to see when will significantly impact energy loss 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a272a18c-e3df-48a1-bf35-9170a72dc163" />
 
-* As expected energy loss is quicker and more muons stopped for higher pressures as will have a higher stopping power 
-* Suggests with the 800 micron degrader above 50 bar is too high with temperature of 290 K
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6fa910e1-656b-47e3-b749-c62827575555" />
 
-* 50 bar shows the best results for keeping muons for longer in the cell. Above 50 mm the number of muons drops considerably and quickly, this corresponds to the percent of energy dropping quickly. 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f7a745d6-b708-4afb-a94a-fd9f3b212709" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ff95040e-6bd9-4a87-b79d-b781d077c88b" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ea6a218a-1195-49ec-aff1-8c5bcf62d9f5" />
-
-
-## P = 50 bar 
-
-* Plot for percent of energy left behind was using the average energy and so to see how the energy distribution changed in the cell produced the plots shown below.
-* Chose to look at 25, 50 and 75 mm because 50 mm is where the behaviour changes quickly and compared it to 10 mm. 
-* Amplitude for 75 mm is much lower than the other distributions, suggests there are very few muons, and so is too long to keep the muons in the helium.
-* 25 mm and 50 mm look better and the distribution for 25 mm is close to a mean of 1.5 MeV which is good for before the 100 micron degrader. 50 mm could be used too but with a thinner degrader and muons may be less than 50 keV after the degrader and so captured by the frictional cooling. 
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/af98637f-3005-4b31-9b45-245306dadaad" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f1454df3-e93d-4a06-8a0b-f186b55d48d8" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/57076bd6-0648-4c55-a27c-83e7910d804f" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8a2f152c-447d-46a5-90fd-4f04fa405339" />
-
-![energy_dist](https://github.com/user-attachments/assets/798cb332-f5bd-448a-9768-27809e905f42)
 
 
