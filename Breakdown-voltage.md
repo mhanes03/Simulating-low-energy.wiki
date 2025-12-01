@@ -85,6 +85,9 @@ To see if can achieve frictional cooling using helium will carry out below
 
 ### 100 mm 
 
+* Muons reached equilibrium ~ 0.2 - 0.3 eV
+* Time spread of majority of muons is 500 ns  
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e47df944-b5b3-4de0-93cb-f09dcbbd6a16" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b12593b9-3bc0-459c-82cc-eaac8d803fe9" />
@@ -93,10 +96,14 @@ To see if can achieve frictional cooling using helium will carry out below
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d586859c-3fbd-4199-9c1f-f25c7f2f8a3f" />
 
+* Number of muons remains constant and looks like they just reached equilibrium at 100 mm 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9aa02648-5440-4e05-8421-52b777ec6188" />
 
 ### 500 mm 
+
+* Number of muons seems to drop quickly after 200 mm as the distributions become sparse 
+* The time spread is also large ~ 2000 ns at 120 mm 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/306edb5d-0a46-4905-9d54-800d7dd75608" />
 
@@ -109,6 +116,9 @@ To see if can achieve frictional cooling using helium will carry out below
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/99aee0e6-6459-4994-b3a0-a0b8d4a2da9b" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/95c469bf-0aa7-44e4-914d-e1db4261dcf5" />
+
+* Has very low efficiency ~ 1 %
+* But the muons reach equilibrium energy on average after 200 mm 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2e526bd8-68af-46ef-8837-5065d35a06d5" />
 
