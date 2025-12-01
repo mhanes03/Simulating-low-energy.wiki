@@ -484,7 +484,9 @@ enddo
 
 ### 1500 mbar 
 
-* 
+* The mean was lowered to ~ 1.5 MeV after 250 mm 
+* Then the mean was lowered to ~ 1.25 MeV after 500 mm 
+* By 750 mm the distribution began to lean left shifting more by 1000 mm 
 
 
 <details>
