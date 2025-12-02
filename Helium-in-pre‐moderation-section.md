@@ -639,7 +639,9 @@ enddo
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f7a745d6-b708-4afb-a94a-fd9f3b212709" />
 
 
-## Lower temperatures 
+## Lower temperature
+
+<img width="1245" height="369" alt="image" src="https://github.com/user-attachments/assets/402adc19-b2ac-4b92-85d7-4fea35906b38" />
 
 * Ran the same simulations but for 10 K instead of 290 K 
 * Ran for 50, 500 and 1000 mbar 
