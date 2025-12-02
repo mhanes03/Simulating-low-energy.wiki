@@ -14,3 +14,12 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/18d18b5e-4b34-4466-b476-619b69c9e682" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b90543ab-aeb7-4179-bfb5-f71ffa9e5658" />
+
+## For $E \le 1 \ keV$
+
+| z (mm) |  Number of entries in file |
+| --------------------------------------- | ------------ |
+| 220 | 2108 | 
+| 320 | 1968 |
+| 420 | 1953 |  
+| 520 | 1746 |  
