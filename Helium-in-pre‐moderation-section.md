@@ -70,6 +70,8 @@ done
 | 500 | 1000 |  0.091  | 1.609 |
 | 1000 | 1000 |  0.183  | 1.517 |
 
+<img width="646" height="497" alt="image" src="https://github.com/user-attachments/assets/b02cd23b-c1f0-4654-8049-68c7acd8b5a6" />
+
 ### 50 mbar 
 
 * Didn't change the mean energy, distribution looks unchanged by the helium 
