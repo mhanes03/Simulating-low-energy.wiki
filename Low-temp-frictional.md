@@ -10,7 +10,7 @@
 
 * The distributions look the same after the 100 micron degrader 
 * But after the 50 micron degrader at 210 mm the spike is higher than previously suggests the higher density of gas in the pre-moderation section affected the muons after the second degrader 
-* However, the muons do not survive past 220 mm because after looking at their energy values they are very low ~ 0.01 eV this may be because 50 microns is now too thick for how much the energy was lowered. 
+* However, the muons do not survive past 220 mm because after looking at their energy values they are very low ~ 0.01 eV this may be because the electric field was not high enough to re accelerate them 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/27252eab-a105-4efc-9df6-b80764e51e44" />
 
@@ -19,3 +19,8 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/754f1fff-4c84-49e6-a7ba-4588ec1b743c" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/58eac001-3532-48c9-944f-49c787dbbb60" />
+
+## 0.722 MV/m with 10 K
+
+
+
