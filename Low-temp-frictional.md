@@ -2,7 +2,7 @@
 
 * Ran the cell for 5 mbar at 10 K, this meant the density was higher $\rho = 2.41 \times 10^{-5} \ g/cm^{3}$
 * First simulation had the same electric field of 24 kV/m over 300 mm 
-* Second simulation had higher electric field of 0.722 MV/m over 300 mm, calculated from a stopping power of $ 300 MeV \ cm^{2}/g$ with new density as this is approximately same stopping power calculated for previous cell at 290 K. Using the equation $E = S \times \rho \times 100$. 
+* Second simulation had higher electric field of 0.722 MV/m over 300 mm, calculated from a stopping power of $300 MeV \ cm^{2}/g$ with new density as this is approximately same stopping power calculated for previous cell at 290 K. Using the equation $E = S \times \rho \times 100$. 
 
 ## 24 kV/m with 10 K 
 
