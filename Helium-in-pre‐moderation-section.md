@@ -647,6 +647,12 @@ enddo
 * Ran for 50, 500 and 1000 mbar 
 * Corresponds to densities $2.41 \times 10^{-4}$, $2.41 \times 10^{-3}$ and $4.82 \times 10^{-3} \ g/cm^{3}$
 
+| Pressure (mbar) | Length (mm) | Estimated energy loss (MeV) | Estimated final energy (MeV) |
+| --------------------------------------- | ------------ | ------------------------- | ----- |
+| 50 | 1000 | 0.265 | 1.435 |
+| 500 | 1000 |  2.648  | 0 |
+| 1000 | 1000 |  5.269  | 0 |
+
 ## 50 mbar 
 
 * Lowers to ~ 1.5 MeV mean by 250 mm 
@@ -668,6 +674,7 @@ enddo
 
 * Very few muons make it to 420 mm which is highest z position that has muons 
 * Number of muons drops significantly after 200 mm where ~ 60 % make it
+* From the estimated energy loss it follows that the muons did not survive 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f3e695e1-7d44-4bfb-b269-4452bd5a1bae" />
 
@@ -678,5 +685,5 @@ enddo
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4903a06c-7d66-43de-aee8-95099b307e05" />
 
 
-
+* If use low temperature should stay between 50 and 500 mbar to retain more muons 
 
