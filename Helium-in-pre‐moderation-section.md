@@ -639,4 +639,42 @@ enddo
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f7a745d6-b708-4afb-a94a-fd9f3b212709" />
 
 
+## Lower temperatures 
+
+* Ran the same simulations but for 10 K instead of 290 K 
+* Ran for 50, 500 and 1000 mbar 
+* Corresponds to densities $2.41 \times 10^{-4}$, $2.41 \times 10^{-3}$ and $4.82 \times 10^{-3} \ g/cm^{3}$
+
+## 50 mbar 
+
+* Lowers to ~ 1.5 MeV mean by 250 mm 
+* 1 MeV mean by 1000 mm 
+* Distribution begins to lean left after 750 mm 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/07169653-2618-4af2-88da-9625049e30e7" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0a743d73-6cfa-4427-a9b0-1a1855286223" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bf98cc6b-e095-4e9e-a3ed-097358b47e93" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/98b1d39d-119c-4588-81b0-18e556967458" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/92d11de3-a34a-4143-ba17-9618db1b17ec" />
+
+
+## 500 mbar 
+
+* Very few muons make it to 420 mm which is highest z position that has muons 
+* Number of muons drops significantly after 200 mm where ~ 60 % make it
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f3e695e1-7d44-4bfb-b269-4452bd5a1bae" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2f63a837-0306-4303-8bd5-bbde108b3b04" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d3312d39-e213-4c97-8530-95b71fd8a0d7" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4903a06c-7d66-43de-aee8-95099b307e05" />
+
+
+
 
