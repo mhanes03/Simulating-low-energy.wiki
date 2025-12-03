@@ -53,9 +53,10 @@ done
 * The gap between each of the pressures seems constant 
 * Each density kept nearly all the muons, the worst efficiency being ~ 90 % for 1 bar 
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3dd0e801-def7-4708-9ce9-93e10325ca18" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d1a1280e-9074-4df3-bc57-9ff3f5dd79e0" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/15bc2d13-c459-4914-9f09-e1b49c2c2600" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/66078b3b-0b89-476c-be53-c61d8f6c68ce" />
+
 
 ### Checking energy loss by calculating with stopping power 
 
