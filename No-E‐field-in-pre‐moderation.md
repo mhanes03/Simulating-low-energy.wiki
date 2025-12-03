@@ -220,6 +220,12 @@ enddo
 | 320 | E < 50 keV | 4535 |
 | 320 | E > 50 keV | 3757 |
 
+| z (mm) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 520 | E < 1 keV | 3966 |
+| 520 | E < 50 keV | 4094|
+| 520 | E > 50 keV | 3750 |
+
 ## Removal of E-field in pre-moderation 
 
 * Kept all parameters the same but removed the electric field in the pre-moderation section to see the impact this has on efficiency 
@@ -251,9 +257,9 @@ enddo
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/182b5b95-0324-4219-9711-6837d426e272" />
 
-
-
 ### Efficiency 
+
+* As expected the efficiency is lower than before 
 
 | z (mm) | Energy range | Number of entries in file |
 | --------------------------------------- | ------------ | ------------------------- |
@@ -266,6 +272,12 @@ enddo
 | 320 | E < 1 keV | 1106 |
 | 320 | E < 50 keV | 1127  |
 | 320 | E > 50 keV | 8452 |
+
+| z (mm) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 520 | E < 1 keV | 996 |
+| 520 | E < 50 keV | 1032|
+| 520 | E > 50 keV | 8449 |
 
 
 ## Removing the E-field in the pre-moderation section and higher density helium 
