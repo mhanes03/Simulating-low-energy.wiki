@@ -1,0 +1,52 @@
+# Series of degraders in pre-moderation 
+
+Stopping curve for positive muons on copper is shown below, will use to estimate the thicknesses of mylar to use to lose certain amounts of energy. 
+
+<img width="673" height="463" alt="image" src="https://github.com/user-attachments/assets/da8bb0be-9445-4b42-98af-f3b86aa9ad99" />
+
+* To see how important using helium and degraders are will just use degraders to see the difference 
+
+## First degrader 
+
+* Will try optimise for different efficiencies of muons making it through the degrader : 90 %, 95 % and 99 %
+
+For the first degrader sampled between 0.8 and 1.0 mm in steps of 0.01 mm of mylar. The thicknesses that have efficiencies greater than the efficiencies stated above are shown below.  
+
+| Thickness (mm) | Efficiency | Mean energy (MeV) |
+| ---------------------- | ------------ | ------------------------- |
+| 0.84 | 99.17 | 1.57 |
+| 0.90 | 95.06 | 1.29|
+| 0.92 | 91.87 | 1.20 |
+
+* Below shows the distribution from each of the thicknesses 
+* Can see the distribution becomes broader as thickness is increased 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/57480fe7-de56-4bf2-8653-c6ab865a940f" />
+
+## Second degrader 
+
+## 0.84 mm as first degrader 
+
+* Start with the conservative choice that keeps more than 99 % of the muons 
+* Aim to get muons ~ 40 keV so from mean of 1.57 MeV need to still lose 1.53 MeV 
+* Calculated the approximate degrader thickness if have three degraders that each lose 0.5 MeV each time or just one degrader that loses 1.5 MeV
+
+Using the stopping curve above estimated the stopping power to be between 20 and 25 $MeV \ cm^{2}/g$ for muons travelling at 1.57 MeV 
+
+* Calculated the thickness for energy loss of 0.5 MeV to be between 0.14 - 0.18 mm (using 20 and 25 $MeV \ cm^{2}/g $)
+* Calculated the thickness for energy loss of 1.53 MeV to be 0.55 mm 
+
+### 0.14 mm 
+
+* Lowers the mean energy to ~ 0.97 MeV
+* But only allows ~ 73 % of the initial 10,000 muons to pass through
+* Looks like some of the muons have back scattered because there is a large peak at zero for the 20 mm distribution that was not there when only one degrader was used 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/911cf106-0655-4136-9ce8-e37751b08ca8" />
+
+### 0.18 mm 
+
+* Lowers the mean energy to ~ 0.86 MeV 
+* But only allows ~ 55 % of the initial 10,000 muons to pass through 
+
+
