@@ -48,5 +48,16 @@ Using the stopping curve above estimated the stopping power to be between 20 and
 
 * Lowers the mean energy to ~ 0.86 MeV 
 * But only allows ~ 55 % of the initial 10,000 muons to pass through 
+* Also has a large peak at 0 MeV suggests there are muons back scattering 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4699f2fe-015d-4a0f-8c96-bf03d9161220" />
+
+### 0.1 mm 
+
+* Tried a thinner degrader to see if got a similar energy loss but a significantly bigger number of muons making it through 
+* Lowered the mean energy to ~ 1.12 MeV
+* Allows ~ 87 % of the initial 10,000 muons to pass through 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7a9b9c60-7524-497b-85a9-1c58e58e5958" />
 
 
