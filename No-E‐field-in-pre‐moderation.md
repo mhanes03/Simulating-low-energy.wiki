@@ -298,11 +298,17 @@ enddo
 
 ## First helium sandwich 10 - 120 mm 
 
+* Distribution is unchanged from the helium 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c93f42a6-5682-47c1-8829-92c768df10a1" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1426128f-b11a-4b08-8812-9f4a7c054fa1" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/af4df755-6c0f-4d38-a5de-b67deff72edc" />
 
 ## Second helium sandwich 120 - 220 mm 
+
+* Amplitude of the bar at low energies is higher than when 100 microns was used 
+* But mean energy is same ~ 1.25 MeV
+* The peak have interacted with the helium and are gone by 210 mm 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/52d4a6de-278c-459e-be51-b1208df2a96b" />
 
