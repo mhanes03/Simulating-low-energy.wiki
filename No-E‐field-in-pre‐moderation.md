@@ -7,7 +7,7 @@
 
 <img width="1310" height="429" alt="image" src="https://github.com/user-attachments/assets/19ecc587-85f1-45e0-b99c-1ec27469681d" />
 
-The stopping power from the helium that the 24 kV/m electric field was used to balance with approximately $300 MeV cm^{2}/g$ stopping power from the helium. This corresponds to approximately 0.7 - 0.8 keV equilibrium energy as shown in the stopping curve below. 
+The stopping power from the helium that the 24 kV/m electric field was used to balance with approximately $300 \ MeV \ cm^{2}/g$ stopping power from the helium. This corresponds to approximately 0.7 - 0.8 keV equilibrium energy as shown in the stopping curve below. 
 
 <img width="646" height="497" alt="image" src="https://github.com/user-attachments/assets/b02cd23b-c1f0-4654-8049-68c7acd8b5a6" />
 
@@ -206,8 +206,40 @@ enddo
 
 </details>
 
+### Efficiency 
 
-## Removing the E-field in the pre-moderation section 
+| z (mm) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 220 | E < 1 keV | 4630 |
+| 220 | E < 50 keV | 4673 |
+| 220 | E > 50 keV | 3760 |
+
+| z (mm) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 320 | E < 1 keV | 4491 |
+| 320 | E < 50 keV | 4535 |
+| 320 | E > 50 keV | 3757 |
+
+## Removal of E-field in pre-moderation 
+
+* Kept all parameters the same but removed the electric field in the pre-moderation section to see the impact this has on efficiency 
+
+### Efficiency 
+
+| z (mm) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 220 | E < 1 keV | 1149 |
+| 220 | E < 50 keV | 1171 |
+| 220 | E > 50 keV | 8452 |
+
+| z (mm) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 320 | E < 1 keV | 1106 |
+| 320 | E < 50 keV | 1127  |
+| 320 | E > 50 keV | 8452 |
+
+
+## Removing the E-field in the pre-moderation section and higher density helium 
 
 * Removed the E-field from the pre-moderator stage of the cell 
 * Increased the density in the pre-moderator stage to $2.41 \times 10^{-4} \ g/cm^{3}$
