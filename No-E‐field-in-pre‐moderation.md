@@ -1,3 +1,27 @@
+# Cooling cell 
+
+* This is the cooling cell produced using mylar degraders : 800, 100 and 50 microns 
+* With a strong 3 MV/m opposing electric field in pre-moderation over 200 mm 
+* And 24 kV/m over the frictional cell which is 300 mm long 
+* There is positive e-field over the 100 micron of 24 kV/m over 10 mm. And 48 kV/m over 10 mm for 50 micron degrader 
+
+<img width="1310" height="429" alt="image" src="https://github.com/user-attachments/assets/19ecc587-85f1-45e0-b99c-1ec27469681d" />
+
+The stopping power from the helium that the 24 kV/m electric field 
+
+* Shows distribution over frictional cell for all the muons reaching equilibrium energy 
+* And each of the distributions after the degraders shown in the diagram, this was done to move the muons along the stopping curve so that they would be accepted by the frictional cooling cell 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9a2e0c49-8238-4686-bb1a-9ca633b788e1" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b234b5e1-6a1b-459c-9c3d-756da509bddb" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c27424d2-c75a-424f-b54e-c838d41bdfb4" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/fea2c588-c815-4ca3-8e90-945cd8d48d11" />
+
+
+
 ## Removing the E-field in the pre-moderation section 
 
 * Removed the E-field from the pre-moderator stage of the cell 
