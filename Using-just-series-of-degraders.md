@@ -52,6 +52,16 @@ Using the stopping curve above estimated the stopping power to be between 20 and
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4699f2fe-015d-4a0f-8c96-bf03d9161220" />
 
+### 0.55 mm 
+
+* Only five muons made it through the second degrader
+* Suggests this degrader is too thick and stopped the majority of the muons 
+* The large spike at zero suggests there are muons that have back scattered 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d482e8fe-0177-4036-ae5a-d779643edeb8" />
+
+* To check if thinner degrader provide similar energy loss of ~ 0.5 MeV ran 0.1, 0.11 and 0.12 mm as shown below
+
 ### 0.1 mm 
 
 * Tried a thinner degrader to see if got a similar energy loss but a significantly bigger number of muons making it through 
@@ -73,4 +83,5 @@ Using the stopping curve above estimated the stopping power to be between 20 and
 * Allows ~ 81 % of initial 10,000 muons 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c7d83810-8d41-431c-a683-a7c8e252ff8b" />
+
 
