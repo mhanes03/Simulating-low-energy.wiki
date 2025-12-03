@@ -281,6 +281,34 @@ enddo
 | 520 | E < 50 keV | 1032|
 | 520 | E > 50 keV | 8449 |
 
+## Increasing the thickness of degraders with no opposing e-field 
+
+## 120 microns instead of 100 microns 
+
+* Changed the thickness of the second degrader as shown below to 120 microns 
+
+<img width="1138" height="430" alt="image" src="https://github.com/user-attachments/assets/720cc4cf-c557-4c1c-b4f8-0ad5e785bd66" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f2e3b360-aadc-41a0-9c20-63b6677ff369" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/05836e87-1cb7-4337-ba75-6aab960850c3" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f50bc807-89f8-4d39-82b1-15f84f6ae6f5" />
+
+
+## First helium sandwich 10 - 120 mm 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c93f42a6-5682-47c1-8829-92c768df10a1" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1426128f-b11a-4b08-8812-9f4a7c054fa1" />
+
+## Second helium sandwich 120 - 220 mm 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/52d4a6de-278c-459e-be51-b1208df2a96b" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0d455a8f-4562-4e52-ada2-498663246dc9" />
+
+
 
 ## Removing the E-field in the pre-moderation section and higher density helium 
 
