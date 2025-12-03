@@ -389,21 +389,21 @@ enddo
 
 | z (mm) | Energy range | Number of entries in file |
 | --------------------------------------- | ------------ | ------------------------- |
-| 220 | E < 1 keV | 1520 |
-| 220 | E < 50 keV | 1542 |
-| 220 | E > 50 keV | 8112 |
+| 220 | E < 1 keV | 2028 |
+| 220 | E < 50 keV | 2046 |
+| 220 | E > 50 keV | 7349 |
 
 | z (mm) | Energy range | Number of entries in file |
 | --------------------------------------- | ------------ | ------------------------- |
-| 320 | E < 1 keV | 1491 |
-| 320 | E < 50 keV | 1511 |
-| 320 | E > 50 keV | 8111 |
+| 320 | E < 1 keV | 1956 |
+| 320 | E < 50 keV | 1976 |
+| 320 | E > 50 keV | 7346 |
 
 | z (mm) | Energy range | Number of entries in file |
 | --------------------------------------- | ------------ | ------------------------- |
-| 520 | E < 1 keV | 1309 |
-| 520 | E < 50 keV | 1363|
-| 520 | E > 50 keV | 8110 |
+| 520 | E < 1 keV | 1740 |
+| 520 | E < 50 keV | 1798|
+| 520 | E > 50 keV | 7345 |
 
 ## Removing the E-field in the pre-moderation section and higher density helium 
 
