@@ -384,8 +384,8 @@ enddo
 
 ### Efficiency 
 
-* By 320 mm ~ 14 %
-* By 520 mm ~ 13 %
+* By 320 mm ~ 19 %
+* By 520 mm ~ 17 %
 
 | z (mm) | Energy range | Number of entries in file |
 | --------------------------------------- | ------------ | ------------------------- |
