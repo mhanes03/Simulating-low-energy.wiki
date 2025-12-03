@@ -372,6 +372,39 @@ enddo
 | 520 | E > 50 keV | 8110 |
 
 
+## 120 microns and 60 microns 
+
+<img width="1187" height="429" alt="image" src="https://github.com/user-attachments/assets/577fcfc3-0c78-49cf-913e-f157a182e004" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4392c43b-b1e3-47c3-b314-0c633fbe0264" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/48deeafc-7dc2-4c60-8b7b-60e4a6deb062" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a68f243c-6065-4de0-8497-a1ced43859e0" />
+
+### Efficiency 
+
+* By 320 mm ~ 14 %
+* By 520 mm ~ 13 %
+
+| z (mm) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 220 | E < 1 keV | 1520 |
+| 220 | E < 50 keV | 1542 |
+| 220 | E > 50 keV | 8112 |
+
+| z (mm) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 320 | E < 1 keV | 1491 |
+| 320 | E < 50 keV | 1511 |
+| 320 | E > 50 keV | 8111 |
+
+| z (mm) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 520 | E < 1 keV | 1309 |
+| 520 | E < 50 keV | 1363|
+| 520 | E > 50 keV | 8110 |
+
 ## Removing the E-field in the pre-moderation section and higher density helium 
 
 * Removed the E-field from the pre-moderator stage of the cell 
