@@ -314,6 +314,62 @@ enddo
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0d455a8f-4562-4e52-ada2-498663246dc9" />
 
+### Efficiency 
+
+* By 320 mm ~ 15 %
+* By 520 mm ~ 13 %
+
+| z (mm) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 220 | E < 1 keV | 1575 |
+| 220 | E < 50 keV | 1587 |
+| 220 | E > 50 keV | 7744 |
+
+| z (mm) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 320 | E < 1 keV | 1534 |
+| 320 | E < 50 keV | 1549 |
+| 320 | E > 50 keV | 7743 |
+
+| z (mm) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 520 | E < 1 keV | 1363 |
+| 520 | E < 50 keV | 1411|
+| 520 | E > 50 keV | 7742 |
+
+## 60 microns instead of 50 microns 
+
+<img width="1216" height="381" alt="image" src="https://github.com/user-attachments/assets/b5afa3ae-dd33-449f-836e-77af9e65ff96" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8b7bc9f4-644f-4b42-af0f-213898501891" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d82f88f1-d02c-40f1-9845-0011caea5984" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0aadc7e8-7a41-4e68-b83b-b4d452ef00ab" />
+
+
+### Efficiency 
+
+* By 320 mm ~ 14 %
+* By 520 mm ~ 13 %
+
+| z (mm) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 220 | E < 1 keV | 1520 |
+| 220 | E < 50 keV | 1542 |
+| 220 | E > 50 keV | 8112 |
+
+| z (mm) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 320 | E < 1 keV | 1491 |
+| 320 | E < 50 keV | 1511 |
+| 320 | E > 50 keV | 8111 |
+
+| z (mm) | Energy range | Number of entries in file |
+| --------------------------------------- | ------------ | ------------------------- |
+| 520 | E < 1 keV | 1309 |
+| 520 | E < 50 keV | 1363|
+| 520 | E > 50 keV | 8110 |
 
 
 ## Removing the E-field in the pre-moderation section and higher density helium 
