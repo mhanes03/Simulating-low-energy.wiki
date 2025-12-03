@@ -224,6 +224,8 @@ enddo
 
 * Kept all parameters the same but removed the electric field in the pre-moderation section to see the impact this has on efficiency 
 * And to see how this changes the distributions 
+* Can see in the distribution for the muons reaching equilibrium there are less muons, due to smaller amplitude and less uniform distribution 
+* The distributions after the degraders have a large spike at very low energies. This may not have been present in previous simulations because of the opposing e-field that would have turned them around and so would be at a higher energy but with a negative z momentum. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/fd3ac46c-045e-4e75-be9f-b9169efe7a17" />
 
