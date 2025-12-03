@@ -60,4 +60,17 @@ Using the stopping curve above estimated the stopping power to be between 20 and
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7a9b9c60-7524-497b-85a9-1c58e58e5958" />
 
+### 0.11 mm 
+
+* Mean energy is ~ 1 MeV
+* Allows ~ 84 % of initial 10,000 muons 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a5603f02-169a-4e0d-a4d1-fde56cb75202" />
+
+### 0.12 mm 
+
+* Mean energy is ~ 1 MeV after the 120 microns degrader 
+* Allows ~ 81 % of initial 10,000 muons 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c7d83810-8d41-431c-a683-a7c8e252ff8b" />
 
