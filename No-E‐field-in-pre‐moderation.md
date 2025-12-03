@@ -223,6 +223,33 @@ enddo
 ## Removal of E-field in pre-moderation 
 
 * Kept all parameters the same but removed the electric field in the pre-moderation section to see the impact this has on efficiency 
+* And to see how this changes the distributions 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/fd3ac46c-045e-4e75-be9f-b9169efe7a17" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4cffdb2b-0e9a-4ebc-9205-a5d8d7301f21" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a3f356ea-41e4-4dcf-9c40-60678e6feb61" />
+
+### Impact of the helium in first sandwich 
+
+* Between 10 mm and 100 mm there is no difference between the distributions 
+* The density of helium is too low to do anything to the muons between 10 mm and 100 mm 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5f1539f1-c28e-43c2-8929-3518a7d1564c" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5cf8a406-ab87-4e18-a6fa-4f631f284afa" />
+
+### Impact of the helium in second sandwich 
+
+* For the majority of the muons the helium has no effect the distribution remains the same 
+* Only the muons in the large peak are stopped, this is because the stopping power for these muons will be higher and because there is no restoring electric field they are stopped 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/52dd1ccc-8957-49aa-b65a-01b1c2912fa9" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/182b5b95-0324-4219-9711-6837d426e272" />
+
+
 
 ### Efficiency 
 
