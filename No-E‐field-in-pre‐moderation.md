@@ -228,6 +228,8 @@ enddo
 
 ## Removal of E-field in pre-moderation 
 
+<img width="1145" height="378" alt="image" src="https://github.com/user-attachments/assets/8c376d52-3ada-41a1-8a96-f1f847853747" />
+
 * Kept all parameters the same but removed the electric field in the pre-moderation section to see the impact this has on efficiency 
 * And to see how this changes the distributions 
 * Can see in the distribution for the muons reaching equilibrium there are less muons, due to smaller amplitude and less uniform distribution 
