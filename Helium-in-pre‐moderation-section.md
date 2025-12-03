@@ -657,9 +657,9 @@ enddo
 * Ran for 50, 500 and 1000 mbar 
 * Corresponds to densities $2.41 \times 10^{-4}$, $2.41 \times 10^{-3}$ and $4.82 \times 10^{-3} \ g/cm^{3}$
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ed8d3876-c981-49a4-8ca5-9b2443f0d9a7" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f819211e-cb5b-43b1-aae5-60ae5764de0c" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3e8071bc-51ab-4d1f-8c3c-c084d17fcfbd" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5ee06d78-af96-432b-88db-fb3e0775e7d6" />
 
 
 | Pressure (mbar) | Length (mm) | Estimated energy loss (MeV) | Estimated final energy (MeV) |
