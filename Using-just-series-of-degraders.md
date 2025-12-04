@@ -180,3 +180,58 @@ sort -u -t ' ' -k 9,9 less_1_keV_120.txt > sorted_unique_less_1_keV_120.txt
 | 120 | E >= 50 | 3228 |
 
 
+## Just two degraders 
+
+* Wanted to see if it was more efficient to have only two degraders then enter the frictional cooling regime 
+* Used 0.18 because the energy is lowered more and less muons make it through 
+
+<img width="744" height="390" alt="image" src="https://github.com/user-attachments/assets/b7ff1940-0be4-497c-a528-db8179aabdc0" />
+
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/eada022c-4f52-43b5-a9b7-1b4afa2e2d8a" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/53d146b0-ca6c-4d2a-a5e0-5e97d58eaf8e" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1723ca0b-1bea-43a8-8658-90ab2479a6ce" />
+
+### Efficiency 
+
+| z (mm) | Energy range (keV) |Entries in file | 
+| ---------- | ------------ | --------------- |
+| 30 | E <= 1 | 4375 |
+| 30 | E <= 50 | 4406 |
+| 30 | E >= 50 | 5472 |
+
+
+| z (mm) | Energy range (keV) |Entries in file | 
+| ---------- | ------------ | --------------- |
+| 120 | E <= 1 | 4369 |
+| 120 | E <= 50 | 4399 |
+| 120 | E >= 50 | 5472 |
+
+## 0.92 instead of 0.84 
+
+<img width="656" height="362" alt="image" src="https://github.com/user-attachments/assets/0e3fd199-72ca-42f0-8b0b-5811d8de821f" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bb1fc2b8-bcf1-4001-82d2-5cff1406304e" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/eab6a657-8566-4f22-9da5-288d3e0d332a" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e74a3549-e018-4336-9496-93901d0bd1d0" />
+
+
+### Efficiency 
+
+| z (mm) | Energy range (keV) |Entries in file | 
+| ---------- | ------------ | --------------- |
+| 30 | E <= 1 | 7008 |
+| 30 | E <= 50 | 7024 |
+| 30 | E >= 50 | 2109 |
+
+
+| z (mm) | Energy range (keV) |Entries in file | 
+| ---------- | ------------ | --------------- |
+| 120 | E <= 1 | 6999 |
+| 120 | E <= 50 | 7015 |
+| 120 | E >= 50 | 2108 |
+
