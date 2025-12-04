@@ -45,6 +45,8 @@ For the first degrader sampled between 0.8 and 1.0 mm in steps of 0.01 mm of myl
 
 ## 0.84 mm as first degrader 
 
+<img width="556" height="360" alt="image" src="https://github.com/user-attachments/assets/3b1339bf-05e8-4c97-b284-ab79340d924d" />
+
 * Start with the conservative choice that keeps more than 99 % of the muons 
 * Aim to get muons ~ 40 keV so from mean of 1.57 MeV need to still lose 1.53 MeV 
 * Calculated the approximate degrader thickness if have three degraders that each lose 0.5 MeV each time or just one degrader that loses 1.5 MeV
@@ -101,5 +103,25 @@ Using the stopping curve above estimated the stopping power to be between 20 and
 * Allows ~ 81 % of initial 10,000 muons 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c7d83810-8d41-431c-a683-a7c8e252ff8b" />
+
+## Third degrader 
+
+* Want to lower from 1 MeV to ~ 0.5 MeV
+
+## 0.12 mm as second degrader 
+
+<img width="650" height="352" alt="image" src="https://github.com/user-attachments/assets/21aaf64e-a079-4560-8ecb-1bd344d3df03" />
+
+### 0.09 mm 
+
+* By estimating the stopping power to be ~ 40 $MeV \ cm^{2}/g$ calculated a thickness of 0.09 mm 
+* But then only 4080 muons make it through so only 40 % of the initial muons 
+* The mean energy is also ~ 0.78 MeV so hasn't lowered the energy enough
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/137ed5e9-7bec-44c2-a4f5-f8a202e93800" />
+
+
+
+
 
 
