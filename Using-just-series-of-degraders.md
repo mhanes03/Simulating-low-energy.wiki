@@ -150,6 +150,14 @@ Using the stopping curve above estimated the stopping power to be between 20 and
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/56fcc4b5-5504-4056-9d73-ba45525391d3" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6cd0aa9c-ba64-43c0-9908-a917516c83f2" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4387b910-7cef-4be3-bc61-1c647841b7cb" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/84464464-5d62-4875-a9fa-7e7977deae1f" />
+
+
+
 ### Efficiency 
 
 Used the command below to attempt to remove any repeats of the same track ID to make sure there weren't duplicates 
