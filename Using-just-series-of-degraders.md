@@ -122,6 +122,13 @@ Using the stopping curve above estimated the stopping power to be between 20 and
 
 
 
+## 0.18 mm as second degrader 
 
+<img width="685" height="400" alt="image" src="https://github.com/user-attachments/assets/1a2fa358-a36a-4c68-97a8-a217ba8690d5" />
+
+
+### 0.05 mm 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/98350ed6-6eff-40d8-8a24-552beab4dd97" />
 
 
