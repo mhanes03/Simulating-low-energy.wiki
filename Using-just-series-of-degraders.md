@@ -124,11 +124,51 @@ Using the stopping curve above estimated the stopping power to be between 20 and
 
 ## 0.18 mm as second degrader 
 
+* Kept the 
+
 <img width="685" height="400" alt="image" src="https://github.com/user-attachments/assets/1a2fa358-a36a-4c68-97a8-a217ba8690d5" />
 
 
 ### 0.05 mm 
 
+* Moves the average energy from ~ 0.8 MeV to ~ 0.7 MeV 
+* But only keeps 3256 muons 
+* Can see that there seems to be a lot of low energy muons near the degrader because the spike in the zntuple closest to before the degrader 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/98350ed6-6eff-40d8-8a24-552beab4dd97" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4df2cb79-bb84-47d1-8913-b4b94281d71e" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1c53ecab-b244-494d-bb76-381d7c32f9bd" />
+
+
+## Putting into a cooling cell 
+
+* To compare the two sets of three degraders decided to add a frictional cooling cell to see how many are accepted 
+
+<img width="760" height="387" alt="image" src="https://github.com/user-attachments/assets/79b1d531-4829-41b9-8715-1e2f0a642e63" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/56fcc4b5-5504-4056-9d73-ba45525391d3" />
+
+### Efficiency 
+
+Used the command below to attempt to remove any repeats of the same track ID to make sure there weren't duplicates 
+
+```
+sort -u -t ' ' -k 9,9 less_1_keV_120.txt > sorted_unique_less_1_keV_120.txt
+```
+
+| z (mm) | Energy range (keV) |Entries in file | 
+| ---------- | ------------ | --------------- |
+| 40 | E <= 1 | 2232  |
+| 40 | E <= 50 | 2256 |
+| 40 | E >= 50 | 3228 |
+
+
+| z (mm) | Energy range (keV) |Entries in file | 
+| ---------- | ------------ | --------------- |
+| 120 | E <= 1 | 2231  |
+| 120 | E <= 50 | 2252 |
+| 120 | E >= 50 | 3228 |
 
 
