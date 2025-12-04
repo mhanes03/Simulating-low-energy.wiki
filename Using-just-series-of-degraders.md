@@ -6,6 +6,24 @@ Stopping curve for positive muons on copper is shown below, will use to estimate
 
 * To see how important using helium and degraders are will just use degraders to see the difference 
 
+## Why use multiple degraders instead of one degrader?
+
+From the stopping curve estimated how thick the degrader would need to be take the beam from 4 MeV to 40 keV (so an energy loss of 3.96 MeV) to be 1.4 mm. Ran the simulation for a 1.4 mm degrader and 1 mm to see how effective using a thicker degrader that was estimated to be lower to the keV was. Used a stopping power estimate of 20 $MeV \ cm^{2}/g$. 
+
+### 1.4 mm 
+
+* Only 10 muons made it through the degrader 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f8485e31-0ac8-4760-874e-4c28ef135842" />
+
+### 1.0 mm 
+
+* ~ 60 % of muons make it through 
+* But the energy of the muons is not in the keV range 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/94d26d4b-43e0-400e-8238-52e03fecb13a" />
+
+
 ## First degrader 
 
 * Will try optimise for different efficiencies of muons making it through the degrader : 90 %, 95 % and 99 %
