@@ -211,6 +211,8 @@ sort -u -t ' ' -k 9,9 less_1_keV_120.txt > sorted_unique_less_1_keV_120.txt
 
 ## 0.92 instead of 0.84 
 
+* Reaches equilibrium at 120 mm  
+
 <img width="656" height="362" alt="image" src="https://github.com/user-attachments/assets/0e3fd199-72ca-42f0-8b0b-5811d8de821f" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bb1fc2b8-bcf1-4001-82d2-5cff1406304e" />
@@ -218,6 +220,24 @@ sort -u -t ' ' -k 9,9 less_1_keV_120.txt > sorted_unique_less_1_keV_120.txt
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/eab6a657-8566-4f22-9da5-288d3e0d332a" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e74a3549-e018-4336-9496-93901d0bd1d0" />
+
+### Time distributions 
+
+* z = 30 mm is at the beginning of the cooling cell, 60 mm is the middle and 120 mm is the end of the cell 
+
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d3fa6013-b5b0-4687-be2a-fe88f9cb5fce" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ac5da106-154b-405a-b171-ce9c27628959" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/721c010d-38b9-48b1-b59c-2e318655f5bd" />
+
+
+* Looks to be muons are being pulled out of the degrader as the electric field begins before the degrader to check this started the electric field when the helium starts 
+* Now there is only one muon less than 1 keV at 120 mm and none at 30 mm 
+* Below 50 keV there were 15 at 30 mm and 17 at 120 mm 
+* To see how
+
 
 
 ### Efficiency 
