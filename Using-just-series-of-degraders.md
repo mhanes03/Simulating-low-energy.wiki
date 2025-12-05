@@ -232,6 +232,7 @@ sort -u -t ' ' -k 9,9 less_1_keV_120.txt > sorted_unique_less_1_keV_120.txt
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/721c010d-38b9-48b1-b59c-2e318655f5bd" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b674631e-cffe-48be-ac8d-8f625519dd66" />
 
 * Looks to be muons are being pulled out of the degrader as the electric field begins before the degrader to check this started the electric field when the helium starts 
 * Now there is only one muon less than 1 keV at 120 mm and none at 30 mm 
