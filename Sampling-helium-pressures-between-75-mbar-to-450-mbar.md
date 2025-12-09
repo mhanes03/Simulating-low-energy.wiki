@@ -8,14 +8,19 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5ee06d78-af96-432b-88db-fb3e0775e7d6" />
 
 
-* Like the other pressure simulations kept the initial 800 micron degrader because it lowers the energy to an average of ~ 1.7 MeV and retains ~ 90 % of the muons
+* Like the other pressure simulations kept the initial 800 micron degrader because it lowers the energy to an average of ~ 1.7 MeV and retains ~ 90 % of the muons as shown in diagram below 
 
 <img width="932" height="255" alt="image" src="https://github.com/user-attachments/assets/52316076-073a-4d3c-bfc3-8e4175cc3a7d" />
 
+* Below are the pressures between 50 mbar and 250 mbar 
+* This is to show how quickly the number of muons retained drops above 100 mbar, with 150 mbar dropping to less than 20 % muons
+* But 75 mbar appears to lose more muons than 100 mbar until after 600 mm when 75 mbar has more muons 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9d689130-6609-482a-85f1-9a60aea2fad7" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b376dea9-beeb-4ed6-908e-c2cb010bb6ee" />
+
+* Below shows the different behaviours in the number of muons retained for different pressures
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9e78960f-6d03-457e-aeca-656509fa2989" />
 
