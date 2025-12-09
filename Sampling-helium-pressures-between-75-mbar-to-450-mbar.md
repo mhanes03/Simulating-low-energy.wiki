@@ -96,12 +96,14 @@
 
 ## 400 mbar 
 
-* Corresponds to a density of $4.82 \ \times 10^{-4} \ g/cm^{3}$
+* Corresponds to a density of $1.93 \ \times 10^{-3} \ g/cm^{3}$
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/dec3e899-be7a-45d5-a08b-d9fe95bf1a68" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3f582cb1-5291-400c-9dc3-6cf10d1de5f2" />
 
 ## 450 mbar 
+
+* Corresponds to a density of $2.17 \ \times 10^{-3} \ g/cm^{3}$
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/59458196-1465-45d6-a680-7c48bab89455" />
 
