@@ -1,9 +1,14 @@
 # Between 75 and 450 mbar at 10 K
 
-* Chose to sample between 75 mbar and 450 mbar because 
+* Chose to sample between 75 mbar and 450 mbar because between 50 mbar and 500 mbar looked like it may retain more muons and lose energy quickly as seen in the plots below for 50, 500 and 1000 mbar 
+* Sampled 75 mbar and between 100 - 450 mbar in 50 mbar steps 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f819211e-cb5b-43b1-aae5-60ae5764de0c" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5ee06d78-af96-432b-88db-fb3e0775e7d6" />
+
+
+* Like the other pressure simulations kept the initial 800 micron degrader because it lowers the energy to an average of ~ 1.7 MeV and retains ~ 90 % of the muons
 
 <img width="932" height="255" alt="image" src="https://github.com/user-attachments/assets/52316076-073a-4d3c-bfc3-8e4175cc3a7d" />
 
