@@ -56,6 +56,7 @@
 
 ## 200 mbar 
 
+* Corresponds to a density of $9.63 \ \times 10^{-4} \ g/cm^{3}$
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d59fc45f-cf0a-449a-a3f7-fed5a4721a11" />
 
@@ -68,6 +69,8 @@
 
 ## 250 mbar 
 
+* Corresponds to a density of $1.20 \ \times 10^{-3} \ g/cm^{3}$
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b38f5692-40c6-4fdd-84a7-0cd40de5b594" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0485fb0e-6e11-433e-9b19-2b99ac2dd93d" />
@@ -77,11 +80,15 @@
 
 ## 300 mbar 
 
+* Corresponds to a density of $1.44 \ \times 10^{-3} \ g/cm^{3}$
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/83f19283-5e62-4268-9480-6e4e7e5f69bd" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/10911bc2-a68a-4cdf-8a4b-da974c8d8cee" />
 
 ## 350 mbar
+
+* Corresponds to a density of $1.69 \ \times 10^{-3} \ g/cm^{3}$
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8573cf5f-30ea-439d-b33b-d6a8f915777c" />
 
@@ -89,6 +96,7 @@
 
 ## 400 mbar 
 
+* Corresponds to a density of $4.82 \ \times 10^{-4} \ g/cm^{3}$
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/dec3e899-be7a-45d5-a08b-d9fe95bf1a68" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3f582cb1-5291-400c-9dc3-6cf10d1de5f2" />
