@@ -1,5 +1,10 @@
 # Between 75 and 450 mbar at 10 K
 
+* Chose to sample between 75 mbar and 450 mbar because 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f819211e-cb5b-43b1-aae5-60ae5764de0c" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5ee06d78-af96-432b-88db-fb3e0775e7d6" />
+
 <img width="932" height="255" alt="image" src="https://github.com/user-attachments/assets/52316076-073a-4d3c-bfc3-8e4175cc3a7d" />
 
 
