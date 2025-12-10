@@ -30,6 +30,7 @@
 ## 75 mbar 
 
 * Corresponds to a density of $3.61 \ \times 10^{-4} \ g/cm^{3}$
+* Mean energy ~ 1 MeV by 750 mm and 0.75 MeV by 1000 mm 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/eca74bc1-7b32-4d4b-9943-ec4266787757" />
 
@@ -44,14 +45,14 @@
 
 ## Distributions for muons between 1 keV and 50 keV 
 
+* Below suggests there may be more in this range at 750 mm 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b731aa2b-7329-4514-9669-0cb4093c5376" />
-
-
-
 
 ## 100 mbar 
 
 * Corresponds to a density of $4.82 \ \times 10^{-4} \ g/cm^{3}$
+* 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4354fd18-16dd-4bc4-a39e-43b2dd9bc185" />
 
@@ -60,6 +61,9 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f04a5010-b1cb-4757-a9fb-81173d0e7ef4" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a9c41e9e-2ab6-4742-800e-7020711edddc" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/51d2b85a-149f-4485-8a96-e5f013c298a0" />
+
 
 
 ## 150 mbar 
