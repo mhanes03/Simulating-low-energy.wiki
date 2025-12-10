@@ -42,6 +42,13 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7ac8d0bf-c1cb-4601-93c4-26af0d837e9f" />
 
 
+## Distributions for muons between 1 keV and 50 keV 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b731aa2b-7329-4514-9669-0cb4093c5376" />
+
+
+
+
 ## 100 mbar 
 
 * Corresponds to a density of $4.82 \ \times 10^{-4} \ g/cm^{3}$
