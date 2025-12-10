@@ -45,14 +45,15 @@
 
 ## Distributions for muons between 1 keV and 50 keV 
 
-* Below suggests there may be more in this range at 750 mm 
+* Below suggests there may be more in this range at 750 mm than 1000 mm 
+* Still a very small fraction of the total million muons, suggest need more than just helium 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b731aa2b-7329-4514-9669-0cb4093c5376" />
 
 ## 100 mbar 
 
 * Corresponds to a density of $4.82 \ \times 10^{-4} \ g/cm^{3}$
-* 
+* Mean is ~ 1 MeV after 500 mm and 0.5 MeV by 1000 mm but large fraction lost by then with ~ 6000 muons 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4354fd18-16dd-4bc4-a39e-43b2dd9bc185" />
 
@@ -65,10 +66,11 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/51d2b85a-149f-4485-8a96-e5f013c298a0" />
 
 
-
 ## 150 mbar 
 
 * Corresponds to a density of $7.22 \ \times 10^{-4} \ g/cm^{3}$
+* Muons are lost much quicker at this density than previous densities above, most stopped at 750 mm 
+* Mean energy lowered to ~ 1.25 MeV by 250 mm and ~ 0.75 MeV by 500 mm 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/68977e1f-b60e-4a46-b89a-9ebd4ce11418" />
 
@@ -83,6 +85,8 @@
 ## 200 mbar 
 
 * Corresponds to a density of $9.63 \ \times 10^{-4} \ g/cm^{3}$
+* Most muons stopped by 750 mm, none making it to 1000 mm 
+* Mean energy lowered to 1 MeV by 250 mm and 0.6 MeV by 500 mm 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d59fc45f-cf0a-449a-a3f7-fed5a4721a11" />
 
@@ -92,6 +96,8 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/06470538-5548-4fed-9089-2fff5f33f8d9" />
 
+
+* Above 250 mbar the muons struggle to make it to 500 mm, suggests these densities are too high for the energy of muons used 
 
 ## 250 mbar 
 
