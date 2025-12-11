@@ -18,6 +18,37 @@
 
 <img width="705" height="286" alt="image" src="https://github.com/user-attachments/assets/7e54619a-da4a-473e-ab30-5cd266604ab7" />
 
+* Can see from the distribution comparing before and after the degrader (260 mm versus 270 mm) that it was under-moderated 
+* Plotted the spike from the 260 mm separately as these are the ones still in the degrader to see what energy range they are in, can see they are very few eV up to 0.01 eV
+* This meant no bunch of frictionally cooled muons formed 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0d9aab69-325c-4b76-871f-113e7b175207" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/78959fd3-29b0-46af-a968-b7a585e4571c" />
+
+## More helium 
+
+<img width="676" height="288" alt="image" src="https://github.com/user-attachments/assets/a6ebc002-b3ab-496e-a4c4-c248c9cacd60" />
+
+## After the 50 micron degrader at z = 511 mm 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0e6f1a2d-4ba0-4bb9-8640-b35e0ebe4f99" />
+
+## 1 keV < E < 50 keV 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0efd2bd7-53e2-4286-ad9c-094796068692" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8be79a4f-2340-473e-bccd-9b8a544fba88" />
+
+## E <= 1 keV
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b2a95f22-2645-406d-bf62-eda3a49f00d7" />
+
+| z (mm) | E $\leq$ 1 keV | E $\leq$ 50 keV | 1 < E $\leq$ 50 keV |
+| --------------------------------------- | ------------ | ------------------------- | ----- |
+| 520 | 1000 | $9.13 \times 10^{-3}$ | 1.691 |
+| 540 | 1000 |  0.091  | 1.609 |
+| 560 | 1000 |  0.183  | 1.517 |
+| 560 | 1000 |  0.183  | 1.517 |
+| 560 | 1000 |  0.183  | 1.517 |
 
