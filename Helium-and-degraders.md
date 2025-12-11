@@ -14,5 +14,10 @@
 
 ## Adding frictional cooling 
 
+* From the distributions above think that only 250 mm of helium will not be enough to have any muons that can be frictionally cooled 
+
 <img width="705" height="286" alt="image" src="https://github.com/user-attachments/assets/7e54619a-da4a-473e-ab30-5cd266604ab7" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0d9aab69-325c-4b76-871f-113e7b175207" />
+
 
