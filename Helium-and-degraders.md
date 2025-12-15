@@ -20,21 +20,50 @@
 
 <img width="820" height="297" alt="image" src="https://github.com/user-attachments/assets/b31e890a-8fa1-4b58-865d-513fe2ce1cd8" />
 
+* Produces muons with non-zero and low energy but they do not make it to 270 mm, suggests these muons are stuck in the degrader at 261 mm and have been counted in the 260 mm zntuple
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c3a33dae-6806-4de8-bb85-25c76b7ebbb8" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/69c99da5-d0ef-4c2b-8093-2527c1f048ca" />
 
 
 ## 500 mm of helium 
 
 <img width="717" height="303" alt="image" src="https://github.com/user-attachments/assets/a70b6233-9946-42a2-9b0d-de0f0172591d" />
 
+* Produced a large peak at low energies of ~ 800 muons 
+* But looking at the energy of these muons they are very close to zero eV shown by distribution for all muons with energy less than 1 keV 
+* Looking at the entries from the files there are 865 muons less than 1 keV and 29 less than 50 keV but greater than 1 keV
+* Not sure the muons are high enough energy to be accepted by frictional regime 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/24fd2576-9e56-46f4-aa6f-91d73041d6aa" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ac133296-692a-47c2-9838-26c6bef99c4d" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/adfb07fa-88e8-4661-9a7e-5324e21d1589" />
+
+### 120 microns instead of 50 microns 
+
+* There is a spike that make it out of the degrader but they are still very low energy close to zero eV 
+* There are 1896 muons less than 1 keV but because they're such low in energy not sure if they would decay or be accepted by frictional regime
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cc627ff6-bf16-4400-ad1a-123a2aebdbcf" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8b48026c-8294-4f0b-b2a4-2991988c1f5e" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9d372898-d2d7-4102-b2a8-11d037bc9726" />
 
 
 ## 750 mm of helium 
 
 <img width="725" height="272" alt="image" src="https://github.com/user-attachments/assets/9d114b2b-1845-486e-9622-4bc7d6b54133" />
 
+* This also produces 779 muons with energy less than 1 keV but can see from the distribution the muons are at nearly zero eV 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ae2d9e76-e105-4465-a649-377c4c172fc9" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e0c8c2b4-1729-45f6-b387-448a257c5052" />
+
 
 ## Adding frictional cooling 
 
