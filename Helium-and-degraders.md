@@ -12,6 +12,30 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d249f9e0-fb35-4493-a8d3-041905e4a3a9" />
 
+
+## Comparing helium sandwiches
+
+
+## 250 mm of helium 
+
+<img width="820" height="297" alt="image" src="https://github.com/user-attachments/assets/b31e890a-8fa1-4b58-865d-513fe2ce1cd8" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c3a33dae-6806-4de8-bb85-25c76b7ebbb8" />
+
+
+## 500 mm of helium 
+
+<img width="717" height="303" alt="image" src="https://github.com/user-attachments/assets/a70b6233-9946-42a2-9b0d-de0f0172591d" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/24fd2576-9e56-46f4-aa6f-91d73041d6aa" />
+
+
+## 750 mm of helium 
+
+<img width="725" height="272" alt="image" src="https://github.com/user-attachments/assets/9d114b2b-1845-486e-9622-4bc7d6b54133" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ae2d9e76-e105-4465-a649-377c4c172fc9" />
+
 ## Adding frictional cooling 
 
 * From the distributions above think that only 250 mm of helium will not be enough to have any muons that can be frictionally cooled 
