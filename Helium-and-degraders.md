@@ -144,6 +144,10 @@ place gas_cell_frictional z=762
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1fbd1200-275f-48c9-acea-a9cfc92343ff" />
 
+### Energy versus time 
+
+![energy_v_time_log](https://github.com/user-attachments/assets/0a17b094-fb65-4d7a-8573-0e0e52bb5f16)
+
 
 ## Test two 
 
@@ -171,6 +175,12 @@ place gas_cell_frictional z=762
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2854b00c-dc45-4296-954d-59257e916ee9" />
 
 
+### Energy versus time 
+
+![energy_v_time_log](https://github.com/user-attachments/assets/e0a75abb-d8d7-4168-9748-4fc97bf703bd)
+
+
+
 ## Test three 
 
 ```
@@ -195,6 +205,9 @@ place gas_cell_frictional z=762
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b2ab0781-685f-4708-9cd3-54a86c3a1152" />
 
+### Energy versus time 
+
+![energy_v_time_log](https://github.com/user-attachments/assets/446c4ceb-8a15-4bb1-b7fb-f6d6d6d1bcf7)
 
 ## Test four
 
@@ -221,4 +234,8 @@ place gas_cell_frictional z=762
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/acce3a6b-417d-48c3-9939-32d2de6d3467" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d9535226-4094-4a6d-8ed7-7bc38b28cdbe" />
+
+### Energy versus time 
+
+![energy_v_time_log](https://github.com/user-attachments/assets/440056a6-ce06-4bdf-a0b7-53502f62580f)
 
