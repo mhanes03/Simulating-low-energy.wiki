@@ -118,3 +118,107 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/86859ad3-c1b6-4c27-8b46-ab2fd956398c" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e403ee00-5e0d-4691-abb7-acac87006b58" />
+
+## Problems with helium 
+
+## Test one 
+
+```
+material He2 Z=2 A=$MHe state=g density=$He_density temperature=$He_temp pressure=$Pressure
+
+material He Z=2 A=$MHe state=g density=$frictional_density temperature=$frictional_temp pressure=$frictional_pressure
+
+# creating the gas cell and placing the cell
+tubs gas_cell outerRadius=$cell_radius length=$cell_length*0.5 material=He2 color=0,1,0
+place gas_cell z=$cell_start+(($cell_length*0.5)*0.5)
+
+# creating the gas cell and placing the cell
+tubs gas_cell_frictional outerRadius=$cell_radius length=$cell_length*0.5 material=He color=0,1,0
+place gas_cell_frictional z=762
+
+```
+
+### Distributions in pre-moderation 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/844105e3-72fe-46e4-a653-bc92ac006429" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1fbd1200-275f-48c9-acea-a9cfc92343ff" />
+
+
+## Test two 
+
+```
+# define He-4 gas at some density and temperature
+material He Z=2 A=$MHe state=g density=$He_density temperature=$He_temp pressure=$Pressure
+
+material He2 Z=2 A=$MHe state=g density=$frictional_density temperature=$frictional_temp pressure=$frictional_pressure
+
+
+# creating the gas cell and placing the cell
+tubs gas_cell outerRadius=$cell_radius length=$cell_length*0.5 material=He color=0,1,0
+place gas_cell z=$cell_start+(($cell_length*0.5)*0.5)
+
+# creating the gas cell and placing the cell
+tubs gas_cell_frictional outerRadius=$cell_radius length=$cell_length*0.5 material=He2 color=0,1,0
+place gas_cell_frictional z=762
+```
+
+
+### Distributions in pre-moderation 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/006aa23a-26dc-4629-aac5-dd87cce21340" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2854b00c-dc45-4296-954d-59257e916ee9" />
+
+
+## Test three 
+
+```
+# define He-4 gas at some density and temperature
+material He Z=2 A=$MHe state=g density=$He_density temperature=$He_temp pressure=$Pressure
+
+material Hefrictional Z=2 A=$MHe state=g density=$frictional_density temperature=$frictional_temp pressure=$frictional_pressure
+
+# creating the gas cell and placing the cell
+tubs gas_cell outerRadius=$cell_radius length=$cell_length*0.5 material=He color=0,1,0
+place gas_cell z=$cell_start+(($cell_length*0.5)*0.5)
+
+# creating the gas cell and placing the cell
+tubs gas_cell_frictional outerRadius=$cell_radius length=$cell_length*0.5 material=Hefrictional color=0,1,0
+place gas_cell_frictional z=762
+
+```
+
+### Distributions in pre-moderation 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/46b848c8-bc28-4cf3-a357-ce02561ba763" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b2ab0781-685f-4708-9cd3-54a86c3a1152" />
+
+
+## Test four
+
+* Tried using the label defined for liquid helium and changing the state to gas when using material command
+
+```
+# define He-4 gas at some density and temperature
+material He Z=2 A=$MHe state=g density=$He_density temperature=$He_temp pressure=$Pressure
+
+# creating the gas cell and placing the cell
+tubs gas_cell outerRadius=$cell_radius length=$cell_length*0.5 material=He color=0,1,0
+place gas_cell z=$cell_start+(($cell_length*0.5)*0.5)
+
+material lHe Z=2 A=$MHe state=g density=$frictional_density temperature=$frictional_temp pressure=$frictional_pressure
+
+# creating the gas cell and placing the cell
+tubs gas_cell_frictional outerRadius=$cell_radius length=$cell_length*0.5 material=lHe color=0,1,0
+place gas_cell_frictional z=762
+
+```
+
+### Distributions in pre-moderation
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/acce3a6b-417d-48c3-9939-32d2de6d3467" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d9535226-4094-4a6d-8ed7-7bc38b28cdbe" />
+
