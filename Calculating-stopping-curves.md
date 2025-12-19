@@ -6,6 +6,7 @@ Tried to find the values for the stopping curve by using the find ion stopping a
 
 ## Mylar 
 
+* This matches the stopping curve 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7b5035d7-6211-4e6f-b052-fc8730ba67ea" />
 
 
@@ -20,4 +21,175 @@ Tried to find the values for the stopping curve by using the find ion stopping a
 ## G4 beamline 
 
 * To create the stopping curve using G4beamline will sample different pencil beams for different thicknesses of mylar 
-* Then using a python script calculate the stopping power for each energy, and average the value of the stopping power from each of the thicknesses to try and get a more accurate value for stopping power
+* Then using a python script to calculate the stopping power for each energy and thickness to see they match
+
+The bash script for the energy ranges is shown below as well as the python script 
+
+<details>
+
+<summary>sample_below_1keV.sh</summary>
+
+
+```bash
+## Between 10 eV and 200 eV in steps of 10 eV
+
+for energies in $(seq 1E-5 1E-5 2E-4)
+do 
+
+    mkdir $energies 
+    cd $energies
+
+    thickness="0.001 0.01 0.1"
+
+   for thickness_val in $thickness
+   do 
+      # makes directory for pressure
+      mkdir $thickness_val
+
+      # coping the input file into the directory corresponds to thickness being run
+      cp ../input.g4bl ./$thickness_val
+
+      # moves into the directory for thickness being sampled
+      cd $thickness_val
+
+      # prints the current working directory
+      pwd 
+
+      # prints which thickness the simulation is being run with 
+      echo "Running simulation for thickness and energy = "$thickness_val 'mm' $energies 'MeV'
+
+      # runs simulation in the correct thickness directory
+      apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 input.g4bl degrader_thickness=$thickness_val Ek=$energies > g4_out
+
+      mkdir zntuples
+      mv Z* ./zntuples
+
+      # move to previous directory
+      cd ..
+
+    done 
+
+    cd ..
+
+done 
+
+
+
+```
+
+
+</details>
+
+
+<details>
+
+<summary>calc_stopping.py</summary>
+
+```python
+import numpy as np 
+
+mass_density = change_mass_density
+thickness = change_thickness
+input_energy = change_energy
+initial_muons = 10000
+
+# opens new file for data to be written to 
+open('stopping_power.txt', 'x')
+
+file = 'Z10.txt'
+x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight,Bx,By,Bz,Ex,Ey,Ez,ProperTime,PathLength,PolX,PolY,PolZ,InitX,InitY,InitZ,InitT,InitKE= np.loadtxt(file, unpack=True)
+  
+# finds the mean and the average value 
+P = (Px**2 + Py**2 + Pz**2)
+
+P = P[~np.isnan(P)]
+#P_mean = np.mean(P)
+
+P_mean = np.sum(P)/initial_muons
+E_mean = P_mean/(2*105.66)
+
+
+#z = z[~np.isnan(z)]
+number_of_muons = len(P)
+
+dE = input_energy - E_mean
+
+stopping_power = dE/(mass_density*(thickness/10))
+
+# writes the values to file
+with open('stopping_power.txt', 'a') as f:
+  f.write(str(input_energy) + ' ' + str(E_mean) + ' ' + str(stopping_power) + ' ' + str(number_of_muons) + '\n')
+
+f.close()
+
+
+```
+
+
+</details>
+
+
+<details>
+
+<summary>find_stopping.sh</summary>
+
+
+```bash
+
+mass_density=1.38
+
+energy="0.0020 0.0019 0.0018 0.0017 0.0016 0.0015 0.0014 0.0013 0.0012 0.0011 0.00100 0.00090 0.00080 0.00075 0.00070 0.00065 0.00060 0.00055 0.00050 0.00045 0.00040 0.000375 0.000350 0.000325 0.000300 0.000275 0.000250 0.000225 0.00020 0.00019 0.00018 0.00017 0.00016 0.00015 0.00014 0.00013 0.00012 0.00011 0.00010"
+
+sed 's/change_mass_density/'"$mass_density"'/g' ~/python/find_stopping.py > ./find_stopping.py 
+
+pwd
+
+for energies in $energy
+do 
+
+    cd $energies
+
+    pwd
+
+    sed 's/change_energy/'"$energies"'/g' ../find_stopping.py > ./find_stopping.py 
+
+    thickness="0.001 0.01 0.1"
+
+   for thickness_val in $thickness
+   do 
+
+     cd $thickness_val
+
+     pwd
+
+     rm stopping_power.txt
+
+     sed 's/change_thickness/'"$thickness_val"'/g' ../find_stopping.py > ./find_stopping.py 
+	 
+	   cd zntuples
+
+     pwd
+
+	   rm stopping_power.txt
+
+	   python3 ../find_stopping.py
+
+	   cd ../..
+
+
+    done 
+
+    cd ..
+
+done 
+
+```
+
+
+</details>
+
+Between 100 eV and 2 keV the stopping curve produced by each thickness is shown below, and can see that each do not match this suggests that the way it is calculated may be wrong.
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e18b4c91-98f0-4178-a479-c8bbc272e2eb" />
+
+
