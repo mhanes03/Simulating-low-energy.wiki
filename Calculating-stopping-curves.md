@@ -6,6 +6,8 @@ Tried to find the values for the stopping curve by using the find ion stopping a
 
 ## Mylar 
 
+* The curve shown below is stopping curve calculated from SRIM between 0.01 keV and 4 MeV 
+
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7b5035d7-6211-4e6f-b052-fc8730ba67ea" />
 
@@ -191,7 +193,7 @@ done
 
 </details>
 
-Between 100 eV and 2 keV the stopping curve produced by each thickness is shown below, and can see that each do not match this suggests that the way it is calculated may be wrong.
+Between 100 eV and 2 keV the stopping curve produced by each thickness is shown below, and can see that each do not match this suggests that the way it is calculated may be wrong. But it may also be because of how less than 1 keV are treated by G4beamline, because when the muons are less than 1 keV they have a large mean free path. This could explain why the energy loss is the same for each thickness, even though for larger thicknesses the energy loss should be larger as it goes through more material. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e18b4c91-98f0-4178-a479-c8bbc272e2eb" />
 
