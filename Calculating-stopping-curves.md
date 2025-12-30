@@ -2,16 +2,19 @@
 
 ## SRIM
 
-Tried to find the values for the stopping curve by using the find ion stopping and range tables and first range muons in mylar between 0.01 keV to 4 MeV. 
+Tried to find the values for the stopping curve by using the find ion stopping and range tables and first range function in SRIM for muons in mylar between 0.01 keV to 4 MeV. Simulating muons by changing the mass of the hydrogen ions. These produced the curves shown below, for the helium stopping curve the electronic and nuclear contributions for the stopping power were over certain energy ranges because from thesis was able to get a plot of the cross section for the different processes. For other materials haven't been able to find the cross section contributions so have left them over the whole energy range. 
 
 ## Mylar 
 
-* This matches the stopping curve 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7b5035d7-6211-4e6f-b052-fc8730ba67ea" />
 
 
 
 ## Helium 
+
+* This matches the stopping curve for helium generated in the thesis from SRIM 
+* The first curve shows the stopping curve but with stopping power from both processes over the whole energy range, whereas the second has the one using the cross sections for each of the processes
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a1e8b92e-95d9-4c73-9fad-6a2d103585ba" />
 
