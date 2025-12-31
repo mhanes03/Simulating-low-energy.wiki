@@ -197,6 +197,7 @@ Between 100 eV and 2 keV the stopping curve produced by each thickness is shown 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ea167456-4cf0-4161-b657-9275fb58aa2a" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c8c74a6a-8ca0-46b4-b4e4-9b9965cd3808" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/da326001-16ed-4f0e-919d-7d69bbc46ad1" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b9b14c70-f847-49d1-8d72-26e50a7c6cbb" />
 
