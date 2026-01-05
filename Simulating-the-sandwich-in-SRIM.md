@@ -14,7 +14,15 @@
 
 ### TRIM calculation 
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5f3b2053-5c44-49e8-ae87-36f413b7afc9" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/abedb840-d8f3-477f-9484-14ab846b9af3" />
+
+## Degrader and helium 
+
+<img width="600" height="259" alt="image" src="https://github.com/user-attachments/assets/2a44cd7d-f260-43ed-9cbb-bf4b77c6279d" />
+
+* The distribution after the degrader and 500 mm of helium is shown below 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bc71ecee-0d45-4fdc-b487-972ac85fa822" />
 
 
 ## Whole sandwich 
