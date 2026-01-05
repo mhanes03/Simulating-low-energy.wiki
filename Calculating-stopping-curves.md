@@ -25,6 +25,8 @@ Tried to find the values for the stopping curve by using the find ion stopping a
 
 ## G4 beamline 
 
+## Mylar 
+
 * To create the stopping curve using G4beamline will sample different pencil beams for different thicknesses of mylar 
 * Then using a python script to calculate the stopping power for each energy and thickness to see they match
 
