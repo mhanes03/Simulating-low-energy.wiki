@@ -3,7 +3,7 @@
 * To have multiple energies put into TRIM need to use a TRIM.dat file when running the code 
 * This file allows you to put up to 9999 entries into TRIM at various positions, angles and energies explained in http://www.srim.org/SRIM/SRIM%2008.pdf 
 
-To create a TRIM.dat file of a beam of muons with 2 % energy spread used the python script shown below, haven't set any distribution in the x and y values but can be added the same way that the energy distribution was added, though this energy distribution was only in one direction (x) as this is the depth axis in TRIM.  
+To create a TRIM.dat file of a beam of muons with 2 % energy spread used the python script shown below, haven't set any distribution in the x and y values but can be added the same way that the energy distribution was added, though this energy distribution was only in one direction (x) as this is the depth axis in TRIM. To do this in the TRIM.dat file would need to use a distribution of incoming angles. 
 
 <details>
 
