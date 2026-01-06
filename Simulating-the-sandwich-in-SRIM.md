@@ -42,4 +42,4 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/40d8afea-3d71-4702-9afe-0694f61e60f2" />
 
-To estimate the thickness of mylar needed to lose 0.76 MeV from 0.8 MeV so the resulting muons would be at an energy ~ 40 keV the thickness was estimated to be 60 microns. The stopping power was estimated to be ~ $90 \ MeV \ cm^2/g$. 
+To estimate the thickness of mylar needed to lose 0.76 MeV from 0.8 MeV so the resulting muons would be at an energy ~ 40 keV the thickness was estimated to be 60 microns. The stopping power was estimated to be ~ $90 \ MeV \ cm^2/g$. But when running this through TRIM replacing the 50 microns with the 60 microns there were no muons transmitted through the last degrader. 
