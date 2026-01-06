@@ -20,15 +20,26 @@
 
 <img width="600" height="259" alt="image" src="https://github.com/user-attachments/assets/2a44cd7d-f260-43ed-9cbb-bf4b77c6279d" />
 
-* The distribution after the degrader and 500 mm of helium is shown below 
+* The distribution after the degrader and 500 mm of helium is shown below, this was just with a pencil beam at 4 MeV 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bc71ecee-0d45-4fdc-b487-972ac85fa822" />
+
+* When using the TRIM.dat file for this it produced a very similar distribution shown below
+* The main difference is that it is more left leaning than when only 4 MeV was used
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/20ac42ce-4739-4b86-aefe-70c9cc2c253b" />
 
 
 ## Whole sandwich 
 
 * Simulated mylar and helium as shown in the diagram below in SRIM
+* This shifted the distribution significantly left compared to before 
 
 <img width="583" height="259" alt="image" src="https://github.com/user-attachments/assets/6b475fed-274e-42d0-b850-2cffb1296ceb" />
 
+* Below shows the diagram shown above using a TRIM.dat file that had a 2 % on the energy with the mean being 4 MeV 
+* Comparing the distribution to before the degrader can see that the degrader lowered the mean down from ~ 0.8 MeV to ~ 0.6 MeV 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/40d8afea-3d71-4702-9afe-0694f61e60f2" />
+
+To estimate the thickness of mylar needed to lose 0.76 MeV from 0.8 MeV so the resulting muons would be at an energy ~ 40 keV the thickness was estimated to be 60 microns. The stopping power was estimated to be ~ $90 \ MeV \ cm^2/g$. 
