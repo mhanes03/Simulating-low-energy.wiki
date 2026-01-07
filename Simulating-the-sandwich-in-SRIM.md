@@ -48,7 +48,8 @@ To estimate the thickness of mylar needed to lose 0.76 MeV from 0.8 MeV so the r
 
 ## Trying different thicknesses of degraders 
 
-* Sampled between 970 microns and 1000 microns in steps of five microns 
+* Sampled between 970 microns and 1000 microns in steps of five microns
+* Each the distributions are shown below, and then compared the promising distributions to see what the optimum thickness was. The optimum thickness being the one that shifts the distribution as left as possible so that the muons are closer to the acceptance energy of the frictional cooling regime.  
 
 <img width="414" height="242" alt="image" src="https://github.com/user-attachments/assets/c01dd69a-a88a-46d1-9eb1-b75426d3fa24" />
 
@@ -82,15 +83,38 @@ To estimate the thickness of mylar needed to lose 0.76 MeV from 0.8 MeV so the r
 
 ## Comparisons 
 
+* From the first three can see that 0.975 mm has shifted more muons below 1 MeV than 0.97 mm and 0.98 mm and so is the best out of these three values
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e5cf5bc4-4495-4af7-b04e-10e7136e4a9d" />
+
+* 0.975 and 0.985 mm are similar but 0.985 mm has a few more below 1 MeV than 0.975 mm so suggests it is slightly better for lowering the energy 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/dffe8f9c-f232-4133-807d-130f9ce878e3" />
 
+* Both 0.99 and 0.995 mm don't increase the number less than 1 MeV compared to 0.975 and 0.985 mm 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/79a90e55-c706-47ca-aa6e-d7cae742cf8d" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d8505855-722e-4c29-b463-6ece5926b450" />
 
+* From these distributions 1.0 mm seems to be the most promising thickness because it has larger bars than both 0.975 and 0.985 mm below ~ 0.75 MeV and less above this energy. This means there are more muons closer to the energy range wanted.
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c776645b-402c-48ef-b2d0-3c0e3c9dea09" />
 
 
+* To check the 1.0 mm thickness ran 1.1 mm thickness of mylar 
+
+### 1.1 mm 
+
+* Muons were still transmitted but with only 14 % of the initial muons making it through. This may because only the higher energy muons (E > 4 MeV) are making through.
+* The range values for muons greater than or equal to 4 MeV are shown below. The 14 % making it through are most likely the muons that lie greater than one standard deviation from the mean, so all muons above 4.08 MeV to 4.24 MeV as the range values for 4.1 and 4.2 MeV match a degrader thickness of 1.1 mm. It is also approximately the percent you would expect in a normal distribution above one standard deviation from the mean. 
+
+ | Energy (MeV) | Range (mm)|
+| ------------------------- | ----- |
+| 4.0  | 1.02 |
+|  4.1  | 1.06 |
+|  4.2  | 1.11 |
+
+* The distribution though has the vast majority of muons less than 1 MeV
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/924931d4-430f-44a0-ae13-b14777167dc9" />
 
