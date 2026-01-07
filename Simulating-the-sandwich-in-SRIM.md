@@ -118,3 +118,24 @@ To estimate the thickness of mylar needed to lose 0.76 MeV from 0.8 MeV so the r
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/924931d4-430f-44a0-ae13-b14777167dc9" />
 
+## Placing into a frictional cooling cell 
+
+<img width="649" height="354" alt="image" src="https://github.com/user-attachments/assets/1d171de2-c4fb-4a08-a070-3a4e55495a8d" />
+
+### 1 mm as the degrader thickness
+
+* Wanted to check how well the python script was able to convert the transmit file and so plotted the energy distributions together 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8d815ae0-1f0b-4abd-9075-08f046256627" />
+
+
+
+
+### 1.1 mm as the degrader thickness
+
+* Wanted to check how well the python script was able to convert the transmit file and so plotted the energy distributions together 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/610250fe-0a37-4e3a-821e-078780c6892a" />
+
+
+
