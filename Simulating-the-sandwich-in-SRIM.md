@@ -96,12 +96,13 @@ To estimate the thickness of mylar needed to lose 0.76 MeV from 0.8 MeV so the r
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d8505855-722e-4c29-b463-6ece5926b450" />
 
-* From these distributions 1.0 mm seems to be the most promising thickness because it has larger bars than both 0.975 and 0.985 mm below ~ 0.75 MeV and less above this energy. This means there are more muons closer to the energy range wanted.
+* From these distributions 1.0 mm seems to be the most promising thickness because it has larger bars than both 0.975 and 0.985 mm below ~ 0.75 MeV and less above this energy. This means there are more muons closer to the energy range wanted, and 1.0 mm has an efficiency of ~ 80 %. This suggests that everything to the left of $\mu - \sigma$ is what has stopped and not been transmitted through the degrader.
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c776645b-402c-48ef-b2d0-3c0e3c9dea09" />
 
 
-* To check the 1.0 mm thickness ran 1.1 mm thickness of mylar 
+* To check the 1.0 mm thickness ran 1.1 mm thickness of mylar
+* Muons do make it through at this thickness but the amplitude is much lower as 1 mm has 80 % muons making it through and 1.1 mm has 14 % 
 
 ### 1.1 mm 
 
@@ -129,7 +130,6 @@ To estimate the thickness of mylar needed to lose 0.76 MeV from 0.8 MeV so the r
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8d815ae0-1f0b-4abd-9075-08f046256627" />
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/ff2b149d-478e-4973-af41-05a752941f5d)
-
 
 
 ### 1.1 mm as the degrader thickness
