@@ -55,13 +55,13 @@ f.close()
 
 ```
 
-awk '{OFS=' '; $1=''; gsub(/[[:space:]]+/, ' '); print $0} TRANSMIT.txt > new_TRANSMIT.txt
+awk '{OFS=" " ; $1=""; gsub(/[[:space:]]+/, " "); print $0}' TRANSMIT.txt > new_TRANSMIT.txt
 
 ``` 
 
 <details>
 
-<summary>convert_to_BLTrack.py</summary>
+<summary>convert_to_BLTtrack.py</summary>
 
 
 ```python
@@ -109,6 +109,23 @@ for i in range(1, samples, 1):
 		f.write(str(z[i]) + ' ' + str(y[i]) + ' ' + str(x[i]) + ' ' + str((np.sqrt((m+E_k[i])**2 - m**2))*cosine_z[i]) + ' ' + str((np.sqrt((m+E_k[i])**2 - m**2))*cosine_y[i]) + ' ' + str((np.sqrt((m+E_k[i])**2 - m**2))*cosine_x[i]) + ' ' + str(time[i]) +  ' ' + str(PDGID) + ' ' + str(i) + ' ' + str(TRACKID) + ' ' + str(Parent)+ ' ' + str(weight) + '\r\n')
 
 f.close()
+
+```
+
+
+</details>
+
+<details>
+
+
+<summary>convert_beam_file.sh</summary>
+
+
+```bash
+
+awk '{OFS=" " ; $1=""; gsub(/[[:space:]]+/, " "); print $0}' TRANSMIT.txt > new_TRANSMIT.txt
+
+python3 ~/python/convert_to_BLTtrack.py
 
 ```
 
