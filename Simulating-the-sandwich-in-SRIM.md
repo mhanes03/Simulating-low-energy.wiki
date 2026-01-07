@@ -128,6 +128,7 @@ To estimate the thickness of mylar needed to lose 0.76 MeV from 0.8 MeV so the r
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8d815ae0-1f0b-4abd-9075-08f046256627" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/ff2b149d-478e-4973-af41-05a752941f5d)
 
 
 
@@ -137,5 +138,6 @@ To estimate the thickness of mylar needed to lose 0.76 MeV from 0.8 MeV so the r
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/610250fe-0a37-4e3a-821e-078780c6892a" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/206be043-4b8c-4945-8804-3806819eb1be)
 
 
