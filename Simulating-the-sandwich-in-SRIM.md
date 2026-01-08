@@ -365,7 +365,13 @@ endif
 
 </details>
 
+* This produced the energy versus time gif shown below 
+
+
+
 ### 1.1 mm as the degrader thickness
+
+<img width="649" height="354" alt="image" src="https://github.com/user-attachments/assets/1d171de2-c4fb-4a08-a070-3a4e55495a8d" />
 
 * Wanted to check how well the python script was able to convert the transmit file and so plotted the energy distributions together 
 
