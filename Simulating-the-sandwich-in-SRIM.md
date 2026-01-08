@@ -312,7 +312,7 @@ reference particle=mu+ beamZ=0.0 referenceMomentum=1.0
 # direction, not realistic!)
 material He Z=2 A=4.0026 density=1.663e-04*$density_factor state=g
 tube helium_volume outerRadius=100 length=1000 material=He
-beam ascii filename=$beam_filename nEvents=$n_events
+beam ascii filename=$beam_filename beamZ=-10
 fieldexpr bz length=1000 width=100 height=100 Bz=2.0
 
 tube beam_stop outerRadius=1000 length=99.999 material=Be kill=1
@@ -359,14 +359,14 @@ else
         timentuple output_t file=output_t format=ascii time=$ti*1 referenceParticle=1
     enddo
 endif
-
 ```
 
 
 </details>
 
 * This produced the energy versus time gif shown below 
-![energy_v_time_log](https://github.com/user-attachments/assets/f6780b8f-2103-44e0-b8ad-da3fde4e3204)
+
+![energy_v_time_log](https://github.com/user-attachments/assets/670db482-e178-4af4-9f0f-91cbdb093b66)
 
 
 
