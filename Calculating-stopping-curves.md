@@ -33,6 +33,10 @@ Tried to find the values for the stopping curve by using the find ion stopping a
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/55e99f52-e2fc-4480-b824-de70164124fa" />
 
+## Neon
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9605a327-2e99-4e24-adc2-19caeef69186" />
+
 
 ## G4 beamline 
 
