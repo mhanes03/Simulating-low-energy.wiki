@@ -381,4 +381,16 @@ endif
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/206be043-4b8c-4945-8804-3806819eb1be)
 
+## Further moderation after mylar degrader 
+
+## Negative e-field 
+
+* Chose to first aim to slow the mean energy muons ~ 0.7 MeV over 500 mm of negative electric field 
+* Wanted to lower this mean to different energies : 40, 30, 20 and 10 keV to see which meant more muons could be captured 
+* So electric fields sampled were : -1.32, -1.34, -1.36, -1.38 MV/m 
+* Also did -1 MV/m in case the other estimates were too high
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8d815ae0-1f0b-4abd-9075-08f046256627" />
+
+
 
