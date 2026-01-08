@@ -367,6 +367,7 @@ endif
 * This produced the energy versus time gif shown below 
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/670db482-e178-4af4-9f0f-91cbdb093b66)
+![energy_v_z_log](https://github.com/user-attachments/assets/8fd926cc-1ca4-47b8-8a0e-3e942db77a5a)
 
 
 
