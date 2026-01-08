@@ -11,6 +11,9 @@ Tried to find the values for the stopping curve by using the find ion stopping a
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7b5035d7-6211-4e6f-b052-fc8730ba67ea" />
 
+## Copper 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e6213e7b-36b7-4246-86cb-653ea568039f" />
 
 
 ## Helium 
