@@ -15,6 +15,14 @@ Tried to find the values for the stopping curve by using the find ion stopping a
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e6213e7b-36b7-4246-86cb-653ea568039f" />
 
+## Tungsten 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bab6a8ca-6410-4dbe-b111-b4178f6bc18d" />
+
+## Graphite 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b679e4a9-acf8-4335-bf47-fce7ddfdc781" />
+
 
 ## Helium 
 
