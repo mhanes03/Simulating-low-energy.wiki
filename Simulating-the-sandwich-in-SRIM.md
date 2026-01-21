@@ -399,6 +399,9 @@ endif
 * Can see that number of captured muons increases as E-field magnitude is increased, this means -1.38 MV/m gives the highest efficiency out of all the cells simulated 
 * The energy versus time and z gifs for -1.38 MV/m are shown below
 
+![energy_v_z_log](https://github.com/user-attachments/assets/07f1dd0d-048b-4f66-9b47-8d4c094373d3)
+![energy_v_time_log](https://github.com/user-attachments/assets/4ccd91a3-f14a-44cd-8541-09e2bc6ef7ef)
+
 ## Neon 
 
 * First tried the density of a bar of helium at room temperature ~ $1.6 \times 10^{-4} \ g/cm^3$
