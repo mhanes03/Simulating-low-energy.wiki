@@ -383,7 +383,7 @@ endif
 
 ## Further moderation after mylar degrader 
 
-## Negative e-field 
+## Negative E-field 
 
 * Chose to first aim to slow the mean energy muons ~ 0.7 MeV over 500 mm of negative electric field 
 * Wanted to lower this mean to different energies : 40, 30, 20 and 10 keV to see which meant more muons could be captured 
@@ -398,6 +398,9 @@ endif
 * Took it from 800 mm into the cell for each of the E-fields
 * Can see that number of captured muons increases as E-field magnitude is increased, this means -1.38 MV/m gives the highest efficiency out of all the cells simulated 
 * The energy versus time and z gifs for -1.38 MV/m are shown below
+* Can see there are few muons that start to turn around, suggests it would benefit from a timed field so that the low energy muons that are turned around by the opposing field are captured. These muons are highlighted in the plot below by the red circle
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f9227b70-9539-4dd4-8d9c-e140b2585fb0" />
 
 ![energy_v_z_log](https://github.com/user-attachments/assets/07f1dd0d-048b-4f66-9b47-8d4c094373d3)
 ![energy_v_time_log](https://github.com/user-attachments/assets/4ccd91a3-f14a-44cd-8541-09e2bc6ef7ef)
@@ -415,6 +418,133 @@ endif
 <img width="512" height="523" alt="image" src="https://github.com/user-attachments/assets/693377c5-92af-4693-bcb1-2db8d33ca221" />
 
 
-* But when put into the frictional cooling cell, not many are captured, this suggests the slow muons were not being produced 
+* But when put into the frictional cooling cell, not many are captured, this suggests that the low energy muons were stopped by the neon that were previously being captured
+* When put into the cell less than 10 make it through
+
+
+## Pulsed electric fields
+
+<details>
+
+<summary>cooling.g4bl</summary>
+
+
+```
+
+# The lattice file fires a beam of muons through a cell. First the beam gets
+# slowed by a decelerating pulse, which stops the muons. Then the beam gets
+# reaccelerated by a second pulse, which picks the muons up and reaccelerates
+# them. The aim is that the muons "surf" the second pulse, at about 0.5 % speed of
+# light, so that they stay at the frictional cooling velocity.
+#
+# This is not carefully optimised - feel free to mess with the parameters
+#
+
+# Helium density
+param density_factor=0.09850939157313293
+# physics and administrative parameters
+param epsMax=1e-3
+param c_light=300 # mm/ns
+param beam_filename=beam.txt
+param do_zntuple=0
+param maxStep=100.0
+param maxTimeStep=10.0
+param steppingVerbose=1
+param epsMax=0.001
+
+# Controls the reacceleration pulse
+param rf1_pulse_beta_rel=0.00490544908709229 # speed at which the rf pulse moves along device [fraction of c_light]
+param dt1_device=10 # ns, time before rf starts switching on
+param dt1_ramp_up=10 # ns, time for ramp up of each rf cell
+param dt1_flattop=1000 # ns. flat top time for each rf cell
+param dt1_ramp_dn=10 # ns, time for ramp down of each rf cell
+param ez1=0.024 # MV/m
+param zoff1=0.0 # mm
+
+# Controls the deceleration pulse (at the moment ez set to 0 - i.e. no deceleration)
+param rf2_pulse_beta_rel=10.0 # speed at which the rf pulse moves along device [fraction of c_light]
+param dt2_device=0.0 # ns, time before rf starts switching on
+param dt2_ramp_up=10 # ns, time for ramp up of each rf cell
+param dt2_flattop=20.0 # ns. flat top time for each rf cell
+param dt2_ramp_dn=10 # ns, time for ramp down of each rf cell
+param ez2=-1.38 # MV/m
+param zoff2=0.0 # mm
+
+# Cell parameters
+param full_length=1000 # mm, length of the entire device
+param rf_length=10 # mm, length of an individual rf cell
+param n_cells=100
+param n_cell_decel=50
+param n_events=1000
+
+physics muCool disable=Decay # Muon decays are switched off
+trackcuts steppingVerbose=$steppingVerbose keep=mu+ maxTime=2000.0
+
+reference particle=mu+ beamZ=0.0 referenceMomentum=1.0
+
+# helium volume - note there is no beam pipe (muons can wander off in radial
+# direction, not realistic!)
+material He Z=2 A=4.0026 density=8.3E-7 state=g
+tube helium_volume outerRadius=100 length=1000 material=He
+beam ascii filename=$beam_filename beamZ=-10
+fieldexpr bz length=1000 width=100 height=100 Bz=2.0
+
+tube beam_stop outerRadius=1000 length=99.999 material=Be kill=1
+
+place helium_volume z=500
+place beam_stop z=1050
+place bz z=500
+
+
+# the reacceleration pulse
+do i 0 $n_cells
+    # make a ramp from 0 to +1 followed by flattop (infinitely long)
+    fieldexpr rfup$i length=$rf_length width=100 height=100 Ez=+$ez1 tmin=0.0 tmax=$dt1_ramp_up time=t/$dt1_ramp_up \
+              timeOffset=$dt1_device+$rf_length*($i+0.5)/$c_light/$rf1_pulse_beta_rel
+    # make a ramp from 0 to -1 followed by flattop (infinitely long); sum to 0 in combination
+    fieldexpr rfdn$i length=$rf_length width=100 height=100 Ez=-$ez1 tmin=0.0 tmax=$dt1_ramp_dn time=t/$dt1_ramp_dn \
+              timeOffset=$dt1_device+$dt1_ramp_up+$dt1_flattop+$rf_length*($i+0.5)/$c_light/$rf1_pulse_beta_rel
+    place rfup$i z=$rf_length*($i+0.5)+$zoff1
+    place rfdn$i z=$rf_length*($i+0.5)+$zoff1
+enddo
+
+# the deceleration pulse
+do i 0 $n_cell_decel
+    # make a ramp from 0 to +1 followed by flattop (infinitely long)
+    fieldexpr rfup$i length=$rf_length width=100 height=100 Ez=+$ez2 tmin=0.0 tmax=$dt2_ramp_up time=t/$dt2_ramp_up \
+              timeOffset=$dt2_device+$rf_length*($i+0.5)/$c_light/$rf2_pulse_beta_rel
+    # make a ramp from 0 to -1 followed by flattop (infinitely long); sum to 0 in combination
+    fieldexpr rfdn$i length=$rf_length width=100 height=100 Ez=-$ez2 tmin=0.0 tmax=$dt2_ramp_dn time=t/$dt2_ramp_dn \
+              timeOffset=$dt2_device+$dt2_ramp_up+$dt2_flattop+$rf_length*($i+0.5)/$c_light/$rf2_pulse_beta_rel
+    place rfup$i z=$rf_length*($i+0.5)+$zoff2
+    place rfdn$i z=$rf_length*($i+0.5)+$zoff2
+enddo
+
+# output field map
+fieldntuple field file=field t=0.0,1000.0,5.0 z=0,1000,10 format=ascii
+
+
+# G4BL bug - seems like it either does zntuple or timentuple but not both
+if $do_zntuple
+    zntuple format=ascii zloop=0:1001:20 referenceParticle=1
+else
+    do ti 0 1000 10
+        timentuple output_t file=output_t format=ascii time=$ti*1 referenceParticle=1
+    enddo
+endif
+
+
+
+
+```
+
+
+</details>
+
+
+* Using Chris' input file for pulsed fields tried to implement the same E-fields used in the dc scheme that produced an efficiency ~ 1 % 
+* Used -1.38 MV/m because as shown in the figure above for different E-fields this captured the most muons 
+* This produced a cell that had an efficiency of ~ 7 % 
+* Can see from the 
 
 
