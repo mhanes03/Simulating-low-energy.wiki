@@ -394,7 +394,10 @@ endif
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ab806fb0-4090-48b6-bc69-e47087f3246f" />
 
-
+* Plotted the number of captured muons - muons with less than 1 keV energy - versus the E-field
+* Took it from 800 mm into the cell for each of the E-fields
+* Can see that number of captured muons increases as E-field magnitude is increased, this means -1.38 MV/m gives the highest efficiency out of all the cells simulated 
+* The energy versus time and z gifs for -1.38 MV/m are shown below
 
 ## Neon 
 
