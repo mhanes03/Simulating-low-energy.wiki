@@ -394,3 +394,19 @@ endif
 
 
 
+## Neon 
+
+* First tried the density of a bar of helium at room temperature ~ $1.6 \times 10^{-4} \ g/cm^3$
+
+<img width="861" height="420" alt="image" src="https://github.com/user-attachments/assets/c41e90fd-38f4-4899-93de-2813e1bc66d5" />
+
+* First did 500 mm and wanted to see if can tell from the distribution that needed more or less neon
+* This shifted the distribution further left as shown below, with ~ 45 % making it through
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/41ff33be-e9d7-4236-80b0-61ba9848e39a" />
+<img width="512" height="523" alt="image" src="https://github.com/user-attachments/assets/693377c5-92af-4693-bcb1-2db8d33ca221" />
+
+
+* But when put into the frictional cooling cell, not many are captured, this suggests the slow muons were not being produced 
+
+
