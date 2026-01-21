@@ -545,6 +545,8 @@ endif
 * Using Chris' input file for pulsed fields tried to implement the same E-fields used in the dc scheme that produced an efficiency ~ 1 % 
 * Used -1.38 MV/m because as shown in the figure above for different E-fields this captured the most muons 
 * This produced a cell that had an efficiency of ~ 7 % 
-* Can see from the 
+* Can see that the timings the fields are not optimised because there are still some that turn around and don't come back. Also takes a long time for the bunches of low energy muons to meet together suggests the field is too low and the timing is off. 
+
+
 
 
