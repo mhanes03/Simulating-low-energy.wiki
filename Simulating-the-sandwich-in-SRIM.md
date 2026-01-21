@@ -548,5 +548,7 @@ endif
 * Can see that the timings the fields are not optimised because there are still some that turn around and don't come back. Also takes a long time for the bunches of low energy muons to meet together suggests the field is too low and the timing is off. 
 
 
+![energy_v_z_log](https://github.com/user-attachments/assets/86968f47-f87f-4659-b7b4-e385a67d53a6)
+![energy_v_time_log](https://github.com/user-attachments/assets/5ed8669f-e6dc-4aac-b8a2-8981e68870a7)
 
 
