@@ -49,3 +49,5 @@
    * [Sampling between 75 and 450 mbar](https://github.com/mhanes03/Simulating-low-energy/wiki/Sampling-helium-pressures-between-75-mbar-to-450-mbar)
 
 * [Pre-moderation in SRIM](https://github.com/mhanes03/Simulating-low-energy/wiki/Simulating-the-sandwich-in-SRIM)
+
+* [Calculating stopping curves](https://github.com/mhanes03/Simulating-low-energy/wiki/Calculating-stopping-curves)
