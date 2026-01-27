@@ -1,0 +1,154 @@
+# Optimisation 
+
+Using the same scipy function as Chris - differential evolution - will try to optimise parameters of the cooling cell. In Chris' optimisation he looked to minimise the number of muons with energy less than 10 keV at z = 1000 mm. This is because at 10 keV can assume it will be captured by the frictional cooling regime. In Chris' optimisation he looked at :  
+* Helium Density
+* Decelerating pulse z position
+* Accelerating pulse velocity
+* Accelerating pulse time delay
+* Decelerating voltage
+* Accelerating voltage
+
+The first iteration of the python code to do this is shown in the snippet below : 
+
+```python 
+import subprocess 
+from scipy.optimize import differential_evolution
+import numpy as np
+
+def func_g4(ez):
+	g4_calc = subprocess.Popen(fr'apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 cooling.g4bl ez2={ez[0]} > g4_out', shell=True)
+	print ("g4 running simulation")
+	
+	# waits for the simulation to be finished 
+	g4_calc.communicate()
+	
+	file = 'Z1000.txt'
+	x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight= np.loadtxt(file, unpack=True)
+	E = (Px**2 + Py**2 + Pz**2)/(2*105.66)
+
+	N = len(E>=0.01)
+	return N
+
+bounds = [(-2,-1)]
+result = differential_evolution(func_g4, bounds)
+
+print(result)
+
+```
+
+This was to test that could implement the function to run without error, it was able to optimise successfully. Need to decide how many parameters to optimise at the same time and which parameters to look at. From doing this can see that the bounds control the parameters you want to optimise for this iteration just had the decelerating voltage to be sampled between -1 and -2 to minimise the number of muons that have an energy greater than 10 keV at 1000 mm. 
+
+Things needed to be added : 
+
+* How to store each run of the g4 simulation so can plot how each set of parameters performs 
+* How to add Paschen calculation so it will be added to the bounds 
+
+Realised that N was not being found correctly and should found as shown in snippet below 
+
+```python
+N = (E > 0.01).sum()
+
+```
+
+To calculate the breakdown voltage will use the snippet below, adapted from https://commons.wikimedia.org/wiki/File:Paschen_curves.svg
+
+```python 
+def paschen(a, b, pd):
+    # using gamma = 0.01
+    V = b * pd / (np.log((a * pd) / np.log(1+1/.01)))
+    return V
+
+# for Helium 
+a = 2.8 
+b = 77 
+
+# mbar to Torr 
+p = 5*1.333
+
+# cm
+d = 100
+
+V_breakdown = paschen(a, b, p*d)
+print("Breakdown voltage for p =", p/1.333,"mbar", "and d =", d, "cm is",V_breakdown, "V")
+
+```
+
+To keep track of the optimisation values and the number of muons greater than 10 keV added writing to file at every iteration 
+
+```python
+	# to keep track of the parameter and number of muons
+	with open(file_name, 'a') as f:
+		f.write(str(ez[0]) + ' ' + str(N) + '\r\n')
+	f.close()
+```
+
+<details>
+
+<summary>optimise_time.py</summary>
+
+
+```python
+import subprocess 
+from scipy.optimize import differential_evolution
+import numpy as np
+
+def paschen(a, b, pd):
+    # using gamma = 0.01
+    V = b * pd / (np.log((a * pd) / np.log(1+1/.01)))
+    return V
+
+# for Helium 
+a = 2.8 
+b = 77 
+
+# mbar to Torr 
+p = 5*1.333
+
+# cm
+d = 100
+
+V_breakdown = paschen(a, b, p*d)
+print("Breakdown voltage for p =", p/1.333,"mbar", "and d =", d, "cm is",V_breakdown, "V")
+
+file_name = 'optimisation_trail.txt'
+param_to_be_optimised = 'ez2'
+
+with open(file_name, 'a') as f:
+		f.write('#'+ param_to_be_optimised + ' ' + 'N' + '\r\n')
+f.close()
+
+def func_g4(ez):
+	# runs g4beamline from python
+	g4_calc = subprocess.Popen(fr'apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 cooling.g4bl ez2={ez[0]} > g4_out', shell=True)
+	print ("g4 running simulation")
+	
+	# waits for the simulation to be finished 
+	g4_calc.communicate()
+	
+	# to calculate the energy of all the muons from a chosen zntuple
+	file = 'Z1000.txt'
+	x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight= np.loadtxt(file, unpack=True)
+	E = (Px**2 + Py**2 + Pz**2)/(2*105.66)
+
+    # finding number with energy greater than 10 keV
+	N = (E > 0.01).sum()
+
+	# to keep track of the parameter and number of muons
+	with open(file_name, 'a') as f:
+		f.write(str(ez[0]) + ' ' + str(N) + '\r\n')
+	f.close()
+	
+	return N
+
+# bounds controls what parameters are optimised 
+bounds = [(-2,-1)]
+
+# carries out the optimisation 
+result = differential_evolution(func_g4, bounds)
+
+print(result)
+
+```
+
+
+</details>
