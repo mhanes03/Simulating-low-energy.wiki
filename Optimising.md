@@ -92,6 +92,8 @@ import subprocess
 from scipy.optimize import differential_evolution
 import numpy as np
 
+####################### calculating Paschen breakdown voltage ########################
+
 def paschen(a, b, pd):
     # using gamma = 0.01
     V = b * pd / (np.log((a * pd) / np.log(1+1/.01)))
@@ -110,16 +112,20 @@ d = 100
 V_breakdown = paschen(a, b, p*d)
 print("Breakdown voltage for p =", p/1.333,"mbar", "and d =", d, "cm is",V_breakdown, "V")
 
+######################## setting up file ################################################
+
 file_name = 'optimisation_trail.txt'
-param_to_be_optimised = 'ez2'
+param_to_be_optimised = 'density'
 
 with open(file_name, 'a') as f:
-		f.write('#'+ param_to_be_optimised + ' ' + 'N' + '\r\n')
+		f.write('#'+ param_to_be_optimised + ' ' + 'N_great' +  ' ' + 'N_less' + '\r\n')
 f.close()
 
-def func_g4(ez):
+###################### running g4 and calculating number of muons E > 10 keV #############
+
+def func_g4(bounds):
 	# runs g4beamline from python
-	g4_calc = subprocess.Popen(fr'apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 cooling.g4bl ez2={ez[0]} > g4_out', shell=True)
+	g4_calc = subprocess.Popen(fr'apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 cooling.g4bl density_he={bounds[0]} > g4_out', shell=True)
 	print ("g4 running simulation")
 	
 	# waits for the simulation to be finished 
@@ -130,18 +136,21 @@ def func_g4(ez):
 	x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight= np.loadtxt(file, unpack=True)
 	E = (Px**2 + Py**2 + Pz**2)/(2*105.66)
 
-    # finding number with energy greater than 10 keV
-	N = (E > 0.01).sum()
+	E_limit = 0.01
+	N = (E > E_limit).sum()
 
-	# to keep track of the parameter and number of muons
+	N_less = (E < E_limit).sum()
+
 	with open(file_name, 'a') as f:
-		f.write(str(ez[0]) + ' ' + str(N) + '\r\n')
+		f.write(str(bounds[0]) + ' ' + str(N) + ' ' +  str(N_less) + '\r\n')
 	f.close()
-	
+
 	return N
 
+##################### running optimisation ###############################################
+
 # bounds controls what parameters are optimised 
-bounds = [(-2,-1)]
+bounds = [(8.4E-7,8.4E-6)]
 
 # carries out the optimisation 
 result = differential_evolution(func_g4, bounds)
