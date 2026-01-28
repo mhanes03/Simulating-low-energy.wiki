@@ -53,3 +53,5 @@
 
 
 * [Calculating stopping curves](https://github.com/mhanes03/Simulating-low-energy/wiki/Calculating-stopping-curves)
+
+* [Python optimisation](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising)
