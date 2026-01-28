@@ -125,7 +125,8 @@ f.close()
 
 def func_g4(bounds):
 	# runs g4beamline from python
-	g4_calc = subprocess.Popen(fr'apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 cooling.g4bl density_he={bounds[0]} > g4_out', shell=True)
+	g4_calc = subprocess.Popen(fr'apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 cooling.g4bl 
+        density_he={bounds[0]} > g4_out', shell=True)
 	print ("g4 running simulation")
 	
 	# waits for the simulation to be finished 
