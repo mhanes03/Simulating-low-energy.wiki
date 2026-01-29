@@ -271,3 +271,14 @@ print(result)
 
 
 ```
+
+When running the optimising sometimes the same variable is run again which means it will try to make the same directory again and then crash and so to avoid this included the snippet below to check if it already exists
+
+``` python
+
+	if os.path.exists(path) == True :
+		os.chdir(path)
+	else :
+		os.mkdir(path)
+		os.chdir(path)
+```
