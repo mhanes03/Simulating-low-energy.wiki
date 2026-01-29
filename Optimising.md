@@ -166,7 +166,6 @@ print(result)
 Able to save all the outputs from each of the simulation runs to a file so that can analyse each of the parameters 
 
 ```python
-
 import subprocess 
 from scipy.optimize import differential_evolution
 import numpy as np
@@ -177,7 +176,7 @@ import os
 def paschen(a, b, pd):
     # using gamma = 0.01
     V = b * pd / (np.log((a * pd) / np.log(1+1/.01)))
-    return V*1E-6
+    return V*1e-6
 
 # for Helium 
 a = 2.8 
@@ -195,12 +194,12 @@ print("Breakdown voltage for p =", p/1.333,"mbar", "and d =", d, "cm is",V_break
 ######################## setting up file ################################################
 
 file_name = 'optimisation_trail.txt'
-param_to_be_optimised_1 = 'ez1'
-param_to_be_optimised_2 = 'density'
+param_to_be_optimised_1 = 'acc_paschen_factor'
+param_to_be_optimised_2 = 'density_factor'
 param_to_be_optimised_3 = 'ez2'
 
 with open(file_name, 'a') as f:
-		f.write('#'+ param_to_be_optimised_1 + ' ' + param_to_be_optimised_2 + ' ' + 'N_great' +  ' ' + 'N_less' + '\r\n')
+		f.write('#'+ param_to_be_optimised_1 + ' ' + param_to_be_optimised_2 + ' ' + 'Paschen volt' + ' ' + 'density' + ' ' + 'N_great' +  ' ' + 'N_less' + '\r\n')
 f.close()
 
 ###################### running g4 and calculating number of muons E > 10 keV #############
@@ -218,9 +217,11 @@ def func_g4(bounds):
 	M = 4 
 
 	p = (density*R*T)/M
+	p = p*760
+	print(bounds[0],paschen(a, b, p*d))
 	voltage = bounds[0]*paschen(a, b, p*d)
 
-	path = fr'/home/mh1163604/low_energy/making_stopping_curves/Sandwich_in_SRIM/trim/1/chris_cooling/moving_decelerating/tuning_time_1/10_ns_reacc/using_python/test/{str(voltage)+str(density)}'
+	path = fr'/home/mh1163604/low_energy/making_stopping_curves/Sandwich_in_SRIM/trim/1/chris_cooling/moving_decelerating/tuning_time_1/10_ns_reacc/using_python/test/volt_{str(voltage)}_density_{str(density)}'
 	path_main = '/home/mh1163604/low_energy/making_stopping_curves/Sandwich_in_SRIM/trim/1/chris_cooling/moving_decelerating/tuning_time_1/10_ns_reacc/using_python/test/'
 
 	os.mkdir(path)
@@ -249,7 +250,7 @@ def func_g4(bounds):
 	N_less = (E < E_limit).sum()
 
 	with open(file_name, 'a') as f:
-		f.write(str(bounds[0]) + ' ' + str(bounds[1]) + ' ' + str(N) + ' ' +  str(N_less) + '\r\n')
+		f.write(str(bounds[0]) + ' ' + str(bounds[1]) + ' ' + str(voltage) + ' ' + str(density) + ' ' + str(N) + ' ' +  str(N_less) + '\r\n')
 	f.close()
 
 	return N
