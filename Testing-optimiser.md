@@ -12,6 +12,10 @@ For the graphs below classed a muon as captured if its energy was less than 5 ke
 
 <img width="440" height="350" alt="number_of_muons_zntuples_one_plot_15_20_26_30" src="https://github.com/user-attachments/assets/ee8f8030-3fb0-4df8-9d5b-1ba164474c8f" />
 
+## Paschen factor 
+
+<img width="377" height="275" alt="image" src="https://github.com/user-attachments/assets/1062e6fe-2327-4761-9dc3-299e7d83539d" />
+
 ## Time of arrival at 500 mm 
 
 ```python
