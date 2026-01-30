@@ -1,0 +1,192 @@
+## Testing optimiser 
+
+To check that the python optimiser is working properly decided to look at using a pencil beam at 10 keV to check that the optimal voltage for frictional cooling is picked from by hand optimising 
+
+For the graphs below classed a muon as captured if its energy was less than 5 keV 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a71bdcbc-eef2-4c5c-be5a-2c6dae341086" />
+
+## Over a larger range of voltages 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/eed20ded-1b2c-42b0-aa46-33ae5943e71c" />
+
+<img width="440" height="350" alt="number_of_muons_zntuples_one_plot_15_20_26_30" src="https://github.com/user-attachments/assets/ee8f8030-3fb0-4df8-9d5b-1ba164474c8f" />
+
+## Time of arrival at 500 mm 
+
+```python
+
+import numpy as np 
+import os
+
+optimise_file = 'optimisation_trail.txt'
+
+volt,N_great,N_less = np.loadtxt(optimise_file, unpack=True)
+
+file_name = 'mean_std_spread_time.txt'
+
+with open(file_name, 'a') as f:
+		f.write('#'+ 'volt' + ' ' + 'mean' + ' ' + 'standard_deviation' +  ' ' + 'spread' + '\r\n')
+f.close()
+
+for i in volt :
+	path = fr'/home/mh1163604/low_energy/making_stopping_curves/Sandwich_in_SRIM/trim/1/chris_cooling/moving_decelerating/tuning_time_1/10_ns_reacc/using_python/dc_cell/over_500mm/5_mbar/volt_{str(i)}'
+	path_main = '/home/mh1163604/low_energy/making_stopping_curves/Sandwich_in_SRIM/trim/1/chris_cooling/moving_decelerating/tuning_time_1/10_ns_reacc/using_python/dc_cell/over_500mm/5_mbar/'
+
+	os.chdir(path)
+
+	file = 'Z500.txt'
+
+	x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight= np.loadtxt(file, unpack=True)
+	t = t[~np.isnan(t)]
+
+	os.chdir(path_main)
+
+	mean = np.mean(t)
+	standard_deviation = np.std(t)
+	spread = standard_deviation/mean
+
+	with open(file_name, 'a') as f:
+		f.write(str(i) + ' ' + str(mean) + ' ' + str(standard_deviation) + ' ' +  str(spread) + '\r\n')
+	f.close()
+
+
+
+```
+
+<details>
+
+<summary>plotter.gpl</summary>
+
+```
+# Load styles
+load "~/gpls/nature.journal"
+load "~/gpls/bluegold-sl.colour"
+
+set term pdfcairo
+
+set mxtics 1
+
+# Set axis labels
+set xlabel "E-field (kV/m)"
+set ylabel "Mean time (ns)"
+
+set output 'mean_time_volts.pdf'
+
+p[][] 'mean_std_spread_time.txt' u ($1*1e3):2  title "At 500 mm 5 mbar 290 K"
+
+set output 'spread_volts_time.pdf'
+
+set ylabel "Time spread (%)"
+
+p[][] 'mean_std_spread_time.txt' u ($1*1e3):($4*1e2)  title "At 500 mm 5 mbar 290 K"
+
+set output 'spread_volts_time_std.pdf'
+
+set ylabel "Time spread (ns)"
+
+p[][] 'mean_std_spread_time.txt' u ($1*1e3):($3*3)  title "At 500 mm 5 mbar 290 K"
+
+```
+
+
+</details>
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/54d1ed34-bd1c-4c6d-9d3d-5eda17cd03cb" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bf4d33ef-a4d5-45a7-b6a2-424456f55c6f" />
+
+## Average energy at 500 mm 
+
+```python
+
+import numpy as np 
+import os
+
+optimise_file = 'optimisation_trail.txt'
+
+volt,N_great,N_less = np.loadtxt(optimise_file, unpack=True)
+
+file_name = 'mean_std_spread.txt'
+
+with open(file_name, 'a') as f:
+		f.write('#'+ 'volt' + ' ' + 'mean' + ' ' + 'standard_deviation' +  ' ' + 'spread' + '\r\n')
+f.close()
+
+for i in volt :
+	path = fr'/home/mh1163604/low_energy/making_stopping_curves/Sandwich_in_SRIM/trim/1/chris_cooling/moving_decelerating/tuning_time_1/10_ns_reacc/using_python/dc_cell/over_500mm/5_mbar/volt_{str(i)}'
+	path_main = '/home/mh1163604/low_energy/making_stopping_curves/Sandwich_in_SRIM/trim/1/chris_cooling/moving_decelerating/tuning_time_1/10_ns_reacc/using_python/dc_cell/over_500mm/5_mbar/'
+
+	os.chdir(path)
+
+	file = 'Z500.txt'
+
+	x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight= np.loadtxt(file, unpack=True)
+	E = (Px**2 + Py**2 + Pz**2)/(2*105.66)
+	E = E[~np.isnan(E)]
+
+	os.chdir(path_main)
+
+	mean = np.mean(E)
+	standard_deviation = np.std(E)
+	spread = standard_deviation/mean
+
+	with open(file_name, 'a') as f:
+		f.write(str(i) + ' ' + str(mean) + ' ' + str(standard_deviation) + ' ' +  str(spread) + '\r\n')
+	f.close()
+
+
+```
+
+<details>
+
+<summary>plotter_energy.gpl</summary>
+
+
+```
+# Load styles
+load "~/gpls/nature.journal"
+load "~/gpls/bluegold-sl.colour"
+
+set term pdfcairo
+
+set mxtics 1
+
+# Set axis labels
+set xlabel "E-field (kV/m)"
+set ylabel "Mean energy (eV)"
+
+set output 'mean_energy_volts.pdf'
+
+p[][300:825] 'mean_std_spread.txt' u ($1*1e3):($2*1e6)  title "At 500 mm 5 mbar 290 K"
+
+set output 'spread_volts.pdf'
+
+set ylabel "Energy spread (%)"
+
+p[][] 'mean_std_spread.txt' u ($1*1e3):($4*1e2)  title "At 500 mm 5 mbar 290 K"
+
+set output 'spread_volts_energy_std.pdf'
+
+set ylabel "Energy spread (eV)"
+
+p[][] 'mean_std_spread.txt' u ($1*1e3):($3*3*1e6)  title "At 500 mm 5 mbar 290 K"
+
+
+set logscale y 
+set format y "10^{%T}"
+set mytics 10
+
+set output 'mean_energy_volts_log.pdf'
+
+p[][] 'mean_std_spread.txt' u ($1*1e3):($2*1e6)  title "At 500 mm 5 mbar 290 K"
+
+```
+
+
+</details>
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5493c454-242f-4ae7-9e65-3c3849c759f3" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7c1cc266-c004-4016-bcf8-00cc09c1e008" />
+
