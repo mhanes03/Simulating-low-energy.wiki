@@ -40,10 +40,13 @@ Trends seen when optimising by hand :
 ## Paschen factor 
 
 * Wanted to see how the voltages related to the breakdown voltage for parameters 
+* For 500 mm the breakdown voltage was approximately 0.0048 MV, and so 0.0096 MV/m
+* For 300 mm the breakdown voltage was approximately 0.0033 MV, and so 0.01 MV/m 
 
 <img width="377" height="275" alt="image" src="https://github.com/user-attachments/assets/1062e6fe-2327-4761-9dc3-299e7d83539d" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/52230146-b85e-47a8-a353-db0d73935299" />
+<img width="377" height="275" alt="image" src="https://github.com/user-attachments/assets/a0ffd0ac-c63a-4260-a8a8-424cf9938e14" />
+
 
 
 ## Time and energy spread
