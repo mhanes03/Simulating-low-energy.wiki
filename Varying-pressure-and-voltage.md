@@ -133,4 +133,6 @@ print(result)
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/278fbc50-8b14-4b0e-a56c-4f8c63cdf836" />
 
- 
+# Density factor and captured muons 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/62a1ec43-4723-4b1c-af29-4717e5fe66bd" />
