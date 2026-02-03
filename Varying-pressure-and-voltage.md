@@ -123,8 +123,6 @@ print(result)
 
 * Simulated a 10 keV pencil beam going into different densities of helium with a voltage applied which is
 
-<img width="444" height="275" alt="image" src="https://github.com/user-attachments/assets/3f01ab43-692c-4582-8e8f-57e98482cd14" />
-
 ## How Paschen factor and captured muons correspond
 
 * This was the results when optimising between a Paschen factor of one to three 
@@ -136,3 +134,7 @@ print(result)
 ## Density factor and captured muons 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/62a1ec43-4723-4b1c-af29-4717e5fe66bd" />
+
+## Density factor and corresponding Paschen factor 
+
+<img width="444" height="275" alt="image" src="https://github.com/user-attachments/assets/3f01ab43-692c-4582-8e8f-57e98482cd14" />
