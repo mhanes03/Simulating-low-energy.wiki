@@ -7,6 +7,7 @@ Trends seen when optimising by hand :
 * Between 15 kV/m and 20 kV/m efficiency is higher for lower voltages and maintained until ~ 700 mm where they all drop suddenly loss dropping more rapidly for lower voltages than higher
 * Between 20 kV/m and 24 kV/m efficiency is maintained over a longer distance remaining constant after reaching equilibrium for 24 kV/m for the whole cell 
 * 24 kV/m to 30 kV/m shows efficiency linearly decreases over the distance 
+* The time spread for lower voltages was greater than that for higher voltages 
 
 <img width="373" height="283" alt="number_of_muons_zntuples_one_plot_15_to_20" src="https://github.com/user-attachments/assets/7778bcaa-de0a-4b63-88c4-b51a7c526acb" />
 
@@ -16,11 +17,18 @@ Trends seen when optimising by hand :
 
 <img width="373" height="283" alt="number_of_muons_zntuples_one_plot_15_20_26_30" src="https://github.com/user-attachments/assets/ee8f8030-3fb0-4df8-9d5b-1ba164474c8f" />
 
-For the graphs below classed a muon as captured if its energy was less than 5 keV 
+### What is a captured muon?
+
+* For the optimiser attempted to minimise the muons greater than 5 keV because assuming that any muon less than 5 keV will have been captured 
+* Below shows the initial optimiser results compared with the result obtained by optimising by hand 
+* Chose to first do the muons at 500 mm and will then do the same optimisation for 300 mm
+* From the results below the two optimisation look to be agreeing on the efficiency of captured muons and their corresponding E-field 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a71bdcbc-eef2-4c5c-be5a-2c6dae341086" />
 
 ## Over a larger range of voltages 
+
+* Can see that over a larger range of voltages the two methods still agree, and the optimiser was able to find a optimum that was missed by hand at ~ 11 kV/m 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/eed20ded-1b2c-42b0-aa46-33ae5943e71c" />
 
@@ -28,7 +36,19 @@ For the graphs below classed a muon as captured if its energy was less than 5 ke
 
 ## Paschen factor 
 
+* Wanted to see how the voltages related to the breakdown voltage for parameters 
+
 <img width="377" height="275" alt="image" src="https://github.com/user-attachments/assets/1062e6fe-2327-4761-9dc3-299e7d83539d" />
+
+## Time and energy spread
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/54d1ed34-bd1c-4c6d-9d3d-5eda17cd03cb" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bf4d33ef-a4d5-45a7-b6a2-424456f55c6f" />
+ 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5493c454-242f-4ae7-9e65-3c3849c759f3" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7c1cc266-c004-4016-bcf8-00cc09c1e008" />
 
 ## Time of arrival at 500 mm 
 
@@ -110,9 +130,6 @@ p[][] 'mean_std_spread_time.txt' u ($1*1e3):($3*3)  title "At 500 mm 5 mbar 290 
 
 </details>
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/54d1ed34-bd1c-4c6d-9d3d-5eda17cd03cb" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bf4d33ef-a4d5-45a7-b6a2-424456f55c6f" />
 
 ## Average energy at 500 mm 
 
@@ -203,8 +220,4 @@ p[][] 'mean_std_spread.txt' u ($1*1e3):($2*1e6)  title "At 500 mm 5 mbar 290 K"
 
 
 </details>
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5493c454-242f-4ae7-9e65-3c3849c759f3" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7c1cc266-c004-4016-bcf8-00cc09c1e008" />
 
