@@ -32,6 +32,9 @@ Trends seen when optimising by hand :
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/eed20ded-1b2c-42b0-aa46-33ae5943e71c" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f04c7bbe-0940-4723-b00c-b5901413014e" />
+
+
 <img width="440" height="350" alt="number_of_muons_zntuples_one_plot_15_20_26_30" src="https://github.com/user-attachments/assets/ee8f8030-3fb0-4df8-9d5b-1ba164474c8f" />
 
 ## Paschen factor 
@@ -39,6 +42,9 @@ Trends seen when optimising by hand :
 * Wanted to see how the voltages related to the breakdown voltage for parameters 
 
 <img width="377" height="275" alt="image" src="https://github.com/user-attachments/assets/1062e6fe-2327-4761-9dc3-299e7d83539d" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/52230146-b85e-47a8-a353-db0d73935299" />
+
 
 ## Time and energy spread
 
