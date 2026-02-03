@@ -1,6 +1,20 @@
 ## Testing optimiser 
 
-To check that the python optimiser is working properly decided to look at using a pencil beam at 10 keV to check that the optimal voltage for frictional cooling is picked from by hand optimising 
+To check that the python optimiser is working as expected want to compare its optimisation results with those done by hand. This involves running g4beamline with a 10 keV beam that goes into helium gas at pressure 5 mbar and temperature 290 K, with a dc electric field that will be varied between 10 kV/m and 50 kV/m and a 5 T magnetic field. The aim is to see if the same optimum voltage is picked and that the same trends are seen using the optimiser. 
+
+Trends seen when optimising by hand : 
+
+* Between 15 kV/m and 20 kV/m efficiency is higher for lower voltages and maintained until ~ 700 mm where they all drop suddenly loss dropping more rapidly for lower voltages than higher
+* Between 20 kV/m and 24 kV/m efficiency is maintained over a longer distance remaining constant after reaching equilibrium for 24 kV/m for the whole cell 
+* 24 kV/m to 30 kV/m shows efficiency linearly decreases over the distance 
+
+<img width="373" height="283" alt="number_of_muons_zntuples_one_plot_15_to_20" src="https://github.com/user-attachments/assets/7778bcaa-de0a-4b63-88c4-b51a7c526acb" />
+
+<img width="373" height="283" alt="number_of_muons_zntuples_one_plot_20_to_24" src="https://github.com/user-attachments/assets/a45e5cca-9886-4bd7-82e0-73d4a7769e55" />
+
+<img width="373" height="283" alt="number_of_muons_zntuples_one_plot_24_to_30" src="https://github.com/user-attachments/assets/a7255a37-987d-4625-9244-43458f29e5d9" />
+
+<img width="373" height="283" alt="number_of_muons_zntuples_one_plot_15_20_26_30" src="https://github.com/user-attachments/assets/ee8f8030-3fb0-4df8-9d5b-1ba164474c8f" />
 
 For the graphs below classed a muon as captured if its energy was less than 5 keV 
 
