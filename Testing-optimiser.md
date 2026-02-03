@@ -46,9 +46,14 @@ Trends seen when optimising by hand :
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/544bf889-596f-461d-b18c-4fd03a94270e" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/20bed12a-2110-4ea0-bd90-d1544e4427d7" />
+
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bf91945e-e81c-40b3-a6a1-0667e1752657" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e77aaa77-4524-426e-9787-75a860cb4f2b" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6d89bb62-61e6-4df5-a670-eaa08bb509b9" />
 
 
 ## Time of arrival at 500 mm 
