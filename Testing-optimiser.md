@@ -44,25 +44,11 @@ Trends seen when optimising by hand :
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ae07605f-be81-482b-863c-a0a62b58b6d8" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/544bf889-596f-461d-b18c-4fd03a94270e" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bf91945e-e81c-40b3-a6a1-0667e1752657" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e77aaa77-4524-426e-9787-75a860cb4f2b" />
-
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/54d1ed34-bd1c-4c6d-9d3d-5eda17cd03cb" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bf4d33ef-a4d5-45a7-b6a2-424456f55c6f" />
- 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5493c454-242f-4ae7-9e65-3c3849c759f3" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7c1cc266-c004-4016-bcf8-00cc09c1e008" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c6b49dcb-0ace-44b2-80c6-939d0f33a917" />
-
-
-## Equilibrium energies reached 
-
 
 
 ## Time of arrival at 500 mm 
