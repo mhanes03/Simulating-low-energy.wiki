@@ -147,3 +147,6 @@ print(result)
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/148be503-aa6b-4637-84cc-2de298334e9c" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5fc5db56-e6eb-4049-8f5b-77f6f8a632c5" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/fb217796-1f36-431a-b69e-e2864491eb17" />
+
