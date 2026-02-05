@@ -263,8 +263,10 @@ print(result)
 
 * Simulated a 10 keV pencil beam going into different densities of helium and voltages applied across
 * With a 5 T solenoidal magnetic field 
+* This was varied between first 0 and 20 mbar for the pressure at a temperature 290 K 
+* And for Paschen factor between 1 and 3 to control the voltages that are applied across the cell
 
-## How Paschen factor and captured muons correspond
+## E < 5 keV criteria 
 
 * This was the results when optimising between a Paschen factor of one to three 
 * And density factors between 0 and 0.02 (0 to 20 mbar)
@@ -272,11 +274,7 @@ print(result)
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/278fbc50-8b14-4b0e-a56c-4f8c63cdf836" />
 
-## Density factor and captured muons 
-
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/62a1ec43-4723-4b1c-af29-4717e5fe66bd" />
-
-## Density factor and corresponding Paschen factor 
 
 <img width="444" height="275" alt="image" src="https://github.com/user-attachments/assets/3f01ab43-692c-4582-8e8f-57e98482cd14" />
 
