@@ -55,6 +55,6 @@
 * [Calculating stopping curves](https://github.com/mhanes03/Simulating-low-energy/wiki/Calculating-stopping-curves)
 
 * [Python optimisation](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising)
-  * [Testing optimiser](https://github.com/mhanes03/Simulating-low-energy/wiki/Testing-optimiser)
-    * [Changing criteria](https://github.com/mhanes03/Simulating-low-energy/wiki/Changing-the-criteria-for-a-captured-muon)
+  * [Changing criteria](https://github.com/mhanes03/Simulating-low-energy/wiki/Changing-the-criteria-for-a-captured-muon)
+  * [Testing optimiser E < 5keV criteria](https://github.com/mhanes03/Simulating-low-energy/wiki/Testing-optimiser)
   * [Varying density and voltage](https://github.com/mhanes03/Simulating-low-energy/wiki/Varying-pressure-and-voltage)
