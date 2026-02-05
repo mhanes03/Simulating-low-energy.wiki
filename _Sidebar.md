@@ -56,5 +56,6 @@
 
 * [Python optimisation](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising)
   * [Testing optimiser E < 5 keV criteria](https://github.com/mhanes03/Simulating-low-energy/wiki/Testing-optimiser)
+  * [Testing optimiser new criteria](https://github.com/mhanes03/Simulating-low-energy/wiki/Testing-optimiser-with-different-criteria)
   * [Changing criteria](https://github.com/mhanes03/Simulating-low-energy/wiki/Changing-the-criteria-for-a-captured-muon)
   * [Varying density and voltage](https://github.com/mhanes03/Simulating-low-energy/wiki/Varying-pressure-and-voltage)
