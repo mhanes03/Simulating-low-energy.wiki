@@ -121,9 +121,13 @@ print(result)
 
 </details>
 
+
+
 <details>
 
-<summary>optimiser_new_criteria.py</details>
+<summary>optimiser_new_criteria.py</summary>
+
+
 
 ```python
 
@@ -252,6 +256,7 @@ print(result)
 
 
 ```
+
 
 
 </details>
