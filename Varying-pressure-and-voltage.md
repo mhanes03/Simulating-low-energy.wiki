@@ -293,7 +293,9 @@ print(result)
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/148be503-aa6b-4637-84cc-2de298334e9c" />
 
-* The plots below show on the y axis the difference between the 
+* The plots below show on the y axis the difference between the effective electric field and the stopping power at 700 eV 
+* A negative result suggests that the muons lost more energy and may have reached a lower equilibrium energy because the effective field is smaller than the stopping power at 700 eV 
+* A positive result suggests that the muons may have reached a higher equilibrium energy as the effective field is larger than the stopping power at 700 eV 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5fc5db56-e6eb-4049-8f5b-77f6f8a632c5" />
 
