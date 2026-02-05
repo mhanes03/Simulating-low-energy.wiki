@@ -281,9 +281,19 @@ print(result)
 
 ## Changing the criterion for being a captured muon 
 
+* These results are aiming for a mean equilibrium energy of 700 eV with a 14 % spread
+* These parameters were chosen because this was the resulting beam from previous cooling cells and so could compare to the optimum found using bash scripts which was 24 kV/m for 5 mbar and 290 K helium gas 
+
+* First graph looks to have curves for each Paschen factor over the pressures sampled, the peak amplitude increasing as the factor increases. The position of the peak also looks to be shifting to higher pressures as the Paschen factor increases.
+* The height of the peaks show how many muons have reached the energy range for the 700 eV equilibrium, and so it could shifting to higher pressures as the Paschen factor increases to produce the same ratio so it balances with the stopping power at 700 eV 
+* For the second graph it looks that the efficiency for best pressure at Paschen factor of two drops suddenly because it is above this voltage that the density and E-field no longer balance the stopping power at 700 eV as well and so for the efficiency to increase the pressure has to increase slightly
+* The higher pressure values also begin to reach similar efficiencies as the low pressures (less than 8 mbar) as the Paschen factor gets closer to three
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/29d81918-bb85-4363-a5c9-0602db9ca941" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/148be503-aa6b-4637-84cc-2de298334e9c" />
+
+* The plots below show on the y axis the difference between the 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5fc5db56-e6eb-4049-8f5b-77f6f8a632c5" />
 
