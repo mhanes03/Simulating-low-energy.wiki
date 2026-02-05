@@ -1,6 +1,26 @@
 ## Changing criterion for a captured muon 
 
-To check that the muons the optimiser classifies as a captured is one that reached equilibrium instead of a stopped muon changed it so that the muon is captured if it satisfies : 
+### Previous criteria 
+
+* A muon was captured by the algorithm if its energy was less than 5 keV 
+* This is because it is assumed to have lost energy and reached equilibrium
+* But this criteria could count muons that are stopping in the helium or ones at a different equilibrium than the one that is desired 
+
+```python
+
+E_limit = 0.005
+N = (E > E_limit).sum()
+
+N_less = (E < E_limit).sum()
+
+```
+
+### New criteria 
+
+* This criteria aims to guide the optimiser to only find candidates for a particular equilibrium energy 
+* This is done by checking if muons are in an energy range 
+* This is shown below, where N is the number of muons not in the region and N_eqm are the ones in the energy range defined for the equilibrium energy chosen
+* The equilibrium energy region is defined by E_mean, spread and std (standard deviation). The region is the energies three standard deviations from the mean
 
 ```python
 
@@ -21,5 +41,3 @@ N_eqm = len(E) - N
 
 
 ```
-
-N is what is returned by the function and so the optimiser will mutate the parameters to minimise this value, hopefully maximising N_eqm. The aim was to get the optimiser to find parameters that produce the desired equilibrium energy which is set as E_mean with a spread chosen, and to test whether it was equilibrium was to calculate how many muons lay within the distribution of the equilibrium energy. And ask the optimiser to minimise the number of muons that do not fall within the range 
