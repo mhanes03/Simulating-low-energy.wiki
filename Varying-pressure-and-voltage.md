@@ -138,3 +138,10 @@ print(result)
 ## Density factor and corresponding Paschen factor 
 
 <img width="444" height="275" alt="image" src="https://github.com/user-attachments/assets/3f01ab43-692c-4582-8e8f-57e98482cd14" />
+
+
+## Changing the criterion for being a captured muon 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/29d81918-bb85-4363-a5c9-0602db9ca941" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/148be503-aa6b-4637-84cc-2de298334e9c" />
