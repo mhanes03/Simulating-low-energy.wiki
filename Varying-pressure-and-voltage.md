@@ -276,7 +276,7 @@ print(result)
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/62a1ec43-4723-4b1c-af29-4717e5fe66bd" />
 
-<img width="444" height="275" alt="image" src="https://github.com/user-attachments/assets/3f01ab43-692c-4582-8e8f-57e98482cd14" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3f01ab43-692c-4582-8e8f-57e98482cd14" />
 
 
 ## Changing the criterion for being a captured muon 
