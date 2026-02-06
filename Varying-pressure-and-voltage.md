@@ -281,6 +281,99 @@ print(result)
 
 ## Changing the criterion for being a captured muon 
 
+<details>
+
+<summary>optimiser_plotter_paschen_and_pressure.gpl</summary>
+
+
+```
+# Load styles
+load "~/gpls/nature.journal"
+load "~/gpls/bluegold-sl.colour"
+
+set term pdfcairo
+
+
+# Set axis labels
+set ylabel "Captured muons (%)"
+
+set xlabel "Paschen factor"
+
+set output 'captured.pdf'
+
+p[][] 'optimisation_trail.txt' u 1:($8/1e2) notitle
+
+set output 'colour_coded.pdf'
+
+set palette rgb 33,13,10
+set colorbox
+set cblabel 'Paschen factor'
+
+set xlabel "Pressure (mbar)"
+
+p 'optimisation_trail.txt' u ($5*1013):($8/1E2):1 w p palette notitle
+
+set output 'colour_coded_density.pdf'
+
+set palette rgb 33,13,10
+set colorbox
+set cblabel 'Pressure (mbar)'
+
+set xlabel "Paschen factor"
+
+p 'optimisation_trail.txt' u 1:($8/1E2):($5*1013) w p palette notitle
+
+set output 'captured_density.pdf'
+
+set xlabel "Density factor"
+
+p[][] 'optimisation_trail.txt' u 2:($8/1E2)  notitle
+
+
+```
+
+
+</details>
+
+<details>
+
+<summary>check_eqm.gpl</summary>
+
+
+```
+# Load styles
+load "~/gpls/nature.journal"
+load "~/gpls/bluegold-sl.colour"
+
+set term pdfcairo
+
+# Set axis labels
+set ylabel "E/{/Symbol r} - S (MeV cm^{2}/g)"
+
+set xlabel "Pressure (mbar)"
+
+set output 'eqm.pdf'
+
+set palette rgb 33,13,10
+set colorbox
+set cblabel 'Paschen factor'
+
+set ytics mirror
+
+p[][] 'optimisation_trail.txt' u ($5*1013):((($3*0.01)/$4) - 208.7):1 w p palette notitle
+
+set output 'eqm_how_many.pdf'
+
+set cblabel 'Captured muons (%)'
+
+p[][] 'optimisation_trail.txt' u ($5*1013):((($3*0.01)/$4) - 208.7):($8/1e2) w p palette notitle
+
+```
+
+
+</details>
+
+
 * These results are aiming for a mean equilibrium energy of 700 eV with a 14 % spread
 * These parameters were chosen because this was the resulting beam from previous cooling cells and so could compare to the optimum found using bash scripts which was 24 kV/m for 5 mbar and 290 K helium gas 
 
