@@ -347,6 +347,8 @@ p[0:0.022][] 'optimisation_trail.txt' u 2:($7/1E2):1 w p palette notitle, \
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3f01ab43-692c-4582-8e8f-57e98482cd14" />
 
+* From the results below think that the third graph shown above is showing how the efficiency changes for different equilibrium energies that are below 5 keV, can roughly see peaks at different pressures instead of one like shown below 
+* Also the parameters with a Paschen factor of closer to one may be much higher because a captured muon is anything lower than 5 keV and so will be including both muons that haven't slowed enough and those who are very low energy 
 
 ## Changing the criterion for being a captured muon 
 
