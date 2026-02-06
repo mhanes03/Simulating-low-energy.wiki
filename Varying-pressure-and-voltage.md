@@ -301,3 +301,8 @@ print(result)
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/fb217796-1f36-431a-b69e-e2864491eb17" />
 
+### Extra sampling between Paschen factors two and three
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b145ed43-f1e4-4761-8f91-d6a5a709bcff" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/775118a9-4595-4ad1-bc38-30f41222e501" />
+
