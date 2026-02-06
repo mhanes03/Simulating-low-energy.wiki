@@ -472,3 +472,6 @@ p[][] 'optimisation_trail.txt' u ($5*1013):((($3*0.01)/$4) - 208.7):($8/1e2) w p
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ce52f29c-7516-4f0b-b0d8-ccee4a1e127f" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c5fb20a1-1f98-4042-946f-f53ab2229d62" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0c5f1e0d-6978-4a37-a6dd-e987655d8c4d" />
+
+
