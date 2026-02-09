@@ -6,6 +6,9 @@
 
 Below shows the energy distribution and energy versus time plot for each Paschen factors between one and three in steps of 0.5 who had the most muons in the equilibrium energy range. The values were taken from the rounded Paschen factors and the max was found from these rounded values. 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/dc6f6651-5003-4f2d-8072-071d1c8a96cf" />
+
+
 ### Paschen factor one 
 
 Parameters for this run are shown in the table below 
