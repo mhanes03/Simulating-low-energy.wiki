@@ -306,3 +306,18 @@ print(result)
 
 
 </details>
+
+
+This optimiser has criteria that the muon energy must lie within the range expected by the desired equilibrium. For this initially used a mean energy of 700 eV with a spread of 14 % as this was the resulting beam from one of previous cooling cells. The variables optimised here are the Paschen factor for the voltage and the density factor of a bar of helium at 290 K.
+
+```python
+# bound one be the paschen factor voltage/breakdown_voltage
+# bound two to be the density factor density/1bardensity
+
+# bounds controls what parameters are optimised 
+bounds = [(1,2), (0, 0.02)]
+
+# carries out the optimisation 
+result = differential_evolution(func_g4, bounds)
+
+```
