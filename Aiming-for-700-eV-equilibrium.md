@@ -7,11 +7,10 @@
 Below shows the energy distribution and energy versus time plot for each Paschen factors between one and three in steps of 0.5 who had the most muons in the equilibrium energy range. The values were taken from the rounded Paschen factors and the max was found from these rounded values. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/dc6f6651-5003-4f2d-8072-071d1c8a96cf" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/55e99f52-e2fc-4480-b824-de70164124fa" />
 
 
 ### Paschen factor one 
-
-Parameters for this run are shown in the table below 
 
 | Voltage (MV/m) | Density ($g/cm^{3}$) | Pressure (mbar) | Number in range | Number below | Number above |
 | -------- | -------- | ------- | ----- | ----- | -------- |
@@ -20,6 +19,16 @@ Parameters for this run are shown in the table below
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c6534ebb-e2ee-420c-bede-0625189b092d" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/74c26ee6-41b2-49f3-8155-b7ef939bfa01" />
+
+* From the energy distribution can see that the muons have either not slowed enough or too much 
+* This may be because the ratio of the electric field and density of helium are too low for the 700 eV equilibrium 
+
+$\frac{E}{\rho} = 103.1 \ MeV \ cm^{2}/g$
+
+* After 500 mm in the helium the muons reach an equilibrium shown below this fits with the ratio of the electric field and density shown above, 103.1 $MeV \ cm^{2}/g$, better because on the stopping curve this is a lower energy 
+
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0d34afd2-132d-4ba0-b49d-b26a2930ad62" />
 
 ### Paschen factor 1.5 
 
