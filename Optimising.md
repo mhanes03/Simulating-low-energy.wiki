@@ -324,3 +324,60 @@ result = differential_evolution(func_g4, bounds)
 
 ```
 
+The snippet below is the function that calculates the breakdown voltage and is returned in MV
+
+```python
+
+def paschen(a, b, pd):
+    # using gamma = 0.01
+    V = b * pd / (np.log((a * pd) / np.log(1+1/.01)))
+    return V*1e-6
+
+```
+
+Then the first part of the function that is used in the optimisation is to calculate the density and voltage that will be sent into the g4beamline code 
+
+```python
+
+def func_g4(bounds):
+	# runs g4beamline from python
+	density = bounds[1]*1.6E-4
+
+	a = 2.8 
+	b = 77 
+	d = 30 
+
+	R = 82.056
+	T = 290
+	M = 4.002602
+
+	p = (density*R*T)/M
+	p = p*760
+
+	voltage = bounds[0]*paschen(a, b, p*d)
+
+	# conver to MV/m
+	voltage = voltage/(d*1e-2)
+```
+
+* This is done by taking the fraction for the density and multiplying it by the density of 1 bar of helium at 290 K 
+* Then from this density the pressure can be calculated and will be converted to Torr as this is what the function requires
+* Then voltage can then be found by multiplying the result from the Paschen function and the fraction that has been selected by the optimiser 
+* Before being put into the input file for g4 the voltage is converted to MV/m
+
+```python
+
+  path = fr'/home/mh1163604/low_energy/making_stopping_curves/Sandwich_in_SRIM/trim/1/chris_cooling/moving_decelerating/tuning_time_1/10_ns_reacc/using_python/dc_cell/1keV_eqm/volt_{str(voltage)}_density_{str(density)}'
+	path_main = '/home/mh1163604/low_energy/making_stopping_curves/Sandwich_in_SRIM/trim/1/chris_cooling/moving_decelerating/tuning_time_1/10_ns_reacc/using_python/dc_cell/1keV_eqm/'
+
+	if os.path.exists(path) == True :
+		os.chdir(path)
+	else :
+		os.mkdir(path)
+		os.chdir(path)
+
+	bash = subprocess.Popen('bash ~/bash/copy_files.sh', shell=True)
+
+	bash.communicate()
+```
+
