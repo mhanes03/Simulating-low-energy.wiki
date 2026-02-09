@@ -26,7 +26,7 @@ Below shows the energy distribution and energy versus time plot for each Paschen
 $\frac{E}{\rho} = 103.1 \ MeV \ cm^{2}/g$
 
 * After 500 mm in the helium the muons reach an equilibrium shown below this fits with the ratio of the electric field and density shown above, 103.1 $MeV \ cm^{2}/g$, better because on the stopping curve this is a lower energy 
-* But from the stopping curve it looks as though this ratio should equilibrate with the stopping power at 450 eV, 108 $MeV \ cm^{2}/g$, but from the distribution the mean energy is lower ~ 0.35 keV 
+* But from the stopping curve it looks as though this ratio should equilibrate with the stopping power at 450 eV, 108 $MeV \ cm^{2}/g$, but from the distribution the mean energy is lower ~ 0.30 keV 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0d34afd2-132d-4ba0-b49d-b26a2930ad62" />
 
@@ -45,7 +45,7 @@ $\frac{E}{\rho} = 103.1 \ MeV \ cm^{2}/g$
 $\frac{E}{\rho} = 133.0 \ MeV \ cm^{2}/g$
 
 * From the ratio of the electric field and the density can see that it was too low to reach 700 eV equilibrium 
-* This ratio is closer to one needed for 500 eV equilibrium, 127 $MeV \ cm^{2}/g$, but the mean of the distribution is ~ 400 eV
+* This ratio is closer to one needed for 500 eV equilibrium, 127 $MeV \ cm^{2}/g$, but the mean of the distribution is ~ 350 eV
 
 
 ### Paschen factor two 
@@ -54,9 +54,17 @@ $\frac{E}{\rho} = 133.0 \ MeV \ cm^{2}/g$
 | -------- | -------- | ------- | ----- | ----- | -------- |
 | 0.0105 | $5.91 \times 10^{-7}$ | 3.5 | 5029 | 2814 | 0 |
 
+* All the muons have reach below 0.9 keV 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d8297d3e-a660-4812-b836-8202d098ab7b" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0968d46a-9596-421b-b0bc-2c42eaa43bfc" />
+
+$\frac{E}{\rho} = 177.7 \ MeV \ cm^{2}/g$
+
+* Can see that the ratio of the electric field and density was too low 
+* This ratio is closer to between 600 eV (166 $MeV \ cm^{2}/g) and 650 eV (187 $MeV \ cm^{2}/g) so approximately for 625 eV 
+* But the mean is ~ 430 eV 
 
 ### Paschen factor 2.5 
 
@@ -68,6 +76,12 @@ $\frac{E}{\rho} = 133.0 \ MeV \ cm^{2}/g$
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/40763b09-5c99-4d9a-8bde-6c95b58603f6" />
 
+* This has all muons less than a 1 keV but the mean is lower than 0.7 eV 
+
+$\frac{E}{\rho} = 223.4 \ MeV \ cm^{2}/g$
+
+* This ratio is bigger than the one for 700 eV, ~ 208 $ MeV \ cm^{2}/g$
+* The expected energy would be between 700 eV (208 $ MeV \ cm^{2}/g$) and 800 eV (253 $ MeV \ cm^{2}/g$) but the mean is ~ 500 eV 
 
 ### Paschen factor three 
 
@@ -80,5 +94,6 @@ $\frac{E}{\rho} = 133.0 \ MeV \ cm^{2}/g$
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/14792602-ee6f-4a58-90fe-93113d2ec3af" />
 
+$\frac{E}{\rho} = 260 \ MeV \ cm^{2}/g$
 
-
+* This ratio is bigger than the one for 700 eV equilibrium and is closer to ~ 850 eV but the mean of the distribution is 580 eV 
