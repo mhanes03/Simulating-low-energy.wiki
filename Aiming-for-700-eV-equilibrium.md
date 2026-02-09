@@ -26,7 +26,7 @@ Below shows the energy distribution and energy versus time plot for each Paschen
 $\frac{E}{\rho} = 103.1 \ MeV \ cm^{2}/g$
 
 * After 500 mm in the helium the muons reach an equilibrium shown below this fits with the ratio of the electric field and density shown above, 103.1 $MeV \ cm^{2}/g$, better because on the stopping curve this is a lower energy 
-
+* But from the stopping curve it looks as though this ratio should equilibrate with the stopping power at 450 eV but from the distribution the mean energy is lower ~ 0.35 keV 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0d34afd2-132d-4ba0-b49d-b26a2930ad62" />
 
