@@ -61,3 +61,4 @@
   * [Varying density and voltage](https://github.com/mhanes03/Simulating-low-energy/wiki/Varying-pressure-and-voltage)
   * [Aiming for 700 eV eqm](https://github.com/mhanes03/Simulating-low-energy/wiki/Aiming-for-700-eV-equilibrium)
   * [Aiming for 500 eV eqm](https://github.com/mhanes03/Simulating-low-energy/wiki/Aiming-for-500-eV-equilibrium)
+  * [Aiming for 1 keV eqm](https://github.com/mhanes03/Simulating-low-energy/wiki/Aiming-for-1-keV-eqm)
