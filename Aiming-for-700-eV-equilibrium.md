@@ -63,7 +63,7 @@ $\frac{E}{\rho} = 133.0 \ MeV \ cm^{2}/g$
 $\frac{E}{\rho} = 177.7 \ MeV \ cm^{2}/g$
 
 * Can see that the ratio of the electric field and density was too low 
-* This ratio is closer to between 600 eV (166 $MeV \ cm^{2}/g) and 650 eV (187 $MeV \ cm^{2}/g) so approximately for 625 eV 
+* This ratio is closer to between 600 eV (166 $MeV \ cm^{2}/g$) and 650 eV (187 $MeV \ cm^{2}/g$) so approximately for 625 eV 
 * But the mean is ~ 430 eV 
 
 ### Paschen factor 2.5 
@@ -80,8 +80,8 @@ $\frac{E}{\rho} = 177.7 \ MeV \ cm^{2}/g$
 
 $\frac{E}{\rho} = 223.4 \ MeV \ cm^{2}/g$
 
-* This ratio is bigger than the one for 700 eV, ~ 208 $ MeV \ cm^{2}/g$
-* The expected energy would be between 700 eV (208 $ MeV \ cm^{2}/g$) and 800 eV (253 $ MeV \ cm^{2}/g$) but the mean is ~ 500 eV 
+* This ratio is bigger than the one for 700 eV, ~ 208 $MeV \ cm^{2}/g$
+* The expected energy would be between 700 eV (208 $MeV \ cm^{2}/g$) and 800 eV (253 $MeV \ cm^{2}/g$) but the mean is ~ 500 eV 
 
 ### Paschen factor three 
 
