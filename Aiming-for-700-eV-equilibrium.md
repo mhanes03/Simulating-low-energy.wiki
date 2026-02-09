@@ -47,5 +47,14 @@ Parameters for this run are shown in the table below
 
 ### Paschen factor three 
 
+| Voltage (MV/m) | Density ($g/cm^{3}$) | Pressure (mbar) | Number in range | Number below | Number above |
+| -------- | -------- | ------- | ----- | ----- | -------- |
+| 0.0174 | $6.69 \times 10^{-7}$ | 4.0 | 6074 | 842 | 0 |
+
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5ecb50b0-b3e2-4c4f-b90d-6a301819862d" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/14792602-ee6f-4a58-90fe-93113d2ec3af" />
+
 
 
