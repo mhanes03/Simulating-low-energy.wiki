@@ -367,7 +367,7 @@ def func_g4(bounds):
 
 ```python
 
-  path = fr'/home/mh1163604/low_energy/making_stopping_curves/Sandwich_in_SRIM/trim/1/chris_cooling/moving_decelerating/tuning_time_1/10_ns_reacc/using_python/dc_cell/1keV_eqm/volt_{str(voltage)}_density_{str(density)}'
+        path = fr'/home/mh1163604/low_energy/making_stopping_curves/Sandwich_in_SRIM/trim/1/chris_cooling/moving_decelerating/tuning_time_1/10_ns_reacc/using_python/dc_cell/1keV_eqm/volt_{str(voltage)}_density_{str(density)}'
 	path_main = '/home/mh1163604/low_energy/making_stopping_curves/Sandwich_in_SRIM/trim/1/chris_cooling/moving_decelerating/tuning_time_1/10_ns_reacc/using_python/dc_cell/1keV_eqm/'
 
 	if os.path.exists(path) == True :
@@ -379,5 +379,36 @@ def func_g4(bounds):
 	bash = subprocess.Popen('bash ~/bash/copy_files.sh', shell=True)
 
 	bash.communicate()
+```
+
+* The next part of the code above creates the directory for the variables determined above using os 
+* Then subprocess is used to run a bash script to copy over the input file into the new directory so that the simulation can be run from here 
+
+```python 
+
+
+	g4_calc = subprocess.Popen(fr'apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 input.g4bl E_field_magnitude={voltage} He_density={density} > g4_out', shell=True)
+	print ("g4 running simulation")
+	
+	# waits for the simulation to be finished 
+	g4_calc.communicate()
+
+```
+
+* Above runs the input file and inputs the variables as these were set as unset in the input file and so can be edited when run 
+* The .communicate() is so that the program waits for the simulation to be done before moving to the next line 
+
+```python
+        # to calculate the energy of all the muons from a chosen zntuple
+	file = 'Z300.txt'
+	x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight= np.loadtxt(file, unpack=True)
+	E = (Px**2 + Py**2 + Pz**2)/(2*105.66)
+
+	plots = subprocess.Popen('bash ~/bash/plots.sh', shell=True)
+
+	plots.communicate()
+	
+	os.chdir(path_main)
+
 ```
 
