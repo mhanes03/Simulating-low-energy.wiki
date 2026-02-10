@@ -307,10 +307,12 @@ print(result)
 
 </details>
 
-This optimiser has criteria that the muon energy must lie within the range expected by the desired equilibrium. For this initially used a mean energy of 700 eV with a spread of 14 % as this was the resulting beam from one of previous cooling cells. The variables optimised here are the Paschen factor for the voltage and the density factor of a bar of helium at 290 K.
+This optimiser has criteria that the muon energy must lie within a range determined by the desired equilibrium energy, the optimiser will minimise the number of muons not in this range, therefore attempting to maximise those in the range. Initially a mean energy of 700 eV with a spread of 14 % was used because this was the resulting beam from one of previous cooling cells. The variables optimised here are the Paschen factor for the voltage and the density factor of a bar of helium at 290 K for the density of helium used. Varied the Paschen factor between one and three because from just optimising voltage value in a constant density this was the most efficient range. The density factor was varied between 0 and 0.02 (20 mbar) because this is the pressure range previous simulations laid within.
 
-* Below shows how the range of the values for the voltage and density are set 
-* Then to run the optimisation the differential evolution function is called where the func_g4 is what it uses to optimise 
+### How the script works : 
+
+* First the range the optimiser optimises between for each variable is defined in the bounds 
+* Then to run the optimisation the differential evolution function is called where the func_g4 is the function it uses to optimise 
 
 ```python
 # bound one be the paschen factor voltage/breakdown_voltage
@@ -335,7 +337,8 @@ def paschen(a, b, pd):
 
 ```
 
-Then the first part of the function that is used in the optimisation is to calculate the density and voltage that will be sent into the g4beamline code 
+* Then the first part of the function is shown below that is used in the optimisation 
+* In this part the voltage and density values are calculated 
 
 ```python
 
@@ -362,7 +365,7 @@ def func_g4(bounds):
 
 * This is done by taking the fraction for the density and multiplying it by the density of 1 bar of helium at 290 K 
 * Then from this density the pressure can be calculated and will be converted to Torr as this is what the function requires
-* Then voltage can then be found by multiplying the result from the Paschen function and the fraction that has been selected by the optimiser 
+* Then the voltage can then be found by multiplying the result from the Paschen function and the fraction that has been selected by the optimiser 
 * Before being put into the input file for g4 the voltage is converted to MV/m
 
 ```python
@@ -381,7 +384,7 @@ def func_g4(bounds):
 	bash.communicate()
 ```
 
-* The next part of the code above creates the directory for the variables determined above using os 
+* The next part of the code above creates the directory for the variables currently being run so that the output is saved for each run. This was done using os 
 * Then subprocess is used to run a bash script to copy over the input file into the new directory so that the simulation can be run from here 
 
 ```python 
@@ -399,7 +402,7 @@ def func_g4(bounds):
 * The .communicate() is so that the program waits for the simulation to be done before moving to the next line 
 
 ```python
-        # to calculate the energy of all the muons from a chosen zntuple
+    # to calculate the energy of all the muons from a chosen zntuple
 	file = 'Z300.txt'
 	x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight= np.loadtxt(file, unpack=True)
 	E = (Px**2 + Py**2 + Pz**2)/(2*105.66)
@@ -412,3 +415,33 @@ def func_g4(bounds):
 
 ```
 
+* The energy is calculated at the chosen distance along the cell, 300 mm
+* Another bash script is run and this plots the energy distributions for each zntuple and the energy versus time plot, this so it is easy to check whether the simulation is converging on the correct parameters (reaching the right equilibrium)
+
+```python
+
+        E_mean = 0.0007
+	spread = 0.14 
+	std = E_mean*spread
+
+	E_low = E_mean - 3*std
+	E_high = E_mean + 3*std 
+
+	N_less = (E < E_low).sum()
+	N_high = (E > E_high).sum()
+
+	N = N_less + N_high
+
+	N_eqm = len(E) - N
+
+	with open(file_name, 'a') as f:
+		f.write(str(bounds[0]) + ' ' + str(bounds[1]) + ' ' + str(voltage) + ' ' + str(density) + ' ' + str(p/760) + ' ' + str(N) + ' ' + str(N_less) + ' ' + str(N_eqm) + '\r\n')
+	f.close()
+
+	return N
+```
+
+* The energy range is defined and the highest and lowest energy values allowed are determined 
+* Then the number of muons outside of this range are found, and is stored by N 
+* Then the number of muons in the equilibrium energy range is kept by N_eqm
+* The values are written to file and the number outside of the range is returned to the differential evolution because this is the value it is trying to minimise
