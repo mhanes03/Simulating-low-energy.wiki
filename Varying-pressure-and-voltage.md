@@ -478,7 +478,7 @@ p[][] 'optimisation_trail.txt' u ($5*1013):((($3*0.01)/$4) - 208.7):($8/1e2) w p
 
 ## Changing the equilibrium energy 
 
-To make the line plots of the captured muons versus the pressure the following bash and gpl script was used 
+To make the line plots of the captured muons versus the pressure the following bash, python and gpl script was used. The python script was used to round the Paschen factor to one decimal place and then the bash script used awk to separate the values into their own files. Then they were plotted using the gpl script in gnuplot.
 
 <details>
 
