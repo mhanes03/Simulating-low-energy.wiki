@@ -1,3 +1,5 @@
+This was aiming to maximise the number of muons in the range where the mean was 1 keV with a 14 % spread of the energy. 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/44749346-2bd5-4635-b0a3-afba88d623e1" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/01aa7c3b-f405-4c7f-91c1-6beae7e47adf" />
