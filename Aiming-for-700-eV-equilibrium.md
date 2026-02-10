@@ -52,6 +52,26 @@ cd ..
 
 
 </details>
+
+<details>
+
+<summary>move_plots.sh</summary>
+
+
+```bash
+
+mkdir  $(basename `pwd`)
+
+mv *.pdf ./$(basename `pwd`)
+
+mv $(basename `pwd`) ../best_plots
+
+```
+
+
+</details>
+
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0dce161d-da96-4180-9800-af3fd2f78ebb" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f8413ef1-8976-4136-9869-314d10f245a5" />
