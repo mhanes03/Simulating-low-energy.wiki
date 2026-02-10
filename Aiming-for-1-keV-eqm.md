@@ -6,8 +6,19 @@ This was aiming to maximise the number of muons in the range where the mean was 
 
 ### Paschen factor one 
 
+
+| Voltage (MV/m) | Density ($g/cm^{3}$) | Pressure (mbar) | Number in range | Number below | Number above |
+| -------- | -------- | ------- | ----- | ----- | -------- |
+| 0.00379  | $3.58 \times 10^{-7}$ | 2.1 | 2455 | 6556 | 1755 |
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/808eef94-1b92-45ba-84b9-a097a55feba2" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8642c15e-d14a-4132-b4f2-686c957ccc36" />
+
+
+$\frac{E}{\rho} = 105.9 \ MeV \ cm^{2}/g$
+
+* This matches the stopping power at ~ 450 eV 
+* Mean energy at 300 mm is 600 eV and at 500 mm it is ~ 300 eV 
 
 ### Eventually it reaches the equilibrium : 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/57d1bce0-51f2-46c8-bab2-4f95026c8be8" />
