@@ -1,4 +1,37 @@
+Decided to obtain the parameters for each Paschen factor that had the most muons in the energy range for the equilibrium energy. To find these parameters used the python script below. Then was able to move the plots into for these parameters into a separate folder so can check the energy distribution for each Paschen factor 
 
+<details>
+
+<summary>max.py</summary>
+
+
+```python
+import numpy as np 
+
+for j in range(10, 31, 1):
+	paschen = float(j)/10
+	file = fr'Paschen{str(paschen)}.txt'
+	acc_paschen_factor,density_factor,volt,density,pressure,N_not_eqm,N_less_eqm,N_eqm= np.loadtxt(file, unpack=True)
+
+	max_in_range = np.argmax(N_eqm)
+
+	file_2 = 'max_N_eqm_entries.txt'
+
+	with open(file_2, 'a') as f:
+		f.write(str(acc_paschen_factor[max_in_range]) + ' ' + str(density_factor[max_in_range]) + ' ' + str(volt[max_in_range]) + ' ' + str(density[max_in_range]) + ' ' + str(pressure[max_in_range]) + ' ' + str(N_not_eqm[max_in_range]) +  ' ' + str(N_less_eqm[max_in_range]) + ' ' + str(N_eqm[max_in_range]) + '\r\n')
+	f.close()
+
+file = 'Paschen3.0.txt'
+acc_paschen_factor,density_factor,volt,density,pressure,N_not_eqm,N_less_eqm,N_eqm= np.loadtxt(file, unpack=True)
+
+max_in_range = np.argmax(N_eqm)
+print(max_in_range, pressure[max_in_range], volt[max_in_range])
+
+
+```
+
+
+</details>
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0dce161d-da96-4180-9800-af3fd2f78ebb" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f8413ef1-8976-4136-9869-314d10f245a5" />
