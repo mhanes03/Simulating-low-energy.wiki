@@ -1,15 +1,26 @@
 This was aiming to maximise the number of muons in the range where the mean was 1 keV with a 14 % spread of the energy. 
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/44749346-2bd5-4635-b0a3-afba88d623e1" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/75baebad-2380-4921-b7b1-74e47f610ce3" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/af7bfaa7-6d2d-445e-9917-7977a654ee9a" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/01aa7c3b-f405-4c7f-91c1-6beae7e47adf" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0329d0c1-01ab-4d86-8131-24312dd3b94b" />
+### Paschen factor one 
 
-### More sampling between factors two and three
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/808eef94-1b92-45ba-84b9-a097a55feba2" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8642c15e-d14a-4132-b4f2-686c957ccc36" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b32eed8a-3ef7-4b08-ac52-f3a52f3ecea8" />
+### Eventually it reaches the equilibrium : 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/57d1bce0-51f2-46c8-bab2-4f95026c8be8" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4788d426-efd3-4e2f-a01c-5a4783011b9b" />
+### Paschen factor 1.5 
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/81b61024-208b-4b5b-b95b-400ffbb833c1" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6d164d34-0a15-46f6-8600-0b02ace8fa81" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/49b945a2-54ec-469c-a1d2-9c754db3b353" />
+
+### Reaches the equilibrium 
+
+
+### Paschen factor two 
+
+
