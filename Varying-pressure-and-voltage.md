@@ -478,6 +478,119 @@ p[][] 'optimisation_trail.txt' u ($5*1013):((($3*0.01)/$4) - 208.7):($8/1e2) w p
 
 ## Changing the equilibrium energy 
 
+To make the line plots of the captured muons versus the pressure the following bash and gpl script was used 
+
+<details>
+
+<summary>sep_paschen.sh</summary>
+
+```bash
+python3 ~/python/round.py
+
+for i in $(seq 1 0.1 3)
+do 
+	awk '$1 == '$i optimisation_trail_rounded.txt > P$i.txt
+	sort -k 5n P$i.txt > Paschen$i.txt 
+
+done 
+
+
+```
+
+
+</details>
+
+<details>
+
+
+<summary>round.py</summary>
+
+
+```python
+
+import numpy as np 
+
+
+file_name = 'optimisation_trail.txt'
+
+acc_paschen_factor,density_factor,volt,density,pressure,N_not_eqm,N_less_eqm,N_eqm= np.loadtxt(file_name, unpack=True)
+
+acc_paschen_factor = np.round(acc_paschen_factor, 1)
+
+with open(file_name, 'a') as f:
+		f.write('#'+ 'acc_paschen_factor' + ' ' + 'density_factor' + ' ' + 'volt' + ' ' + 'density' + ' ' + 'pressure' + ' ' + 'N_not_eqm' +  ' ' + 'N_less_eqm' + ' ' + 'N_eqm' + '\r\n')
+f.close()
+
+file = 'optimisation_trail_rounded.txt'
+
+for i in range (0, len(acc_paschen_factor)):
+	with open(file, 'a') as f:
+		f.write(str(acc_paschen_factor[i]) + ' ' + str(density_factor[i]) + ' ' + str(volt[i]) + ' ' + str(density[i]) + ' ' + str(pressure[i]) + ' ' + str(N_not_eqm[i]) +  ' ' + str(N_less_eqm[i]) + ' ' + str(N_eqm[i]) + '\r\n')
+
+
+f.close()
+
+```
+
+
+</details>
+
+
+<details>
+
+
+<summary>connect_dots.gpl</summary>
+
+
+```
+# Load styles
+load "~/gpls/nature.journal"
+load "~/gpls/bluegold-sl.colour"
+
+set term pdfcairo
+
+# Set axis labels
+set ylabel "Captured muons (%)"
+
+set output 'colour_coded_connected.pdf'
+
+set palette rgb 33,13,10
+set colorbox
+set cblabel 'Paschen factor'
+
+set xlabel "Pressure (mbar)"
+
+start = 1
+step = 0.1 
+end = 3
+
+p 'Paschen1.0.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen1.1.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen1.2.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen1.3.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen1.4.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen1.5.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen1.6.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen1.7.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen1.8.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen1.9.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen2.0.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen2.1.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen2.2.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen2.3.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen2.4.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen2.5.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen2.6.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen2.7.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen2.8.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen2.9.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+'Paschen3.0.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
+
+
+```
+
+
+</details>
 ### 500 eV 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d9a8df06-0662-470a-8b73-2c147b731d51" />
