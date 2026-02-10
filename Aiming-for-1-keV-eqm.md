@@ -20,7 +20,32 @@ This was aiming to maximise the number of muons in the range where the mean was 
 
 ### Reaches the equilibrium 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1381c7a9-ccc8-4b31-a8bd-512a828aace3" />
+
 
 ### Paschen factor two 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/93ee6145-900c-43df-a7cf-33d8b67bd095" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bf6ac7ca-f74e-405e-b73b-283e6022c10b" />
+
+
+### Reaches the equilibrium 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/76814bc5-9fb9-45f9-94f6-be7af57e26b9" />
+
+
+### Paschen factor 2.5 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cd3615e9-9a31-4c27-901b-955dea072768" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/642378ac-1625-4ba8-8893-c092b5107d66" />
+
+
+### Paschen factor three 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7770fe56-6f8b-497c-8899-79bc8f293801" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/322828ba-b7d0-42b5-938a-051efd4226fe" />
 
 
