@@ -476,4 +476,24 @@ p[][] 'optimisation_trail.txt' u ($5*1013):((($3*0.01)/$4) - 208.7):($8/1e2) w p
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0c5f1e0d-6978-4a37-a6dd-e987655d8c4d" />
 
+## Changing the equilibrium energy 
+
+### 500 eV 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d9a8df06-0662-470a-8b73-2c147b731d51" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/99262cf1-34d5-4db0-81c9-a57e6c3026e4" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0f9cc370-f08d-4169-9c2b-f1e22d2bf092" />
+
+### 1 keV 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9a2707b8-ff5c-444a-82fb-f3882ade5518" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5fbe904f-7c0c-402d-a205-a78749688bee" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ad67c3a1-26cf-4671-91bb-271643934e42" />
+
+
+
 
