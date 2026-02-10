@@ -32,6 +32,26 @@ print(max_in_range, pressure[max_in_range], volt[max_in_range])
 
 
 </details>
+
+<details>
+
+
+<summary>best_plots.sh</summary>
+
+
+
+```bash
+
+[ ! -d zntuples ] && mkdir zntuples && mv Z* zntuples
+
+cd zntuples
+cp *.pdf ..
+cd .. 
+
+```
+
+
+</details>
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0dce161d-da96-4180-9800-af3fd2f78ebb" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f8413ef1-8976-4136-9869-314d10f245a5" />
