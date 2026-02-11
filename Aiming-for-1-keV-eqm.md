@@ -88,4 +88,7 @@ $\frac{E}{\rho} = 224.2 \ MeV \ cm^{2}/g$
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/322828ba-b7d0-42b5-938a-051efd4226fe" />
 
+$\frac{E}{\rho} = 263.6 \ MeV \ cm^{2}/g$
 
+* Closest stopping power is at 800 eV 
+* Mean energy is ~ 580 eV
