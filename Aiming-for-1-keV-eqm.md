@@ -92,3 +92,24 @@ $\frac{E}{\rho} = 263.6 \ MeV \ cm^{2}/g$
 
 * Closest stopping power is at 800 eV 
 * Mean energy is ~ 580 eV
+
+
+## Increasing Paschen factor 
+
+From these looked like the Paschen factor wasn't high enough for this equilibrium energy in this pressure range so decided to look up to a factor of five 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7186637d-91a2-44c1-9d06-849a2b943e5e" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f372e1af-d877-4bd4-8854-0ea8b7f0ae9a" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8e0376ca-bfbe-4258-adc7-bc86b5d4a3bd" />
+
+From the first run of higher Paschen factor got the distribution : 
+
+* Volt = 0.070 MV/m 
+* Density = 2.26 $\times \ 10^{-6}$
+* Captured ~ 45 % 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7cf9b874-de34-46c0-b691-4f1f9e427a74" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/749c1fd4-bdbf-4dd5-bff9-6a9bc4019e4a" />
