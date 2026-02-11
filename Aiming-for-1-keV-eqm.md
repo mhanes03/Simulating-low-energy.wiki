@@ -82,7 +82,7 @@ $\frac{E}{\rho} = 224.2 \ MeV \ cm^{2}/g$
 
 | Voltage (MV/m) | Density ($g/cm^{3}$) | Pressure (mbar) | Number in range | Number below | Number above |
 | -------- | -------- | ------- | ----- | ----- | -------- |
-| 0.0 | $6.29 \times 10^{-7}$ | 3.7 | 2677 | 4661 | 0 |
+| 0.0169 | $6.41 \times 10^{-7}$ | 3.8 | 3987 | 2896 | 0 |
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7770fe56-6f8b-497c-8899-79bc8f293801" />
 
