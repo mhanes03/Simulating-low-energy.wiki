@@ -25,9 +25,18 @@ $\frac{E}{\rho} = 105.9 \ MeV \ cm^{2}/g$
 
 ### Paschen factor 1.5 
 
+| Voltage (MV/m) | Density ($g/cm^{3}$) | Pressure (mbar) | Number in range | Number below | Number above |
+| -------- | -------- | ------- | ----- | ----- | -------- |
+| 0.00574 | $3.71 \times 10^{-7}$ | 2.2 | 2347 | 5338 | 1627 |
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6d164d34-0a15-46f6-8600-0b02ace8fa81" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/49b945a2-54ec-469c-a1d2-9c754db3b353" />
+
+$\frac{E}{\rho} = 154.5 \ MeV \ cm^{2}/g$
+
+* This matches the stopping power ~ 550 eV 
+* Mean energy at 300 mm is 680 eV and at 500 mm is 380 eV 
 
 ### Reaches the equilibrium 
 
@@ -36,10 +45,18 @@ $\frac{E}{\rho} = 105.9 \ MeV \ cm^{2}/g$
 
 ### Paschen factor two 
 
+| Voltage (MV/m) | Density ($g/cm^{3}$) | Pressure (mbar) | Number in range | Number below | Number above |
+| -------- | -------- | ------- | ----- | ----- | -------- |
+| 0.00734 | $3.62 \times 10^{-7}$ | 2.1 | 2409 | 3801 | 2833 |
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/93ee6145-900c-43df-a7cf-33d8b67bd095" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bf6ac7ca-f74e-405e-b73b-283e6022c10b" />
 
+$\frac{E}{\rho} = 203.0 \ MeV \ cm^{2}/g$
+
+* Closest stopping power is for 700 eV
+* Mean energy at 300 mm 980 eV and 470 eV at 500 mm 
 
 ### Reaches the equilibrium 
 
@@ -48,12 +65,24 @@ $\frac{E}{\rho} = 105.9 \ MeV \ cm^{2}/g$
 
 ### Paschen factor 2.5 
 
+| Voltage (MV/m) | Density ($g/cm^{3}$) | Pressure (mbar) | Number in range | Number below | Number above |
+| -------- | -------- | ------- | ----- | ----- | -------- |
+| 0.0141 | $6.29 \times 10^{-7}$ | 3.7 | 2677 | 4661 | 0 |
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cd3615e9-9a31-4c27-901b-955dea072768" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/642378ac-1625-4ba8-8893-c092b5107d66" />
 
+$\frac{E}{\rho} = 224.2 \ MeV \ cm^{2}/g$
+
+* Closest stopping power is at 750 eV 
+* Mean energy is ~ 510 eV 
 
 ### Paschen factor three 
+
+| Voltage (MV/m) | Density ($g/cm^{3}$) | Pressure (mbar) | Number in range | Number below | Number above |
+| -------- | -------- | ------- | ----- | ----- | -------- |
+| 0.0 | $6.29 \times 10^{-7}$ | 3.7 | 2677 | 4661 | 0 |
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7770fe56-6f8b-497c-8899-79bc8f293801" />
 
