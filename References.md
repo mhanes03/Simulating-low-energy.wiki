@@ -19,3 +19,5 @@
 9. Greenwald D, Bao Y, Caldwell A, Kollar D. Development of a Frictional Cooling Demonstration experiment [Internet]. arXiv.org. 2025 [cited 2025 Nov 4]. Available from: https://arxiv.org/abs/1012.3946
 
 10. Galea R, Caldwell A, Schlenstedt S, Abramowicz H. Simulation of low energy muon frictional cooling. Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment [Internet]. 2005 Nov 22;558(1):225–6. Available from: https://www.sciencedirect.com/science/article/pii/S0168900205020723
+
+11. Greenwald D, Caldwell A. Frictional cooling of positively charged particles. Physical Review Special Topics - Accelerators and Beams. 2012 Feb 29;15(2).
