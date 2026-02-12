@@ -7,4 +7,4 @@ For some of the equilibrium energies between 100 eV and 1 keV the mean energy wa
 
 Therefore the stopping power must balance instead with : 
 
-$S\left(T_{eq}\right) = \frac{E}{\rho} \eta\left(T_{eq}\right)$
+$S(T_{eq}) = \frac{E}{\rho} \eta(T_{eq})$
