@@ -142,6 +142,10 @@ profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start+$cell_
 
 ### 50 mbar versus 5 mbar 
 
+* 30 mm is when equilibrium is reached by 50 mbar first and this similar to the distribution at 200 mm for 5 mbar 
+* The higher pressure has reached an equilibrium in a shorter distance 
+* Comparing the time distributions the 50 mbar is much sharper and 5 mbar is very broad 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d302e321-e570-4eb9-b8e8-f41633a07c3f" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1ede7b4c-9458-44c8-a22d-7a5be7ed89be" />
