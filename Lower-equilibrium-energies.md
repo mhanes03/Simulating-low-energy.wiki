@@ -7,7 +7,7 @@ Used the parameters quoted in [1] and [2] which aimed for an equilibrium energy 
 
 <img width="373" height="263" alt="plot_from_yu_bau" src="https://github.com/user-attachments/assets/5332d687-9e03-48dd-9f2e-4b6c28b547fd" />
 
-When running these parameters with the input file shown below it gave the distributions in the multiplot. Can see that the mean energy is approximately 200 eV by 100 mm and broadens 
+When running these parameters with the input file shown below it gave the distributions in the multiplot. Can see that the mean energy is approximately 200 eV by 100 mm and broadens as z increases. There is large bunch that seem to appear below 150 eV. 
 
 <details>
 
@@ -127,4 +127,27 @@ profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start+$cell_
 </details>
 
 <img width="466" height="328" alt="image" src="https://github.com/user-attachments/assets/3a6bec4f-b343-4364-9c10-51ce5517f0f3" />
+
+
+### Using 50 mbar instead of 5 mbar 
+
+* Used the ratio of the electric field and density of helium that balanced with the stopping power to give an equilibrium of ~ 200 eV 
+* This meant the voltage also increased by a factor of 10 to 0.0625 MV/m 
+* The breakdown voltage for 50 mbar over 300 mm was 0.072 MV/m this means the voltage is below the breakdown voltage 
+
+<img width="466" height="328" alt="image" src="https://github.com/user-attachments/assets/3ee3436e-30f9-41ef-9875-2134b0b539b0" />
+
+* Both the parameters reached the same equilibrium value, but over different distances with the 50 mbar reaching equilibrium in shorter z distance than 5 mbar 
+* Though the time it takes to reach equilibrium are similar 
+
+### 50 mbar versus 5 mbar 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d302e321-e570-4eb9-b8e8-f41633a07c3f" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1ede7b4c-9458-44c8-a22d-7a5be7ed89be" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3c4a521b-20db-4631-9160-efcd95b3ca16" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4ccab2a4-8f68-4751-b15f-c1e5b80452dd" />
+
 
