@@ -609,6 +609,16 @@ p 'Paschen1.0.txt' u ($5*1013):($8/1E2):1 w l palette notitle, \
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ad67c3a1-26cf-4671-91bb-271643934e42" />
 
+### 200 eV 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/689988a4-90a0-43a3-95bd-39e732f4e442" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1981d250-a931-42f3-be74-a92e01fe4227" />
 
 
+### 3 keV 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/985733d6-c76c-4539-b8f9-a96552dff5a0" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/89e41dc1-c996-4a87-b542-60b48125d1f9" />
 
