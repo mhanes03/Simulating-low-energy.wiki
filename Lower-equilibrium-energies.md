@@ -160,3 +160,13 @@ profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start+$cell_
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4ccab2a4-8f68-4751-b15f-c1e5b80452dd" />
 
 
+### 12 mbar 
+
+* Should produce equilibrium energy of ~ 0.4 eV 
+* Though the energy spread looks larger than this as seen below 
+* Very few muons make it to 300 mm, only two making it there 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5d645646-34d3-4b30-a376-41d99571b859" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e65e7d2b-e6f8-4cdd-b052-82644311789c" />
+
