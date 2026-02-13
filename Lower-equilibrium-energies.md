@@ -4,6 +4,10 @@
 
 Used the parameters quoted in [1] and [2] which aimed for an equilibrium energy around 200 eV. The equilibrium is illustrated in the figure from the source below, the equilibrium is slightly less than 300 eV because of effective charge. 
 
+$S(T_{eq}) = \eta(T_{eq}) \frac{E}{\rho} = 64.2 \ MeV  \ cm^{2} /g $
+
+$\eta(T_{eq}) = 0.86 $
+
 
 <img width="373" height="263" alt="plot_from_yu_bau" src="https://github.com/user-attachments/assets/5332d687-9e03-48dd-9f2e-4b6c28b547fd" />
 
