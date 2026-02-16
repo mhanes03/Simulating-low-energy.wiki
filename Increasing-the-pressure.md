@@ -7,6 +7,12 @@
 
 For the 200 eV equilibrium calculated the electric field to be 1.24 MV/m by using the stopping power that achieved 200 eV equilibrium in other simulations - 64.2 $MeV \ cm^{2}/g$
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f72c1025-af4c-4ad8-9f7e-9e542f5645b6" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b386ca84-1c24-483f-b74f-1f0a5dfef76b" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/12019f22-43b2-45c6-ba30-49ab47986297" />
+
 
 
 ### 100 eV 
