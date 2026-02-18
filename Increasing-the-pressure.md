@@ -59,13 +59,13 @@ done
 
 </details>
 
-| Voltage (MV/m) | Pressure (mbar) |
-| -------- | -------- | 
-| 1.24 | 1000 | 
-| 0.93 | 750 |
-| 0.62 | 500 |
-| 0.31 | 250 |
-| 0.062 | 50 |
+| Voltage (MV/m) | Pressure (mbar) | V/V_{B} |
+| -------- | -------- | ----- |
+| 1.24 | 1000 | 1.2 |
+| 0.93 | 750 | 1.1 |
+| 0.62 | 500 | 1.1 |
+| 0.31 | 250 | 1.0 |
+| 0.062 | 50 | 0.78 |
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/96626a27-c9a3-4d28-8083-a418f58083d6" />
 
