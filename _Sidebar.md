@@ -63,3 +63,4 @@
   * [Aiming for 500 eV eqm](https://github.com/mhanes03/Simulating-low-energy/wiki/Aiming-for-500-eV-equilibrium)
   * [Aiming for 1 keV eqm](https://github.com/mhanes03/Simulating-low-energy/wiki/Aiming-for-1-keV-eqm)
   * [Effective Charge](https://github.com/mhanes03/Simulating-low-energy/wiki/Effective-charge)
+  * [Higher pressure](https://github.com/mhanes03/Simulating-low-energy/wiki/Increasing-the-pressure)
