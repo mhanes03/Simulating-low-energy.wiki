@@ -59,6 +59,17 @@ done
 
 </details>
 
+| Voltage (MV/m) | Pressure (mbar) |
+| -------- | -------- | 
+| 1.24 | 1000 | 
+| 0.93 | 750 |
+| 0.62 | 500 |
+| 0.31 | 250 |
+| 0.062 | 50 |
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/96626a27-c9a3-4d28-8083-a418f58083d6" />
+
+
 ### 1 bar 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c91e6996-0207-4120-9e85-522f62769275" />
