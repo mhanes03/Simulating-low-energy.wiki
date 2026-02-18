@@ -59,7 +59,7 @@ done
 
 </details>
 
-| Voltage (MV/m) | Pressure (mbar) | V/V_{B} |
+| Voltage (MV/m) | Pressure (mbar) | $V/V_{B}$ |
 | -------- | -------- | ----- |
 | 1.24 | 1000 | 1.2 |
 | 0.93 | 750 | 1.1 |
