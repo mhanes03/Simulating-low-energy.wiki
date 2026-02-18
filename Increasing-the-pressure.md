@@ -69,6 +69,8 @@ done
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/96626a27-c9a3-4d28-8083-a418f58083d6" />
 
+* As pressure increases the time to reach equilibrium increases, and the time spread 
+* The energy distribution remains similar 
 
 ### 1 bar 
 
