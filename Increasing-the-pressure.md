@@ -127,6 +127,21 @@ done
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bb9475b4-2760-4734-b4e1-c02738c66029" />
 
+
+### Extra sampling  
+
+| Voltage (MV/m) | Pressure (mbar) | $V/V_{B}$ |
+| -------- | -------- | ----- |
+| 1.24 | 1000 | 1.2 |
+| 0.93 | 750 | 1.1 |
+| 0.62 | 500 | 1.1 |
+| 0.31 | 250 | 1.0 |
+| 0.19 | 150 | 0.95 |
+| 0.12 | 100 | 0.86 |
+| 0.062 | 50 | 0.78 |
+
+* Sampled 100 and 150 mbar 
+
 ### 100 eV 
 
 * First used the SRIM value for 100 eV which was 25.85 $ MeV \ cm^{2}/g $ 
