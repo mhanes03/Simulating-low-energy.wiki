@@ -130,6 +130,9 @@ done
 
 ### Extra sampling  
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4af4ae21-3bfd-475a-be4c-17cb5238c699" />
+
+
 | Voltage (MV/m) | Pressure (mbar) | $V/V_{B}$ |
 | -------- | -------- | ----- |
 | 1.24 | 1000 | 1.2 |
