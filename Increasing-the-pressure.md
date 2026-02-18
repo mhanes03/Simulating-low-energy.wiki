@@ -142,6 +142,27 @@ done
 
 * Sampled 100 and 150 mbar 
 
+### 100 mbar 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/61bc6ef4-467e-489a-8bc1-ad111989cfbe" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2527d2ba-ee98-40b6-95ca-de86b4097506" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6af96637-f0ca-427e-973c-59a74b521976" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5908c100-47c8-4e29-96c3-5401453d36ec" />
+
+### 150 mbar 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9e6d7969-25b4-47b3-8076-aacf6ebac1d8" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ff05192f-0867-4f4c-a1ee-cf00af694675" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/81e88800-48de-464f-8d0f-0d1f2fcbe4f1" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/405d1b67-e37b-4dac-a866-bf3a1459582c" />
+
+
 ### 100 eV 
 
 * First used the SRIM value for 100 eV which was 25.85 $ MeV \ cm^{2}/g $ 
