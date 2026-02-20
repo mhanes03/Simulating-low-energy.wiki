@@ -1302,5 +1302,10 @@
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/cb5da34a-0eff-402c-9fcb-7e48dbdec365" />
 
 
+### Adding a degrader 
+
+<img width="523" height="315" alt="image" src="https://github.com/user-attachments/assets/f7207322-f68e-4f67-840e-67905896dcdd" />
+<img width="523" height="315" alt="image" src="https://github.com/user-attachments/assets/f7207322-f68e-4f67-840e-67905896dcdd" />
+
 
 
