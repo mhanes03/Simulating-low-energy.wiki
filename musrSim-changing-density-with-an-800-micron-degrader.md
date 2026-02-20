@@ -16,6 +16,9 @@
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/d2600dfd-862e-455b-8416-9f161afb0630" />
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/68dd4281-d64c-4b4c-8465-781c6479e83e" />
 
+<img width="598" height="597" alt="image" src="https://github.com/user-attachments/assets/c4aebe3f-8f77-4ff6-a0fb-40db0660e8fc" />
+
+
 ### 60109 
 
 * Wanted to see if could change the density of the helium, the default G4_He is a bar 
