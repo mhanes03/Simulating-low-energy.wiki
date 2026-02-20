@@ -66,3 +66,4 @@
   * [Higher pressure](https://github.com/mhanes03/Simulating-low-energy/wiki/Increasing-the-pressure)
 
 * [musrSim](https://github.com/mhanes03/Simulating-low-energy/wiki/musrSim)
+  * [musrSim with 800 micron degrader](https://github.com/mhanes03/Simulating-low-energy/wiki/musrSim-changing-density-with-an-800-micron-degrader)
