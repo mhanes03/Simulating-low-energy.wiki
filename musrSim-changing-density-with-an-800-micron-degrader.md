@@ -38,6 +38,7 @@
 
 * 800 micron degrader 
 * 5 mbar helium at 290 K, 8.3e-7 
+* Looks like the muons that have decayed are from the degrader and not the helium, shown in the human histogram 
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/f3f1c070-8fc1-4ad5-b0a1-e2b30ed7b597" />
 
