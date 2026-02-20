@@ -1,11 +1,18 @@
-## **Welcome to the Simulating-low-energy wiki!**
+## Welcome to the Simulating-low-energy wiki!
 
-The system simulated in these simulations was a gas cell containing He-4 gas, with a solenoidal magnetic that would focus the beam that was placed in the simulation. The beam was implemented using a beam file to create a realistic beam. A diagram of the gas cell created is shown below. 
+This wiki contains different cooling cells that attempt to produce a low energy muon beam - with an energy range of a few keV. The cooling cells consists of a pre-moderation section and a frictional cooling cell. The aim of the pre-moderator is to take the 4 MeV beam and slow as many muons as possible to below 50 keV so that they can be accepted by the frictional cooling cell. The frictional cooling cell is made up of a helium gas cell and an electric field, each chosen for a particular equilibrium energy. Different pre-moderation sections have been tried such as using electric fields, and combination of low density materials.
 
- <img width="772" height="433" alt="diagram_of_cell_and_degrader" src="https://github.com/user-attachments/assets/b63faee0-e35e-45a8-993f-05d78126d8d9" />
+Electric field pre-moderation : 
 
 
-To simulate the system G4beamline was used, the initial aim was to create an optimised cell simulated at a higher energy using QGSP_BERT physics list in the simulation. The parameters sampled were the cell dimensions and gas parameters, such as the cell radius, length, degrader material and thickness as shown in the diagram of the gas cell above. The aim was to produce an optimised cell which could then be utilised for low energy implemented by using the muCool physics list that more accurately simulates the low energy processes. 
+
+Low density material pre-moderation : 
+
+
+Both : 
+* [Degraders and electric fields](https://github.com/mhanes03/Simulating-low-energy/wiki/Pre%E2%80%90moderator-stage)
+
+* [Equal split](https://github.com/mhanes03/Simulating-low-energy/wiki/Equal-split-of-cell-with-two-degraders)
 
 
 
