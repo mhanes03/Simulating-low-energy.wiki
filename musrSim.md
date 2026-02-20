@@ -4,7 +4,7 @@
 ### 601003
 
 * The gas cell was in the wrong place
-* Magnetic field was set to 1.5 
+* Magnetic field was set to 1.5 T
 * The sample was not set as the gas cell in the plotting and instead was set as the holder instead the target command was still not commented out and so the bar is from the muons that stopped in the silicon target 
 
 <details>
@@ -1272,4 +1272,35 @@
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/ab24ca35-9cd6-46ba-a0b3-266227c8d120" />
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/0dbd4f16-45b9-4ae4-8a7e-595c4be48f15" />
+
+
+### 601005
+
+
+* Magnetic field set to 5 T 
+* Everything else same as 601004 
+
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/d4a97c74-c9d3-4c86-94d2-ec01c5f1a4fd" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/05b209b7-5ce1-4312-b515-75cc265c17b6" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/5603d00c-5f4b-4514-a7e3-d617a89eaf9b" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/39e06677-592c-414c-9e5a-8c8ee2f9366f" />
+
+### 601007
+
+* Offset the gas cell by 50 so it doesn't overlap anymore 
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/85658c6a-fbba-4753-ba22-4b87ddae9942" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/2a8a1d5d-6a54-48fd-ba20-2bc5502ffe99" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/132f6487-8230-4c82-845b-f3c3a1d7fe6d" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/cb5da34a-0eff-402c-9fcb-7e48dbdec365" />
+
+
+
 
