@@ -1304,8 +1304,16 @@
 
 ### Adding a degrader 
 
-<img width="523" height="315" alt="image" src="https://github.com/user-attachments/assets/f7207322-f68e-4f67-840e-67905896dcdd" />
-<img width="523" height="315" alt="image" src="https://github.com/user-attachments/assets/f7207322-f68e-4f67-840e-67905896dcdd" />
+* Added 800 micron mylar degrader before the gas cell 
+* May have been too thick for the cell, more muons seem to have stopped in the degrader instead of the gas cell
+* But no longer are there muons in the beampipe and flypast 
 
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/f7207322-f68e-4f67-840e-67905896dcdd" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/ccd86b83-7636-4727-bdb0-076e81ae913b" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/53fdcd70-4ed3-4f7b-b244-7da5a199def5" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/0e363e06-df13-4ab1-b6d6-8f52501ac59b" />
 
 
