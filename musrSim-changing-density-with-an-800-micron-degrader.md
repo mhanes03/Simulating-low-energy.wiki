@@ -201,3 +201,10 @@ enddo
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cadfe99c-1280-4824-b421-b3cced6e3250" />
 
 
+### 6013 
+
+* 850 micron degrader 
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/12976fba-6af4-43fb-b8cf-16107fa4edd6" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/9823f03d-c728-4268-aca1-07308c637745" />
