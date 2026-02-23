@@ -48,6 +48,21 @@
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/d7120804-a4a5-4b65-bded-6946c6c279ca" />
 
+### Changing the helium to vacuum 
+
+* Changed the helium to vacuum to check how the degrader was impacting the output 
+* Wanted to see if any were stopping in the 5 mbar 
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/262d478c-2a45-4341-ba72-b60487430197" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/8544707a-8493-44ac-99a3-acedcb8a1f53" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/8780a422-84b2-4f4a-98f2-d6ee4875de7f" />
+
+<img width="372" height="223" alt="image" src="https://github.com/user-attachments/assets/373db3e0-293a-4093-a1c1-c45f3f26f22d" />
+
+
+
 
 ## Checking the output 
 
