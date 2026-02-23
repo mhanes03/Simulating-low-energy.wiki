@@ -181,4 +181,8 @@ enddo
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/279c1f5f-b105-4782-b715-d31d06ab5258" />
 
+* But with the 50 micron beam window it actually goes through 850 microns before reaching the helium 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cadfe99c-1280-4824-b421-b3cced6e3250" />
+
 
