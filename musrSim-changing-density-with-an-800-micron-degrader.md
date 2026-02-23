@@ -204,6 +204,7 @@ enddo
 ### 6013 
 
 * 850 micron degrader 
+* 1 bar of 290 K helium for 300 mm
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/12976fba-6af4-43fb-b8cf-16107fa4edd6" />
 
