@@ -306,6 +306,7 @@ enddo
 
 * No mylar degrader
 * Aim to see how the helium and aluminium behave 
+* 1 bar 290 K helium 
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/3070b53e-a092-4c9f-b1b4-ef918ed69911" />
 
