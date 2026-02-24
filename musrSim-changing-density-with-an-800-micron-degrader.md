@@ -263,7 +263,8 @@ enddo
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/47fc4bba-05ba-4e8e-911a-51b9064dd438" />
 
-<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/aebf8f4b-b2de-4fc1-9a11-7876f187ecaa" />
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/c3f144da-f791-4c37-b824-4c3846c1a951" />
+
 
 ### Distributions from degraders 
 
