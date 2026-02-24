@@ -19,6 +19,14 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b900cadd-3202-49f5-b66b-62541b7f5b97" />
 
 
+* 60108 : 1 bar helium, 300 mm long, 20 mm radius, 800 microns mylar 
+* 60109 : 5 bar helium, 300 mm long, 20 mm radius, 800 microns mylar 
+* 60110 : 5 mbar helium, 300 mm long, 20 mm radius, 800 microns mylar 
+* 60111 : vacuum, 300 mm long, 20 mm radius, 800 microns mylar 
+* 60113 : 1 bar helium, 300 mm long, 20 mm radius, 850 microns mylar 
+* 60114 : 1 bar helium, 300 mm long, 20 mm radius, 850 microns mylar, 100 microns Al
+* 60115 : 1 bar helium, 300 mm long, 20 mm radius, 800 microns mylar, 100 microns Al
+
 ### 60108
 
 * 1 bar of helium 
@@ -221,7 +229,7 @@ enddo
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cadfe99c-1280-4824-b421-b3cced6e3250" />
 
 
-### 6013 
+### 60113 
 
 * 850 micron degrader 
 * 1 bar of 290 K helium for 300 mm
@@ -231,7 +239,7 @@ enddo
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/9823f03d-c728-4268-aca1-07308c637745" />
 
 
-### 6014 
+### 60114 
 
 * 850 micron mylar degrader 
 * 100 micron aluminium 
@@ -252,7 +260,7 @@ enddo
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/141a64a9-cd1f-4e76-be4c-accfac8836a0" />
 
 
-### 6015 
+### 60115 
 
 * 800 micron mylar degrader
 * 100 micron aluminium 
