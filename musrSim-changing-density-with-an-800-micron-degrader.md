@@ -3,6 +3,22 @@
 * Want to see if changing the density of the helium when defining as a material in musrSim matches the output from g4beamline 
 * This is to check that the helium is defined as a gas in musrSim 
 
+## Range graphs 
+
+* Using the SRIM and TRIM calculation for range tables changed the density of the helium to the three densities sampled below - 1, 5 bar and 5 mbar 
+* Plotted the range for 10 keV to 4 MeV 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b0d234e6-17b7-431c-928d-1793b9b9741f" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ef05850d-2b7b-42a1-ad61-d14e4c976956" />
+
+* Below shows the range graph for the range of energies that entered the gas cells shown below 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7c842bf5-8c75-4760-b644-5ac5ebef1f5f" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b900cadd-3202-49f5-b66b-62541b7f5b97" />
+
+
 ### 60108
 
 * 1 bar of helium 
@@ -16,6 +32,8 @@
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/d2600dfd-862e-455b-8416-9f161afb0630" />
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/68dd4281-d64c-4b4c-8465-781c6479e83e" />
 
+* Visualisation of the musrSim shown below 
+
 <img width="598" height="597" alt="image" src="https://github.com/user-attachments/assets/c4aebe3f-8f77-4ff6-a0fb-40db0660e8fc" />
 
 
@@ -24,6 +42,8 @@
 * Wanted to see if could change the density of the helium, the default G4_He is a bar 
 * Defined helium at different density, 8.3e-4 (5 bar at 290 K)
 * With 800 micron degrader
+* More stop in the gas cell which is as expected because it is five times as dense as 60108 run 
+* 
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/2796d4ba-59f2-4de9-90d1-6b4496f25857" />
 
