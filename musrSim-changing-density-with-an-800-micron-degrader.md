@@ -234,7 +234,7 @@ enddo
 
 ### 6015 
 
-* 850 micron mylar degrader
+* 800 micron mylar degrader
 * 100 micron aluminium 
 * 1 bar 290 K helium 
 
@@ -245,6 +245,7 @@ enddo
 
 
 * TRIM calculation of 850 microns of mylar and 100 microns of aluminium 
+* It's an extra 50 microns for the degrader because in the musrSim there is a 50 micron mylar window before the gas cell 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f152415e-85dc-462b-89da-b33cf81e409a" />
 
