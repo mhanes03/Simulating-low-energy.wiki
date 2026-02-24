@@ -224,7 +224,7 @@ enddo
 
 * Changed the helium to vacuum to check how the degrader was impacting the output 
 * Wanted to see if any were stopping in the 5 mbar 
-* The output see
+* Looks to be slightly fewer muons stopping in the gas cell, suggests the 5 mbar was responsible for a few hundred muons stopping in the helium 
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/262d478c-2a45-4341-ba72-b60487430197" />
 
@@ -243,6 +243,11 @@ enddo
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/12976fba-6af4-43fb-b8cf-16107fa4edd6" />
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/9823f03d-c728-4268-aca1-07308c637745" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/2e38df7d-d0ac-4e40-a30f-9e5bd69b6e8b" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/499a8fbc-15c0-48c6-814f-f7f21c275ba6" />
+
 
 
 ### 60114 
