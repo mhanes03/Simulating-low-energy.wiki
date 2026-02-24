@@ -208,16 +208,17 @@ enddo
 ### 60110 
 
 * 800 micron degrader 
-* 5 mbar helium at 290 K, 8.3e-7 
+* 5 mbar helium at 290 K, $8.3 \ \times 10^{-7} \ g/cm^{3}$
 * Looks like the muons that have decayed are from the degrader and not the helium, shown in the human histogram 
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/f3f1c070-8fc1-4ad5-b0a1-e2b30ed7b597" />
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/75a84996-6ca6-4ff0-a549-c644a6c1ad39" />
 
-<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/70233072-29b0-4341-ad30-675747402fc5" />
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/053e4184-41b9-4733-a735-98155af1fc0f" />
 
-<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/d7120804-a4a5-4b65-bded-6946c6c279ca" />
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/65a7730c-a8bb-4d94-b053-ee0653186a6d" />
+
 
 ### 60111 Changing the helium to vacuum 
 
