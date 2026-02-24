@@ -5,8 +5,8 @@
 
 ## Range graphs 
 
-* Using the SRIM and TRIM calculation for range tables changed the density of the helium to the three densities sampled below - 1, 5 bar and 5 mbar 
-* Plotted the range for 10 keV to 4 MeV 
+* Using the SRIM and TRIM calculation for range tables changed the density of the helium to the three densities sampled below : 1, 5 bar and 5 mbar 
+* Plotted the range for 10 keV to 4 MeV  
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b0d234e6-17b7-431c-928d-1793b9b9741f" />
 
