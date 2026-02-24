@@ -239,6 +239,7 @@ enddo
 
 * 850 micron degrader 
 * 1 bar of 290 K helium for 300 mm
+* Have more stopping in the gas cell than with 800 microns of mylar and 1 bar of helium 
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/12976fba-6af4-43fb-b8cf-16107fa4edd6" />
 
@@ -259,6 +260,11 @@ enddo
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/bc97303e-7409-473b-a8d9-c4e8131aaf96" />
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/548156f0-08d7-4075-9763-3feaa7a1507e" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/d3c0e356-2ed1-43b9-903f-f8e4d1ee6651" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/c428d888-6770-4797-b0b1-3b54a99bc6f8" />
+
 
 ### Distributions from degraders 
 
