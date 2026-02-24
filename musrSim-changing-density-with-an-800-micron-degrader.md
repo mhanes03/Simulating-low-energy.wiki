@@ -263,8 +263,7 @@ enddo
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/47fc4bba-05ba-4e8e-911a-51b9064dd438" />
 
-<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/6d34aab9-7d39-4aab-96f5-12e86b60a7c5" />
-
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/aebf8f4b-b2de-4fc1-9a11-7876f187ecaa" />
 
 ### Distributions from degraders 
 
@@ -273,7 +272,7 @@ enddo
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f38df8fb-a696-4437-925e-e6502ee9afcd" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/141a64a9-cd1f-4e76-be4c-accfac8836a0" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5801c595-760e-4d9c-a50b-7ef5f1b8cb87" />
 
 
 ### 60115 
