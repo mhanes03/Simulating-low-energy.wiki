@@ -173,6 +173,7 @@ enddo
 * 300 mm long and 20 mm radius 
 * 800 micron mylar degrader 
 * From the range calculations everything below 0.6 MeV should decay in the gas cell 
+* Backward detector has more muons decaying in the gas cell than the forward detector 
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/8c5dfe18-cd64-4516-ac58-068f61d07ed0" />
 
@@ -191,18 +192,17 @@ enddo
 ### 60109 
 
 * Wanted to see if could change the density of the helium, the default G4_He is a bar 
-* Defined helium at different density, 8.3e-4 (5 bar at 290 K)
-* With 800 micron degrader
-* More stop in the gas cell which is as expected because it is five times as dense as 60108 run 
-* 
+* Defined helium at different density, $8.3 \ \times 10^{-4} \ g/cm^{3}$ (5 bar at 290 K)
+* With 800 micron mylar degrader
+* A lot more stop in the gas cell which is as expected because it is five times as dense as 60108 run 
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/2796d4ba-59f2-4de9-90d1-6b4496f25857" />
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/0312d25a-27b0-4cd5-a34d-2c36ee4af5e7" />
 
-<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/321b76a4-3b01-4901-8b81-7f84f9cc3db8" />
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/266f20c2-7b35-4438-8fe1-dafe1e65993d" />
 
-<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/034a1dbb-182a-42d6-be33-08407c95757a" />
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/08842699-905d-477d-9475-a727a2d84954" />
 
 
 ### 60110 
