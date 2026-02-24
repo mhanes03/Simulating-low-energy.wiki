@@ -32,8 +32,8 @@
 ## Checking the output 
 
 * Below shows the energy distribution for a beam with a mean energy 4 MeV and 2 % energy spread after going through an 800 micron degrader 
-* This is the energy distribution that is going through the helium at different densities shown above 
-* This was run using high energy physics list because musrSim was not run with low energy physics implemented 
+* This is the energy distribution that is going through the helium at different densities shown 
+* This was run using high energy physics list because musrSim was not run with low energy physics implemented and the low energy physics only works for interactions of positive muons with helium 
 
 <details>
 
@@ -161,22 +161,27 @@ enddo
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/279c1f5f-b105-4782-b715-d31d06ab5258" />
 
-* But with the 50 micron beam window it actually goes through 850 microns before reaching the helium 
+* But with the 50 micron beam window it actually goes through 850 microns of mylar before reaching the helium 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cadfe99c-1280-4824-b421-b3cced6e3250" />
+
+## Runs
 
 ### 60108
 
 * 1 bar of helium 
 * 300 mm long and 20 mm radius 
-* 800 micron degrader 
+* 800 micron mylar degrader 
+* From the range calculations everything below 0.6 MeV should decay in the gas cell 
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/8c5dfe18-cd64-4516-ac58-068f61d07ed0" />
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/6916c597-d24f-4f69-ae2d-767ab6c6b711" />
 
-<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/d2600dfd-862e-455b-8416-9f161afb0630" />
-<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/68dd4281-d64c-4b4c-8465-781c6479e83e" />
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/34e3bd5d-56b6-4c43-bea5-6d48a1eb9b17" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/25a057eb-90c5-43a3-b5b9-f60d840210d4" />
+
 
 * Visualisation of the musrSim shown below 
 
