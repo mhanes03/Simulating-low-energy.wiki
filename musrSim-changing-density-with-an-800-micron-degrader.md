@@ -192,7 +192,7 @@ enddo
 ### 60109 
 
 * Wanted to see if could change the density of the helium, the default G4_He is a bar 
-* Defined helium at different density, $8.3 \ \times 10^{-4} \ g/cm^{3}$ (5 bar at 290 K)
+* Defined helium at different density, $8.30 \ \times 10^{-4} \ g/cm^{3}$ (5 bar at 290 K)
 * With 800 micron mylar degrader
 * A lot more stop in the gas cell which is as expected because it is five times as dense as 60108 run 
 
@@ -208,8 +208,8 @@ enddo
 ### 60110 
 
 * 800 micron degrader 
-* 5 mbar helium at 290 K, $8.3 \ \times 10^{-7} \ g/cm^{3}$
-* Looks like the muons that have decayed are from the degrader and not the helium, shown in the human histogram 
+* 5 mbar helium at 290 K, $8.30 \ \times 10^{-7} \ g/cm^{3}$
+* Looks like the 5 mbar helium isn't doing much, as expected by the range curve with 10 keV having a range of over a metre 
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/f3f1c070-8fc1-4ad5-b0a1-e2b30ed7b597" />
 
@@ -224,19 +224,15 @@ enddo
 
 * Changed the helium to vacuum to check how the degrader was impacting the output 
 * Wanted to see if any were stopping in the 5 mbar 
+* The output see
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/262d478c-2a45-4341-ba72-b60487430197" />
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/8544707a-8493-44ac-99a3-acedcb8a1f53" />
 
-<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/8780a422-84b2-4f4a-98f2-d6ee4875de7f" />
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/badb1396-f8b2-4fd1-bde0-b3379e4b7798" />
 
-<img width="372" height="223" alt="image" src="https://github.com/user-attachments/assets/373db3e0-293a-4093-a1c1-c45f3f26f22d" />
-
-
-
-
-
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/caa8fe52-c163-416a-9524-7222c013dde8" />
 
 
 ### 60113 
