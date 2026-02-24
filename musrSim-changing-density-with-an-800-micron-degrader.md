@@ -296,10 +296,9 @@ enddo
 * TRIM calculation of 850 microns of mylar and 100 microns of aluminium 
 * It's an extra 50 microns for the degrader because in the musrSim there is a 50 micron mylar window before the gas cell 
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f152415e-85dc-462b-89da-b33cf81e409a" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8e205f95-ff6d-4108-8e9b-d061f57586da" />
 
-
-* G4beamline calculation of 850 microns of mylar and 100 microns of aluminium 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/084d36aa-7e08-4f06-a991-5e2010017ed1" />
 
 
 ### 60116 
@@ -307,6 +306,7 @@ enddo
 * No mylar degrader
 * Aim to see how the helium and aluminium behave 
 * 1 bar 290 K helium 
+* Removing the mylar did not increase the number of muons that decayed in the gas cell, instead more have decayed past the gas cell, showing the importance of the mylar degrader 
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/3070b53e-a092-4c9f-b1b4-ef918ed69911" />
 
