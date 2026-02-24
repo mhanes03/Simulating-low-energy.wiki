@@ -261,9 +261,9 @@ enddo
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/548156f0-08d7-4075-9763-3feaa7a1507e" />
 
-<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/d3c0e356-2ed1-43b9-903f-f8e4d1ee6651" />
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/47fc4bba-05ba-4e8e-911a-51b9064dd438" />
 
-<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/c428d888-6770-4797-b0b1-3b54a99bc6f8" />
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/6d34aab9-7d39-4aab-96f5-12e86b60a7c5" />
 
 
 ### Distributions from degraders 
@@ -287,6 +287,10 @@ enddo
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/d8effd35-388a-47d6-ac5e-5c6c40629348" />
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/611615c9-ff52-4c56-8b8a-f55c418a7f23" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/5ee2727b-e32d-4a22-bc69-72ad78fd8e95" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/4ac4da9c-614d-4eea-851d-f06533fcfe6f" />
 
 
 * TRIM calculation of 850 microns of mylar and 100 microns of aluminium 
