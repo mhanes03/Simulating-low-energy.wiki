@@ -269,10 +269,9 @@ enddo
 ### Distributions from degraders 
 
 * TRIM calculation of 900 microns of mylar and 100 microns of aluminium 
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8b63465d-8e54-4258-b68b-133dc513e746" />
-
 * G4beamline calculation using high energy physics list 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f38df8fb-a696-4437-925e-e6502ee9afcd" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/141a64a9-cd1f-4e76-be4c-accfac8836a0" />
 
@@ -293,8 +292,9 @@ enddo
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/4ac4da9c-614d-4eea-851d-f06533fcfe6f" />
 
 
-* TRIM calculation of 850 microns of mylar and 100 microns of aluminium 
+* TRIM calculation of 850 microns of mylar and 100 microns of aluminium and the G4beamline calculation for the same degraders 
 * It's an extra 50 microns for the degrader because in the musrSim there is a 50 micron mylar window before the gas cell 
+* The g4beamline distribution spans up to 2 MeV whereas TRIM has all the energies below ~ 1.5 MeV
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8e205f95-ff6d-4108-8e9b-d061f57586da" />
 
