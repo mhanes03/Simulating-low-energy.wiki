@@ -302,5 +302,17 @@ enddo
 * G4beamline calculation of 850 microns of mylar and 100 microns of aluminium 
 
 
+### 60116 
+
+* No mylar degrader
+* Aim to see how the helium and aluminium behave 
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/3070b53e-a092-4c9f-b1b4-ef918ed69911" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/de0b592f-c383-485b-b200-e064e5669a59" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/fb1a2bc2-7d15-44e2-b7d4-05aff4082a42" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/3b77c0ab-9fef-41f2-a0a2-bcd8a7c37d3c" />
 
 
