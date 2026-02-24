@@ -209,3 +209,48 @@ enddo
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/12976fba-6af4-43fb-b8cf-16107fa4edd6" />
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/9823f03d-c728-4268-aca1-07308c637745" />
+
+
+### 6014 
+
+* 850 micron mylar degrader 
+* 100 micron aluminium 
+* 1 bar 290 K helium for 300 mm 
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/bc97303e-7409-473b-a8d9-c4e8131aaf96" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/548156f0-08d7-4075-9763-3feaa7a1507e" />
+
+### Distributions from degraders 
+
+* TRIM calculation of 900 microns of mylar and 100 microns of aluminium 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8b63465d-8e54-4258-b68b-133dc513e746" />
+
+* G4beamline calculation using high energy physics list 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/141a64a9-cd1f-4e76-be4c-accfac8836a0" />
+
+
+### 6015 
+
+* 850 micron mylar degrader
+* 100 micron aluminium 
+* 1 bar 290 K helium 
+
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/d8effd35-388a-47d6-ac5e-5c6c40629348" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/611615c9-ff52-4c56-8b8a-f55c418a7f23" />
+
+
+* TRIM calculation of 850 microns of mylar and 100 microns of aluminium 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f152415e-85dc-462b-89da-b33cf81e409a" />
+
+
+* G4beamline calculation of 850 microns of mylar and 100 microns of aluminium 
+
+
+
+
