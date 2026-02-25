@@ -7,3 +7,4 @@
 
 ## $0.9V_{B} = 0.918 \ MV/m$
 
+![graph](https://github.com/user-attachments/assets/68b03c4c-7d79-46b0-9306-dac7278b9296)
