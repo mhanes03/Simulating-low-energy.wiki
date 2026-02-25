@@ -1,0 +1,9 @@
+## Below Paschen for 1 bar 
+
+* Ran simulations for 1 bar of helium for e-fields 0.5 to 0.9 in steps of 0.1 of the breakdown voltage
+* Aim to see how far below the breakdown voltage can still get an equilibrium 
+* Used a 10 keV pencil beam and a bar of helium over 1 m 
+* For 1 bar the breakdown voltage, $V_{B}$, is approximately 1.02 MV/m 
+
+## $0.9V_{B} = 0.918 \ MV/m$
+
