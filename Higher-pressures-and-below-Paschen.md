@@ -15,9 +15,9 @@
 
 ## $0.8V_{B} = 0.816 \ MV/m$
 
+![graph](https://github.com/user-attachments/assets/12b474cc-6e4a-4648-8920-eae0e26b778b)
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/1aa591d1-7110-4008-8285-8da1e435cb35" />
-
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/f351c41d-13ef-48d2-b28e-afdf8c86a358" />
 
 
