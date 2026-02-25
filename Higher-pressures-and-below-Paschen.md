@@ -13,9 +13,16 @@
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/2af70e07-f676-40e5-b3f2-44f2b54467bb" />
 
 
-## $0.9V_{B} = 0.918 \ MV/m$
+## $0.8V_{B} = 0.816 \ MV/m$
 
 
-## $0.9V_{B} = 0.918 \ MV/m$
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/1aa591d1-7110-4008-8285-8da1e435cb35" />
 
-## $0.9V_{B} = 0.918 \ MV/m$
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/f351c41d-13ef-48d2-b28e-afdf8c86a358" />
+
+
+## $0.7V_{B} = 0. \ MV/m$
+
+## $0.6V_{B} = 0.918 \ MV/m$
+
+## $0.5V_{B} = 0.918 \ MV/m$
