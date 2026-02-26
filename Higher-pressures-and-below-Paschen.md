@@ -30,6 +30,8 @@
 
 ## $0.6V_{B} = 0.612 \ MV/m$
 
+![graph](https://github.com/user-attachments/assets/fc883fcd-19a2-4457-8538-366f524427f8)
+
 
 
 ## $0.5V_{B} = 0.918 \ MV/m$
