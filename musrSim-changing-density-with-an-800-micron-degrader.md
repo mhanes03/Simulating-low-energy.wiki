@@ -322,6 +322,10 @@ enddo
 
 ### 60118 
 
+* 1 bar helium 
+* 600 micron mylar degrader 
+* 100 microns Al 
+
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/30c01ea5-411f-4e5e-97f0-c668115b782b" />
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/358cf14a-6cf4-4b7e-a933-7cd161910410" />
@@ -332,7 +336,18 @@ enddo
 
 ### 60119 
 
+* 1 bar helium over 300 mm 
+* 650 micron mylar degrader 
+* 100 micron Al electrode 
+* Have more stopping in the gas cell 
+
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/58f05b28-7a14-4be5-be49-172af4906da5" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/db7ec97c-93c6-48b9-b33d-a16759611d1a" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/1155d135-54e0-43d0-899c-be87981e8c8e" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/1223887f-2897-41f2-b756-7aad797acddb" />
 
 
 ## Range curve below 30 cm 
