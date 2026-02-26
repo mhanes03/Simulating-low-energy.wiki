@@ -35,3 +35,6 @@
 
 
 ## $0.5V_{B} = 0.918 \ MV/m$
+
+![graph](https://github.com/user-attachments/assets/eb4b5671-bf58-49f9-8db8-edacbbf456a7)
+
