@@ -5,6 +5,14 @@
 * Used a 10 keV pencil beam and a bar of helium over 1 m 
 * For 1 bar the breakdown voltage, $V_{B}$, is approximately 1.02 MV/m 
 
+## Runs done 
+
+* $0.9V_{B}$ = 0.918 MV/m : Muons survive to 190 mm by 2000 ns 
+* $0.8V_{B}$ = 0.816 MV/m : Muons survive to 140 mm by 2000 ns 
+* $0.7V_{B}$ = 0.714 MV/m : Muons survive to 100 mm by 2000 ns 
+* $0.6V_{B}$ = 0.612 MV/m : Muons survive to 60 mm by 2000 ns 
+* $0.5V_{B}$ = 0.510 MV/m : Muons survive to 30 mm by 2000 ns 
+
 ## $0.9V_{B} = 0.918 \ MV/m$
 
 ![graph](https://github.com/user-attachments/assets/68b03c4c-7d79-46b0-9306-dac7278b9296)
