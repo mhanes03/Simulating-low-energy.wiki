@@ -21,7 +21,10 @@
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/f351c41d-13ef-48d2-b28e-afdf8c86a358" />
 
 
-## $0.7V_{B} = 0. \ MV/m$
+## $0.7V_{B} = 0.714 \ MV/m$
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/5e440393-ca71-4d29-ac4e-f615cc9fd11b" />
+
 
 ## $0.6V_{B} = 0.918 \ MV/m$
 
