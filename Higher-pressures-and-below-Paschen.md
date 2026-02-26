@@ -23,9 +23,13 @@
 
 ## $0.7V_{B} = 0.714 \ MV/m$
 
+![graph](https://github.com/user-attachments/assets/9aac284f-e1f5-4de9-816d-0051d49923ac)
+
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/5e440393-ca71-4d29-ac4e-f615cc9fd11b" />
 
 
 ## $0.6V_{B} = 0.918 \ MV/m$
+
+
 
 ## $0.5V_{B} = 0.918 \ MV/m$
