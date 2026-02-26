@@ -32,7 +32,7 @@
 
 ![graph](https://github.com/user-attachments/assets/fc883fcd-19a2-4457-8538-366f524427f8)
 
-
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/d139f352-dd62-47b5-a3eb-db075bfab18e" />
 
 ## $0.5V_{B} = 0.510 \ MV/m$
 
