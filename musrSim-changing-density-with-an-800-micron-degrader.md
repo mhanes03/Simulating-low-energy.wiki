@@ -372,6 +372,10 @@ enddo
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/7fe9284a-edae-4a15-adf7-550fcb59e3ff" />
 
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/a5af80f2-9201-4117-9500-8432f7108dcd" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/b58435de-b153-4efb-bd4a-f9176c8202d2" />
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/959f0db4-0d64-4aac-8bc5-9211927b5b70" />
 
 
 ## Range curve below 30 cm 
