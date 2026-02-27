@@ -38,6 +38,44 @@
 * 60120 : 1 bar helium, 300 mm long, 20 mm radius, 700 microns mylar, 100 microns Al 
 * 60121 : 1 bar helium, 300 mm long, 20 mm radius, 750 microns mylar, 100 microns Al 
 
+### Best candidates
+
+The runs shown below show the most muons stopping in the gas cell, need to add the walls of the gas cell, and check with g4beamline low energy physics if the number stopping in the gas seems right.  
+
+* 60119 : 1 bar helium, 300 mm long, 20 mm radius, 650 microns mylar, 100 microns Al 
+* 60120 : 1 bar helium, 300 mm long, 20 mm radius, 700 microns mylar, 100 microns Al 
+
+### 60119 
+
+* 1 bar helium over 300 mm 
+* 650 micron mylar degrader 
+* 100 micron Al electrode 
+* Have more stopping in the gas cell 
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/58f05b28-7a14-4be5-be49-172af4906da5" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/db7ec97c-93c6-48b9-b33d-a16759611d1a" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/1155d135-54e0-43d0-899c-be87981e8c8e" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/1223887f-2897-41f2-b756-7aad797acddb" />
+
+
+### 60120 
+
+* 700 microns mylar degrader 
+* 100 microns Al electrode
+* 1 bar helium 300 mm 
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/c6e6337b-ad7c-4a4a-93b5-107a42586548" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/ff60c561-8a0f-4f90-a724-9aa09902924d" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/43ebb3b3-5974-4535-a883-78413775b4e2" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/dffdf6df-e16a-42db-84db-55e68ce55f16" />
+
+
 ## Checking the output 
 
 * Below shows the energy distribution for a beam with a mean energy 4 MeV and 2 % energy spread after going through an 800 micron degrader 
