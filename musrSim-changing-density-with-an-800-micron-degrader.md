@@ -46,7 +46,7 @@
 * SiC had a mass density of 3.21 $g/cm^{3}$ and so corresponded to a mylar thickness of 570 microns and 100 microns of Aluminium 
 * Then from the 850 microns mylar degrader with no electrode showed a height of over 5000, but with electrode added it was lower and so used the areal density to calculate how much thinner to make the mylar to get the same result. This gave an answer between 600 and 650 microns 
 
-### Best candidates
+### Best candidates (for 1 bar helium and electrode)
 
 The runs shown below show the most muons stopping in the gas cell, need to add the walls of the gas cell, and check with g4beamline low energy physics if the number stopping in the gas seems right.  
 
