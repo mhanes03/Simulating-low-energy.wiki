@@ -370,6 +370,9 @@ enddo
 * 750 microns mylar degrader 
 * 100 microns Al electrode 
 
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/7fe9284a-edae-4a15-adf7-550fcb59e3ff" />
+
+
 
 ## Range curve below 30 cm 
 
