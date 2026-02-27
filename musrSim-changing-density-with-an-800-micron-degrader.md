@@ -35,6 +35,8 @@
 * 60117 : 1 bar helium, 300 mm long, 20 mm radius, 570 microns mylar, 100 microns Al 
 * 60118 : 1 bar helium, 300 mm long, 20 mm radius, 600 microns mylar, 100 microns Al 
 * 60119 : 1 bar helium, 300 mm long, 20 mm radius, 650 microns mylar, 100 microns Al 
+* 60120 : 1 bar helium, 300 mm long, 20 mm radius, 700 microns mylar, 100 microns Al 
+* 60121 : 1 bar helium, 300 mm long, 20 mm radius, 750 microns mylar, 100 microns Al 
 
 ## Checking the output 
 
