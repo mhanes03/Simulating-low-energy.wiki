@@ -350,6 +350,27 @@ enddo
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/1223887f-2897-41f2-b756-7aad797acddb" />
 
 
+### 60120 
+
+* 700 microns mylar degrader 
+* 100 microns Al electrode
+* 1 bar helium 300 mm 
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/c6e6337b-ad7c-4a4a-93b5-107a42586548" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/ff60c561-8a0f-4f90-a724-9aa09902924d" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/43ebb3b3-5974-4535-a883-78413775b4e2" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/dffdf6df-e16a-42db-84db-55e68ce55f16" />
+
+
+### 60121 
+
+* 750 microns mylar degrader 
+* 100 microns Al electrode 
+
+
 ## Range curve below 30 cm 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/87c4d254-26fe-479e-8fab-ee84eb3171cd" />
