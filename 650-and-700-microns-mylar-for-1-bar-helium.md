@@ -649,3 +649,15 @@
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/6191fc7c-fb38-4050-a757-9cd70ba40262" />
 
+### 60123 
+
+* 290 mm cell 12 mm radius 
+* 1 bar 290 K helium 
+* 3 mm cell walls and cell end 
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/231299e0-7ce0-43eb-8e26-26b5932f780c" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/8a469a97-7eb5-4954-ba19-7eb6df58b803" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/daea8a0c-d915-419e-8ddf-195264ac9c5f" />
+
