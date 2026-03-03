@@ -1,6 +1,11 @@
 ## 650 and 700 microns mylar degrader comparisons to g4beamline with muCool physics 
 
+* For the cell walls and cell end defined peek using the materials command as shown below 
 
+```
+/musr/command material PEEK 1.32 3 C 19 H 12 O 3 
+
+```
 ### 650 microns mylar 100 microns Al 
 
 ### 60122 
