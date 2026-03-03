@@ -5,6 +5,11 @@
 ```
 /musr/command material PEEK 1.32 3 C 19 H 12 O 3 
 ```
+
+* Also changed the dimensions to be closer to real gas cells 
+* Diameter = 24 mm, length = 29 mm, walls = 3 mm 
+* Assumed the cell end was the same thickness as the cell walls 
+
 ### 650 microns mylar 100 microns Al 
 
 ### 60122 
