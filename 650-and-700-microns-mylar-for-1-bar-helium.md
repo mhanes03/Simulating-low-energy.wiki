@@ -1442,5 +1442,9 @@ enddo
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/dcd75ba9-edf3-40f0-909a-4bf687290716" />
 
+### After 300 mm of 1 bar 290 K helium 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/18e7d8e8-9718-4e08-928a-2c27e2008f05" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b76f1527-0e40-4cd6-ad60-081dd4134bfd" />
 
