@@ -68,3 +68,4 @@
 
 * [musrSim](https://github.com/mhanes03/Simulating-low-energy/wiki/musrSim)
   * [musrSim with 800 micron degrader](https://github.com/mhanes03/Simulating-low-energy/wiki/musrSim-changing-density-with-an-800-micron-degrader)
+  * [Comparing musrSim with muCool and TRIM](https://github.com/mhanes03/Simulating-low-energy/wiki/650-and-700-microns-mylar-for-1-bar-helium)
