@@ -658,6 +658,9 @@
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/6191fc7c-fb38-4050-a757-9cd70ba40262" />
 
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/83356653-e312-4aaa-a50b-0332313acae2" />
+
+
 ### 60123 
 
 * 290 mm cell 12 mm radius 
@@ -1302,6 +1305,11 @@
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/8a469a97-7eb5-4954-ba19-7eb6df58b803" />
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/daea8a0c-d915-419e-8ddf-195264ac9c5f" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/601a1559-1c7c-4371-b27e-d0d83a8c876f" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/06bfb7ba-c2d1-4860-921c-a8060b84466a" />
+
 
 
 ## 650 and 700 microns mylar degrader comparisons to g4beamline with muCool physics 
