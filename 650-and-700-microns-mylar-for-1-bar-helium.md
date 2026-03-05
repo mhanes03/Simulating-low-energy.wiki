@@ -1477,4 +1477,12 @@ enddo
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/de0c0a25-6cdd-439f-8fd2-140582d4f0f8" />
 
+### 200 microns aluminium 
+
+* 60128.mac file 
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/34347f87-4033-4081-b8c6-6f1b80a835de" />
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/b1a5e5bf-6ad1-44ee-a680-9d3eeeeebd0f" />
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/1eb9565f-408c-4dc3-a346-66f833be5619" />
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/21c3e464-af12-48d8-9e61-83f87961fb4d" />
 
