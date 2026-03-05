@@ -1487,7 +1487,7 @@ beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+
 ```
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/0132cb65-f6f8-497f-8783-b4a924739f8d" />
 
-<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/344ac4c7-5f13-4c18-ac55-8a4d2e11bffc" />
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/6344f83e-42a2-4bfc-84e9-4134901f21b2" />
 
 
 ### 200 microns aluminium 
