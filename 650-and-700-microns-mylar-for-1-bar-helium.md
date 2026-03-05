@@ -1477,6 +1477,19 @@ enddo
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/de0c0a25-6cdd-439f-8fd2-140582d4f0f8" />
 
+### Stopping in the sample
+
+* First shows the distribution from musrSim 
+* Second shows the stopping distribution from muCool g4beamline, data taken from beamlossntuple with the restrictions shown below 
+
+```
+beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+$cell_length&&(Pz*Pz+Py*Py+Px*Px)<0.0001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
+```
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/0132cb65-f6f8-497f-8783-b4a924739f8d" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/344ac4c7-5f13-4c18-ac55-8a4d2e11bffc" />
+
+
 ### 200 microns aluminium 
 
 * 60128.mac file 
