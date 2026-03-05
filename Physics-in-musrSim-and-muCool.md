@@ -79,8 +79,12 @@
 
 ```
 
-### Energy loss of charged particles
+## Energy loss of charged particles
 
 https://geant4.web.cern.ch/documentation/dev/prm_html/PhysicsReferenceManual/electromagnetic/energy_loss/enloss.html 
 
+### G4MuIonisation 
 
+* This is contained in musrSim and contains Bethe-Bloch model for ionisation, as well as the Bragg Model 
+* Bragg model is valid for protons with kinetic energy less than 0.2 MeV 
+* Bethe Bloch is valid for protons with kinetic energy between 0.2 MeV and 1 GeV, there is an extra list of G4MuBetheBloch for above 1 GeV protons 
