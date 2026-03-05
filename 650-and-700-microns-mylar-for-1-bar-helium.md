@@ -1456,3 +1456,25 @@ enddo
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b76f1527-0e40-4cd6-ad60-081dd4134bfd" />
 
+* From the TRIM and g4beamline simulations can see that more muons are being stopped in the musrSim calculation than is for the others 
+* Need to see if there is a missing physics list in the musrSim or if it is simulating the interactions in the helium wrong because it doesn't have the low energy processes that are simulated in the others 
+* Want to check if it is because the aluminium is too thin that the simulation isn't picking it up 
+
+
+## Tests 
+
+* Try increasing the thickness of the aluminium to 120 microns and 200 microns 
+
+### 120 microns aluminium 
+
+* 6017.mac file 
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/614c0ad5-0b7a-481e-a3ee-066dec45cebf" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/e2e4bf96-0e02-431b-93af-0ca63c995417" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/21444f6b-2cb1-48ee-8a97-fca636984f76" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/de0c0a25-6cdd-439f-8fd2-140582d4f0f8" />
+
+
