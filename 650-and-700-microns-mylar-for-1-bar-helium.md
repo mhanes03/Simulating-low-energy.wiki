@@ -1467,7 +1467,7 @@ enddo
 
 ### 120 microns aluminium 
 
-* 6017.mac file 
+* 6027.mac file 
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/614c0ad5-0b7a-481e-a3ee-066dec45cebf" />
 
