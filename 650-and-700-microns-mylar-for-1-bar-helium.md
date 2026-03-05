@@ -1486,3 +1486,15 @@ enddo
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/1eb9565f-408c-4dc3-a346-66f833be5619" />
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/21c3e464-af12-48d8-9e61-83f87961fb4d" />
 
+### Electrode at the end 
+
+* Realised don't have a matching electrode after the end of the cell 
+* Kept the parameters the same as 60128 run 
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/fb697796-d76b-4b8a-9b84-9d49853d479e" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/106287ac-c178-407a-82ae-e6765c1aebfa" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/bb07a12f-c00b-49c9-b422-fcd3825bc488" />
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/b20ea09d-a6b5-4f4a-b38d-5c3d4f3b415c" />
+
