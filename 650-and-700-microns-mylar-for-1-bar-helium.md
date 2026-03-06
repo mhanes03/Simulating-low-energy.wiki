@@ -1527,6 +1527,9 @@ beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+
 
 * First tried an e-field of 0.816 MV/m because it was higher than we could apply practically but would help kick slower muons to see if could do it 
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/004943bb-929f-40bd-88e6-418fe5eec295" />
+<img width="
+373" height="263" alt="image" src="https://github.com/user-attachments/assets/004943bb-929f-40bd-88e6-418fe5eec295" />
+![energy_v_time_log](https://github.com/user-attachments/assets/22e0acd4-8939-42cd-acad-f08f0fec1715)
 
+![graph](https://github.com/user-attachments/assets/d89466d8-4a13-499c-889a-404f0452bd55)
 
