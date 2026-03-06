@@ -1556,6 +1556,9 @@ beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+
 * Wanted to see how relevant the helium pressure was to the number of muons that were entering the frictional cooling regime and so re-ran the simulation with 150 mbar 290 K helium 
 * Changed the E-field to aim for similar equilibrium energy at this lower density - 0.19 MV/m 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/92ed4ddb-abde-4208-93e8-23a3d56e0c22" />
+
+
 ![graph](https://github.com/user-attachments/assets/24d62496-d009-4f25-864c-5ef5e3359682)
 ![energy_v_time_log](https://github.com/user-attachments/assets/bc7090a3-9e57-4130-aa8f-c2f7d982bd79)
 
