@@ -1559,3 +1559,5 @@ beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+
 ![graph](https://github.com/user-attachments/assets/24d62496-d009-4f25-864c-5ef5e3359682)
 ![energy_v_time_log](https://github.com/user-attachments/assets/bc7090a3-9e57-4130-aa8f-c2f7d982bd79)
 
+
+
