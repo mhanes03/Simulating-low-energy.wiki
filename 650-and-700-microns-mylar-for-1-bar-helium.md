@@ -1496,7 +1496,7 @@ beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+
 * TRIM was still run with 10,000 because of the limit of how many you can have a trim.dat file, because you can have up to 9999 entries 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4d24d647-2d03-493e-a082-591a296d1cf5" />
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/235be5fb-fd70-4405-9641-1f8684b0fec3" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5163b422-6b9e-4c0c-ae75-34005682a3e3" />
 
 ### 200 microns aluminium 
 
