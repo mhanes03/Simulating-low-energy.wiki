@@ -1520,3 +1520,13 @@ beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/bb07a12f-c00b-49c9-b422-fcd3825bc488" />
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/b20ea09d-a6b5-4f4a-b38d-5c3d4f3b415c" />
 
+## In g4beamline 
+
+
+### With an e-field 
+
+* First tried an e-field of 0.816 MV/m because it was higher than we could apply practically but would help kick slower muons to see if could do it 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/004943bb-929f-40bd-88e6-418fe5eec295" />
+
+
