@@ -1522,6 +1522,9 @@ beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+
 
 ## In g4beamline 
 
+### No e-field 
+
+![energy_v_time_log](https://github.com/user-attachments/assets/914574f4-25c1-45ed-8893-65349813f0fd)
 
 ### With an e-field 
 
