@@ -1481,6 +1481,7 @@ enddo
 
 * First shows the distribution from musrSim 
 * Second shows the stopping distribution from muCool g4beamline, data taken from beamlossntuple with the restrictions shown below 
+* Can see that the amplitude from g4beamline is higher than the stopping distribution from musrSim, both were simulated using 100,000 muons 
 
 ```
 beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+$cell_length&&(Pz*Pz+Py*Py+Px*Px)<0.0001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
@@ -1489,6 +1490,13 @@ beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/6344f83e-42a2-4bfc-84e9-4134901f21b2" />
 
+### After degraders trim vs g4beamline 
+
+* TRIM was run using trim.dat file so that it wasn't a pencil beam going through the degraders for both 
+* TRIM was still run with 10,000 because of the limit of how many you can have a trim.dat file, because you can have up to 9999 entries 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4d24d647-2d03-493e-a082-591a296d1cf5" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/235be5fb-fd70-4405-9641-1f8684b0fec3" />
 
 ### 200 microns aluminium 
 
