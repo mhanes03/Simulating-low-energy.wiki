@@ -1508,6 +1508,21 @@ beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/1eb9565f-408c-4dc3-a346-66f833be5619" />
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/21c3e464-af12-48d8-9e61-83f87961fb4d" />
 
+
+### Stopping the helium 
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/d21f4b46-69a4-4bf2-8f78-144a9f601f07" />
+
+<img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/aa1f2963-e4f0-4edd-bcc6-859b086233ce" />
+
+
+### After the degrader g4beamline versus TRIM 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b181e158-d3db-461c-b074-041a39b9c03e" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c968a147-8ee6-4d9b-9159-871490b2cecb" />
+
+
 ### Electrode at the end 
 
 * Realised don't have a matching electrode after the end of the cell 
