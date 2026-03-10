@@ -1537,6 +1537,10 @@ beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+
 
 ## In g4beamline 
 
+* 700 microns of mylar 
+* 100 microns of aluminium 
+* 1 bar 290 K helium 
+
 ### No e-field 
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/914574f4-25c1-45ed-8893-65349813f0fd)
