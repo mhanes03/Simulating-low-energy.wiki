@@ -1559,10 +1559,12 @@ beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+
 
 ![graph](https://github.com/user-attachments/assets/d89466d8-4a13-499c-889a-404f0452bd55)
 
+
 ## Using TRIM transmit file 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b140a865-8897-430d-a49a-2a2891f344f7" />
 
+![energy_v_time_log](https://github.com/user-attachments/assets/ab651bc1-b549-4983-9d19-b7fae41dfdf5)
 
 ### 150 mbar instead of 1 bar 
 
