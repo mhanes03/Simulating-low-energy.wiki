@@ -1569,7 +1569,7 @@ beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b140a865-8897-430d-a49a-2a2891f344f7" />
 
-## With an e-field 
+### With an e-field 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4fd1c7d7-2ae0-4be5-82a4-ff36e16ed6b2" />
 
