@@ -1545,6 +1545,10 @@ beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/914574f4-25c1-45ed-8893-65349813f0fd)
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8bc8f967-58f1-44e5-b5ae-1400e333662b" />
+
+
+
 ### With an e-field 
 
 * First tried an e-field of 0.816 MV/m because it was higher than we could apply practically but would help kick slower muons to see if could do it 
@@ -1554,6 +1558,11 @@ beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+
 ![energy_v_time_log](https://github.com/user-attachments/assets/22e0acd4-8939-42cd-acad-f08f0fec1715)
 
 ![graph](https://github.com/user-attachments/assets/d89466d8-4a13-499c-889a-404f0452bd55)
+
+## Using TRIM transmit file 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b140a865-8897-430d-a49a-2a2891f344f7" />
+
 
 ### 150 mbar instead of 1 bar 
 
