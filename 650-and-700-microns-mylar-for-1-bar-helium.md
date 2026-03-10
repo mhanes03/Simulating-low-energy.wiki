@@ -1564,6 +1564,10 @@ beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b140a865-8897-430d-a49a-2a2891f344f7" />
 
+## With an e-field 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4fd1c7d7-2ae0-4be5-82a4-ff36e16ed6b2" />
+
 ![energy_v_time_log](https://github.com/user-attachments/assets/ab651bc1-b549-4983-9d19-b7fae41dfdf5)
 
 ### 150 mbar instead of 1 bar 
