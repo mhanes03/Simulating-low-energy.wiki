@@ -1541,6 +1541,11 @@ beamlossntuple beamloss filename=beamloss require=(z>$cell_start&&z<$cell_start+
 * 100 microns of aluminium 
 * 1 bar 290 K helium 
 
+* Below shows the stopping distribution with and without an e-field applied to the system 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ee7bc7a3-c4a0-4b47-a7fc-d2e3908dddf0" />
+
+
 ### No e-field 
 
 ![energy_v_time_log](https://github.com/user-attachments/assets/914574f4-25c1-45ed-8893-65349813f0fd)
