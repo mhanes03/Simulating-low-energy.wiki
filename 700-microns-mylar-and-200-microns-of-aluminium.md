@@ -9,3 +9,8 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a55dcd8b-be73-44f2-8784-6bc6cebc0a24" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b01ebb7e-564e-41f8-bd7f-d63250439adc" />
+
+## Using 0.3 MV/m 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/11923df6-4f99-4fee-a194-c36d446ce4be" />
+
