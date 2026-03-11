@@ -1,5 +1,7 @@
 ## G4beamline only 
 
+* For the captured plots they are determined captured if the energy is less than 1 keV
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2e8022d6-e70e-4b32-b710-e8e15e4ac4a0" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2e3ce714-0f43-4450-8ea3-5314840f3266" />
 
