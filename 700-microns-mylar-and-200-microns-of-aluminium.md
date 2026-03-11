@@ -10,6 +10,14 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b01ebb7e-564e-41f8-bd7f-d63250439adc" />
 
+
+* Comparing the g4beamline and the trim calculation then using g4beamline can see there is a peak that appears when no E-field is applied for trim calculation which isn't there for g4beamline
+* The percent captured is also higher for the trim calculation
+* Looked at the range curve for muons in a bar of helium to see what energy is expected to stop in approximately 100 mm 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d72e7e51-c54f-42d8-a331-0ff6b0cf0611" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/87c4d254-26fe-479e-8fab-ee84eb3171cd" />
 ## Using 0.3 MV/m 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/11923df6-4f99-4fee-a194-c36d446ce4be" />
