@@ -64,3 +64,12 @@ beamlossntuple beamlossincell filename=beamlossincell require=(z>$cell_start&&z<
 beamlossntuple in_degrader filename=in_degrader require=(z<$cell_start&&z>$cell_start*0.7&&(Pz*Pz+Py*Py+Px*Px)<0.0001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
 
 ```
+
+## Preventing overlap between cell walls
+
+* Added 0.1 mm between each of the cell walls and the gas cell so that there is no overlap in the simulation 
+* Did the same for the virtual detectors 
+* Increased the radius of the magnetic field so it uses the radius of the big peek radius instead of the gas cell 
+
+<img width="581" height="457" alt="image" src="https://github.com/user-attachments/assets/2d0624b7-2c69-4781-93fa-fb89b7651c87" />
+<img width="581" height="457" alt="image" src="https://github.com/user-attachments/assets/2d0624b7-2c69-4781-93fa-fb89b7651c87" />
