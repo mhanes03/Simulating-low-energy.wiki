@@ -7,6 +7,8 @@
 * Blue shows PTFE cell wall
 * Red shows the outer peek cell wall 
 
+<img width="522" height="418" alt="image" src="https://github.com/user-attachments/assets/f7fdb47d-072d-44f2-8e41-6d9ecddcc9a3" />
+
 Cell walls are defined as shown below, with the materials defined for peek and ptfe as they are not predefined in Geant-4
 
 ```
@@ -28,4 +30,3 @@ place plastic z=$cell_start+($cell_length*0.5)
 
 ```
 
-<img width="522" height="418" alt="image" src="https://github.com/user-attachments/assets/f7fdb47d-072d-44f2-8e41-6d9ecddcc9a3" />
