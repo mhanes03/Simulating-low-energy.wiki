@@ -59,6 +59,8 @@ place peek_inner z=($cell_start+$cell_length/2)
 
 Defined two beamlossntuples, one for the muons that have stopped in the gas cell and those that stopped between the degrader and the gas cell to estimate how many don't make it to the cell.
 ```
+beamlossntuple beamlossincell filename=beamlossincell require=(z>$cell_start&&z<$cell_start+$cell_length&&(Pz*Pz+Py*Py+Px*Px)<0.0001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
 
+beamlossntuple in_degrader filename=in_degrader require=(z<$cell_start&&z>$cell_start*0.7&&(Pz*Pz+Py*Py+Px*Px)<0.0001&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
 
 ```
