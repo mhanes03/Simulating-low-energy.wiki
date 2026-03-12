@@ -72,5 +72,5 @@ beamlossntuple in_degrader filename=in_degrader require=(z<$cell_start&&z>$cell_
 * Increased the radius of the magnetic field so it uses the radius of the big peek radius instead of the gas cell 
 
 <img width="581" height="457" alt="image" src="https://github.com/user-attachments/assets/2d0624b7-2c69-4781-93fa-fb89b7651c87" />
-<img width="512" height="402" alt="image" src="https://github.com/user-attachments/assets/721becab-79d9-4a7d-ab02-4a879c14cd36" />
+<img width="581" height="457" alt="image" src="https://github.com/user-attachments/assets/721becab-79d9-4a7d-ab02-4a879c14cd36" />
 
