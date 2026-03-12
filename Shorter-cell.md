@@ -54,3 +54,11 @@ place plastic z=($cell_start+$cell_length/2)
 place peek_inner z=($cell_start+$cell_length/2)
 
 ```
+
+### Beamlossntuples
+
+Defined two beamlossntuples, one for the muons that have stopped in the gas cell and those that stopped between the degrader and the gas cell to estimate how many don't make it to the cell.
+```
+
+
+```
