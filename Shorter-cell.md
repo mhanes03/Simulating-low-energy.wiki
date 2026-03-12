@@ -30,3 +30,27 @@ place plastic z=$cell_start+($cell_length*0.5)
 
 ```
 
+### Virtual detectors at the start and end of the cell
+
+```
+virtualdetector Det innerRadius=32 radius=109 length=1 format=ascii color=1,0,1
+
+place Det z=$cell_start rename=Det#
+place Det z=($cell_length+$cell_start) rename=Det#
+
+```
+
+<img width="573" height="396" alt="image" src="https://github.com/user-attachments/assets/367bba84-9ad9-4506-bfb4-56dd4bbeb940" />
+
+Each cell walls has an associated virtual detector as well in the hope of finding out how many muons hit each cell wall
+
+```
+virtualdetector peek_outer radius=23.5 innerRadius=17.5 length=130 format=ascii color=invisible
+virtualdetector plastic radius=17.5 innerRadius=17.35 length=130 format=ascii color=invisible
+virtualdetector peek_inner radius=16 innerRadius=12 length=130 format=ascii color=invisible
+
+place peek_outer z=($cell_start+$cell_length/2)
+place plastic z=($cell_start+$cell_length/2)
+place peek_inner z=($cell_start+$cell_length/2)
+
+```
