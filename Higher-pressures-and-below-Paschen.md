@@ -47,3 +47,20 @@
 ![graph](https://github.com/user-attachments/assets/eb4b5671-bf58-49f9-8db8-edacbbf456a7)
 
 <img width="373" height="223" alt="image" src="https://github.com/user-attachments/assets/7b7b49e3-face-442f-9245-df833b1b88ff" />
+
+
+## Below Paschen for 100 mbar 
+
+* Ran the optimiser for 100 mbar for E-fields with a Paschen factor between 0.5 and 1.0 for 100 mbar 
+* The optimal e-field was 0.076 MV/m 
+
+### 0.076 MV/m 
+
+* The effective E-field should equilibrate with the stopping power : $45.8 \ MeV \ cm^{2}/g$
+* The distribution shows the energy values the muons should be between 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/943dae0c-b211-4c48-bcdd-98b7352e4b69" />
+
+
+
+
