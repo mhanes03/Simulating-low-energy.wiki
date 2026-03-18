@@ -69,13 +69,13 @@
 
 ### Comparing to stopping power that balances the E-field 
 
-* E = 0.103 MV/m 
+### E = 0.103 MV/m 
 
 $S = \frac{E}{100 \rho} = 62.0 \ MeV \ cm^{2}/g$
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f8a6b2fe-6f2b-4e9d-bc2c-71825f8ae1e8" />
 
-* E = 0.111 MV/m 
+### E = 0.111 MV/m 
 
 $S = \frac{E}{100 \rho} = 66.8 \ MeV \ cm^{2}/g$
 
