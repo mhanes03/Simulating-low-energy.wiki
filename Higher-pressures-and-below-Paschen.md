@@ -56,6 +56,9 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0732f743-42ea-4237-bd17-32f2ad9d5128" />
 
+* Below shows two of the higher efficiency parameters both show similar energy spreads and time spreads
+* The higher voltage, 0.111 MV/m, has slightly smaller energy and time spread 
+* The difference in the energy spread can be seen by the equilibrium distribution that both E-fields should reach at 2000 ns. The lower E-field, 0.103 MV/m, has slightly broader energy distribution whereas the higher E-field, 0.111 MV/m, has a sharper energy distribution. 
 
 ### Volt = 0.103 MV/m 
 
