@@ -62,3 +62,7 @@
 ![graph](https://github.com/user-attachments/assets/67b87f2d-7829-4a7b-b45d-d652179689e7)
 
 
+### Volt = 0.111 MV/m 
+
+![graph](https://github.com/user-attachments/assets/4b0038eb-573c-401d-8805-5867331d0730)
+
