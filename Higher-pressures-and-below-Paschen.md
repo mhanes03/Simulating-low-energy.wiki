@@ -95,3 +95,7 @@ $S = \frac{E}{100 \rho} = 66.8 \ MeV \ cm^{2}/g$
 
 ![graph](https://github.com/user-attachments/assets/26a4a208-1a04-4f77-8276-d31b3a6b6005)
 
+### Volt = 0.074 MV/m 
+
+![graph](https://github.com/user-attachments/assets/cfbbbd49-3f64-4c60-886d-614089d4bdec)
+
