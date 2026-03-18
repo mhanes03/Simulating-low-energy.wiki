@@ -51,30 +51,10 @@
 
 ## Below Paschen for 100 mbar 
 
-* Ran the optimiser for 100 mbar for E-fields with a Paschen factor between 0.5 and 1.0 for 100 mbar 
-* The optimal e-field was 0.076 MV/m 
+* Ran the optimiser for 100 mbar for E-fields with a Paschen factor between 0.5 and 1.0 for 100 mbar, target equilibrium energy was 200 eV 
+* From the plot can see the optimum may be between 0.1 and 0.11 MV/m
 
-### 0.076 MV/m 
-
-* The effective E-field should equilibrate with the stopping power : $45.8 \ MeV \ cm^{2}/g$
-* The distribution shows the energy values the muons should be between 
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/943dae0c-b211-4c48-bcdd-98b7352e4b69" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0732f743-42ea-4237-bd17-32f2ad9d5128" />
 
 
-![graph](https://github.com/user-attachments/assets/1b7ed278-9f79-4f15-ac8e-71312c51459c)
 
-## All values run 
-
-* The captured values were taken from those that were less than the set equilibrium value because the E-fields sampled could not reach 200 eV equilibrium, this may be because the Paschen factor needs to be greater than one for this density.
-* This is why the optimum value above has the lowest percent captured 
-* From this it looks that a lot of muons are being double counted in the zntuples and suggests elastic scattering is dominating here 
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/20e46a32-9646-43c2-8cde-8134b3f6ec53" />
-
-
-### 0.1 MV/m 
-
-* For 0.1 MV/m the stopping power value corresponding was approximately 60 $MeV/cm^{2}/g$
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5ab4d314-cabb-4b4e-846f-fb25d2240b0b" />
