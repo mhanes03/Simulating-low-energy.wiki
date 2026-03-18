@@ -59,8 +59,6 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bccb596c-458e-4920-98b9-56333dfb4ed8" />
 
-
-
 * Below shows two of the higher efficiency parameters both show similar energy spreads and time spreads
 * The higher voltage, 0.111 MV/m, has slightly smaller energy and time spread 
 * The difference in the energy spread can be seen by the equilibrium distribution that both E-fields should reach at 2000 ns. The lower E-field, 0.103 MV/m, has slightly broader energy distribution whereas the higher E-field, 0.111 MV/m, has a sharper energy distribution. 
@@ -99,6 +97,9 @@ $S = \frac{E}{100 \rho} = 66.8 \ MeV \ cm^{2}/g$
 
 * Wanted to check the energy and time spread for the other voltages
 * Looking at right to the Paschen limit for 0.14 MV/m and then in between the optimum and higher Paschen limit, 0.125 MV/m. And for much lower voltage, 0.074 MV/m
+* Can see from the corresponding stopping power equilibrium distribution why the energy and time spreads improve for higher voltages 
+* 0.144 MV/m has the highest corresponding stopping and a much sharper energy distribution than 0.125 and 0.074 MV/m 
+* The distribution for 0.074 MV/m has two equilibriums, seen in the early z values well but because they are much lower energy take over 2000 ns to get further into the cell 
 
 ### Volt = 0.125 MV/m 
 
