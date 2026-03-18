@@ -56,6 +56,10 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0732f743-42ea-4237-bd17-32f2ad9d5128" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a20b6d73-ee53-4173-8483-df3039ee8774" />
+
+
+
 * Below shows two of the higher efficiency parameters both show similar energy spreads and time spreads
 * The higher voltage, 0.111 MV/m, has slightly smaller energy and time spread 
 * The difference in the energy spread can be seen by the equilibrium distribution that both E-fields should reach at 2000 ns. The lower E-field, 0.103 MV/m, has slightly broader energy distribution whereas the higher E-field, 0.111 MV/m, has a sharper energy distribution. 
@@ -99,6 +103,8 @@ $S = \frac{E}{100 \rho} = 66.8 \ MeV \ cm^{2}/g$
 
 * Paschen factor = 0.85
 * Captured = 66 %
+* Above 200 eV equilibrium = 24 %
+* Below 200 eV equilibrium = 38 % 
 
 ![graph](https://github.com/user-attachments/assets/1ad0f9f2-a324-41af-bf75-14fc88957af8)
 
@@ -106,6 +112,8 @@ $S = \frac{E}{100 \rho} = 66.8 \ MeV \ cm^{2}/g$
 
 * Paschen factor = 0.98
 * Captured = 56 %
+* Above 200 eV equilibrium = 38 %
+* Below 200 eV equilibrium = 24 % 
 
 ![graph](https://github.com/user-attachments/assets/26a4a208-1a04-4f77-8276-d31b3a6b6005)
 
@@ -113,6 +121,8 @@ $S = \frac{E}{100 \rho} = 66.8 \ MeV \ cm^{2}/g$
 
 * Paschen factor = 0.5 
 * Captured = 16 % 
+* Above 200 eV equilibrium = 0.25 %
+* Below 200 eV equilibrium = 85 %
 
 ![graph](https://github.com/user-attachments/assets/cfbbbd49-3f64-4c60-886d-614089d4bdec)
 
