@@ -109,6 +109,10 @@ $S = \frac{E}{100 \rho} = 66.8 \ MeV \ cm^{2}/g$
 
 ![graph](https://github.com/user-attachments/assets/1ad0f9f2-a324-41af-bf75-14fc88957af8)
 
+$S = \frac{E}{100 \rho} = 75.3 \ MeV \ cm^{2}/g$
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6c3addd7-cfca-4f30-b53d-29d5e56c8c5c" />
+
 ### Volt = 0.144 MV/m 
 
 * Paschen factor = 0.98
@@ -117,6 +121,11 @@ $S = \frac{E}{100 \rho} = 66.8 \ MeV \ cm^{2}/g$
 * Below 200 eV equilibrium = 24 % 
 
 ![graph](https://github.com/user-attachments/assets/26a4a208-1a04-4f77-8276-d31b3a6b6005)
+
+$S = \frac{E}{100 \rho} = 86.7 \ MeV \ cm^{2}/g$
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/24f4fb4a-5c44-4947-9d76-ae16f9a73915" />
+
 
 ### Volt = 0.074 MV/m 
 
@@ -127,3 +136,6 @@ $S = \frac{E}{100 \rho} = 66.8 \ MeV \ cm^{2}/g$
 
 ![graph](https://github.com/user-attachments/assets/cfbbbd49-3f64-4c60-886d-614089d4bdec)
 
+$S = \frac{E}{100 \rho} = 44.6 \ MeV \ cm^{2}/g$
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cc7bde68-006d-40a5-bb84-8d219dae4826" />
