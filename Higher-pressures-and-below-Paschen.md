@@ -57,4 +57,8 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0732f743-42ea-4237-bd17-32f2ad9d5128" />
 
 
+### Volt = 0.103 MV/m 
+
+![graph](https://github.com/user-attachments/assets/67b87f2d-7829-4a7b-b45d-d652179689e7)
+
 
