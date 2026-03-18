@@ -53,10 +53,11 @@
 
 * Ran the optimiser for 100 mbar for E-fields with a Paschen factor between 0.5 and 1.0 for 100 mbar, target equilibrium energy was 200 eV 
 * From the plot can see the optimum may be between 0.1 and 0.11 MV/m
+* Second plot shows number of muons above and below the equilibrium bounds set in the optimiser. As expected higher E-fields have muons running to a higher energy and lower has more muons at a lower energy. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0732f743-42ea-4237-bd17-32f2ad9d5128" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a20b6d73-ee53-4173-8483-df3039ee8774" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bccb596c-458e-4920-98b9-56333dfb4ed8" />
 
 
 
