@@ -62,10 +62,16 @@
 
 ### Volt = 0.103 MV/m 
 
+* Paschen factor = 0.7
+* Captured = 66 %
+
 ![graph](https://github.com/user-attachments/assets/67b87f2d-7829-4a7b-b45d-d652179689e7)
 
 
 ### Volt = 0.111 MV/m 
+
+* Paschen factor = 0.76
+* Captured = 70 %
 
 ![graph](https://github.com/user-attachments/assets/4b0038eb-573c-401d-8805-5867331d0730)
 
@@ -86,16 +92,27 @@ $S = \frac{E}{100 \rho} = 66.8 \ MeV \ cm^{2}/g$
 
 ### Other voltages 
 
+* Wanted to check the energy and time spread for the other voltages
+* Looking at right to the Paschen limit for 0.14 MV/m and then in between the optimum and higher Paschen limit, 0.125 MV/m. And for much lower voltage, 0.074 MV/m
+
 ### Volt = 0.125 MV/m 
+
+* Paschen factor = 0.85
+* Captured = 66 %
 
 ![graph](https://github.com/user-attachments/assets/1ad0f9f2-a324-41af-bf75-14fc88957af8)
 
-
 ### Volt = 0.144 MV/m 
+
+* Paschen factor = 0.98
+* Captured = 56 %
 
 ![graph](https://github.com/user-attachments/assets/26a4a208-1a04-4f77-8276-d31b3a6b6005)
 
 ### Volt = 0.074 MV/m 
+
+* Paschen factor = 0.5 
+* Captured = 16 % 
 
 ![graph](https://github.com/user-attachments/assets/cfbbbd49-3f64-4c60-886d-614089d4bdec)
 
