@@ -1,0 +1,53 @@
+## How many muons 
+
+Need to find out how many muons are needed to produce a signal 
+
+### How many muons are captured by frictional regime 
+
+* First way of finding this out is very approximate and was done by taking the number of muons in the radius of the helium in the shorter cell taken from the run using a 10 keV pencil beam 
+
+
+## Virtual detectors 
+
+* It doesn't look like the muons that stop in the degrader are being detected by the virtual detectors because there are no counts when there is no-efield applied to the gas cell 
+
+
+### 0.125 MV/m
+
+* Detector one : 300 counts 
+* Detector two : 1296 counts 
+* 100,000 muons put into simulation
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6ec7a99b-9771-4b3d-a1b3-1c7ad3633e20" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/82ba0195-25a9-47f0-97e4-249d3a5abc51" />
+
+### Stopping distribution in the gas cell 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0f464fd2-a707-431c-b843-f12b9a5bcc3c" />
+
+
+### 0.144 MV/m 
+
+* Detector one : 317 counts
+* Detector two : 1280 counts 
+* 100,000 muons put into the simulation 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3675f4e2-0a4e-4318-8a80-e8095e94aa4d" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ff04a554-95e4-4ed9-97d4-0e4f0c4486cb" />
+
+### Stopping distribution in the gas cell
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/31e628c0-653b-4ffb-a5c7-c33937e20655" />
+
+
+### No E-field 
+
+
+### Stopping distribution in the gas cell 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9249fc77-2473-4799-8ab7-8fb2c138e832" />
+
+### -0.125 MV/m 
+
