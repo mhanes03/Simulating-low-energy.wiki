@@ -60,3 +60,33 @@ Need to find out how many muons are needed to produce a signal
 
 ### -0.125 MV/m 
 
+* Only has two entries in detector one 
+
+### Stopping distribution in the gas cell 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9ff7b070-e48f-4330-b678-2818ad121548" />
+
+
+## Where are the positrons?
+
+* From the different runs can see that positrons are not being detected but from the virtual detectors in each layer it is clear that muons are decaying 
+
+
+### Using only the high energy physics and no fields
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a4c27cb5-eae7-4905-b32a-f882f3820d83" />
+
+* To see what could be causing it ran the simulation using the high energy physics 
+* With no fields or gas cell 
+* Only with degraders, a gaussian beam and the two detectors 
+
+* Det1.txt 3742
+* Det2.txt 4358 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ba341afd-9480-42dc-b2f1-9f7dfa1a5f29" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/baf920a7-fad7-4e82-bb5a-721df8aef389" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d5651448-a028-4fae-a1f3-156ae62c3436" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e5c2c3d1-836d-4c80-b735-6058084e4c35" />
