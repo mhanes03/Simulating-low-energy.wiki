@@ -10,6 +10,13 @@ Need to find out how many muons are needed to produce a signal
 ## Virtual detectors 
 
 * It doesn't look like the muons that stop in the degrader are being detected by the virtual detectors because there are no counts when there is no-efield applied to the gas cell 
+* May be that the degraders and electrodes are placed in the wrong place and are too close to the gas cell 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6b5a2dfc-459b-4f36-afef-3efaae38a950" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/027e0150-203b-466b-bf27-b301b8ca4e18" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6e99ef79-a64a-49e6-a180-1dbabae3df0d" />
 
 
 ### 0.125 MV/m
