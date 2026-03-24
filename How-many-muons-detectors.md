@@ -69,6 +69,9 @@
 
 ### 0.125 MV/m 
 
+* Det1.txt 4615
+* Det2.txt 5854
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d24dd2b3-aa93-422c-bd62-8dafd5d75754" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/504f1bf9-76ea-48bd-9e7a-301ad8cc72e8" />
