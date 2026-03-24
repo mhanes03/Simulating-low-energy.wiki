@@ -1,5 +1,7 @@
 ## How many muons 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6a6c9cde-ebd4-4091-af7e-c60dd615dbaa" />
+
 ## Magnetic field length of the cell 
 
 ### No E-field 
