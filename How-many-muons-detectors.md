@@ -46,3 +46,20 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/289f869d-c546-4d8b-8f9e-bfa6be704df0" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/08694cac-0401-47bb-90ce-ab7df01b623b" />
+
+
+## Walls
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ae4a1a89-5d2c-4fff-b794-f17dc2ea5747" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/101c1739-2063-49d6-be3d-91646ea51f44" />
+
+### No E-field 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d45c2b54-27ec-4a8d-b648-ba9139069c10" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/07f84098-9cc4-4e3c-b159-8bd1e02b48e3" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ac9d1fe3-c655-4c58-a169-abc1c529fb03" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6d442307-1e91-4ca7-9db6-beee1c6132de" />
