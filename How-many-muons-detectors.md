@@ -56,6 +56,9 @@
 
 ### No E-field 
 
+* Det1.txt 4033
+* Det2.txt 4564
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d45c2b54-27ec-4a8d-b648-ba9139069c10" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/07f84098-9cc4-4e3c-b159-8bd1e02b48e3" />
