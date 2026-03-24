@@ -51,6 +51,8 @@ Need to find out how many muons are needed to produce a signal
 
 ### No E-field 
 
+* No counts were picked up on either detectors 
+* Below shows the stopping distribution in the gas cell
 
 ### Stopping distribution in the gas cell 
 
