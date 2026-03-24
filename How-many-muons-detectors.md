@@ -33,3 +33,16 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/034436ce-f769-49f3-9c36-25115fda283f" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0bbe822d-f711-436d-a426-5b1b7686813b" />
+
+### 0.144 MV/m
+
+* Det1.txt 4458
+* Det2.txt 6111
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/84544c9e-d791-4801-aea0-30c6eb1a6719" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8c561290-c385-4e62-9e89-aeba535515f0" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/289f869d-c546-4d8b-8f9e-bfa6be704df0" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/08694cac-0401-47bb-90ce-ab7df01b623b" />
