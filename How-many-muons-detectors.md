@@ -21,6 +21,9 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bb516243-194d-415a-bd3e-0d008bd979ac" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b297715d-0109-4d0b-9e5e-d815adf8ef81" />
+
+
 ### 0.125 MV/m 
 
 * Det1.txt 4541
@@ -34,6 +37,9 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0bbe822d-f711-436d-a426-5b1b7686813b" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9ea12927-4656-4ee7-9ad3-1c4d7b1024b0" />
+
+
 ### 0.144 MV/m
 
 * Det1.txt 4458
@@ -46,6 +52,8 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/289f869d-c546-4d8b-8f9e-bfa6be704df0" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/08694cac-0401-47bb-90ce-ab7df01b623b" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3aaffd2c-10de-47da-9934-7ced75d098ab" />
 
 
 ## Walls
@@ -67,6 +75,9 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6d442307-1e91-4ca7-9db6-beee1c6132de" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/20557f29-25a7-44da-8f44-655381727d04" />
+
+
 ### 0.125 MV/m 
 
 * Det1.txt 4615
@@ -79,3 +90,6 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7e265edb-8c0b-4cca-b870-b8781b426dc7" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4fa04181-ab09-4e7f-9ca9-dc78a48c1eb4" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3d630b71-fe6d-4f84-859a-9388e8b3b581" />
+
