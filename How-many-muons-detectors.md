@@ -103,3 +103,14 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ff5cfe70-8f05-4d0f-936c-b1e92cf294cb" />
 
+### No E-field 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/da9729fa-04d0-4471-b982-e737b8a88f68" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ed765e80-a376-4b4b-b857-06c5a2a468b8" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4d7cb660-8fff-49a4-bbb2-bfa0b6dcaedf" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/701d8f63-695d-4613-b0b7-7a8b47f1c05b" />
+
+
