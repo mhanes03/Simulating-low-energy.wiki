@@ -99,3 +99,7 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3d630b71-fe6d-4f84-859a-9388e8b3b581" />
 
+## Degrader radius to fit whole cell 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ff5cfe70-8f05-4d0f-936c-b1e92cf294cb" />
+
