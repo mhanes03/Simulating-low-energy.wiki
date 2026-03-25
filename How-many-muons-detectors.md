@@ -103,6 +103,9 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ff5cfe70-8f05-4d0f-936c-b1e92cf294cb" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9e628108-cb3b-4bc1-a565-feff34eb0031" />
+
+
 ### No E-field 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/da9729fa-04d0-4471-b982-e737b8a88f68" />
