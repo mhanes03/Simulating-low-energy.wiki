@@ -1,6 +1,6 @@
 ## How many muons 
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6a6c9cde-ebd4-4091-af7e-c60dd615dbaa" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c6d353f5-a314-4630-9d1c-540098c7b415" />
 
 ## Magnetic field length of the cell 
 
