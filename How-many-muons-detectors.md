@@ -4,6 +4,9 @@
 
 ## Magnetic field length of the cell 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b2f44eb4-e40b-4a1e-bec8-b79b5ac231cd" />
+
+
 ### No E-field 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e66a446e-7dc9-46ed-9ae0-cf41c40930a1" />
@@ -61,6 +64,9 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ae4a1a89-5d2c-4fff-b794-f17dc2ea5747" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/101c1739-2063-49d6-be3d-91646ea51f44" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b2a9340e-b381-4dbb-a873-10d18be495bb" />
+
 
 ### No E-field 
 
