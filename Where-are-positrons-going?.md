@@ -55,6 +55,16 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/11f580aa-735b-4857-9069-3c3f8ac45a87" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6901955b-e401-4a3a-91cd-d73c0b878cf6" />
 
+### Muons
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2019c1c6-c155-4e39-bd8d-aa0839c9de04" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4309e2b5-4d0c-4680-add4-3ee7a522cbd7" />
+
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bbba3e4e-47a9-4fdf-8c17-aa3c439d1b75" />
+
+
 
 ### Removing the helium but keep electric field 
 
