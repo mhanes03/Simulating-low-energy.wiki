@@ -14,6 +14,12 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b0bf9b5e-dc2e-4833-9ee3-e9fff1596174" />
 
+### Muons 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/35b6bc32-8b85-4d87-a9b8-5600d500d78d" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/545c90c5-87bf-49ef-aaeb-ed877fbdd058" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7cb499e6-6e53-4968-8fde-c20e010bff6d" />
+
 
 ### 0.125 MV/m
 
@@ -27,6 +33,7 @@
 
 ### Muons 
 
+* It looks as though the electric field is doing something to the muons at the electrode 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1080dc27-3119-4c8b-a6ba-cd3afd21a804" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f81fbc87-4798-422c-8d02-0a799e78cca1" />
 
