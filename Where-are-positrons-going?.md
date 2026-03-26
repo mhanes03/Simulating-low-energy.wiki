@@ -57,12 +57,7 @@
 
 ### 1.25 cell length 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e5fec74c-0c9c-40a8-b367-131c002ec79e" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/db970d72-d344-4afe-a490-8396b715d63a" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6e6c20ab-8d07-4702-b736-c82a38ca0449" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e179cbac-b19e-4fbc-b9a2-a04416b72fa9" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0fdd57e7-e1f9-481d-ac2f-e196c8ecc225" />
 
