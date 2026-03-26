@@ -51,3 +51,11 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7c550d8c-806b-48b9-8b2f-f10114bfdd84" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/756634af-3dae-4c92-82cf-3d2a2dd94967" />
+
+
+## Changing magnetic field length 
+
+### 1.25 cell length 
+
+
+
