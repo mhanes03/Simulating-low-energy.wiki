@@ -56,7 +56,7 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6901955b-e401-4a3a-91cd-d73c0b878cf6" />
 
 
-### Removing the helium
+### Removing the helium but keep electric field 
 
 * To check whether the electric field was dragging stopping muons out of the electrode decided to run the same but without helium 
 * This way can see the impact of the electric field and the electrode because frictional cooling cannot take place 
@@ -68,6 +68,12 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7c550d8c-806b-48b9-8b2f-f10114bfdd84" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/756634af-3dae-4c92-82cf-3d2a2dd94967" />
+
+### Muons 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e6ab0829-07b2-4487-99bc-aabd16de161b" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/24f706e1-26d5-4b47-9866-c592644a3bee" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5e6a376c-cb12-4775-8118-95ce588cd81c" />
 
 
 ## Changing magnetic field length 
