@@ -59,6 +59,7 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e5fec74c-0c9c-40a8-b367-131c002ec79e" />
 
+### 0.125 MV/m
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/88b94bb5-77f8-4d97-9906-ac73ec445eb9" />
 
@@ -68,4 +69,10 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/fa4212d9-86c9-4093-9a3a-71e5192f3399" />
 
+
+### No E-field 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/409fdab1-777d-4e2a-ac17-f9f745e56184" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1211436c-a43f-457a-b956-5eafb09f2ad8" />
 
