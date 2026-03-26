@@ -4,6 +4,8 @@
 
 * Taken from the new particle ntuple the only requirement being that they are a positron 
 
+## Magnetic field length of the cell 
+
 ### No E-field 
 
 * Can see that there are positrons being produced where the degrader and electrode are at 8 and 9 mm 
@@ -22,6 +24,14 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/44007d15-284a-4ab6-90b2-81916c866884" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/700c3306-c94f-4184-8339-6df06d646d39" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6b416de4-3740-4b7c-978e-e58aa24bf430" />
+
+### Muons 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1080dc27-3119-4c8b-a6ba-cd3afd21a804" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f81fbc87-4798-422c-8d02-0a799e78cca1" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/dd2b0da6-7f0a-496f-9448-73168c78eeb1" />
+
 
 
 ### Moving the E-field 
