@@ -57,6 +57,7 @@
 
 ### 1.25 cell length 
 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/db970d72-d344-4afe-a490-8396b715d63a" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6e6c20ab-8d07-4702-b736-c82a38ca0449" />
