@@ -1,5 +1,10 @@
 ## Estimating background 
 ### How many muons lost in each part of the cell
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/78b06286-d107-4e31-a56a-627190de36ba" />
+
+### No E-field 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d2e18e63-dea9-42a6-98b9-2038877d8f86" />
 
 
