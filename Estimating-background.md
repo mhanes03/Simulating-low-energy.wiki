@@ -1,8 +1,7 @@
 ## Estimating background 
 ### How many muons lost in each part of the cell
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/78b06286-d107-4e31-a56a-627190de36ba" />
-
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cfdbeb08-701a-48d1-9c11-8e0adb9619a7" />
 
 ### How many muons are lost in the degrader :
 
