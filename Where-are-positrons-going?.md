@@ -128,4 +128,10 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/150e85c9-1612-4add-97fe-7401d442e7ce" />
 
 
+### 0.125 MV/m 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/768282d8-05c4-4c0b-ad7f-07d37e745ee2" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2007fa9a-f684-4896-9cc7-f026c6cf4c82" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/08baff4e-c911-47b7-9557-fe97230fc4d7" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e51a41cc-0feb-427b-97eb-2d380161c134" />
 
