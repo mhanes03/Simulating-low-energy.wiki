@@ -109,3 +109,13 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1211436c-a43f-457a-b956-5eafb09f2ad8" />
 
+## HiFi field map 
+
+* From the change in detected positrons can see that need the actual magnetic field from Hifi 
+* Have also removed the aluminium electrode at the end of the cell and replaced it with lead and added lead to the start and end of the cell to stop positrons created at these points
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/00f1ebfb-cc93-4b19-b452-54dc0d24766d" />
+
+
+### No E-field 
+
