@@ -2,6 +2,8 @@
 ### How many muons lost in each part of the cell
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cfdbeb08-701a-48d1-9c11-8e0adb9619a7" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e38fbe91-1d5b-45db-b095-a89eccd7eb05" />
+
 
 ### How many muons are lost in the degrader :
 
