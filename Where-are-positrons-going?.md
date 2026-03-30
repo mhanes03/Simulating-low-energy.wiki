@@ -138,6 +138,14 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/150e85c9-1612-4add-97fe-7401d442e7ce" />
 
+### 0.144 MV/m 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a16da81f-49fd-489c-911c-fe7443479e91" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/dec01bb0-bc6c-40d0-a593-80c159569dc9" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d8737d10-e811-4c50-97f7-d5b94bb607fb" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7f1baace-b62e-4140-99ad-8fda94fcca7b" />
+
 
 ### 0.125 MV/m 
 
@@ -159,5 +167,30 @@
 * From this can see there is now a shift in the time distribution 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0d1d9241-8307-4d73-aaf7-9f9d59fb12f9" />
+
+
+## How much lead and where 
+
+* Want to see how much the lead is removing background, will use the no E-field case as this should have the same background as the others, can see how well it removes background from the degrader and electrode at the start of the cell 
+
+### Just at the end 30 mm 
+
+* Kept the lead at the end so that the muons stop at the end of the cell 
+* Don't have the lead hats on the cell to see what is detected with the field map used
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f5a8bdc2-8618-4404-8a62-ce35e21a526e" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1f6562fe-43d8-46be-9146-e09c6f467d0f" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/35867218-3ac5-4e4f-b9d0-14c010daf027" />
+
+
+### Front hat 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/89d6c445-e9c8-494b-927c-fcf860b405b8" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4b6cc06a-b5dd-4f86-8471-fdc1c997b1d7" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ab654ba6-1cf5-419d-89f7-97fc943eb905" />
 
 
