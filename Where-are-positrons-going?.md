@@ -16,6 +16,9 @@
 
 ### Muons 
 
+* Wanted to check how the muons were behaving in the gas cell 
+* 140 mm is right before the end of the cell, 150 mm is after the cell and 130 mm is in the cell 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/35b6bc32-8b85-4d87-a9b8-5600d500d78d" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/545c90c5-87bf-49ef-aaeb-ed877fbdd058" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7cb499e6-6e53-4968-8fde-c20e010bff6d" />
@@ -24,7 +27,7 @@
 ### 0.125 MV/m
 
 * There seems to be less decay than before in the middle of the cell
-* There is now decay outside of the cell, need to check that the E-field isn't pushing muons out of the degrader
+* There is now decay outside of the cell, need to check that the E-field isn't pushing muons out of the degrader or the electrode at the end of the cell 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/235ef8e1-6d55-4f1c-9fff-4f7fca5e1ac3" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/44007d15-284a-4ab6-90b2-81916c866884" />
@@ -34,6 +37,8 @@
 ### Muons 
 
 * It looks as though the electric field is doing something to the muons at the electrode 
+* And the low energy bundle are still there, think this is because of muCool not being able to cope with materials that are not defined as He
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1080dc27-3119-4c8b-a6ba-cd3afd21a804" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f81fbc87-4798-422c-8d02-0a799e78cca1" />
 
@@ -44,6 +49,8 @@
 ### Moving the E-field 
 
 * E-field ends at 135 mm 
+* Moved the E-field to see if it was the electric field was too close to the electrode 
+* Only the low energy bunch make it out 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a71c7ac6-ed85-4e17-bc0e-7a31b863bfb7" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4f0463ca-a2f2-49ad-b3e1-c836ea731a53" />
@@ -51,16 +58,18 @@
 ### Moving the end electrode 
 
 * Electrode moved to 142 mm
+* Moved the electrode further from the electric field so that the low energy muons could traverse the whole of the cell with the electric field 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/11f580aa-735b-4857-9069-3c3f8ac45a87" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6901955b-e401-4a3a-91cd-d73c0b878cf6" />
 
 ### Muons
 
+* Can see they are no longer getting dragged from the degrader but the low energy bunch are still getting through
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2019c1c6-c155-4e39-bd8d-aa0839c9de04" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4309e2b5-4d0c-4680-add4-3ee7a522cbd7" />
-
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/bbba3e4e-47a9-4fdf-8c17-aa3c439d1b75" />
 
@@ -70,6 +79,7 @@
 
 * To check whether the electric field was dragging stopping muons out of the electrode decided to run the same but without helium 
 * This way can see the impact of the electric field and the electrode because frictional cooling cannot take place 
+* Can see from the stills of the muons that they are being dragged out and so this is a feature of muCool and nothing to do with the frictional cooling and the low energy bunch 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/eea0e88e-3972-4242-af07-d292a66e341a" />
 
@@ -89,6 +99,8 @@
 ## Changing magnetic field length 
 
 ### 1.25 cell length 
+* Can see the magnetic field is changing how many muons are being detected 
+* Necessary to use the hifi field map because looks that the magnetic field is causing strange signals 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e5fec74c-0c9c-40a8-b367-131c002ec79e" />
 
@@ -101,7 +113,6 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/59c47e0f-226f-46c7-8d97-52b4c3b4174f" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/fa4212d9-86c9-4093-9a3a-71e5192f3399" />
-
 
 ### No E-field 
 
@@ -134,4 +145,19 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2007fa9a-f684-4896-9cc7-f026c6cf4c82" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/08baff4e-c911-47b7-9557-fe97230fc4d7" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e51a41cc-0feb-427b-97eb-2d380161c134" />
+
+### z = 150 mm
+
+* After the lead at the end of the cell the low energy muons haven't stopped 
+* Think this means that they won't come up on the detector 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ded9a3de-db8d-4390-87ab-c87f7a531e28" />
+
+### Using high energy physics for going through the lead 
+
+* To see if they change what is picked up on the detector have taken the zntuple right before the end of the cell and ran it again with high energy physics 
+* From this can see there is now a shift in the time distribution 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0d1d9241-8307-4d73-aaf7-9f9d59fb12f9" />
+
 
