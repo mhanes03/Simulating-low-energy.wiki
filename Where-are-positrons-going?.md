@@ -171,6 +171,9 @@
 
 ## How much lead and where 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/98438229-714f-4b10-b974-156b1b909d2d" />
+
+
 * Want to see how much the lead is removing background, will use the no E-field case as this should have the same background as the others, can see how well it removes background from the degrader and electrode at the start of the cell 
 
 ### Just at the end 30 mm 
@@ -192,5 +195,17 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4b6cc06a-b5dd-4f86-8471-fdc1c997b1d7" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ab654ba6-1cf5-419d-89f7-97fc943eb905" />
+
+
+### End hat 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4c9175d3-229b-47db-9fa5-374c9a953f9a" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/522ca5f7-34f5-4b50-9f0a-93065b339ce4" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/89a111b7-0a36-442f-a97a-7cbe1d63f92e" />
+
+### Both 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ef8fb0e7-a5c8-4cf7-b5ad-0ff0b549a2d9" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/be0b4776-e9f1-40bb-82e3-69212e7e4b6a" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5d919c79-111b-4dda-8ec3-aa4c6a8c87c2" />
 
 
