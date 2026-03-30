@@ -164,9 +164,26 @@
 ### Using high energy physics for going through the lead 
 
 * To see if they change what is picked up on the detector have taken the zntuple right before the end of the cell and ran it again with high energy physics 
-* From this can see there is now a shift in the time distribution 
+* From this can see there is now a shift in the time distribution but this may be more obvious now because the counts from the other decays is not present 
+* Map of the positrons appearing is shown below time distribution, can see that there were some muons with negative z momentum and so move back in the cell and are stopped at the degrader 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0d1d9241-8307-4d73-aaf7-9f9d59fb12f9" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9c6e4f94-8845-47c4-bd1e-65b503c50c75" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a8c4dd99-c099-4383-9a03-5d68db051542" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9c732cd1-0a43-447d-9bc7-e123a47a9910" />
+
+
+### Only putting the low energy bunch into simulation 
+
+* Wanted to see what the low energy bunch contributed to the signal at the end of the cell 
+* Used awk to select all the muons with energy less than 1 keV 
+* Can see from time distribution that it had very few counts 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4a3bcb75-db82-4e17-8254-a43133500e28" />
+
 
 
 ## How much lead and where 
