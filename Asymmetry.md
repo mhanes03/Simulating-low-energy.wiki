@@ -81,7 +81,8 @@ def asymmetry(det1_t, det2_t, start, end, step, alpha):
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7d859151-f00c-43b4-89d1-537d7391883f" />
 
-* To do this first take the muons that are beyond where they should have stopped in the lead - 143 mm 
+* To do this first take the muons that are beyond where they should have stopped in the lead - 143 mm using the bash command shown below 
+* These are placed in their own file 
 
 ```bash
 
@@ -116,4 +117,15 @@ for i in range(0, len(Px), 1):
 f.close()
 
 ```
+
+* After this use the terminal command below to combine the files 
+
+```bash 
+
+
+```
+
+
+## 0.125 MV/m 
+
 
