@@ -37,3 +37,10 @@ plt.legend()
 plt.show()
 
 ```
+
+## Comparing no E-field and different fields 
+
+### 0.125 MV/m 
+
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/4aa41eee-80d8-4f9e-8575-b457611e9ef9" />
+
