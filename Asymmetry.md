@@ -38,10 +38,33 @@ plt.show()
 
 ```
 
+* The asymmetry calculated is used often and so changed the code so that the asymmetry calculation is a function that can be called 
+
+
+```python
+
+def asymmetry(det1_t, det2_t, start, end, step, alpha):
+    # Calculates the asymmetry, inputs are the time arrays from two detectors, bins array params and alpha value
+    bins = np.arange(start,end,step)
+    N_F, bin_edges = np.histogram(det1_t,bins)
+    N_B, bin_edges = np.histogram(det2_t,bins)
+    A = (N_F - (alpha*N_B))/(N_F + (alpha*N_B))
+    
+    return A, bin_edges
+    
+```
+
+
 ## Comparing no E-field and different fields 
 
 ### 0.125 MV/m 
 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/4aa41eee-80d8-4f9e-8575-b457611e9ef9" />
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/77447da1-3738-49e6-8436-f5fa72553ade" />
+
+### -0.125 MV/m
+
+
+
+## Using the beamlossntuple for the beam file 
 
