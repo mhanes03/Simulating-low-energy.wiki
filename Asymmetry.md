@@ -130,3 +130,7 @@ f.close()
 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/fc9a328b-bbee-4a81-bdc3-a40eaeafae57" />
 
+### Over 6000 ns 
+
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/b2011a50-f628-4fb3-ba70-3486eed4de44" />
+
