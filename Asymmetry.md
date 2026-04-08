@@ -134,3 +134,15 @@ f.close()
 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/b2011a50-f628-4fb3-ba70-3486eed4de44" />
 
+
+## 1e6 events 
+
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/ada8eeb0-00b7-4fe3-9c25-41b314205fe9" />
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/321046f0-41ef-445e-8a5a-a02e1a917237" />
+
+
+## -0.125 MV/m 
+
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/ebba36e5-ce70-4f67-afa8-facb32cc700a" />
+
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/2abaff4d-47dd-4dfb-bf4a-577849aabe3c" />
