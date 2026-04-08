@@ -128,4 +128,5 @@ f.close()
 
 ## 0.125 MV/m 
 
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/fc9a328b-bbee-4a81-bdc3-a40eaeafae57" />
 
