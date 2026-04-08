@@ -1,5 +1,39 @@
 ## Asymmetry 
 
-To calculate asymmetry used the equation shown below 
+To calculate asymmetry used the equation shown below, in the python script 
 
 $A\left(t\right) = \frac{N_{F} - \alpha N_{B}}{N_{F} + \alpha N_{B}}$
+
+```python
+import numpy as np 
+import matplotlib.pyplot as plt
+
+Det1 = '../no-efield/Det1.txt'
+Det2 = '../no-efield/Det2.txt'
+
+x,y,z,Px,Py,Pz,t_1,PDGid,EventID,TrackID,ParentID,Weight = np.loadtxt(Det1, unpack=True)
+x,y,z,Px,Py,Pz,t_2,PDGid,EventID,TrackID,ParentID,Weight = np.loadtxt(Det2, unpack=True)
+
+bins = np.arange(0,3000,100)
+N_F, bin_edges = np.histogram(t_1,bins)
+N_B, bin_edges = np.histogram(t_2,bins)
+
+#print(N_F, N_B, bin_edges, bin_edges)
+
+alpha = 1
+A_noefield = (N_F - (alpha*N_B))/(N_F + (alpha*N_B))
+
+#print(A)
+
+plt.xlim(0,3000)
+plt.xlabel("t (ns)")
+plt.ylabel("A(t)")
+plt.plot(bin_edges[:-1],A_noefield, color='tab:red', label='No E-field')
+
+#plt.hist(t_1,bins=25)
+#plt.hist(t_2,bins=25)
+
+plt.legend()
+plt.show()
+
+```
