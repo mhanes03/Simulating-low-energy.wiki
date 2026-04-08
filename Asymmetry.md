@@ -57,6 +57,10 @@ def asymmetry(det1_t, det2_t, start, end, step, alpha):
 
 ## Comparing no E-field and different fields 
 
+* To see the difference in the asymmetry between the simulations, calculated the asymmetry for both positive field and no field 
+* Then created a sub plot for different number of bins between 0 and 3000 ns 
+* For this was done for 100,000 events first for 0.125 MV/m and no field and then 1e6 
+
 ### 0.125 MV/m 
 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/4aa41eee-80d8-4f9e-8575-b457611e9ef9" />
@@ -66,5 +70,50 @@ def asymmetry(det1_t, det2_t, start, end, step, alpha):
 
 
 
+
 ## Using the beamlossntuple for the beam file 
+
+* In muCool any of the muons that have an energy less than 1 keV will not stop in the lead that is placed at the end of the cell to stop all the muons because any material that isn't helium for these muons has a nearly infinite mean free path
+* This means that there are muons that are walking out of the cell and decaying outside the cell when they would be stopped by the lead in reality and suggests that not as many will have their positrons detected 
+* To then get these muons to decay at the end of the cell chosen to use the beamlossntuple and make this a beam file and force those outside of the cell to be at the end 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e1d0f511-c6f2-4cbe-b902-0baa2471a284" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7d859151-f00c-43b4-89d1-537d7391883f" />
+
+* To do this first take the muons that are beyond where they should have stopped in the lead - 143 mm 
+
+```bash
+
+awk '$3 > 143' all_loss.txt > outside_cell.txt
+
+```
+
+* Then set the z position to 143 mm 
+* First set the x and y positions to 0 mm because they had spread out after leaving the cell shown in the figure above 
+* Will next try adding a distribution of x and y positions that are within the cell 
+
+```python
+import numpy as np
+
+filename = './1e6/outside_cell.txt'
+x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight,Bx,By,Bz,Ex,Ey,Ez,ProperTime,PathLength,PolX,PolY,PolZ,InitX,InitY,InitZ,InitT,InitKE = np.loadtxt(filename, unpack=True)
+
+z = 142 
+x = 0 
+y = 0 
+
+with open('./1e6/beam.txt', 'a') as f:
+		f.write('#x' + ' ' + 'y' + ' ' + 'z' + ' ' + 'Px' + ' ' + 'Py' + ' ' + 'Pz' + ' ' + 't' +  ' ' + 'PDGid' + ' ' + 'EventNum' + ' ' + 'TRACKID' + ' ' + 'Parent' + ' ' + 'Weight' +  ' ' + 'Bx' + ' ' + 'By' + ' ' +  'Bz' + ' ' + 'Ex' + ' ' + 'Ey' + ' ' + 'Ez' + ' ' + 'ProperTime' + ' ' + 'PathLength' + ' ' + 'PolX' + ' ' + 'PolY' + ' ' + 'PolZ'  + ' ' + 'InitX' + ' ' + 'InitY' + ' ' + 'InitZ' + ' ' + 'InitT' + ' ' + 'InitKE' + '\r\n')
+
+f.close()
+
+for i in range(0, len(Px), 1):
+
+	with open('./1e6/beam.txt', 'a') as f:
+		f.write(str(x) + ' ' + str(y) + ' ' + str(z) + ' ' + str(Px[i]) + ' ' + str(Py[i]) + ' ' + str(Pz[i]) + ' ' + str(t[i]) +  ' ' + str(PDGid[i]) + ' ' + str(EventID[i]) + ' ' + str(TrackID[i]) + ' ' + str(ParentID[i])+ ' ' + str(Weight[i]) + ' ' + str(Bx[i]) + ' ' + str(By[i]) + ' ' + str(Bz[i]) + ' ' + str(Ex[i]) + ' ' + str(Ey[i]) + ' ' + str(Ez[i]) + ' ' + str(ProperTime[i]) + ' ' + str(PathLength[i]) + ' ' + str(PolX[i]) + ' ' + str(PolY[i]) + ' ' + str(PolZ[i]) + ' ' + str(InitX[i]) + ' ' + str(InitY[i]) + ' ' + str(InitZ[i]) + ' ' + str(InitT[i]) + ' ' + str(InitKE[i]) + '\r\n')
+
+f.close()
+
+```
 
