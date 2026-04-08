@@ -69,4 +69,9 @@
 * [musrSim](https://github.com/mhanes03/Simulating-low-energy/wiki/musrSim)
   * [musrSim with 800 micron degrader](https://github.com/mhanes03/Simulating-low-energy/wiki/musrSim-changing-density-with-an-800-micron-degrader)
   * [Comparing musrSim with muCool and TRIM](https://github.com/mhanes03/Simulating-low-energy/wiki/650-and-700-microns-mylar-for-1-bar-helium)
+
+* [Adding detectors](https://github.com/mhanes03/Simulating-low-energy/wiki/How-many-muons)
+  * [Shorter cell](https://github.com/mhanes03/Simulating-low-energy/wiki/Shorter-cell)
+  * [How many counts on the detectors](https://github.com/mhanes03/Simulating-low-energy/wiki/How-many-muons-detectors)
   * [Where are the positrons going?](https://github.com/mhanes03/Simulating-low-energy/wiki/Where-are-positrons-going%3F)
+  * [Asymmetry](https://github.com/mhanes03/Simulating-low-energy/wiki/Asymmetry)
