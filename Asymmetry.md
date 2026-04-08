@@ -43,4 +43,5 @@ plt.show()
 ### 0.125 MV/m 
 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/4aa41eee-80d8-4f9e-8575-b457611e9ef9" />
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/77447da1-3738-49e6-8436-f5fa72553ade" />
 
