@@ -168,6 +168,15 @@ f.close()
 
 ```
 
+## Reverse E-field 
+
+* For the reverse E-field the same problem happens but at the front of the cell and so the same method can be used but the initial awk command has to be different as shown below 
+
+```bash
+awk '$3 < 7.5' all_loss.txt > outside_cell.txt
+
+```
+
 ## Running new beam file 
 
 * When running with this file the E-field was turned off to ensure that muons are not reaccelerated 
