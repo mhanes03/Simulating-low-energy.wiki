@@ -79,15 +79,20 @@ def asymmetry(det1_t, det2_t, start, end, step, alpha):
 ## Using the beamlossntuple for the beam file 
 
 * In muCool any of the muons that have an energy less than 1 keV will not stop in the lead that is placed at the end of the cell to stop all the muons because any material that isn't helium for these muons has a nearly infinite mean free path
-* This means that there are muons that are walking out of the cell and decaying outside the cell when they would be stopped by the lead in reality and suggests that not as many will have their positrons detected 
+* This means that there are muons that are walking out of the cell and decaying outside the cell when they would be stopped by the lead in reality and suggests that not as many will have their positrons detected. This is shown in the plots below where muons are stopping outside the cell when there is an E-field on that aren't present with no E-field. 
+* They are muons with energy less than 1 keV because in the zntuple outside of the cell (150 mm) the muons that are there are the bunch formed by frictional cooling regime, shown in energy versus time plot
 * To then get these muons to decay at the end of the cell chosen to use the beamlossntuple and make this a beam file and force those outside of the cell to be at the end 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e1d0f511-c6f2-4cbe-b902-0baa2471a284" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7d859151-f00c-43b4-89d1-537d7391883f" />
 
-* To do this first take the muons that are beyond where they should have stopped in the lead - 143 mm using the bash command shown below 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c621c12f-2dbf-44c3-ad97-0b38dbc5a62f" />
+
+
+* To do this first take the muons that are beyond where they should have stopped in the lead - 143 mm using the terminal command, awk, shown below 
 * These are placed in their own file 
+* The all loss file is the beamlossntuple that's only requirement was that it should record muons
 
 ```bash
 
@@ -95,35 +100,32 @@ awk '$3 > 143' all_loss.txt > outside_cell.txt
 
 ```
 
-* Then set the z position to 143 mm 
-* First set the x and y positions to 0 mm because they had spread out after leaving the cell shown in the figure above 
-* Will next try adding a distribution of x and y positions that are within the cell 
+* Then set the z position to 143 mm used the python script shown below and wrote them to their own file
+* For the x and y positions left them as they were initially 
 
 ```python
 import numpy as np
 
-filename = './1e6/outside_cell.txt'
+filename = 'outside_cell.txt'
 x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight,Bx,By,Bz,Ex,Ey,Ez,ProperTime,PathLength,PolX,PolY,PolZ,InitX,InitY,InitZ,InitT,InitKE = np.loadtxt(filename, unpack=True)
 
 z = 142 
-x = 0 
-y = 0 
 
-with open('./1e6/beam.txt', 'a') as f:
+with open('beam.txt', 'a') as f:
 		f.write('#x' + ' ' + 'y' + ' ' + 'z' + ' ' + 'Px' + ' ' + 'Py' + ' ' + 'Pz' + ' ' + 't' +  ' ' + 'PDGid' + ' ' + 'EventNum' + ' ' + 'TRACKID' + ' ' + 'Parent' + ' ' + 'Weight' +  ' ' + 'Bx' + ' ' + 'By' + ' ' +  'Bz' + ' ' + 'Ex' + ' ' + 'Ey' + ' ' + 'Ez' + ' ' + 'ProperTime' + ' ' + 'PathLength' + ' ' + 'PolX' + ' ' + 'PolY' + ' ' + 'PolZ'  + ' ' + 'InitX' + ' ' + 'InitY' + ' ' + 'InitZ' + ' ' + 'InitT' + ' ' + 'InitKE' + '\r\n')
 
 f.close()
 
 for i in range(0, len(Px), 1):
 
-	with open('./1e6/beam.txt', 'a') as f:
-		f.write(str(x) + ' ' + str(y) + ' ' + str(z) + ' ' + str(Px[i]) + ' ' + str(Py[i]) + ' ' + str(Pz[i]) + ' ' + str(t[i]) +  ' ' + str(PDGid[i]) + ' ' + str(EventID[i]) + ' ' + str(TrackID[i]) + ' ' + str(ParentID[i])+ ' ' + str(Weight[i]) + ' ' + str(Bx[i]) + ' ' + str(By[i]) + ' ' + str(Bz[i]) + ' ' + str(Ex[i]) + ' ' + str(Ey[i]) + ' ' + str(Ez[i]) + ' ' + str(ProperTime[i]) + ' ' + str(PathLength[i]) + ' ' + str(PolX[i]) + ' ' + str(PolY[i]) + ' ' + str(PolZ[i]) + ' ' + str(InitX[i]) + ' ' + str(InitY[i]) + ' ' + str(InitZ[i]) + ' ' + str(InitT[i]) + ' ' + str(InitKE[i]) + '\r\n')
+	with open('beam.txt', 'a') as f:
+		f.write(str(x[i]) + ' ' + str(y[i]) + ' ' + str(z) + ' ' + str(Px[i]) + ' ' + str(Py[i]) + ' ' + str(Pz[i]) + ' ' + str(t[i]) +  ' ' + str(PDGid[i]) + ' ' + str(EventID[i]) + ' ' + str(TrackID[i]) + ' ' + str(ParentID[i])+ ' ' + str(Weight[i]) + ' ' + str(Bx[i]) + ' ' + str(By[i]) + ' ' + str(Bz[i]) + ' ' + str(Ex[i]) + ' ' + str(Ey[i]) + ' ' + str(Ez[i]) + ' ' + str(ProperTime[i]) + ' ' + str(PathLength[i]) + ' ' + str(PolX[i]) + ' ' + str(PolY[i]) + ' ' + str(PolZ[i]) + ' ' + str(InitX[i]) + ' ' + str(InitY[i]) + ' ' + str(InitZ[i]) + ' ' + str(InitT[i]) + ' ' + str(InitKE[i]) + '\r\n')
 
 f.close()
 
 ```
 
-* After this use the terminal command below to combine the files 
+* After this use the terminal command, cat, below to combine the files 
 
 ```bash 
 
@@ -133,6 +135,170 @@ cat beam.txt beamlossincell.txt beamlossinwalls.txt in_degrader.txt in_lead.txt 
 
 * When running with this file the E-field was turned off to ensure that muons are not reaccelerated 
 * Used the high energy physics too to ensure the muons just decayed where they were in the file and to prevent any non-physical treatment of low energy muons
+
+<details>
+
+<summary>input.g4bl</summary>
+
+```
+#physics muCool list=0 
+physics QGSP_BERT
+
+trackcuts keep=mu+,e+ maxTime=1e+9 steppingVerbose=1
+
+trace positrontrace filename=positrontrace require=(PDGid==-11) nTrace=1000 oneNTuple=1 format=asciiExtended 
+
+param epsMax=1e-3
+
+**********************************Parameters******************************************
+
+************************************Gas cell*******************************************
+* cell dimensions in mm defined, and He-4 gas parameters defined
+
+# how far from the start of the world the gas cell will begin
+param cell_start=10.0
+
+# length and radius dimensions
+param -unset cell_length=130.0
+param -unset cell_radius=12.0
+
+# Gas constant cm3*atm/K/mol
+param R=82.056
+
+# mass and temperature of He-4
+param MHe=4.002602
+param He_temp=290
+
+# mbar, converted to atm 
+param -unset Pressure=100/1013 
+param He_density=($Pressure*$MHe)/($R*$He_temp)
+
+*****************************Fields*************************************************
+
+***************************Cell walls************************************************
+
+material peek density=1.32 C,0.559 H,0.353 O,0.088
+
+tubs outer_peek outerRadius=23.8 innerRadius=17.8 length=$cell_length material=peek color=1,0,0
+
+tubs inner_peek outerRadius=16.1 innerRadius=12.1 length=$cell_length material=peek color=0,1,0
+
+place outer_peek z=$cell_start+($cell_length*0.5)
+place inner_peek z=$cell_start+($cell_length*0.5)
+
+material ptfe density=2.2 C,0.333 F,0.667 
+
+tubs plastic outerRadius=17.7 innerRadius=16.2 length=$cell_length material=ptfe color=0,0,1
+
+place plastic z=$cell_start+($cell_length*0.5)
+
+****************************Placing the gas cell*************************************
+
+# define He-4 gas at some density and temperature
+material He Z=2 A=$MHe state=g density=$He_density temperature=$He_temp pressure=$Pressure
+
+# creating the gas cell and placing the cell
+tubs gas_cell outerRadius=$cell_radius length=$cell_length material=He color=1,1,0
+
+place gas_cell z=$cell_start+($cell_length*0.5)
+
+*******************************Degrader parameters**************************************
+# degrader thickness in mm
+
+# in mm
+param -unset mylar_thickness=0.7
+
+# defining the degrader and placing the degrader
+tubs mylar outerRadius=24 length=$mylar_thickness material=MYLAR color=1,0,0 
+
+place mylar z=0.8*$cell_start
+
+param -unset al_thickness=0.2
+
+# defining the degrader and placing the degrader
+tubs aluminium outerRadius=24 length=$al_thickness material=Al color=0,0,1 
+
+place aluminium z=0.9*$cell_start
+
+param -unset pb_thickness=20
+
+tubs lead outerRadius=24 length=$pb_thickness material=Pb color=0,1,0 
+
+place lead z=2+($cell_start+$cell_length)+($pb_thickness*0.5)
+
+tubs lead_hat outerRadius=31 innerRadius=26 length=30 material=Pb color=0,0,1
+
+place lead_hat z=$cell_start+100+(30*0.5)
+
+tubs lead_hat_front outerRadius=31 innerRadius=26 length=40 material=Pb color=0,0,1
+
+place lead_hat_front z=$cell_start+(40*0.5)
+
+********************************Detectors**********************************************
+# detectors where the cell walls are so can calculate the background from each 
+# And two of hifi detectors at the start and end of the cell 
+
+virtualdetector Det innerRadius=32 radius=109 length=5 format=ascii color=1,0,1 require=(PDGid==-11)
+
+place Det z=$cell_start-4.5 rename=Det#
+place Det z=($cell_length+$cell_start)+4.5 rename=Det#
+
+*****************************Fields****************************************************
+
+
+************************Electric field*************************************************
+
+
+*****************************Magnetic field********************************************
+
+fieldmap HIFImap filename=HIFI_2D_symm.BLFieldMap
+
+# field lines shown in visualisation
+fieldlines exit=1 center=0,0,$cell_start nLines=100
+
+place HIFImap z=($cell_start+$cell_length/2) current=5
+
+********************************Setting up the beam************************************
+
+beam ASCII file=new_beam.txt
+
+************************Setting up the tuples*****************************************
+
+fieldntuple field file=field z=-10,1010,1 format=ascii
+
+**************************zntuple*****************************************************
+
+zntuple zloop=-$cell_start:($cell_start*2+$cell_length):10 format=asciiExtended require=(PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius))
+
+***********************beamlossntuple trace profile***********************************
+
+beamlossntuple beamlossincell filename=beamlossincell require=(z>$cell_start&&z<$cell_start+$cell_length&&PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) format=asciiExtended
+
+beamlossntuple beamlossinwalls filename=beamlossinwalls require=(z>$cell_start&&z<$cell_start+$cell_length&&PDGid==-13&&(x*x+y*y>$cell_radius*$cell_radius)&&(x*x+y*y<23.8**2)) format=asciiExtended
+
+beamlossntuple in_degrader filename=in_degrader require=(z<$cell_start&&z>$cell_start*0.7&&PDGid==-13&&(x*x+y*y<23.8**2)) format=asciiExtended
+
+beamlossntuple in_lead filename=in_lead require=(PDGid==-13&&(x*x+y*y<23.8**2)&&z<143&&z>140) format=asciiExtended
+
+beamlossntuple all_loss filename=all_loss require=(PDGid==-13) format=asciiExtended
+
+profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start*2+$cell_length):10 coordinates=centerline
+
+******************************newparticlentuple****************************************
+
+newparticlentuple positrons filename=positrons require=(PDGid==-11) format=asciiExtended
+
+*****************************timentuples***********************************************
+
+do tim 0 2000
+  timentuple time_output file=time_output time=$tim format=asciiExtended require=(PDGid==-13&&(x*x+y*y<$cell_radius*$cell_radius)) referenceParticle=1
+enddo 
+
+
+
+```
+
+</details>
 
 ## 0.125 MV/m 
 
