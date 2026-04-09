@@ -68,11 +68,9 @@ def asymmetry(det1_t, det2_t, start, end, step, alpha):
 
 ## -0.125 MV/m 
 
-* Not sure when the range over which the bins are used the asymmetry value for the negative field changes 
-
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/ebba36e5-ce70-4f67-afa8-facb32cc700a" />
 
-<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/2abaff4d-47dd-4dfb-bf4a-577849aabe3c" />
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/7a28ca2a-bac1-4938-8b44-5168144c28c7" />
 
 
 
