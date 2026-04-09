@@ -361,11 +361,11 @@ enddo
 
 ## Comparing with the negative field 
 
-<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/2dfa4f8b-c74a-4fd4-b8fd-4dba1e088e29" />
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/25701fa2-5e87-4efc-941e-e5b4423292b2" />
 
 ## With negative field and beamloss beam file
 
-<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/aa6f802d-0a73-4b26-aa1c-9ca395f42395" />
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/748507e4-7419-4c37-973a-570a8a163f66" />
 
 
 ## Optimise lead
