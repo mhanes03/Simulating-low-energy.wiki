@@ -66,8 +66,13 @@ def asymmetry(det1_t, det2_t, start, end, step, alpha):
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/4aa41eee-80d8-4f9e-8575-b457611e9ef9" />
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/77447da1-3738-49e6-8436-f5fa72553ade" />
 
-### -0.125 MV/m
+## -0.125 MV/m 
 
+* Not sure when the range over which the bins are used the asymmetry value for the negative field changes 
+
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/ebba36e5-ce70-4f67-afa8-facb32cc700a" />
+
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/2abaff4d-47dd-4dfb-bf4a-577849aabe3c" />
 
 
 
@@ -122,9 +127,12 @@ f.close()
 
 ```bash 
 
+cat beam.txt beamlossincell.txt beamlossinwalls.txt in_degrader.txt in_lead.txt > new_beam.txt
 
 ```
 
+* When running with this file the E-field was turned off to ensure that muons are not reaccelerated 
+* Used the high energy physics too to ensure the muons just decayed where they were in the file and to prevent any non-physical treatment of low energy muons
 
 ## 0.125 MV/m 
 
@@ -141,8 +149,3 @@ f.close()
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/321046f0-41ef-445e-8a5a-a02e1a917237" />
 
 
-## -0.125 MV/m 
-
-<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/ebba36e5-ce70-4f67-afa8-facb32cc700a" />
-
-<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/2abaff4d-47dd-4dfb-bf4a-577849aabe3c" />
