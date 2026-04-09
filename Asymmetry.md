@@ -365,7 +365,7 @@ enddo
 
 ## With negative field and beamloss beam file
 
-<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/748507e4-7419-4c37-973a-570a8a163f66" />
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/9108aed2-7aca-44b8-8269-10c135824735" />
 
 
 ## Optimise lead
