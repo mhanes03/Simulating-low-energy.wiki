@@ -152,3 +152,7 @@ cat beam.txt beamlossincell.txt beamlossinwalls.txt in_degrader.txt in_lead.txt 
 ## Comparing with the negative field 
 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/65478b00-2637-4659-897c-ca0bc81625d9" />
+
+## With negative field and beamloss beam file
+
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/05247410-a423-4854-ae2a-6509d643bc0f" />
