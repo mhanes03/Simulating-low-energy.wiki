@@ -132,6 +132,43 @@ f.close()
 cat beam.txt beamlossincell.txt beamlossinwalls.txt in_degrader.txt in_lead.txt > new_beam.txt
 
 ```
+### Introducing an x and y distribution 
+
+* To make sure that the x and y positions were not much larger than would have expected them to be also tried introducing a distribution in x and y 
+
+```python
+
+import numpy as np
+
+filename = 'outside_cell.txt'
+x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight,Bx,By,Bz,Ex,Ey,Ez,ProperTime,PathLength,PolX,PolY,PolZ,InitX,InitY,InitZ,InitT,InitKE = np.loadtxt(filename, unpack=True)
+
+z = 142 
+
+mean = 0
+sigma = 5
+
+samples = len(x)
+
+x_dist = np.random.normal(mean, sigma, samples)
+y_dist = np.random.normal(mean, sigma, samples)
+
+with open('beam.txt', 'a') as f:
+		f.write('#x' + ' ' + 'y' + ' ' + 'z' + ' ' + 'Px' + ' ' + 'Py' + ' ' + 'Pz' + ' ' + 't' +  ' ' + 'PDGid' + ' ' + 'EventNum' + ' ' + 'TRACKID' + ' ' + 'Parent' + ' ' + 'Weight' +  ' ' + 'Bx' + ' ' + 'By' + ' ' +  'Bz' + ' ' + 'Ex' + ' ' + 'Ey' + ' ' + 'Ez' + ' ' + 'ProperTime' + ' ' + 'PathLength' + ' ' + 'PolX' + ' ' + 'PolY' + ' ' + 'PolZ'  + ' ' + 'InitX' + ' ' + 'InitY' + ' ' + 'InitZ' + ' ' + 'InitT' + ' ' + 'InitKE' + '\r\n')
+
+f.close()
+
+for i in range(0, len(Px), 1):
+
+	with open('beam.txt', 'a') as f:
+		f.write(str(x_dist[i]) + ' ' + str(y_dist[i]) + ' ' + str(z) + ' ' + str(Px[i]) + ' ' + str(Py[i]) + ' ' + str(Pz[i]) + ' ' + str(t[i]) +  ' ' + str(PDGid[i]) + ' ' + str(EventID[i]) + ' ' + str(TrackID[i]) + ' ' + str(ParentID[i])+ ' ' + str(Weight[i]) + ' ' + str(Bx[i]) + ' ' + str(By[i]) + ' ' + str(Bz[i]) + ' ' + str(Ex[i]) + ' ' + str(Ey[i]) + ' ' + str(Ez[i]) + ' ' + str(ProperTime[i]) + ' ' + str(PathLength[i]) + ' ' + str(PolX[i]) + ' ' + str(PolY[i]) + ' ' + str(PolZ[i]) + ' ' + str(InitX[i]) + ' ' + str(InitY[i]) + ' ' + str(InitZ[i]) + ' ' + str(InitT[i]) + ' ' + str(InitKE[i]) + '\r\n')
+
+f.close()
+
+
+```
+
+## Running new beam file 
 
 * When running with this file the E-field was turned off to ensure that muons are not reaccelerated 
 * Used the high energy physics too to ensure the muons just decayed where they were in the file and to prevent any non-physical treatment of low energy muons
