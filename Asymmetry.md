@@ -145,17 +145,17 @@ cat beam.txt beamlossincell.txt beamlossinwalls.txt in_degrader.txt in_lead.txt 
 
 ## 1e6 events 
 
-<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/ada8eeb0-00b7-4fe3-9c25-41b314205fe9" />
-<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/321046f0-41ef-445e-8a5a-a02e1a917237" />
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/92470235-7fa9-4afd-bcf5-95e343593e3f" />
 
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/88112bde-aca4-4505-98b9-e7f8bffb26a5" />
 
 ## Comparing with the negative field 
 
-<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/65478b00-2637-4659-897c-ca0bc81625d9" />
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/2dfa4f8b-c74a-4fd4-b8fd-4dba1e088e29" />
 
 ## With negative field and beamloss beam file
 
-<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/05247410-a423-4854-ae2a-6509d643bc0f" />
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/aa6f802d-0a73-4b26-aa1c-9ca395f42395" />
 
 
 ## Optimise lead
