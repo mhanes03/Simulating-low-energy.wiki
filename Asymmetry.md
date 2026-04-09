@@ -156,3 +156,7 @@ cat beam.txt beamlossincell.txt beamlossinwalls.txt in_degrader.txt in_lead.txt 
 ## With negative field and beamloss beam file
 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/05247410-a423-4854-ae2a-6509d643bc0f" />
+
+
+## Optimise lead
+
