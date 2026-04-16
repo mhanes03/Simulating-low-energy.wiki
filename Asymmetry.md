@@ -411,6 +411,8 @@ param epsMax=1e-3 evenTimeLimit=60*60*100
 https://geant4-forum.web.cern.ch/t/non-physical-chord-lengths-with-comsol-electric-field/12229 
 https://geant4-forum.web.cern.ch/t/g4chordfinder-error-exceeded-maximum-number-of-trials/3335
 
+* Event time limit seems related to how long an event can take with the physics steps, after the limit is exceeded the particle is no longer tracked 
+* Think the ProCuts is related to the production cuts and these seem to determine whether the EM processes create new secondaries 
 
 
 ## 1e+9 ns 
