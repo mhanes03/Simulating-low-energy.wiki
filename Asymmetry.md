@@ -404,16 +404,33 @@ param epsMax=1e-3 evenTimeLimit=60*60*100
 
 ## Exception messages 
 
-### 1e+9 ns 
+## 1e+9 ns 
+
+### Lead 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d49201d6-027f-41c6-9e3f-e0c36e0c431f" />
 
-### 2.2e+3 ns 
+## 2.2e+3 ns 
+
+### Lead 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c6af5d5e-0df5-4ecd-8681-093de56b18da" />
 
-### Both 
+### No lead 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b2216183-3f3f-4891-8603-329f69571612" />
+
+## Both 
+
+### Lead 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6caa9698-911f-46d8-89a8-096869d1cd81" />
 
+### No lead 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/aa4ad332-d04d-456a-bf9b-5bc3fcac1085" />
+
+
+## No E-field 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b3da0446-492a-40b3-bba3-cffeddd035ed" />
