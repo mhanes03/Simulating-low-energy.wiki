@@ -355,15 +355,18 @@ enddo
 
 ## 1e6 events 
 
+* Looks that positive E-field has a higher asymmetry value than no E-field 
+
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/92470235-7fa9-4afd-bcf5-95e343593e3f" />
 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/88112bde-aca4-4505-98b9-e7f8bffb26a5" />
 
-## Comparing with the negative field 
-
-<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/25701fa2-5e87-4efc-941e-e5b4423292b2" />
-
 ## With negative field and beamloss beam file
+
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/a6c20946-8b09-4a0f-b143-147f8061ea15" />
+
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/38d5c674-abd3-4cb5-91be-5d745325481e" />
+
 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/9108aed2-7aca-44b8-8269-10c135824735" />
 
