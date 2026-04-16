@@ -418,11 +418,33 @@ https://geant4-forum.web.cern.ch/t/g4chordfinder-error-exceeded-maximum-number-o
 
 ## 1e+9 ns 
 
+```
+physics muCool list=0 maxTime=1e+9
+
+trackcuts keep=mu+,e+ maxTime=1e+9
+
+trace positrontrace filename=positrontrace require=(PDGid==-11) nTrace=1000 oneNTuple=1 format=asciiExtended 
+
+param epsMax=1e-3 evenTimeLimit=60*60*100
+```
+
 ### Lead 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d49201d6-027f-41c6-9e3f-e0c36e0c431f" />
 
 ## 2.2e+3 ns 
+
+```
+
+physics muCool list=0 maxTime=2.2e+3
+#physics QGSP_BERT
+
+trackcuts keep=mu+,e+ maxTime=2.2e+3
+
+trace positrontrace filename=positrontrace require=(PDGid==-11) nTrace=1000 oneNTuple=1 format=asciiExtended 
+
+param epsMax=1e-3 evenTimeLimit=60*60*100
+```
 
 ### Lead 
 
@@ -433,6 +455,19 @@ https://geant4-forum.web.cern.ch/t/g4chordfinder-error-exceeded-maximum-number-o
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b2216183-3f3f-4891-8603-329f69571612" />
 
 ## Both 
+
+```
+
+physics muCool list=0 maxTime=2.2e+3
+#physics QGSP_BERT
+
+trackcuts keep=mu+,e+ maxTime=1e+9
+
+trace positrontrace filename=positrontrace require=(PDGid==-11) nTrace=1000 oneNTuple=1 format=asciiExtended 
+
+param epsMax=1e-3 evenTimeLimit=60*60*100
+
+```
 
 ### Lead 
 
