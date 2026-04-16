@@ -404,6 +404,15 @@ param epsMax=1e-3 evenTimeLimit=60*60*100
 
 ## Exception messages 
 
+* When the lead is included there are the exception messages : Geomfield0003 and GeomNav
+* All instances including the no E-field case have event time limit, EM field extending outside world and ProcCuts110
+* After looking what the Geomfield0003 error is all could find was that it happens when number of trials is exceeded. When other people have this error it has happened when they have electrons in a strong electric field. Shown below 
+
+https://geant4-forum.web.cern.ch/t/non-physical-chord-lengths-with-comsol-electric-field/12229 
+https://geant4-forum.web.cern.ch/t/g4chordfinder-error-exceeded-maximum-number-of-trials/3335
+
+
+
 ## 1e+9 ns 
 
 ### Lead 
