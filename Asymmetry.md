@@ -397,4 +397,4 @@ param epsMax=1e-3 evenTimeLimit=60*60*100
 
 ```
 
-* The right number of muons were run for each of the input files, but only just over 5 million positrons were emitted when the lead at the end of the cell was accidentally left out. When running with this lead at the end not all the muons were run once again. 
+* The right number of muons were run for each of the input files, but only just over 5 million positrons were emitted when the lead at the end of the cell was accidentally left out. When running with this lead at the end not all the muons were run once again. Not sure if it is the E-field that is causing this to happen or if the muCool physics list is causing it. 
