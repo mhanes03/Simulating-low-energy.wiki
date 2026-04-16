@@ -367,6 +367,11 @@ enddo
 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/9108aed2-7aca-44b8-8269-10c135824735" />
 
+# Higher statistics
+
+* Even though increasing number of runs it hasn't helped to make the noise in the E-field cases smaller, after double checking it looks that only ~1.2 million muons were run despite the input files having 10e6 and 100e6 in the gaussian beam definition.
+* For no E-field case this doesn't happen so not sure if the high electric field is causing problems with the decay.
+
 ## 10e6 
 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/862e4b30-5dd1-4451-8ab2-76a44b7ee91d" />
@@ -378,7 +383,18 @@ enddo
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/4dd35c3b-c246-4ef4-b4e8-bfaefc46c790" />
 
 
+## Attempt to fix 
 
+* Tried to define a max time like what is done in the He drift test and event time limit.
+* Ran three input files, changing the max time for the list and trackcuts : 2.2e3 ns for both, 2.2e3 ns and 1e9 ns for list and trackcuts and 1e9 ns for both
 
-## Optimise lead
+```
+physics muCool list=0 maxTime=2.2e+3
 
+trackcuts keep=mu+,e+ maxTime=2.2e+3
+
+param epsMax=1e-3 evenTimeLimit=60*60*100
+
+```
+
+* The right number of muons were run for each of the input files, but only just over 5 million positrons were emitted when the lead at the end of the cell was accidentally left out. When running with this lead at the end not all the muons were run once again. 
