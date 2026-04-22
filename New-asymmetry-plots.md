@@ -40,3 +40,6 @@ But at 150 mm the high energy muons have disappeared and the low energy muons ar
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/647d571b-27b2-4b08-ac58-6e3cea091145" />
 
 
+## No x and y distribution 
+
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/544bb0b9-79a7-4772-a49f-ff75f5baba06" />
