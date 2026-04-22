@@ -13,9 +13,27 @@ Outside the cell the muons that had survived to 150 mm shown above start to spre
 <img width="749" height="563" alt="image" src="https://github.com/user-attachments/assets/4c92a742-899b-49cd-9e0d-894c218c5179" />
 <img width="749" height="563" alt="image" src="https://github.com/user-attachments/assets/cafb1ab5-1ad4-44f5-b2be-273fb4a13907" />
 
+To check that these are the low energy muons that muCool doesn't allow to stop plotted the 2d histogram of energy versus time for 140 mm and 150 mm, by 150 mm everything should have stopped in the lead. First plot has range of everything below 1 keV and the next has everything between 1 keV and 5 MeV 
+
+### z = 140 mm 
+
+Can see at 140 mm that there are muons with high energy as expected and then a bunch of low energy muons arriving much later.
+
+<img width="749" height="563" alt="image" src="https://github.com/user-attachments/assets/2bc33146-510b-4b4d-8fa1-99792a3d3f4e" />
+<img width="749" height="563" alt="image" src="https://github.com/user-attachments/assets/8e423d24-4f0f-4e6f-856b-68134568cac8" />
+
+### z = 150 mm 
+
+But at 150 mm the high energy muons have disappeared and the low energy muons are persisting 
+
+<img width="749" height="563" alt="image" src="https://github.com/user-attachments/assets/42e913af-91f1-42e2-b51a-6ed5c19e82b1" />
+<img width="749" height="563" alt="image" src="https://github.com/user-attachments/assets/aaf0d48e-e042-440f-a437-8c1fbe7d7feb" />
+
 ### Asymmetry plot 
 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/07ea8c21-5ad0-4a16-870c-9febe03ef46d" />
+
+
 
 ## Running both no E-field and E-field with no lead 
 
