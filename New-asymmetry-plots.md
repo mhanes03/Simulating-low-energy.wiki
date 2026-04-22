@@ -47,3 +47,6 @@ But at 150 mm the high energy muons have disappeared and the low energy muons ar
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/647d571b-27b2-4b08-ac58-6e3cea091145" />
 
 
+## Adding brass to front of the virtual detectors 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/765f826c-e15c-440f-8dc9-2ed42379e478" />
