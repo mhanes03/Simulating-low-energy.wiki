@@ -50,3 +50,8 @@ But at 150 mm the high energy muons have disappeared and the low energy muons ar
 ## Adding brass to front of the virtual detectors 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/765f826c-e15c-440f-8dc9-2ed42379e478" />
+
+## 0.125 MV/m and no E-field 
+
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/13e13aa9-b572-4c42-a797-d3c8ced4ff10" />
+
