@@ -58,6 +58,8 @@ But at 150 mm the high energy muons have disappeared and the low energy muons ar
 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/13e13aa9-b572-4c42-a797-d3c8ced4ff10" />
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/5440c43c-6878-479f-881a-b90cc99ed9ed" />
+
+## Reverse 0.125 MV/m and no E-field 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/999b6fd5-ece3-4b02-a480-8d9f47668390" />
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/0a2ac520-ac63-46e6-93b9-b88aada6d41e" />
 
