@@ -62,4 +62,5 @@ But at 150 mm the high energy muons have disappeared and the low energy muons ar
 
 ## Lead on the front of the cell 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/7915debc-7658-4191-8d74-7b2420a8e667" />
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/1a42e77b-5a5d-4754-be90-8b2a053202ad" />
 
