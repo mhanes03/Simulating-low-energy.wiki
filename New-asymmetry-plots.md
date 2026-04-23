@@ -53,6 +53,13 @@ But at 150 mm the high energy muons have disappeared and the low energy muons ar
 
 ## 0.125 MV/m and no E-field 
 
+* Adding the brass has increased the asymmetry for both from ~ 0.5 to ~ 0.7 
+* When limiting the histogram range shown in the first figure there is little difference, for the lower number of bins there is an increase in asymmetry in the first 750 ns. The asymmetries after this are very similar, not sure if now with the brass the system needs lead to stop positrons. 
+
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/13e13aa9-b572-4c42-a797-d3c8ced4ff10" />
 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/5440c43c-6878-479f-881a-b90cc99ed9ed" />
+
+## Lead on the front of the cell 
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/7915debc-7658-4191-8d74-7b2420a8e667" />
+
