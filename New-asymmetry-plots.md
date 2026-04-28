@@ -88,6 +88,8 @@ But at 150 mm the high energy muons have disappeared and the low energy muons ar
 * Looking at the output files think that some muons had high energy when added to the beamlossntuple and so are able to get through the degraders and so aren't decaying in the right place
 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/0004e668-5606-4de4-9d09-289dd2ff1f3a" />
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/7fefbdbe-dce7-486a-8edf-8c264074a547" />
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/d3a90624-2421-4c99-817f-2da0ac748bb8" />
 
 
 ## 200 eV equilibrium optimisation 
