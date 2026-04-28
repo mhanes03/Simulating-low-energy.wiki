@@ -67,8 +67,27 @@ But at 150 mm the high energy muons have disappeared and the low energy muons ar
 ## Lead on the front of the cell 
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/7915debc-7658-4191-8d74-7b2420a8e667" />
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/1a42e77b-5a5d-4754-be90-8b2a053202ad" />
-
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/b8837b3b-63ed-42f8-9b46-fbba2699e516" />
+
+
+## New setup 
+
+* Instead of using gas cell, plan is to fill HiFi with helium and have a degrader and electrodes placed in the instrument 
+* Image of the set up is shown below 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/838b259b-27c2-4363-ae7f-022f50ae4e8d" />
+
+## Initial simulations
+
+<img width="978" height="438" alt="image" src="https://github.com/user-attachments/assets/df928e7d-422f-4635-8121-95e30f425d39" />
+
+## With spin tracking and a polarised muon beam 
+
+* Didn't polarise the initial muon beam and the decay was without spin so it was harder to see how it was changing 
+* Asymmetry is now more negative and seems to just be decreasing
+* Looking at the output files think that some muons had high energy when added to the beamlossntuple and so are able to get through the degraders and so aren't decaying in the right place
+
+<img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/0004e668-5606-4de4-9d09-289dd2ff1f3a" />
 
 
 ## 200 eV equilibrium optimisation 
