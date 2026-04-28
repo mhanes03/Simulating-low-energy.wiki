@@ -91,6 +91,11 @@ But at 150 mm the high energy muons have disappeared and the low energy muons ar
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/7fefbdbe-dce7-486a-8edf-8c264074a547" />
 <img width="787" height="806" alt="image" src="https://github.com/user-attachments/assets/d3a90624-2421-4c99-817f-2da0ac748bb8" />
 
+## Newer layout 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/90d3aa40-47fb-4b39-b66d-6ab9ba5c5fff" />
+
+
 
 ## 200 eV equilibrium optimisation 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4bc00458-0251-4e86-b2e6-645a739e2e74" />
