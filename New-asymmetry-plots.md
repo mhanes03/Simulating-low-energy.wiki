@@ -94,20 +94,16 @@ But at 150 mm the high energy muons have disappeared and the low energy muons ar
 ## Newer layout 
 
 * New layout where the zero electrode is added to the outside the cylinder around the electrode 
-* 
+* There is 40 mm between the two electrodes, and so this the distance over which the low energy bunch have to form 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/90d3aa40-47fb-4b39-b66d-6ab9ba5c5fff" />
 
 
 <img width="650" height="317" alt="image" src="https://github.com/user-attachments/assets/d0e5a502-6a53-4374-a373-87b10ed6e458" />
-
-
 <img width="650" height="317" alt="image" src="https://github.com/user-attachments/assets/74cc8fc3-ae1c-4ca6-81d1-43fd82d22781" />
 
 <img width="650" height="317" alt="image" src="https://github.com/user-attachments/assets/1844700f-6051-449f-8b1f-ca9e6231160a" />
 <img width="650" height="317" alt="image" src="https://github.com/user-attachments/assets/53e3afdc-25f4-45f9-8308-6ef52d9a3dbd" />
-
-
 
 
 
