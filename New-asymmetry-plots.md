@@ -105,6 +105,9 @@ But at 150 mm the high energy muons have disappeared and the low energy muons ar
 <img width="650" height="317" alt="image" src="https://github.com/user-attachments/assets/1844700f-6051-449f-8b1f-ca9e6231160a" />
 <img width="650" height="317" alt="image" src="https://github.com/user-attachments/assets/53e3afdc-25f4-45f9-8308-6ef52d9a3dbd" />
 
+## Lower voltages 
+
+<img width="650" height="317" alt="image" src="https://github.com/user-attachments/assets/54c9433b-6c60-4e16-bd90-2b0797b2d8ac" />
 
 
 ## 200 eV equilibrium optimisation 
