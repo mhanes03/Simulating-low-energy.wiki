@@ -58,3 +58,20 @@ awk '((($4**2)+($5**2)+($6**2))/(2*105.66)) <= 2E-4' Z-10.txt > Z-10_less_200.tx
 ## 0.09 MV/m 
 
 ## 0.1 MV/m 
+
+### Lego plot
+
+<img width="623" height="490" alt="image" src="https://github.com/user-attachments/assets/fac71506-b97a-4159-936d-f1f511f94c64" />
+
+### 1 keV
+<img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/9952f37a-6bcc-4652-a89c-7e88da76fd13" />
+
+
+### 500 eV
+
+<img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/9b9cc16b-e879-4912-b4ca-a3fa4b634c70" />
+
+### 200 eV 
+
+<img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/19ac1fe1-265d-456e-a616-c9c98eb4f32a" />
+
