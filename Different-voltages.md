@@ -1,0 +1,38 @@
+## Different voltages at 100 mbar 
+
+
+* Took the data from z = - 10 mm which is 10 mm away from the far electrode 
+* This is because at z = 0 mm the electric has turned off and so a lot of the low energy muons stopped at - 3 mm 
+* Want to see the energy and time spread of the low energy muons that form so initially looked at z = - 10 mm 
+* Separated them into everything below : 1 keV, 500 eV and 200 eV using the bash script shown below 
+
+```bash 
+awk '((($4**2)+($5**2)+($6**2))/(2*105.66)) <= 5E-4' Z-10.txt > Z-10_less_500.txt
+
+awk '((($4**2)+($5**2)+($6**2))/(2*105.66)) <= 1E-3' Z-10.txt > Z-10_less_1000.txt
+
+awk '((($4**2)+($5**2)+($6**2))/(2*105.66)) <= 2E-4' Z-10.txt > Z-10_less_200.txt
+
+```
+
+## 0.074 MV/m 
+
+### 1 keV 
+<img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/f8f9c2cb-a552-4c93-a45b-9bed2480f9c4" />
+
+
+### 500 eV 
+
+<img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/cdf1ea6b-73f2-43e6-92b7-3d1b77d6634d" />
+
+### 200 eV
+
+<img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/ab1aede4-88b7-4d54-b87f-3077b9627b63" />
+
+
+
+## 0.08 MV/m 
+
+## 0.09 MV/m 
+
+## 0.1 MV/m 
