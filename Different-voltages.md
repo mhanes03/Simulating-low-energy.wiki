@@ -17,9 +17,16 @@ awk '((($4**2)+($5**2)+($6**2))/(2*105.66)) <= 2E-4' Z-10.txt > Z-10_less_200.tx
 
 ## 0.074 MV/m 
 
+* First is the 2D histograms of energy versus time for each data set on a log log scale 
+
+| Energy range (eV) | Entries | Entries with unique EventID |
+| -------- | -------- | ----- |
+| 0 - 200 | 24735 | 10694 |
+| 0 - 500 | 25991 | 11419 |
+| 0 - 1000 | 26269 | 11630 |
+
 ### 1 keV 
 <img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/f8f9c2cb-a552-4c93-a45b-9bed2480f9c4" />
-
 
 ### 500 eV 
 
