@@ -59,6 +59,12 @@ awk '((($4**2)+($5**2)+($6**2))/(2*105.66)) <= 2E-4' Z-10.txt > Z-10_less_200.tx
 
 ## 0.1 MV/m 
 
+| Energy range (eV) | Entries | Entries with unique EventID |
+| -------- | -------- | ----- |
+| 0 - 200 | 24873 | 11150 |
+| 0 - 500 | 30513 | 14864 |
+| 0 - 1000 | 30807 | 15100 |
+
 ### Lego plot
 
 <img width="623" height="490" alt="image" src="https://github.com/user-attachments/assets/fac71506-b97a-4159-936d-f1f511f94c64" />
