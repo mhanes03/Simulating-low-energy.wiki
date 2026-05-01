@@ -14,6 +14,14 @@ awk '((($4**2)+($5**2)+($6**2))/(2*105.66)) <= 1E-3' Z-10.txt > Z-10_less_1000.t
 awk '((($4**2)+($5**2)+($6**2))/(2*105.66)) <= 2E-4' Z-10.txt > Z-10_less_200.txt
 
 ```
+## No E-field 
+| Energy range (eV) | Entries | Entries with unique EventID |
+| -------- | -------- | ----- |
+| 0 - 200 | 2470 | 466 |
+| 0 - 500 | 2928 | 685 |
+| 0 - 1000 | 3189 | 834 |
+
+<img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/22f2ab02-cf89-4c68-94d4-1eb834160a89" />
 
 ## 0.074 MV/m 
 
