@@ -33,6 +33,12 @@ awk '((($4**2)+($5**2)+($6**2))/(2*105.66)) <= 2E-4' Z-10.txt > Z-10_less_200.tx
 | 0 - 500 | 25991 | 11419 |
 | 0 - 1000 | 26269 | 11630 |
 
+### Lego plot 
+
+<img width="623" height="490" alt="image" src="https://github.com/user-attachments/assets/55ac44a2-d039-48bc-93e6-23a2ad23730e" />
+
+
+
 ### 1 keV 
 <img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/f8f9c2cb-a552-4c93-a45b-9bed2480f9c4" />
 
