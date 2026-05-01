@@ -70,6 +70,8 @@ awk '((($4**2)+($5**2)+($6**2))/(2*105.66)) <= 2E-4' Z-10.txt > Z-10_less_200.tx
 <img width="623" height="490" alt="image" src="https://github.com/user-attachments/assets/fac71506-b97a-4159-936d-f1f511f94c64" />
 
 <img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/965edf1c-22e0-4201-9cf5-dbb6e0e646af" />
+<img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/dcedd421-abc0-4ee2-8c10-48db045ee028" />
+
 
 ### 1 keV
 <img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/8c65ae43-2d15-446e-8397-29c65cffd58f" />
