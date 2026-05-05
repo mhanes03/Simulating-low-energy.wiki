@@ -39,6 +39,9 @@ awk '((($4**2)+($5**2)+($6**2))/(2*105.66)) <= 2E-4' Z-10.txt > Z-10_less_200.tx
 <img width="623" height="490" alt="image" src="https://github.com/user-attachments/assets/5ace27ce-741f-42f6-8be7-383f02923fa7" />
 
 
+### Energy distribution log scale 
+
+<img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/c9ebe75d-2db7-4b71-bf8f-bbabe6dbea04" />
 
 ### 1 keV 
 <img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/f8f9c2cb-a552-4c93-a45b-9bed2480f9c4" />
