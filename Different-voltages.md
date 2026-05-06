@@ -55,8 +55,18 @@ awk '((($4**2)+($5**2)+($6**2))/(2*105.66)) <= 2E-4' Z-10.txt > Z-10_less_200.tx
 <img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/ab1aede4-88b7-4d54-b87f-3077b9627b63" />
 
 
-
 ## 0.08 MV/m 
+
+### Lego plot 
+<img width="623" height="490" alt="image" src="https://github.com/user-attachments/assets/8f677fa3-0807-49e7-89a8-6e3bdc2bb46e" />
+
+### 2D histogram 
+
+<img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/3c4f004c-dd60-4117-86ae-b24525c7ae4e" />
+
+### Energy and time distributions 
+<img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/7b6e96a8-fa55-4472-9a97-21ef71b828b4" />
+<img width="815" height="615" alt="image" src="https://github.com/user-attachments/assets/c6e08c01-d99e-4c00-9f29-61baaee19867" />
 
 ## 0.09 MV/m 
 
