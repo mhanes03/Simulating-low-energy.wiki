@@ -27,4 +27,5 @@
 | 1.15 | 61 | 38 |
 | 1.20 | 16  | 8 | 
 
-<img width="755" height="532" alt="image" src="https://github.com/user-attachments/assets/572eb717-c6ab-44ff-8457-7d4b93320b98" />
+<img width="767" height="542" alt="image" src="https://github.com/user-attachments/assets/c2cc604c-de91-4284-b4c9-d267b2d0489b" />
+
