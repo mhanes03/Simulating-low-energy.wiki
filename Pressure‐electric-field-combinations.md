@@ -1,3 +1,5 @@
 ## 100 mbar electric field options 
 
-<img width="782" height="573" alt="image" src="https://github.com/user-attachments/assets/e223aae2-66c6-45a3-b092-32c354f98bf6" />
+* Below shows the energy distribution for each of the voltages between 0.074 and 0.1 MV/m taken at z = - 10 mm which is 10 mm away from the downstream electrode.
+
+<img width="802" height="577" alt="image" src="https://github.com/user-attachments/assets/7c33968b-ceff-4e29-a16c-96e69264bfc0" />
