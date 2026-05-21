@@ -154,4 +154,7 @@ print(result)
 
 </details>
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d26a6750-12ae-4f2c-a5c6-a9f6ae5308d7" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/55f8318a-9fce-4082-804e-f8001f8350be" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/87227248-fd3b-4dfa-b204-1ff1eb1cd1a8" />
+
+
