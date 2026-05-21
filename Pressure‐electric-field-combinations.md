@@ -7,3 +7,9 @@
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7c33968b-ceff-4e29-a16c-96e69264bfc0" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e664cf25-e142-40d1-ae3a-771aed2caf08" />
+
+
+## Optimiser for different density and field options 
+
+* Using python optimiser to find different field and density options, defining the efficiency by the number of unique entries at z = - 10 mm for all muons less than 500 eV
+* Running for Paschen factors between 0.6 and 0.9 and pressures between 100 and 250 mbar 
