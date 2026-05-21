@@ -153,3 +153,5 @@ print(result)
 ```
 
 </details>
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d26a6750-12ae-4f2c-a5c6-a9f6ae5308d7" />
