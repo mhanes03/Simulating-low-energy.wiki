@@ -176,3 +176,14 @@ profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start*2+$cel
 ```
 
 </details>
+
+## B = 1 T 
+
+
+## B = 2 T 
+
+## B = 3 T 
+
+## B = 4 T 
+
+## B = 5 T
