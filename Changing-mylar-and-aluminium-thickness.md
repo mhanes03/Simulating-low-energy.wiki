@@ -16,6 +16,7 @@
 ### Efficiencies of each thickness 
 
 * Calculated how many low energy muons there were by using awk function to take all the entries at z = - 10 mm that are less than 500 eV 
+* From the graph can see than ~ 1 mm is the optimal thickness from those that were run, from the thicknesses of mylar available the closest we can get is 0.98 mm (seven of the thick ones and one thin mylar sheet)
 
 | Thickness (mm) | Entries below 500 eV| Unique entries | 
 | -------- | -------- | ----- |
@@ -28,4 +29,11 @@
 | 1.20 | 16  | 8 | 
 
 <img width="767" height="542" alt="image" src="https://github.com/user-attachments/assets/c2cc604c-de91-4284-b4c9-d267b2d0489b" />
+
+## Running in TRIM 
+
+* To check that the output from g4bl was reliable ran the TRIM calculation for 0.98 mm of mylar and 0.0137 mm of Al using a TRIM.dat file 
+* Used TRIM.dat because wanted to have an energy distribution go through the material
+* Didn't want to run it for all of them because using a TRIM.dat file limits you to 10,000 entries and thought that the likelihood of unreliable results was low because it is only when the muons enter another material that isn't helium when the energy is below 1 keV does it give unphysical results.
+* From the simulation the efficiency was in the correct range with 0.16 % this suggests that the optimal thickness we can achieve is 0.98 mm
 
