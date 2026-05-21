@@ -155,7 +155,7 @@ print(result)
 </details>
 
 * These are the initial plots after some of the runs from the optimiser 
-* Can see there immediately candidates that cannot be used because they are above 6 kV which is the maximum of the power supply
+* Can see there are immediately candidates that cannot be used because they are above 6 kV which is the maximum of the power supply
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/55f8318a-9fce-4082-804e-f8001f8350be" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/87227248-fd3b-4dfa-b204-1ff1eb1cd1a8" />
