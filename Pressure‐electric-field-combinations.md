@@ -170,3 +170,6 @@ print(result)
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/eb4722d7-8748-47d1-8ed5-e68ee50d8bba" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6a140043-3a78-4beb-8702-2d68ef5ab0eb" />
 
+* From these runs ran the optimiser to look at 100 and 150 mbar in more details 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e0682a9d-64a9-4dea-aa3b-a90e4c1ae857" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/75ba5d17-0439-4494-ba3a-d77ab3806f3b" />
