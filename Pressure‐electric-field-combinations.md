@@ -163,6 +163,10 @@ print(result)
 
 ### More runs
 
+* The Paschen factors are higher for the higher pressure values which is as expected 
+* From the efficiency versus voltage plot coloured by density factor we can see that the power supply may not be able to establish an equilibrium for a pressure greater than 200 mbar because most are above 6 kV which is the maximum the supply can produce.
+* Between 100 and 150 mbar looks to be more achievable 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/eb4722d7-8748-47d1-8ed5-e68ee50d8bba" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6a140043-3a78-4beb-8702-2d68ef5ab0eb" />
 
