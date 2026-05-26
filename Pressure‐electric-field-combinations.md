@@ -180,6 +180,6 @@ print(result)
 * From the optimisations decided that should look at between 100 and 150 mbar in more detail because of the constraint of the power supply which is 6 kV 
 * Sampled 100, 125 and 150 mbar to see how it changes for the change in density 
 
-<img width="1065" height="670" alt="image" src="https://github.com/user-attachments/assets/40f0b29a-4c8e-4078-9a38-b09363328807" />
+<img width="1063" height="670" alt="image" src="https://github.com/user-attachments/assets/df996e01-cbc8-4c83-a62d-e12757da8cdf" />
 
 
