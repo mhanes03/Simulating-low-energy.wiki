@@ -182,8 +182,13 @@ profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start*2+$cel
 * To compare the beam spots for each of the fields have produced two plots. One is the 2D histogram of x versus y, and the other is the scatter plot of x versus y
 * Each of the beam spots are taken from the z position z = - 10 mm 
 
+### 2D histograms 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8885348d-bb10-48ed-a79f-84f4b49e74c6" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/01d20aa9-118b-4a6d-b741-da8ed7e299e1" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e13069b7-5301-45f6-b0e6-413fa65b865a" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ca54cb81-43ac-4771-9489-64f8bc01c48e" />
+
+### Scatter plots 
 
 
