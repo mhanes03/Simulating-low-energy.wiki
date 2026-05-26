@@ -172,5 +172,5 @@ print(result)
 
 * From these runs ran the optimiser to look at 100 and 150 mbar in more detail and it looks that the there are two regions for 100 and 150 mbar and 200 and 250 mbar 
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e0682a9d-64a9-4dea-aa3b-a90e4c1ae857" />
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/75ba5d17-0439-4494-ba3a-d77ab3806f3b" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/edc51884-9204-4be5-89eb-a64fe0287376" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9982d91c-af64-4405-b382-3b46e3cac840" />
