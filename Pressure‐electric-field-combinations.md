@@ -174,3 +174,12 @@ print(result)
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/edc51884-9204-4be5-89eb-a64fe0287376" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9982d91c-af64-4405-b382-3b46e3cac840" />
+
+## Optimisations at constant density values 
+
+* From the optimisations decided that should look at between 100 and 150 mbar in more detail because of the constraint of the power supply which is 6 kV 
+* Sampled 100, 125 and 150 mbar to see how it changes for the change in density 
+
+<img width="1097" height="681" alt="image" src="https://github.com/user-attachments/assets/7c6df59d-fed7-488f-95ee-00a1d5abdcd6" />
+
+
