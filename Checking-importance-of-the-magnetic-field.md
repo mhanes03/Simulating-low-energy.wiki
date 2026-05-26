@@ -2,6 +2,7 @@
 
 * In case the magnet cannot get to 5 T will look at the relevance of the size of the magnetic field 
 * Using the bash script below to sample different B fields 
+* Ran with and without the E-field to see how the magnetic field impacts the efficiency of the production of muons less than 500 eV caused by frictional cooling regime 
 
 <details>
 
@@ -177,13 +178,11 @@ profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start*2+$cel
 
 </details>
 
-## B = 1 T 
+## Comparing the beam spots for each field 
+* To compare the beam spots for each of the fields have produced two plots. One is the 2D histogram of x versus y, and the other is the scatter plot of x versus y
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/01d20aa9-118b-4a6d-b741-da8ed7e299e1" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e13069b7-5301-45f6-b0e6-413fa65b865a" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ca54cb81-43ac-4771-9489-64f8bc01c48e" />
 
 
-## B = 2 T 
-
-## B = 3 T 
-
-## B = 4 T 
-
-## B = 5 T
