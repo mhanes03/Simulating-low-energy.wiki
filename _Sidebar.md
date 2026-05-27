@@ -66,33 +66,19 @@
 * [Extraction](https://github.com/mhanes03/Simulating-low-energy/wiki/Extracting-the-muons)
   * [Changing time offset](https://github.com/mhanes03/Simulating-low-energy/wiki/Changing-the-time-offset)
 
+* Plotting
+  * [Gnuplot](https://github.com/mhanes03/Simulating-low-energy/wiki/Adding-a-colour-bar-to-plots)
 
-* [Adding an electric field](https://github.com/mhanes03/Simulating-low-energy/wiki/Adding-an-electric-field)
+* Bash scripts 
+
+* [Calculating stopping curves attempt](https://github.com/mhanes03/Simulating-low-energy/wiki/Calculating-stopping-curves)
+
+* Initial simulations 
+  * [Adding an electric field](https://github.com/mhanes03/Simulating-low-energy/wiki/Adding-an-electric-field)
   * [Field tests](https://github.com/mhanes03/Simulating-low-energy/wiki/Field-tests)
   * [Matching stopping power and E fields](https://github.com/mhanes03/Simulating-low-energy/wiki/Matching-stopping-powers-and-electric-fields)
-
-* [Summaries](https://github.com/mhanes03/Simulating-low-energy/wiki/Different-stopping-powers-and-electric-field-positions)
-
-
-* [Plotting](https://github.com/mhanes03/Simulating-low-energy/wiki/Adding-a-colour-bar-to-plots)
-
-
-* [References](https://github.com/mhanes03/Simulating-low-energy/wiki/References)
-
-
-
-
-
-
-
-
-  
-
-
-* [Calculating stopping curves](https://github.com/mhanes03/Simulating-low-energy/wiki/Calculating-stopping-curves)
-
-
-
+  * [Summaries](https://github.com/mhanes03/Simulating-low-energy/wiki/Different-stopping-powers-and-electric-field-positions)
  
+* [References](https://github.com/mhanes03/Simulating-low-energy/wiki/References)
 
 
