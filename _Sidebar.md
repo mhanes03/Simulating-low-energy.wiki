@@ -4,7 +4,8 @@
    * [Matching stopping powers and electric field](https://github.com/mhanes03/Simulating-low-energy/wiki/muCool-tests)
    * [Higher stopping powers](https://github.com/mhanes03/Simulating-low-energy/wiki/Higher-stopping-powers)
 
-* [Breakdown](https://github.com/mhanes03/Simulating-low-energy/wiki/Breakdown-voltage)
+* Breakdown
+  * [Considering breakdown](https://github.com/mhanes03/Simulating-low-energy/wiki/Breakdown-voltage)
   * [Calculating Breakdown](https://github.com/mhanes03/Simulating-low-energy/wiki/Calculating-Paschen-breakdown-voltage)
 
 * Frictional cooling section
