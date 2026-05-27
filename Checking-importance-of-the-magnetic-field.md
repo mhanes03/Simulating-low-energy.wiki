@@ -1,5 +1,8 @@
 ## Sampling magnetic fields 
 
+<img width="396" height="288" alt="image" src="https://github.com/user-attachments/assets/de022273-257c-44b4-9f9a-899c5a3a5b93" />
+
+
 * In case the magnet cannot get to 5 T will look at the relevance of the size of the magnetic field 
 * Using the bash script below to sample different B fields 
 * Ran with and without the E-field to see how the magnetic field impacts the efficiency of the production of muons less than 500 eV caused by frictional cooling regime 
