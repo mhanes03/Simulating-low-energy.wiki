@@ -1,18 +1,7 @@
 ## Welcome to the Simulating-low-energy wiki!
 
-This wiki contains different cooling cells that attempt to produce a low energy muon beam - with an energy range of a few keV. The cooling cells consists of a pre-moderation section and a frictional cooling cell. The aim of the pre-moderator is to take the 4 MeV beam and slow as many muons as possible to below 50 keV so that they can be accepted by the frictional cooling cell. The frictional cooling cell is made up of a helium gas cell and an electric field, each chosen for a particular equilibrium energy. Different pre-moderation sections have been tried such as using electric fields, and combination of low density materials.
+This wiki contains simulations that attempt to build a frictional cooling scheme to produce low energy muons at ISIS. The aim is to produce a cooling cell with an efficiency of 1 % or above. The method developed has been to build a multi-stage system with three components as shown in the diagram below. These components are pre-moderation, frictional cooling and extraction each with their own aim.
 
-Electric field pre-moderation : 
+<img width="908" height="262" alt="image" src="https://github.com/user-attachments/assets/072ddd45-6be5-4023-a908-d7e9a23e14aa" />
 
-
-
-Low density material pre-moderation : 
-
-
-Both : 
-* [Degraders and electric fields](https://github.com/mhanes03/Simulating-low-energy/wiki/Pre%E2%80%90moderator-stage)
-
-* [Equal split](https://github.com/mhanes03/Simulating-low-energy/wiki/Equal-split-of-cell-with-two-degraders)
-
-
-
+Pre-moderation attempts to take a surface muon beam and cool as many muons as possible to a few tens of keV. This is necessary so that the muons can be captured by the frictional cooling section, because muons can only be frictionally cooled when the stopping power is increasing with energy, corresponding to below 50 keV. 
