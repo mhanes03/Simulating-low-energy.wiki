@@ -30,6 +30,7 @@
   * [Higher pressure below Paschen : 100 mbar and 1 bar](https://github.com/mhanes03/Simulating-low-energy/wiki/Higher-pressures-and-below-Paschen)
   
 * SRIM to G4
+  * [Converting between SRIM/TRIM and G4](https://github.com/mhanes03/Simulating-low-energy/wiki/Making-TRIM.dat-file-and-converting-a-TRANSMIT-file-to-a-BLTrack-file)
   * [Pre-moderation in SRIM](https://github.com/mhanes03/Simulating-low-energy/wiki/Simulating-the-sandwich-in-SRIM)
 
 * Low density materials and DC electric fields 
