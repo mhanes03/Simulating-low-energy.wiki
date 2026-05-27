@@ -74,7 +74,7 @@
   * [Gnuplot](https://github.com/mhanes03/Simulating-low-energy/wiki/Adding-a-colour-bar-to-plots)
 
 * Bash scripts 
- * [Example bash scripts](https://github.com/mhanes03/Simulating-low-energy/wiki/Tools-%E2%80%90-bash)
+  * [Example bash scripts](https://github.com/mhanes03/Simulating-low-energy/wiki/Tools-%E2%80%90-bash)
 
 * [Calculating stopping curves attempt](https://github.com/mhanes03/Simulating-low-energy/wiki/Calculating-stopping-curves)
 
