@@ -177,6 +177,8 @@ print(result)
 
 ## Optimisations at constant density values 
 
+Table below shows the voltages for each of the Paschen factors for 100, 125 and 150 mbar that were calculated using the python script to find breakdown voltage. 
+
 | Paschen factor | Voltage for 150 mbar (kV) | Voltage for 125 mbar (kV) | Voltage for 100 mbar (kV) |
 | -------- | -------- | ----- | --- |
 | 0.5  | 3.09 | 2.66 | 2.22 |
