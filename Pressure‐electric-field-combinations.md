@@ -177,6 +177,14 @@ print(result)
 
 ## Optimisations at constant density values 
 
+| Paschen factor | Voltage for 150 mbar (kV) | Voltage for 125 mbar (kV) | Voltage for 100 mbar (kV) |
+| -------- | -------- | ----- | --- |
+| 0.5  | 280 | 16 | 0.127 |
+| 0.6 | 92 | 16 | 0.0416 |
+| 0.7 | 59 | 16 | 0.0137 |
+| 0.8 |    |     |       |
+| 0.8 |    |     |       |
+
 * From the optimisations decided that should look at between 100 and 150 mbar in more detail because of the constraint of the power supply which is 6 kV 
 * Sampled 100, 125 and 150 mbar to see how it changes for the change in density 
 
