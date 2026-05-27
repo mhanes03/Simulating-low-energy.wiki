@@ -49,6 +49,7 @@
   * [Running cooling.g4bl](https://github.com/mhanes03/Simulating-low-energy/wiki/Running-cooling.g4bl)
   * [Pre-moderation in SRIM](https://github.com/mhanes03/Simulating-low-energy/wiki/Simulating-the-sandwich-in-SRIM)
   * [Pulsed fields](https://github.com/mhanes03/Simulating-low-energy/wiki/Pulsed-fields)
+  * [Pulsed fields breakdown](https://github.com/mhanes03/Simulating-low-energy/wiki/Pulsed-fields-breakdown)
 
 * Experiment
   * [Changing mylar and aluminium thicknesses](https://github.com/mhanes03/Simulating-low-energy/wiki/Changing-mylar-and-aluminium-thickness)
