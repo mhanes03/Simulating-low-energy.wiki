@@ -1,5 +1,15 @@
 * [Home](https://github.com/mhanes03/Simulating-low-energy/wiki)
 
+* Low density materials only in Pre-moderation
+
+* DC scheme
+
+* Pulsed scheme
+
+* Experiment
+  * [Changing mylar and aluminium thicknesses](https://github.com/mhanes03/Simulating-low-energy/wiki/Changing-mylar-and-aluminium-thickness)
+  * [Checking magnetic field](https://github.com/mhanes03/Simulating-low-energy/wiki/Checking-importance-of-the-magnetic-field)
+  * [Pressure and electric field options](https://github.com/mhanes03/Simulating-low-energy/wiki/Pressure%E2%80%90electric-field-combinations)
 
 * [Adding an electric field](https://github.com/mhanes03/Simulating-low-energy/wiki/Adding-an-electric-field)
   * [Field tests](https://github.com/mhanes03/Simulating-low-energy/wiki/Field-tests)
@@ -76,7 +86,4 @@
   * [Where are the positrons going?](https://github.com/mhanes03/Simulating-low-energy/wiki/Where-are-positrons-going%3F)
   * [Asymmetry](https://github.com/mhanes03/Simulating-low-energy/wiki/Asymmetry)
 
-* Experiment
-  * [Changing mylar and aluminium thicknesses](https://github.com/mhanes03/Simulating-low-energy/wiki/Changing-mylar-and-aluminium-thickness)
-  * [Checking magnetic field](https://github.com/mhanes03/Simulating-low-energy/wiki/Checking-importance-of-the-magnetic-field)
-  * [Pressure and electric field options](https://github.com/mhanes03/Simulating-low-energy/wiki/Pressure%E2%80%90electric-field-combinations)
+
