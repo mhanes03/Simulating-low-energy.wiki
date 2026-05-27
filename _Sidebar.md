@@ -67,7 +67,8 @@
   * [Where are the positrons going?](https://github.com/mhanes03/Simulating-low-energy/wiki/Where-are-positrons-going%3F)
   * [Asymmetry](https://github.com/mhanes03/Simulating-low-energy/wiki/Asymmetry)
 
-* [Extraction](https://github.com/mhanes03/Simulating-low-energy/wiki/Extracting-the-muons)
+* Extraction
+  * [Extraction](https://github.com/mhanes03/Simulating-low-energy/wiki/Extracting-the-muons)
   * [Changing time offset](https://github.com/mhanes03/Simulating-low-energy/wiki/Changing-the-time-offset)
 
 * Plotting
