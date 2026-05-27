@@ -5,6 +5,7 @@
    * [Higher stopping powers](https://github.com/mhanes03/Simulating-low-energy/wiki/Higher-stopping-powers)
 
 * [Breakdown](https://github.com/mhanes03/Simulating-low-energy/wiki/Breakdown-voltage)
+  * [Calculating Breakdown](https://github.com/mhanes03/Simulating-low-energy/wiki/Calculating-Paschen-breakdown-voltage)
 
 * Frictional cooling section
   * [Reaching equilibrium energy](https://github.com/mhanes03/Simulating-low-energy/wiki/Runs-to-reach-equilibrium-energy)
