@@ -41,6 +41,9 @@
   * [Setting up with cooling](https://github.com/mhanes03/Simulating-low-energy/wiki/Different-sets-of-parameters)
   * [Different cooling cells](https://github.com/mhanes03/Simulating-low-energy/wiki/Different-cooling-cells)
   * [Helium and degraders](https://github.com/mhanes03/Simulating-low-energy/wiki/Helium-in-pre%E2%80%90moderation-section)
+  * [New pre-moderation](https://github.com/mhanes03/Simulating-low-energy/wiki/No-E%E2%80%90field-in-pre%E2%80%90moderation)
+  * [No helium](https://github.com/mhanes03/Simulating-low-energy/wiki/Using-just-series-of-degraders)
+  * [Sampling between 75 and 450 mbar](https://github.com/mhanes03/Simulating-low-energy/wiki/Sampling-helium-pressures-between-75-mbar-to-450-mbar)
 
 * Pulsed scheme
   * [Running cooling.g4bl](https://github.com/mhanes03/Simulating-low-energy/wiki/Running-cooling.g4bl)
@@ -80,9 +83,7 @@
 
 
 
-* [New pre-moderation](https://github.com/mhanes03/Simulating-low-energy/wiki/No-E%E2%80%90field-in-pre%E2%80%90moderation)
-   * [No helium](https://github.com/mhanes03/Simulating-low-energy/wiki/Using-just-series-of-degraders)
-   * [Sampling between 75 and 450 mbar](https://github.com/mhanes03/Simulating-low-energy/wiki/Sampling-helium-pressures-between-75-mbar-to-450-mbar)
+
 
 
   
