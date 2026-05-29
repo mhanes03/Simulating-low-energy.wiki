@@ -8,6 +8,12 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7c33968b-ceff-4e29-a16c-96e69264bfc0" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e664cf25-e142-40d1-ae3a-771aed2caf08" />
 
+### In kV
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1d4ee7da-6154-4346-afb0-e5844ab71cf9" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3c316e14-021a-4b19-ad52-92ac8b705481" />
+
+
 ## 150 mbar electric field options
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4316da1f-014c-467b-82e8-847c7af42af1" />
