@@ -8,6 +8,11 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7c33968b-ceff-4e29-a16c-96e69264bfc0" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e664cf25-e142-40d1-ae3a-771aed2caf08" />
 
+## 150 mbar electric field options
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4316da1f-014c-467b-82e8-847c7af42af1" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ae96132e-13ed-4d19-8659-52ec8c3a988d" />
 
 ## Optimiser for different density and field options 
 
