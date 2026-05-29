@@ -67,6 +67,7 @@
   * [Where are the positrons going?](https://github.com/mhanes03/Simulating-low-energy/wiki/Where-are-positrons-going%3F)
   * [Asymmetry](https://github.com/mhanes03/Simulating-low-energy/wiki/Asymmetry)
   * [Asymmetry plots for no gas cell layouts](https://github.com/mhanes03/Simulating-low-energy/wiki/New-asymmetry-plots)
+  * [Final method used to simulate the experiment](https://github.com/mhanes03/Simulating-low-energy/wiki/How-the-experiment-was-simulated)
 
 * Extraction
   * [Extraction](https://github.com/mhanes03/Simulating-low-energy/wiki/Extracting-the-muons)
