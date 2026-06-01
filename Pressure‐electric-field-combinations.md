@@ -204,6 +204,8 @@ Table below shows the voltages for each of the Paschen factors for 100, 125 and 
 
 ## 125 mbar electric field options
 
+* The peak time for electric fields increases as the electric field decreases, this matches the energy distribution that has a larger low energy peak for the lower field values
+* 4.28 kV has the closest energy peak to 200 eV
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/10670b89-bab6-4d02-8626-6b174a90a5b1" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/df6aabc0-af86-489e-b01d-de7d4a97876f" />
