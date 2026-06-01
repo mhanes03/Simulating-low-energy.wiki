@@ -212,9 +212,9 @@ Table below shows the voltages for each of the Paschen factors for 100, 125 and 
 
 ## 150 mbar electric field options
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/765f9b45-4932-4e8d-8b93-75ff7514f7c2" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e77973f3-862c-4b8a-8389-8daff7f21973" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ae96132e-13ed-4d19-8659-52ec8c3a988d" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d682e7cc-3912-4872-949e-910036aea96a" />
 
 
 ### Asymmetry plots 
