@@ -212,6 +212,22 @@ Table below shows the voltages for each of the Paschen factors for 100, 125 and 
 
 ## 150 mbar electric field options
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4316da1f-014c-467b-82e8-847c7af42af1" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/765f9b45-4932-4e8d-8b93-75ff7514f7c2" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ae96132e-13ed-4d19-8659-52ec8c3a988d" />
+
+
+### Asymmetry plots 
+
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/42e1436c-acb7-4a3f-9681-d6859b29fc77" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/44291b0e-a4da-4040-8aff-6e8e9aec0347" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/ec7b8161-4993-4dcd-b659-79f1be9ca36a" />
+
+
+<img width="836" height="571" alt="image" src="https://github.com/user-attachments/assets/746090ce-65da-4052-aea1-57194ab60250" />
+<img width="807" height="569" alt="image" src="https://github.com/user-attachments/assets/a91edd40-026d-4dcd-b92e-17a89bfad99d" />
+<img width="791" height="561" alt="image" src="https://github.com/user-attachments/assets/1429e0e0-7155-403f-a211-41eb11cb5db9" />
+
+
+
+
