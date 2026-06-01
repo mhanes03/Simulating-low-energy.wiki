@@ -13,7 +13,7 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1d4ee7da-6154-4346-afb0-e5844ab71cf9" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3c316e14-021a-4b19-ad52-92ac8b705481" />
 
-### 125 mbar electric field options
+## 125 mbar electric field options
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/10670b89-bab6-4d02-8626-6b174a90a5b1" />
 
