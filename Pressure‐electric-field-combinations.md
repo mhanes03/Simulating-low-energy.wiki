@@ -13,17 +13,6 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1d4ee7da-6154-4346-afb0-e5844ab71cf9" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3c316e14-021a-4b19-ad52-92ac8b705481" />
 
-## 125 mbar electric field options
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/10670b89-bab6-4d02-8626-6b174a90a5b1" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/df6aabc0-af86-489e-b01d-de7d4a97876f" />
-
-## 150 mbar electric field options
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4316da1f-014c-467b-82e8-847c7af42af1" />
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ae96132e-13ed-4d19-8659-52ec8c3a988d" />
 
 ## Optimiser for different density and field options 
 
@@ -213,4 +202,14 @@ Table below shows the voltages for each of the Paschen factors for 100, 125 and 
 
 <img width="957" height="585" alt="image" src="https://github.com/user-attachments/assets/00ae9602-562b-4844-8152-c794647b54fa" />
 
+## 125 mbar electric field options
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/10670b89-bab6-4d02-8626-6b174a90a5b1" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/df6aabc0-af86-489e-b01d-de7d4a97876f" />
+
+## 150 mbar electric field options
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4316da1f-014c-467b-82e8-847c7af42af1" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ae96132e-13ed-4d19-8659-52ec8c3a988d" />
