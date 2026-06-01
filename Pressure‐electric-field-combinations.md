@@ -211,6 +211,6 @@ Table below shows the voltages for each of the Paschen factors for 100, 125 and 
 
 ### More runs 
 
-<img width="1082" height="655" alt="image" src="https://github.com/user-attachments/assets/f6046466-8764-473f-ad12-a32a27e8dc93" />
+<img width="957" height="585" alt="image" src="https://github.com/user-attachments/assets/00ae9602-562b-4844-8152-c794647b54fa" />
 
 
