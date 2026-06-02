@@ -13,6 +13,17 @@
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1d4ee7da-6154-4346-afb0-e5844ab71cf9" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3c316e14-021a-4b19-ad52-92ac8b705481" />
 
+### Asymmetry plots
+
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/4e58ccc8-2f7a-4e9c-9e97-b1ffbf42f203" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/156115d0-8284-408c-87b9-bdba2ab3a5ae" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/0a525dd6-ec40-4ec4-9cd7-cb4e4e8e85db" />
+
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/3927adec-d183-4461-a099-78e14b4008cc" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/adce3f81-0e74-4e9e-953c-d8354aa35ead" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/0c147e0e-b09d-4ff0-a767-fdafbe46c2d3" />
+
+
 
 ## Optimiser for different density and field options 
 
