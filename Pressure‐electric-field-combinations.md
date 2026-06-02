@@ -5,13 +5,13 @@
 * Can see that the 0.1 and 0.09 MV/m have the similar peak time and same for 0.074 and 0.08 MV/m 
 * This relation between the voltages for the energy distribution because 0.1 and 0.09 MV/m have smaller low energy peaks and the higher peak is shifted to a higher energy than 0.074 and 0.08 MV/m 
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7c33968b-ceff-4e29-a16c-96e69264bfc0" />
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e664cf25-e142-40d1-ae3a-771aed2caf08" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cb420165-17fe-484b-9697-1cf09f6bd170" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/64b38039-63ed-415e-bd08-1d5113800bf9" />
 
 ### 100 mbar options in kV
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1d4ee7da-6154-4346-afb0-e5844ab71cf9" />
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3c316e14-021a-4b19-ad52-92ac8b705481" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b2519d78-648d-4751-b545-db8ce7e9fd99" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8a73aa15-829a-48f2-a319-8d518546b464" />
 
 ### Asymmetry plots
 
