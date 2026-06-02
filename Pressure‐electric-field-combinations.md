@@ -222,7 +222,9 @@ Table below shows the voltages for each of the Paschen factors for 100, 125 and 
 
 # From the optimiser 
 
-* The equilibrium values achieved by each pressure look to be similar, increasing closer to a peak value of approximately 150 eV
+* The energy and time distributions shown below are taken for fields of Paschen factors 0.5, 0.6, 0.7 and 0.8 for 100, 125 and 150 mbar
+* The equilibrium values achieved by each pressure look to be similar, increasing closer to a peak value of approximately 150 eV. This will because the pressures are similar and so are the voltage and so will be reaching equilibrium at the same points on the stopping curve.
+* The peak at a lower energy of approximately 0.5 eV decreases in amplitude as the field increases 
 * This corresponds to the time distribution peak decreasing as the field increases
 
 ## 100 mbar electric field options from optimisation 
