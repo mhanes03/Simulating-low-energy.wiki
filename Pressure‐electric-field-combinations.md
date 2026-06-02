@@ -5,6 +5,13 @@
 * Can see that the 0.1 and 0.09 MV/m have the similar peak time and same for 0.074 and 0.08 MV/m 
 * This relation between the voltages for the energy distribution because 0.1 and 0.09 MV/m have smaller low energy peaks and the higher peak is shifted to a higher energy than 0.074 and 0.08 MV/m 
 
+| Voltage (MV/m) | Voltage (kV) | Paschen factor |
+| -------- | -------- | ----- |
+| 0.074  | 2.96 | 0.67 | 
+| 0.08 | 3.20 | 0.72 | 
+| 0.09 | 3.60 | 0.81 | 
+| 0.1 | 4.00 | 0.90 | 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cb420165-17fe-484b-9697-1cf09f6bd170" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/64b38039-63ed-415e-bd08-1d5113800bf9" />
 
