@@ -244,6 +244,11 @@ Table below shows the voltages for each of the Paschen factors for 100, 125 and 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d682e7cc-3912-4872-949e-910036aea96a" />
 
+## Asymmetry plots 
+
+* Plotted 0.5 and 0.6 Paschen factors together with no field in the first set 
+* Second set are 0.7 and 0.8 Paschen factors with no field 
+
 ### Asymmetry plots 100 mbar
 
 <img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/5d52290e-a66f-47d4-87fa-b1afc321cd0c" />
@@ -253,10 +258,6 @@ Table below shows the voltages for each of the Paschen factors for 100, 125 and 
 <img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/770ec9cd-9f44-4633-b74a-64db4e455c88" />
 <img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/dc8277a2-40d8-4f61-be63-db8c12907520" />
 <img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/f76a25c0-d210-4010-be49-b85da0b96ede" />
-
-
-
-
 
 ### Asymmetry plots 125 mbar
 
