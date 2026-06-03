@@ -246,6 +246,18 @@ Table below shows the voltages for each of the Paschen factors for 100, 125 and 
 
 ### Asymmetry plots 100 mbar
 
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/5d52290e-a66f-47d4-87fa-b1afc321cd0c" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/74bf7571-7d25-49e9-920d-9eaf7f3f4402" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/1b77a253-8dcc-48e3-8bfe-dbf9320a783c" />
+
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/770ec9cd-9f44-4633-b74a-64db4e455c88" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/dc8277a2-40d8-4f61-be63-db8c12907520" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/f76a25c0-d210-4010-be49-b85da0b96ede" />
+
+
+
+
+
 ### Asymmetry plots 125 mbar
 
 <img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/34df8c00-7a50-47a4-a53f-8434e6801fb0" />
