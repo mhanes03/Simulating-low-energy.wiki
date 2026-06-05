@@ -280,6 +280,17 @@ Table below shows the voltages for each of the Paschen factors for 100, 125 and 
 <img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/50c69a50-37de-405a-9a3f-5d349d64658f" />
 <img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/b0db041e-7070-4cac-8f70-b1b3b7a814c2" />
 
+### Negative fields 
+
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/a02c861b-0446-4c37-a2d3-6be207c7a866" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/2f621b25-dc03-4217-9fba-653e7f8f9287" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/c3de22f4-fe0a-4307-b57f-b1997f9fd754" />
+
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/db4c21a1-2c65-4072-b330-4547563670f1" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/7e91bf48-bccc-4dd9-9b47-b5b38bcc0e17" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/2d6aa556-302f-4a1f-8672-1ba89ed73bfd" />
+
+
 ### Asymmetry plots 150 mbar 
 
 <img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/42e1436c-acb7-4a3f-9681-d6859b29fc77" />
