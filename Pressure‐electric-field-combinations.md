@@ -313,3 +313,12 @@ Table below shows the voltages for each of the Paschen factors for 100, 125 and 
 <img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/429c900e-5354-459c-addb-cfa44c0b562e" />
 <img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/48779967-723c-4ec7-8b80-23c02dcd049e" />
 
+## Negative fields 
+
+### 100 mbar
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/83776bb9-7784-4f3b-9581-696a2eb1bef0" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/936098eb-56ba-4ed2-83a9-7acf0fb5c08d" />
+
+
+
+
