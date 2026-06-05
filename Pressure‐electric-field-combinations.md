@@ -281,5 +281,15 @@ Table below shows the voltages for each of the Paschen factors for 100, 125 and 
 <img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/1429e0e0-7155-403f-a211-41eb11cb5db9" />
 
 
+### Negative fields 
+
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/a1ed0038-3c03-46aa-9f05-a6207fe72d0f" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/79dfabab-db89-4d03-94dc-aa6ea7754cc6" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/0df7d8d0-c6d5-4286-9253-79932908c651" />
+
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/72dfdfe1-7acc-438c-b815-9c50d3cc453e" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/5187bd12-4367-4500-9767-5142fc192bd4" />
+<img width="250" height="175" alt="image" src="https://github.com/user-attachments/assets/b717c8c2-7495-4da3-915a-e1c78f280d32" />
+
 
 
