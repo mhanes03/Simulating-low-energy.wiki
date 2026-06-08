@@ -197,5 +197,4 @@ profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start*2+$cel
 <img width="1007" height="688" alt="image" src="https://github.com/user-attachments/assets/4de0e57c-85ec-4a79-9155-874e2a8afa13" />
 
 ### Looking after the degrader and in the middle of the cell
-
-<img width="629" height="285" alt="image" src="https://github.com/user-attachments/assets/b7e4638d-9ce0-4d84-b30a-cebbde46f05c" />
+<img width="1058" height="711" alt="image" src="https://github.com/user-attachments/assets/a4438dde-f339-4634-b9d9-94bd3842aadf" />
