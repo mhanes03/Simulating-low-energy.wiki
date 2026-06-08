@@ -205,4 +205,8 @@ profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start*2+$cel
 
 * Except all the muons to stop here but can see below there are some in the middle of the cell and others that lie outside where the degrader is 
 <img width="1460" height="892" alt="image" src="https://github.com/user-attachments/assets/abd11e7d-a1ee-4bc9-8146-b44d65fbab8e" />
+<img width="804" height="758" alt="image" src="https://github.com/user-attachments/assets/abddcc2e-42f3-4a80-80de-95102a9dcac9" />
+
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1a0f14ed-31df-4096-9ba4-68c21781b3b3" />
 
