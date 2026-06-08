@@ -197,14 +197,15 @@ profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start*2+$cel
 <img width="1007" height="688" alt="image" src="https://github.com/user-attachments/assets/4de0e57c-85ec-4a79-9155-874e2a8afa13" />
 
 ### Looking after the degrader and in the middle of the cell
-<img width="1058" height="711" alt="image" src="https://github.com/user-attachments/assets/a4438dde-f339-4634-b9d9-94bd3842aadf" />
-<img width="1064" height="710" alt="image" src="https://github.com/user-attachments/assets/a9b52d96-0d98-405d-8ca9-ebebe8677051" />
-<img width="1083" height="717" alt="image" src="https://github.com/user-attachments/assets/005fa585-0732-42be-91a8-285db6eb0a8a" />
+<img width="1007" height="688" alt="image" src="https://github.com/user-attachments/assets/a4438dde-f339-4634-b9d9-94bd3842aadf" />
+<img width="1007" height="688" alt="image" src="https://github.com/user-attachments/assets/a9b52d96-0d98-405d-8ca9-ebebe8677051" />
+<img width="1007" height="688" alt="image" src="https://github.com/user-attachments/assets/005fa585-0732-42be-91a8-285db6eb0a8a" />
 
 ### Looking at scatter plots at the end electrode
 
 * Except all the muons to stop here but can see below there are some in the middle of the cell and others that lie outside where the degrader is 
-<img width="1460" height="892" alt="image" src="https://github.com/user-attachments/assets/abd11e7d-a1ee-4bc9-8146-b44d65fbab8e" />
+<img width="1007" height="688" alt="image" src="https://github.com/user-attachments/assets/abd11e7d-a1ee-4bc9-8146-b44d65fbab8e" />
+
 <img width="804" height="758" alt="image" src="https://github.com/user-attachments/assets/abddcc2e-42f3-4a80-80de-95102a9dcac9" />
 
 
