@@ -1,7 +1,8 @@
 ## Sampling magnetic fields 
 
-<img width="396" height="288" alt="image" src="https://github.com/user-attachments/assets/de022273-257c-44b4-9f9a-899c5a3a5b93" />
+* Below shows the experimental set up and want to check how important the magnetic field is to forming the low energy swarm 
 
+<img width="396" height="288" alt="image" src="https://github.com/user-attachments/assets/de022273-257c-44b4-9f9a-899c5a3a5b93" />
 
 * In case the magnet cannot get to 5 T will look at the relevance of the size of the magnetic field 
 * Using the bash script below to sample different B fields 
@@ -183,9 +184,11 @@ profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start*2+$cel
 
 ## Comparing the beam spots for each field 
 * To compare the beam spots for each of the fields have produced two plots. One is the 2D histogram of x versus y, and the other is the scatter plot of x versus y
-* Each of the beam spots are taken from the z position z = - 10 mm 
+* Each of the beam spots initially are taken from the z position z = - 10 mm 
 
 ### 2D histograms 
+
+* Due to the large amount of muons used in the simulation (10 million) it was hard to see the muons further out in the beam spot 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8885348d-bb10-48ed-a79f-84f4b49e74c6" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/01d20aa9-118b-4a6d-b741-da8ed7e299e1" />
@@ -194,22 +197,41 @@ profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start*2+$cel
 
 ### Scatter plots 
 
+* As expected the beam spot looks to get smaller as the magnetic field is increased 
+* 2 T looks to have a radius larger than the degrader (30 mm)
+
 <img width="1007" height="688" alt="image" src="https://github.com/user-attachments/assets/4de0e57c-85ec-4a79-9155-874e2a8afa13" />
+
+* Plotted the scatter plots with the distributions for both directions below to see how significant the muons at a radius greater than 30 mm are 
+* From the distributions the majority of muons are in the middle of the beam spot 
 
 <img width="794" height="766" alt="image" src="https://github.com/user-attachments/assets/eac49a71-ee73-4f49-ad4e-66bc437fdf76" />
 
-### Looking after the degrader and in the middle of the cell
+### Looking along the gas cell 
+
+* Wanted to see how the beam spot changed through the cell 
+* Wanted to see check magnetic field values such as 2.5 and 3.5 T
+
 <img width="1007" height="688" alt="image" src="https://github.com/user-attachments/assets/a4438dde-f339-4634-b9d9-94bd3842aadf" />
 <img width="1007" height="688" alt="image" src="https://github.com/user-attachments/assets/a9b52d96-0d98-405d-8ca9-ebebe8677051" />
 <img width="1007" height="688" alt="image" src="https://github.com/user-attachments/assets/005fa585-0732-42be-91a8-285db6eb0a8a" />
 
-### Looking at scatter plots at the end electrode for 2 T
+### Looking at scatter plots at the end electrode 
 
-* Except all the muons to stop here but can see below there are some in the middle of the cell and others that lie outside where the degrader is 
+* Noticed that at the end electrode something strange is happening to the beam spot 
+* Can see the muons that are greater than the radius of the degrader and there seems to be some in the middle of the circle, these are most likely muons with energy less than 1 keV that muCool is wrongly letting through the electrode. 
+ 
 <img width="1007" height="688" alt="image" src="https://github.com/user-attachments/assets/abd11e7d-a1ee-4bc9-8146-b44d65fbab8e" />
+
+
+* Used 2 T because it looked to have the most in the plot to make the beam spot with distributions plot shown below 
+* Looks to be much less muons compared to before the degrader, and suggests there are similar amounts in the three regions
+* Looking at the energy distribution there are two peaks in the distribution, at approximately 1 MeV and a few 100 eV 
 
 <img width="804" height="758" alt="image" src="https://github.com/user-attachments/assets/abddcc2e-42f3-4a80-80de-95102a9dcac9" />
 
+* To check where the energies in the energy distribution were in the beam spot plotted the beam spot and colour coded by the energy of the muons 
+* Can see the higher energy peak are the outer muons and the low energy muons are in the middle of the spot 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1a0f14ed-31df-4096-9ba4-68c21781b3b3" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/59aab26d-d6d4-472d-9a32-fa1f746c2cea" />
