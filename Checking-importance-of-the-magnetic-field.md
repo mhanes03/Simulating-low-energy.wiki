@@ -244,4 +244,5 @@ profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start*2+$cel
 * From the plot below the efficiency looks to be similar for each magnetic field and doesn't change despite the increased radius of the beam spot for the lower magnetic field 
 * There are two peaks at 2.5 and 4 T 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/272467d1-c4f1-4966-8a4c-3d4c41f4f021" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b43ab88e-df97-4f9f-bbb7-584e48ecc723" />
 
