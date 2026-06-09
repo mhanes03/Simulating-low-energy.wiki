@@ -214,6 +214,7 @@ profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start*2+$cel
 
 <img width="1007" height="688" alt="image" src="https://github.com/user-attachments/assets/5a84989e-c025-4804-9ac3-7f69d38c7b85" />
 <img width="1007" height="688" alt="image" src="https://github.com/user-attachments/assets/a4438dde-f339-4634-b9d9-94bd3842aadf" />
+<img width="1007" height="688" alt="image" src="https://github.com/user-attachments/assets/cee15c2e-fef2-419e-ba83-1e4ab876a174" />
 <img width="1007" height="688" alt="image" src="https://github.com/user-attachments/assets/a9b52d96-0d98-405d-8ca9-ebebe8677051" />
 <img width="1007" height="688" alt="image" src="https://github.com/user-attachments/assets/005fa585-0732-42be-91a8-285db6eb0a8a" />
 
