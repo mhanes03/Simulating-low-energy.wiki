@@ -240,5 +240,8 @@ profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start*2+$cel
 
 ## Checking efficiency 
 
+* Looked at the muons less than 500 eV to check the efficiency, by looking at the number with a unique eventID. These values were taken from the z = -10 mm zntuple
+* From the plot below the efficiency looks to be similar for each magnetic field and doesn't change despite the increased radius of the beam spot for the lower magnetic field 
+* There are two peaks at 2.5 and 4 T 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/272467d1-c4f1-4966-8a4c-3d4c41f4f021" />
 
