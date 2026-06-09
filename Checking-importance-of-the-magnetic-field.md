@@ -244,6 +244,7 @@ profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start*2+$cel
 * From the plot below the efficiency looks to be similar for each magnetic field and doesn't change despite the increased radius of the beam spot for the lower magnetic field 
 * There are two peaks at 2.5 and 4 T 
 * Next plot shows the percentage of muons that are above 1 keV at z = 0 mm, this is to try and see how many muons are left because they lie outside the electrode and so do not get stopped by the electrode. Chose 1 keV because muCool allows the muons below 1 keV to carry on. 
+* The percentage below 1 keV is very low suggests that the majority have the desired beam spot size
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/272467d1-c4f1-4966-8a4c-3d4c41f4f021" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b43ab88e-df97-4f9f-bbb7-584e48ecc723" />
