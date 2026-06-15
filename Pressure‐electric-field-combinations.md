@@ -321,6 +321,8 @@ Table below shows the voltages for each of the Paschen factors for 100, 125 and 
 * To pick the desired combinations of pressure and electric fields will plot the absolute difference between the asymmetry value for no electric with the asymmetry value for certain electric field option
 * Will do this for each 500 ns bin and each voltage 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/564b443a-a3e5-458a-9031-1d140adf57f3" />
+
 ### 100 mbar 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/73885989-ffa5-4b48-b57a-d0eeb19a222f" />
