@@ -68,6 +68,7 @@
   * [Asymmetry](https://github.com/mhanes03/Simulating-low-energy/wiki/Asymmetry)
   * [Asymmetry plots for no gas cell layouts](https://github.com/mhanes03/Simulating-low-energy/wiki/New-asymmetry-plots)
   * [Final method used to simulate the experiment](https://github.com/mhanes03/Simulating-low-energy/wiki/How-the-experiment-was-simulated)
+  * [Checking system without muons](https://github.com/mhanes03/Simulating-low-energy/wiki/Testing-experiment-without-muons)
 
 * Extraction
   * [Extraction](https://github.com/mhanes03/Simulating-low-energy/wiki/Extracting-the-muons)
