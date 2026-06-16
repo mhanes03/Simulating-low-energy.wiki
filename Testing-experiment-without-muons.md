@@ -4,13 +4,16 @@
 * Each pressure had breakdown at a much lower than expected value, the breakdown was found for atmosphere and did not experience breakdown at the max we could apply which was 5 kV. 
 
 
-| Pressure (mbar) | Breakdown voltage measured (kV) | Predicted breakdown voltage |
+| Pressure (mbar) | Breakdown voltage measured (kV) | Predicted breakdown voltage (kV) |
 | -------- | -------- | ----- |
-|100 | 2.96 | 0.67 | 
-| 150 | 3.20 | 0.72 | 
-| 200 | 3.60 | 0.81 | 
-|250 | 4.00 | 0.90 | 
-|250 | 4.00 | 0.90 | 
+|100 | 0.26 |4.44| 
+| 150 | 0.70 | 6.18 | 
+| 200 | 0.76 | 7.84 | 
+|250 | 0.84 |9.44 | 
+|300 | 0.93 | 11.0 | 
+|400| 1.07 | 35.1 | 
+|600 | 1.30 | 49.5 | 
+|1000 | 1.93 | 76.9 | 
 
 * Plot below shows the breakdown voltage for each pressure, where the distance between the electrodes has been changed because we suspect the effective distance is lower than the expected 4 cm. 
 * For the error bars did half the resolution of the pressure gauge and power supply 
@@ -19,3 +22,6 @@
 
 <img width="800" height="763" alt="image" src="https://github.com/user-attachments/assets/a518d9ce-840c-4f52-8327-3ef3e449da8f" />
 
+## Using accuracy in the power supply manual 
+
+<img width="800" height="763" alt="image" src="https://github.com/user-attachments/assets/1687934d-70a6-45dd-9174-89ca1be82f64" />
