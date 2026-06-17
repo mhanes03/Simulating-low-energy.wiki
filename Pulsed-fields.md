@@ -117,11 +117,19 @@ This is shown at z = 0 mm below
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a0d97af3-b555-43cc-ad85-dceec32a597d" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e231c777-033a-4876-8dbf-240882ea7b99" />
 
+## Beam file 
+
+* The energy distribution shown below was for a surface energy muon beam with 2 % put through 1 mm mylar, using TRIM file put into TRIM 
+* The maximum field the pulse slicer has is -40 to 40 kV in 10 ns 
+* 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ea3c734e-f453-48a2-a1bc-b1d9ba4ffe09" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c43a49ae-9461-4403-b042-d53f5df08c0c" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/eab358ff-0e93-4277-9a6b-7b94dc59b8f3" />
+
 
 ## Pulse slicer parameters 
 
 * Want to have it so the electric field flat tops for 1000 ns for the positive field and then see how changing the flat top of the negative field changes the efficiency
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ea3c734e-f453-48a2-a1bc-b1d9ba4ffe09" />
 
 
