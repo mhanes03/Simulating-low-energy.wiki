@@ -112,7 +112,8 @@ This is shown at z = 0 mm below
 
 ### 1000 ns flat top with 10 ns ramp up 
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1f8fa612-355e-49b3-9b25-c4e40c43fcef" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a0d97af3-b555-43cc-ad85-dceec32a597d" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e231c777-033a-4876-8dbf-240882ea7b99" />
 
 
 ## Pulse slicer parameters 
