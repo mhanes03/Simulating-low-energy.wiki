@@ -113,3 +113,6 @@ This is shown at z = 0 mm below
 
 * Want to have it so the electric field flat tops for 1000 ns for the positive field and then see how changing the flat top of the negative field changes the efficiency
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ea3c734e-f453-48a2-a1bc-b1d9ba4ffe09" />
+
+
