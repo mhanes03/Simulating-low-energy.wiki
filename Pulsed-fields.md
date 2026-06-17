@@ -1,6 +1,6 @@
 # Pulsed E-fields 
 
-Below shows the modified Paschen curve for pulsed fields taken from [12]. From this the highest voltage shown is 40 kV for 900 Torr cm 
+Below shows the modified Paschen curve for pulsed fields taken from [12]. From this the highest voltage shown is 40 kV for 900 Torr cm, so for a few microseconds a voltage of 20 kV seems appropriate. 
 
 <img width="500" height="412" alt="image" src="https://github.com/user-attachments/assets/d3a4451c-e0bc-438d-9c35-9bd2cddbea0f" />
 
@@ -107,6 +107,12 @@ param zoff2=0.0 # mm
 This is shown at z = 0 mm below 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2bd79ec0-ab48-4197-a722-4b0e6fea9667" />
+
+## Changing how the fields switch 
+
+### 1000 ns flat top with 10 ns ramp up 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1f8fa612-355e-49b3-9b25-c4e40c43fcef" />
 
 
 ## Pulse slicer parameters 
