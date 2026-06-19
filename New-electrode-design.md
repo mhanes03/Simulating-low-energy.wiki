@@ -19,3 +19,11 @@ To calculate new titanium thickness took the areal density of the mylar and alum
    2.50 MeV   2.255E-02  8.865E-06  434.57 um    21.75 um    31.02 um 
 
 ```
+
+## How much titanium?
+
+<img width="640" height="480" alt="energy_distr" src="https://github.com/user-attachments/assets/62d2bd41-6e1c-4146-8236-f796e8a57937" />
+
+<img width="640" height="480" alt="energy_distr" src="https://github.com/user-attachments/assets/c2c8aca8-085e-4339-9e00-d8a64e6b7531" />
+
+<img width="640" height="480" alt="energy_distr" src="https://github.com/user-attachments/assets/393c883f-0015-4604-8f5e-e514e87d7a97" />
