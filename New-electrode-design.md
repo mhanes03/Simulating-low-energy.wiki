@@ -21,9 +21,5 @@ To calculate new titanium thickness took the areal density of the mylar and alum
 ```
 
 ## How much titanium?
+<img width="640" height="480" alt="energy_distr" src="https://github.com/user-attachments/assets/044e08c6-24a1-493b-b687-d658f0bd9b21" />
 
-<img width="373" height="263" alt="energy_distr" src="https://github.com/user-attachments/assets/62d2bd41-6e1c-4146-8236-f796e8a57937" />
-
-<img width="373" height="263" alt="energy_distr" src="https://github.com/user-attachments/assets/c2c8aca8-085e-4339-9e00-d8a64e6b7531" />
-
-<img width="373" height="263" alt="energy_distr" src="https://github.com/user-attachments/assets/393c883f-0015-4604-8f5e-e514e87d7a97" />
