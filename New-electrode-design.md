@@ -51,6 +51,8 @@ To calculate new titanium thickness took the areal density of the mylar and alum
    2.50 MeV   2.255E-02  8.865E-06  434.57 um    21.75 um    31.02 um 
 
 ```
+
+* Think need at least 300 microns because want as many as can get below 50 keV 
 <img width="373" height="263" alt="energy_distr_comp_mylar" src="https://github.com/user-attachments/assets/63fbd149-aaf3-4789-8ba0-c5b34106e909" />
 
 
