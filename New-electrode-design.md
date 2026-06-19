@@ -19,9 +19,9 @@ To calculate new titanium thickness took the areal density of the mylar and alum
 
 * Below shows the energy distributions for these three thicknesses 
 * Think that between 300 and 350 microns are best, they have lower mean energies ~ 2.1 and 1.7 MeV 
+* Think getting 300 microns will be easier to buy than 350 microns so will continue using 300 microns 
 
 <img width="373" height="263" alt="energy_distr" src="https://github.com/user-attachments/assets/044e08c6-24a1-493b-b687-d658f0bd9b21" />
-
 
 
 ## Old layout energy distribution 
@@ -32,8 +32,6 @@ To calculate new titanium thickness took the areal density of the mylar and alum
 
 * Will fix to 300 microns of titanium at first and see if this gives a good result 
 * Below shows the range of muons in mylar between 1 and 2.5 MeV, if choosing 300 microns then want to pick thickness values between the range of 2 and 2.5 MeV at first
-
-
 
 ```
         Ion        dE/dx      dE/dx     Projected  Longitudinal   Lateral
@@ -53,6 +51,7 @@ To calculate new titanium thickness took the areal density of the mylar and alum
    2.50 MeV   2.255E-02  8.865E-06  434.57 um    21.75 um    31.02 um 
 
 ```
+<img width="373" height="263" alt="energy_distr_comp_mylar" src="https://github.com/user-attachments/assets/63fbd149-aaf3-4789-8ba0-c5b34106e909" />
 
 
 
