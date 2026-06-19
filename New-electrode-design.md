@@ -1,6 +1,40 @@
 ## New electrode design
 
-To calculate new titanium thickness took the areal density of the mylar and aluminium and matched the thickness of titanium that gives the same to see what the energy distribution would be after. From the values it came out to 300 microns of titanium 
+To calculate new titanium thickness took the areal density of the mylar and aluminium and matched the thickness of titanium that gives the same to see what the energy distribution would be after. From the values it came out to 300 microns of titanium. 
+
+## How much titanium?
+
+* Below shows the range of muons in titanium for the surface energy muons, can see that would need over 400 microns to stop all the muons in the surface beam 
+* Therefore sampled 250, 300 and 350 microns of titanium, as 300 microns matches the area density of the previous set up 
+
+```
+        Ion        dE/dx      dE/dx     Projected  Longitudinal   Lateral
+       Energy      Elec.      Nuclear     Range     Straggling   Straggling
+  --------------  ---------- ---------- ----------  ----------  ----------
+   3.75 MeV   1.177E-02  3.806E-06  384.29 um    27.87 um    51.54 um  
+   4.00 MeV   1.120E-02  3.599E-06  430.70 um    30.90 um    57.59 um  
+   4.30 MeV   1.061E-02  3.379E-06  489.37 um    34.81 um    65.21 um  
+-----------------------------------------------------------------------------
+```
+
+* Below shows the energy distributions for these three thicknesses 
+* Think that between 300 and 350 microns are best, they have lower mean energies ~ 2.1 and 1.7 MeV 
+
+<img width="373" height="263" alt="energy_distr" src="https://github.com/user-attachments/assets/044e08c6-24a1-493b-b687-d658f0bd9b21" />
+
+
+
+## Old layout energy distribution 
+
+<img width="373" height="263" alt="energy_distr" src="https://github.com/user-attachments/assets/5a8f4cfa-dc96-4059-affc-88d878080a21" />
+
+## Mylar then titanium 
+
+* Will fix to 300 microns of titanium at first and see if this gives a good result 
+* Below shows the range of muons in mylar between 1 and 2.5 MeV, if choosing 300 microns then want to pick thickness values between the range of 2 and 2.5 MeV at first
+
+
+
 ```
         Ion        dE/dx      dE/dx     Projected  Longitudinal   Lateral
        Energy      Elec.      Nuclear     Range     Straggling   Straggling
@@ -20,29 +54,5 @@ To calculate new titanium thickness took the areal density of the mylar and alum
 
 ```
 
-## How much titanium?
-
-* Can see from just using titanium the energy distribution does not lower enough, suggest we need some mylar as well as titanium 
-* Wanted to look at the range of the surface muons in titanium and that is seen below 
-
-<img width="373" height="263" alt="energy_distr" src="https://github.com/user-attachments/assets/044e08c6-24a1-493b-b687-d658f0bd9b21" />
-
-```
-        Ion        dE/dx      dE/dx     Projected  Longitudinal   Lateral
-       Energy      Elec.      Nuclear     Range     Straggling   Straggling
-  --------------  ---------- ---------- ----------  ----------  ----------
-   3.75 MeV   1.177E-02  3.806E-06  384.29 um    27.87 um    51.54 um  
-   4.00 MeV   1.120E-02  3.599E-06  430.70 um    30.90 um    57.59 um  
-   4.30 MeV   1.061E-02  3.379E-06  489.37 um    34.81 um    65.21 um  
------------------------------------------------------------------------------
-```
-
-## Old layout energy distribution 
-
-<img width="373" height="263" alt="energy_distr" src="https://github.com/user-attachments/assets/5a8f4cfa-dc96-4059-affc-88d878080a21" />
-
-## Mylar then titanium 
-
-* Will fix to 300 microns of titanium at first and see if this gives a good result 
 
 
