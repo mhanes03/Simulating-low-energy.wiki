@@ -20,6 +20,8 @@ Want to try and simulate a conical magnetic field, so will try to make a conical
 
 Found this forum answer about exporting the field maps : https://www.particleincell.com/2012/femm-export/ 
 
+Think it makes sense to take the script shown in the link above and modify it so it directly makes the output file in the format for G4Beamline 
+
 ## G4Beamline field map format 
 
 <img width="450" height="505" alt="image" src="https://github.com/user-attachments/assets/2500a2f5-fba9-4443-b2d3-e66acacb4680" />
