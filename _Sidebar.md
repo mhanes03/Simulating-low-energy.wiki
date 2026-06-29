@@ -87,7 +87,11 @@
   * [Field tests](https://github.com/mhanes03/Simulating-low-energy/wiki/Field-tests)
   * [Matching stopping power and E fields](https://github.com/mhanes03/Simulating-low-energy/wiki/Matching-stopping-powers-and-electric-fields)
   * [Summaries](https://github.com/mhanes03/Simulating-low-energy/wiki/Different-stopping-powers-and-electric-field-positions)
- 
+
+
+* Different magnetic fieldmap 
+  * [Femm](https://github.com/mhanes03/Simulating-low-energy/wiki/FEMM)
+
 * [References](https://github.com/mhanes03/Simulating-low-energy/wiki/References)
 
 
