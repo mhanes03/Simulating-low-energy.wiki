@@ -15,3 +15,8 @@ Want to try and simulate a conical magnetic field, so will try to make a conical
 <img width="442" height="867" alt="image" src="https://github.com/user-attachments/assets/6fd2ab42-d7bb-494a-a674-6102914d5ad9" />
 
 <img width="287" height="452" alt="image" src="https://github.com/user-attachments/assets/a4b37f0a-a46c-4906-b206-5bdbfc606c2f" />
+
+## Outputting the field map 
+
+Found this forum answer about exporting the field maps : https://www.particleincell.com/2012/femm-export/ 
+
