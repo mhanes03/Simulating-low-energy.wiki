@@ -51,7 +51,7 @@ end
 closefile(handle)
 ```
 
-After modifying the script above got the script shown below, still want to add the dr and dz values using variables instead of hard coded the same with the current. The script below produced the output shown below 
+After modifying the script above got the script shown below, still want to add the dr and dz values using variables instead of hard coded the same with the current. The script below produced the output shown below. The extendZ flip=Br line mirrors the solenoid so that the whole field can be plotted in the fieldmap. nR is the number of lines in each block and nZ is the number of blocks. 
 
 ```
 --bf_output.lua--
@@ -88,6 +88,8 @@ closefile(handle)
 ```
 
 <img width="657" height="347" alt="image" src="https://github.com/user-attachments/assets/3529aa9d-7724-417f-8311-194b7bac06c6" />
+<img width="312" height="435" alt="image" src="https://github.com/user-attachments/assets/4e6d6b4b-9d3a-49bf-af53-e1378e3bc6bf" />
+
 
 ## G4Beamline field map format 
 
