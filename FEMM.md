@@ -55,23 +55,23 @@ After modifying the script above got the script shown below, still want to add t
 
 ```
 --bf_output.lua--
-r1=10
-r2=40
+r1=0
+r2=30
 dr=10
  
-z1=-50
-z2=50
+z1=100
+z2=200
 dz=10
  
 ni = (r2-r1)/dr+2
 nj = (z2-z1)/dz+2
  
-handle=openfile("B_g4format.dat","w")
+handle=openfile("B_g4format_2.dat","w")
 
 write(handle,"# Fieldmap from Femm\n")
 write(handle,"param current=5.0\n")
-write(handle,"cylinder Z0=0 nR=4 dR=10 nZ=10 dZ=10\n")
-write(handle,"extend flip=Br\n")
+write(handle,"cylinder Z0=100 nR=5 dR=10 nZ=12 dZ=10\n")
+write(handle,"extendZ flip=Br\n")
 write(handle,"data\n")
  
 for j=0,nj-1,1 do
@@ -79,7 +79,7 @@ for j=0,nj-1,1 do
   r=r1+i*dr
   z=z1+j*dz
   A,B1,B2=mo_getpointvalues(r,z)
-  write(handle,r," ",z," ",B1," ",B2,"\n")
+  write(handle,r,",",z,",",B1,",",B2,"\n")
  end
 end
  
@@ -87,8 +87,7 @@ closefile(handle)
 
 ```
 
-<img width="571" height="444" alt="image" src="https://github.com/user-attachments/assets/3533d42e-3c91-4cc9-a52b-fb07aa7613cf" />
-
+<img width="657" height="347" alt="image" src="https://github.com/user-attachments/assets/3529aa9d-7724-417f-8311-194b7bac06c6" />
 
 ## G4Beamline field map format 
 
