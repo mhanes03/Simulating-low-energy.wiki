@@ -24,4 +24,7 @@ To carry out the simulations and optimisations different tools were developed
 * [Using awk](https://github.com/mhanes03/Simulating-low-energy/wiki/Awk-MVP)
 * [Python optimiser](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising)
 * [SRIM/TRIM to G4 and back again](https://github.com/mhanes03/Simulating-low-energy/wiki/Making-TRIM.dat-file-and-converting-a-TRANSMIT-file-to-a-BLTrack-file)
+* [Gnuplot]()
+* [Python plotting]()
+* [Different input files]()
 
