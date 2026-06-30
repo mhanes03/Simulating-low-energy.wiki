@@ -1,33 +1,31 @@
 # Bash scripts 
 
+Below are the three ways used to loop over different variables to carry out parameter searches, the first uses a do loop over a range of values, and the second loops over values in a list. The list is advantageous when the step is not constant between parameters. The last script is to loop over two values at the same to do different combinations of values for the simulations. 
+
 ## Sampling with a loop
-
-<details>
-
-<summary>example_loop.sh</summary>
 
 ```bash
 # !/bin/sh
 
-for thickness in $(seq 0.01 0.01 1)
+for var in $(seq 0.01 0.01 1)
 do 
     # makes directory for thickness
-    mkdir $thickness
+    mkdir $var
 
     # coping the input file into the directory corresponds to thickness being run
-    cp input.g4bl ./$thickness
+    cp input.g4bl ./$var
 
     # moves into the directory for thickness being sampled
-    cd $thickness
+    cd $var
 
     # prints the current working directory
     pwd 
 
     # runs simulation in the correct thickness directory
-    apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 input.g4bl  degrader_thickness=$thickness > g4_out
+    apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 input.g4bl  degrader_thickness=$var > g4_out
 
     # prints which thickness the simulation is being run with 
-    echo "Running simulation for thickness = "$thickness 'mm'
+    echo "Running simulation for variable = "$var
 
     # move to previous directory
     cd ..
@@ -36,11 +34,6 @@ done
 
 ```
 
-
-</details>
-
-
- 
 
 ## Sampling from a list 
 
