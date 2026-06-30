@@ -22,6 +22,10 @@ from matplotlib import colormaps
 
 ## 2D histogram energy versus time
 
+Below creates the plot shown below, which is the 2D histogram of the energy and time of the muons in the gas cell
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/a46a528b-5021-4734-a2ce-13843199f40b" />
+
 ```python
 
 def twod_histogram(time, energy, no_of_bins, title, save_as):
@@ -51,6 +55,7 @@ def twod_histogram(time, energy, no_of_bins, title, save_as):
 ```
 
 ## Energy distribution 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6cdca669-66bf-46e4-974b-0e5177eb65ba" />
 
 ```python
 def energy_distr(energy, no_of_bins, title, save_as):
@@ -78,6 +83,7 @@ def energy_distr(energy, no_of_bins, title, save_as):
     
 ```
 ### Comparison plots 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6a3292c2-dca1-4651-914a-194bed016736" />
 
 
 ```python
@@ -120,6 +126,7 @@ def energy_distr_step_comp(energy_one, energy_two, no_of_bins, title, save_as, t
 ```
 ## Time distribution 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2a27a116-29a1-4a3c-9d16-581c3ced2203" />
 
 ```python
 
@@ -146,6 +153,7 @@ def time_distr(time, no_of_bins, title, save_as):
 
 ```
 ### Comparison plots 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/da80c728-7376-4140-b7b7-40083c1b7735" />
 
 ```python
 
