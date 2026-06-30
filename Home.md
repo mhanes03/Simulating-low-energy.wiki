@@ -15,3 +15,12 @@ To get the muons accepted by the frictional cooling three methods have been simu
 To simulate the low energy interactions of the positive muons in helium gas G4Beamline was used with a low energy physics list called muCool. This was used to develop the muCool device. The physics processes used in this list are shown below with their energy cuts. 
 
 <img width="613" height="447" alt="image" src="https://github.com/user-attachments/assets/be32c063-79f7-40db-95c8-ccbee1693af4" />
+
+## Main tools 
+
+To carry out the simulations and optimisations different tools were developed 
+
+[Bash scripts](https://github.com/mhanes03/Simulating-low-energy/wiki/Tools-%E2%80%90-bash)
+[Python optimiser](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising)
+[SRIM to G4 and back again](https://github.com/mhanes03/Simulating-low-energy/wiki/Making-TRIM.dat-file-and-converting-a-TRANSMIT-file-to-a-BLTrack-file)
+
