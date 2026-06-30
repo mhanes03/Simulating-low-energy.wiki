@@ -21,7 +21,7 @@ To simulate the low energy interactions of the positive muons in helium gas G4Be
 To carry out the simulations and optimisations different tools were developed 
 
 * [Bash scripts for looping over values](https://github.com/mhanes03/Simulating-low-energy/wiki/Tools-%E2%80%90-bash)
-* [Using awk]()
+* [Using awk](https://github.com/mhanes03/Simulating-low-energy/wiki/Awk-MVP)
 * [Python optimiser](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising)
 * [SRIM to G4 and back again](https://github.com/mhanes03/Simulating-low-energy/wiki/Making-TRIM.dat-file-and-converting-a-TRANSMIT-file-to-a-BLTrack-file)
 
