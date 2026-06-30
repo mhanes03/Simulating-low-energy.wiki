@@ -22,6 +22,71 @@ Found this forum answer about exporting the field maps : https://www.particleinc
 
 Think it makes sense to take the script shown in the link above and modify it so it directly makes the output file in the format for G4Beamline 
 
+```
+--bf_output.lua--
+x1=10
+x2=40
+dx=0.001
+ 
+y1=-50
+y2=50
+dy=0.001
+ 
+ni = (x2-x1)/dx+2
+nj = (y2-y1)/dy+2
+ 
+handle=openfile("B.dat","w")
+write(handle,"VARIABLES = x y B Bx Byn")
+write(handle,format("ZONE I=%d J=%dn",ni,nj))
+ 
+for j=0,nj-1,1 do
+  for i=0,ni-1,1 do
+  x=x1+i*dx
+  y=y1+j*dy
+  A,B1,B2=mo_getpointvalues(x,y)
+  write(handle,x," ",y," ",sqrt(B1*B1+B2*B2)," ",B1," ",B2,"n")
+ end
+end
+ 
+closefile(handle)
+```
+
+After modifying the script above got the script shown below : 
+
+```
+--bf_output.lua--
+r1=10
+r2=40
+dr=10
+ 
+z1=-50
+z2=50
+dz=10
+ 
+ni = (r2-r1)/dr+2
+nj = (z2-z1)/dz+2
+ 
+handle=openfile("B_g4format.dat","w")
+
+write(handle,"# Fieldmap from Femm\n")
+write(handle,"param current=5.0\n")
+write(handle,"cylinder Z0=0 nR=4 dR=10 nZ=10 dZ=10\n")
+write(handle,"extend flip=Br\n")
+write(handle,"data\n")
+ 
+for j=0,nj-1,1 do
+  for i=0,ni-1,1 do
+  r=r1+i*dr
+  z=z1+j*dz
+  A,B1,B2=mo_getpointvalues(r,z)
+  write(handle,r," ",z," ",B1," ",B2,"\n")
+ end
+end
+ 
+closefile(handle)
+
+```
+
 ## G4Beamline field map format 
 
 <img width="450" height="505" alt="image" src="https://github.com/user-attachments/assets/2500a2f5-fba9-4443-b2d3-e66acacb4680" />
