@@ -51,7 +51,7 @@ end
 closefile(handle)
 ```
 
-After modifying the script above got the script shown below, still want to add the dr and dz values using variables instead of hard coded the same with the current. 
+After modifying the script above got the script shown below, still want to add the dr and dz values using variables instead of hard coded the same with the current. The script below produced the output shown below 
 
 ```
 --bf_output.lua--
@@ -86,6 +86,9 @@ end
 closefile(handle)
 
 ```
+
+<img width="571" height="444" alt="image" src="https://github.com/user-attachments/assets/3533d42e-3c91-4cc9-a52b-fb07aa7613cf" />
+
 
 ## G4Beamline field map format 
 
