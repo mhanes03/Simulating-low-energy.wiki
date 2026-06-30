@@ -5,11 +5,6 @@
 
 To create a TRIM.dat file of a beam of muons with 2 % energy spread used the python script shown below, haven't set any distribution in the x and y values but can be added the same way that the energy distribution was added, though this energy distribution was only in one direction (x) as this is the depth axis in TRIM. To do this in the TRIM.dat file would need to use a distribution of incoming angles. 
 
-<details>
-
-<summary>make_trim_file.py</summary>
-
-
 ```python
 import numpy as np 
 
@@ -44,9 +39,6 @@ for event_name in range(1, samples, 1):
 f.close()
 
 ```
-
-
-</details>
 
 ## Converting to BLTrack file 
 
