@@ -136,3 +136,41 @@ def time_distr(time, no_of_bins, title, save_as):
 
 ```
 ### Comparison plots 
+
+```python
+
+def time_distr_step_comp(time_one, time_two, no_of_bins, title, save_as, title_one, title_two):
+    vmin = np.log10((time_one).min())
+    vmax = np.log10((time_one).max())
+    bins = np.logspace(vmin, vmax, no_of_bins)
+
+    fig = plt.figure()
+    ax = fig.add_subplot(111)
+
+    ax.hist(time_one,
+                     bins=bins,
+                     histtype='step',
+                     alpha=1, color='green', label=title_one, linewidth=2, linestyle='dashed')
+
+    vmin = np.log10((time_two).min())
+    vmax = np.log10((time_two).max())
+    bins = np.logspace(vmin, vmax, no_of_bins)
+
+    ax.hist(time_two,
+                     bins=bins,
+                     histtype='step',
+                     alpha=1, color='blue', label=title_two, linewidth=3, linestyle='dotted')
+    
+    
+    ax.set_title(title)
+    ax.set_xlabel("Time (ns)", fontsize=14)
+    ax.set_ylabel("Counts", fontsize=14)
+    ax.set_xscale("log")
+
+    plt.xticks(fontsize=14)
+    plt.yticks(fontsize=14)
+    plt.legend(fontsize=14)
+    plt.savefig(save_as)
+    plt.show()
+
+```
