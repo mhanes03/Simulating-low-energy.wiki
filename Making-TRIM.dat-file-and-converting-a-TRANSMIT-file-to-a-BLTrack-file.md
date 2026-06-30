@@ -61,6 +61,23 @@ awk '{OFS=" " ; $1=""; gsub(/[[:space:]]+/, " "); print $0}' TRANSMIT.txt > new_
 
 <details>
 
+
+<summary>convert_beam_file.sh</summary>
+
+
+```bash
+
+awk '{OFS=" " ; $1=""; gsub(/[[:space:]]+/, " "); print $0}' TRANSMIT.txt > new_TRANSMIT.txt
+
+python3 ~/python/convert_to_BLTtrack.py
+
+```
+
+
+</details>
+
+<details>
+
 <summary>convert_to_BLTtrack.py</summary>
 
 
@@ -115,19 +132,3 @@ f.close()
 
 </details>
 
-<details>
-
-
-<summary>convert_beam_file.sh</summary>
-
-
-```bash
-
-awk '{OFS=" " ; $1=""; gsub(/[[:space:]]+/, " "); print $0}' TRANSMIT.txt > new_TRANSMIT.txt
-
-python3 ~/python/convert_to_BLTtrack.py
-
-```
-
-
-</details>
