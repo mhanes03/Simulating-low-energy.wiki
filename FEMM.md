@@ -20,7 +20,7 @@ Want to try and simulate a conical magnetic field, so will try to make a conical
 
 Found this forum answer about exporting the field maps : https://www.particleincell.com/2012/femm-export/ 
 
-Think it makes sense to take the script shown in the link above and modify it so it directly makes the output file in the format for G4Beamline 
+Think it makes sense to take the script shown in the link above and modify it so it directly makes the output file in the format for G4Beamline. To load this script into the programme you need to got to file on the answer and then open lua script. 
 
 ```
 --bf_output.lua--
@@ -51,7 +51,7 @@ end
 closefile(handle)
 ```
 
-After modifying the script above got the script shown below : 
+After modifying the script above got the script shown below, still want to add the dr and dz values using variables instead of hard coded the same with the current. 
 
 ```
 --bf_output.lua--
