@@ -9,6 +9,9 @@
   * [Calculating Breakdown](https://github.com/mhanes03/Simulating-low-energy/wiki/Calculating-Paschen-breakdown-voltage)
   * [Pulsed fields breakdown](https://github.com/mhanes03/Simulating-low-energy/wiki/Pulsed-fields-breakdown)
 
+* Pulsed fields 
+  * [Pulse slicer parameters](https://github.com/mhanes03/Simulating-low-energy/wiki/Pulse-slicer-parameters)
+
 * Frictional cooling section
   * [Reaching equilibrium energy](https://github.com/mhanes03/Simulating-low-energy/wiki/Runs-to-reach-equilibrium-energy)
   * [Broadening gauss](https://github.com/mhanes03/Simulating-low-energy/wiki/Broadening-the-gaussian-beam)
