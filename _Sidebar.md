@@ -11,6 +11,9 @@
 
 * Pulsed fields 
   * [Pulse slicer parameters](https://github.com/mhanes03/Simulating-low-energy/wiki/Pulse-slicer-parameters)
+  * [Running cooling.g4bl](https://github.com/mhanes03/Simulating-low-energy/wiki/Running-cooling.g4bl)
+  * [Pre-moderation in SRIM](https://github.com/mhanes03/Simulating-low-energy/wiki/Simulating-the-sandwich-in-SRIM)
+  * [Pulsed fields](https://github.com/mhanes03/Simulating-low-energy/wiki/Pulsed-fields)
 
 * Frictional cooling section
   * [Reaching equilibrium energy](https://github.com/mhanes03/Simulating-low-energy/wiki/Runs-to-reach-equilibrium-energy)
@@ -51,11 +54,6 @@
   * [New pre-moderation](https://github.com/mhanes03/Simulating-low-energy/wiki/No-E%E2%80%90field-in-pre%E2%80%90moderation)
   * [No helium](https://github.com/mhanes03/Simulating-low-energy/wiki/Using-just-series-of-degraders)
   * [Sampling between 75 and 450 mbar](https://github.com/mhanes03/Simulating-low-energy/wiki/Sampling-helium-pressures-between-75-mbar-to-450-mbar)
-
-* Pulsed scheme
-  * [Running cooling.g4bl](https://github.com/mhanes03/Simulating-low-energy/wiki/Running-cooling.g4bl)
-  * [Pre-moderation in SRIM](https://github.com/mhanes03/Simulating-low-energy/wiki/Simulating-the-sandwich-in-SRIM)
-  * [Pulsed fields](https://github.com/mhanes03/Simulating-low-energy/wiki/Pulsed-fields)
 
 * Experiment
   * [Changing mylar and aluminium thicknesses](https://github.com/mhanes03/Simulating-low-energy/wiki/Changing-mylar-and-aluminium-thickness)
