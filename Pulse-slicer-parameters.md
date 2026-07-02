@@ -3,3 +3,36 @@
 +40kV to -40kV within 10ns
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3b9d6b06-0bfe-45f3-a60b-18d1b81f0c7a" />
+
+## Working out how to change timings of the fields 
+
+Made an input file with just the beam file and electric field to check can change the electric fields easily, so that change the right parameter for the optimiser. 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/de416125-994b-4a58-b001-a23136774c09" />
+
+```
+physics muCool disable=Decay # Muon decays are switched off
+
+param epsMax=0.001
+
+param -unset cell_length=1000 cell_radius=40
+param -unset ez=0.04
+
+param -unset ramp_up=10
+param -unset neg_flatop=1000
+
+param beam_filename=beam.txt
+
+beam ascii filename=$beam_filename beamZ=-10
+
+fieldexpr negative_field length=$cell_length radius=$cell_radius Ez=-$ez time=t/$ramp_up tmin=0 tmax=$ramp_up timeOffset=0
+
+fieldexpr pos_field length=$cell_length radius=$cell_radius Ez=$ez time=t/$ramp_up tmin=0 tmax=2*$ramp_up timeOffset=$neg_flatop
+
+place negative_field z=$cell_length/2
+place pos_field z=$cell_length/2
+
+fieldntuple field file=field t=0.0,2000.0,5.0 z=0,1000,10 format=ascii
+
+```
+
