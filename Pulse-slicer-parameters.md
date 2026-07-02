@@ -1,6 +1,6 @@
 # Pulse slicer parameters 
 
-+40kV to -40kV within 10ns
+The pulse slicer main parameters were +40kV to -40kV within 10ns, so want to optimise by varying the timings of the fields, and then also timings with the pressure of helium used. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3b9d6b06-0bfe-45f3-a60b-18d1b81f0c7a" />
 
