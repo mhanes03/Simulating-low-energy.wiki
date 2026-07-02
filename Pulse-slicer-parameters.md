@@ -6,7 +6,7 @@ The pulse slicer main parameters were +40kV to -40kV within 10ns, so want to opt
 
 ## Working out how to change timings of the fields 
 
-Made an input file with just the beam file and electric field to check can change the electric fields easily, so that change the right parameter for the optimiser. 
+Made an input file with just the beam file and electric field to check can change the electric fields easily, so that change the right parameter for the optimiser. Using the input file shown in the snippet below it produced the field versus time plot, the flat top of the fields was controlled by the offset of the positive field. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/de416125-994b-4a58-b001-a23136774c09" />
 
