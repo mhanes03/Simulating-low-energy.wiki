@@ -38,3 +38,8 @@ fieldntuple field file=field t=0.0,2000.0,5.0 z=0,1000,10 format=ascii
 
 ```
 
+## Using the optimiser 
+
+First will make the optimiser to change the flat top time for the negative field, once this has been implemented can optimise on magnitude of the fields and pressure combinations. 
+
+To alter the python script will need to change the bounds to the timings wanted 
