@@ -43,3 +43,21 @@ fieldntuple field file=field t=0.0,2000.0,5.0 z=0,1000,10 format=ascii
 First will make the optimiser to change the flat top time for the negative field, once this has been implemented can optimise on magnitude of the fields and pressure combinations. 
 
 To alter the python script will need to change the bounds to the timings wanted. After running the optimiser it became apparent 
+
+### Modifying distance over which the negative field acts 
+
+* This was after realising that the if 40 kV is applied over 1000 mm then it is only after the 1000 mm will the muons lose 40 kV, this means when the positive field is turned on the low energy muons may not be able to be affected and be frictionally cooled. 
+
+
+<img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/29cdc63b-835a-4420-afdb-a61f0275554d" />
+
+### Modifying the timing over which the negative field acts 
+
+### 100 mbar 
+<img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/bdb0731b-89b0-437a-9e74-22cc58a3767b" />
+
+
+### 50 mbar 
+
+<img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/ae4b7b11-aac9-46bc-9d2f-0180b07e14e3" />
+
