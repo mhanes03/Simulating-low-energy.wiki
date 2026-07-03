@@ -40,6 +40,93 @@ fieldntuple field file=field t=0.0,2000.0,5.0 z=0,1000,10 format=ascii
 
 ## Using the optimiser 
 
+<details>
+
+<summary>input.g4bl</summary>
+
+```
+physics muCool disable=Decay # Muon decays are switched off
+trackcuts keep=mu+ maxTime=2000.0
+
+param epsMax=0.001
+
+param -unset cell_length=1000 cell_radius=40
+param -unset ez_pos=0.04
+param -unset ez_neg=0.04
+
+param -unset ramp_up=10
+param -unset neg_flatop=1000
+
+param cell_start=10
+
+param beam_filename=beam.txt
+
+############################# helium ########################################
+
+# mbar to atm 
+param -unset press_mbar=100
+param -unset Pressure=$press_mbar/1013 
+param -unset He_temp=293
+param MHe=4.002602
+param R=82
+
+param he_density=($Pressure*$MHe)/($R*$He_temp)
+material He Z=2 A=4.0026 density=$he_density state=g
+
+tube helium_volume outerRadius=$cell_radius length=$cell_length material=He
+
+place helium_volume z=10+$cell_length/2
+
+############################ beam stop ######################################
+
+tube beam_stop outerRadius=1000 length=99.999 material=Be kill=1
+
+place beam_stop z=$cell_length+50
+
+############################ fields #########################################
+
+############################ electric fields ################################ 
+
+fieldexpr negative_field length=$cell_length radius=$cell_radius Ez=-$ez_neg time=t/$ramp_up tmin=0 tmax=$ramp_up timeOffset=0
+
+fieldexpr pos_field length=$cell_length radius=$cell_radius Ez=$ez_pos time=t/$ramp_up tmin=0 tmax=2*$ramp_up timeOffset=$neg_flatop
+
+place negative_field z=10+$cell_length/2
+place pos_field z=10+$cell_length/2
+
+fieldntuple field file=field t=0.0,2000.0,5.0 z=0,$cell_length,10 format=ascii
+
+############################# magnetic fields ###############################
+
+fieldmap HIFImap filename=HIFI_2D_symm.BLFieldMap
+
+# field lines shown in visualisation
+fieldlines exit=1 center=0,0,10 nLines=100
+
+place HIFImap z=(10+$cell_length/2) current=5
+
+############################# beam ##########################################
+
+beam ascii filename=$beam_filename beamZ=0
+
+############################# zntuples ######################################
+
+zntuple zloop=$cell_start:($cell_start+$cell_length):10 format=asciiExtended
+
+############################# timentuples ###################################
+
+do tim 0 3000
+  timentuple time_output file=time_output time=$tim format=asciiExtended referenceParticle=1
+enddo 
+
+
+
+
+```
+
+
+</details>
+
 First will make the optimiser to change the flat top time for the negative field, once this has been implemented can optimise on magnitude of the fields and pressure combinations. 
 
 To alter the python script will need to change the bounds to the timings wanted. After running the optimiser it became apparent 
@@ -53,9 +140,12 @@ To alter the python script will need to change the bounds to the timings wanted.
 
 ### Modifying the timing over which the negative field acts 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b40370e7-98dc-48d2-a6a5-071ed036febf" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9d36dcf6-69c7-4299-be67-2fff1cb8382d" />
+
+
 ### 100 mbar 
 <img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/bdb0731b-89b0-437a-9e74-22cc58a3767b" />
-
 
 ### 50 mbar 
 
