@@ -23,6 +23,21 @@ Below shows first the cross section of the competing processes taken from [13], 
 <img width="373" height="263" alt="cross_section_data_scaled" src="https://github.com/user-attachments/assets/e84cff9a-caa2-40c4-9a4b-d8eb6b8d3782" />
 <img width="373" height="263" alt="SRIM_modified_g4_stp" src="https://github.com/user-attachments/assets/ffea1533-fe48-481c-8bd6-6f91ad0fd966" />
 
+## Development of tools 
+
+### Optimiser 
+
+The optimiser used was the scipy differential evolution optimiser [14], this is a stochastic population method. This technique goes through the steps 
+
+* Each pass of the population it will mutate the candidate by mixing with other candidate solutions to create a trial candidate
+* In the optimisation used the 'best1bin' strategy which mutates the candidate using $b' = b_{0} + mutation*\left(pop[rand_{0}] - population[rand_{1}]\right)$
+* In this method two members of the population are randomly chosen and their difference is used to mutate the best member given by $b_{0}$
+* A trial vector is then created, a randomly chosen ith parameter and the trial is either taken from b' or the original candidate. The choice between b' and the original is decided by generating a random number between 0 and 1.
+* If the random number is less than the recombination constant then parameters from b' are used
+
+* [Change of criteria](https://github.com/mhanes03/Simulating-low-energy/wiki/Changing-the-criteria-for-a-captured-muon)
+* [Introduction of the optimiser](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising)
+
 ## Main tools 
 
 To carry out the simulations and optimisations different tools were developed. 
