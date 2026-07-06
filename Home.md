@@ -43,8 +43,7 @@ bounds = [(0.5, 1), (0.01, 0.03)]
 
 ### To change the variables that are optimised
 
-To change which parameter and how many parameters are optimised you need to change the bounds parameter. The number of parameters would be changed by adding more entries to the list. To change which parameter you need to change the values which you want to optimise and then these are fed into the input file, 
-
+To change which parameter and how many parameters are optimised you need to change the bounds parameter. The number of parameters would be changed by adding more entries to the list. To change which parameter you want to optimise you will define the range you want to optimise over in the bounds list and then when calling the g4 simulation you can change the value as shown below, which is the normal way to change the value of a parameter in the command line. The only thing you need to check is that the parameter you want to optimise is defined in the input file using param -unset and not just param. 
 
 ```python
 voltage = bounds[0]*paschen(a, b, p*d)
@@ -53,8 +52,6 @@ voltage = voltage/(d*1e-2)
 density = bounds[1]*1.6E-4
 
 g4_calc = subprocess.Popen(fr'apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 input.g4bl E_field_magnitude={voltage} He_density={density} > g4_out', shell=True)
-
-
 ```
 
 
