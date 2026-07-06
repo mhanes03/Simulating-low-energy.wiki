@@ -4,6 +4,10 @@
    * [Matching stopping powers and electric field](https://github.com/mhanes03/Simulating-low-energy/wiki/muCool-tests)
    * [Higher stopping powers](https://github.com/mhanes03/Simulating-low-energy/wiki/Higher-stopping-powers)
 
+* How to : 
+  * [How the experiment was simulated](https://github.com/mhanes03/Simulating-low-energy/wiki/How-the-experiment-was-simulated)
+  * 
+
 * Breakdown
   * [Considering breakdown](https://github.com/mhanes03/Simulating-low-energy/wiki/Breakdown-voltage)
   * [Calculating Breakdown](https://github.com/mhanes03/Simulating-low-energy/wiki/Calculating-Paschen-breakdown-voltage)
