@@ -12,6 +12,7 @@ Below describes the method developed to carry out this simulation :
 1. Run input file using muCool physics list only tracking the muons but with decay and spin tracking turned on. This was because a lot of the muons would get an energy of Nan which meant that the simulation did not know how to decay a muon with this energy, this would then crash the simulation. To avoid this did not track positrons.  
 2. Run python script to use the beamlossntuple to produce the beam file. In the script the entries with NaN values are removed and the entries with a z value outside the cell is moved back to where it should be. This is dependent on whether have simulated the forward or backward field. 
 3. Run the beam file created with high energy BERT physics list and track positrons this time. No electric field is simulated because do not want to move the muons because is meant to be stopped. 
+4. Remove the low energy positrons, there is brass in front of the detectors but it looked like there still were low energy positrons making it through. To ensure they don't contribute to the asymmetry values use awk function. 
 
 ### Example input file for the experiment 
 
@@ -33,7 +34,15 @@ Below describes the method developed to carry out this simulation :
 
 </details>
 
+### Bash script to remove low energy positrons
 
+```bash
+
+awk '$28 > 26' Det1.txt > Det1_remove_le.txt
+
+awk '$28 > 26' Det2.txt > Det2_remove_le.txt
+
+```
 ### Python script to remove Nan and produce the beamfile
 
 This python script aims to take the beamloss file to create beam file for the experiment. This was done by first creating the two files the beam.txt and nan_outside.txt files. Then loading in the beamlossntuple, all_loss.txt, calculate the number of muons that made it past the end electrode, this so the correct number of samples is put into the x and y distribution that is imposed on the muons that made it past the electrode. This is because the muons spread out after leaving the electrode and wandering in the simulation. The i and j variables are counter variables. 
@@ -142,3 +151,6 @@ g.close()
 ```
 
 </details>
+
+## Plotting the asymmetry plots 
+
