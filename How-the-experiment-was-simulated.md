@@ -1,7 +1,8 @@
 ## Why can't simulate the experiment in one simulation 
 
-In the muCool code a muon with less than 1 keV energy will not stop in a material that isn't helium because they are given an infinite mean free path. This means in the layout of the experiment the muons would not top in the end electrode. This meant that the low energy muons would continue in the simulation and decay in the wrong place. This was meant the positrons produced by these muons would not be detected on the virtual detectors, and so the asymmetry as a function of time would not be accurate. 
-<img width="396" height="288" alt="image" src="https://github.com/user-attachments/assets/de022273-257c-44b4-9f9a-899c5a3a5b93" />
+In the muCool code a muon with less than 1 keV energy will not stop in a material that isn't helium because they are given an infinite mean free path. This means in the layout of the experiment, shown below, the muons would not top in the end electrode. This meant that the low energy muons would continue in the simulation and decay in the wrong place. This was meant the positrons produced by these muons would not be detected on the virtual detectors, and so the asymmetry as a function of time would not be accurate. 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/de022273-257c-44b4-9f9a-899c5a3a5b93" />
 
 ## Method used to simulate the experiment 
 
