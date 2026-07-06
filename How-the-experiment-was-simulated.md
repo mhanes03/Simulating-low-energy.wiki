@@ -1,5 +1,122 @@
+## Why can't simulate the experiment in one simulation 
+
+In the muCool code a muon with less than 1 keV energy will not stop in a material that isn't helium because they are given an infinite mean free path. This means in the layout of the experiment the muons would not top in the end electrode. This meant that the low energy muons would continue in the simulation and decay in the wrong place. This was meant the positrons produced by these muons would not be detected on the virtual detectors, and so the asymmetry as a function of time would not be accurate. 
+
 ## Method used to simulate the experiment 
 
-1. Run input file using muCool physics list only tracking the muons but with decay and spin tracking turned on 
+Below describes the method developed to carry out this simulation : 
+
+1. Run input file using muCool physics list only tracking the muons but with decay and spin tracking turned on. This was because a lot of the muons would get an energy of Nan which meant that the simulation did not know how to decay a muon with this energy, this would then crash the simulation. To avoid this did not track positrons.  
 2. Run python script to use the beamlossntuple to produce the beam file. In the script the entries with NaN values are removed and the entries with a z value outside the cell is moved back to where it should be. This is dependent on whether have simulated the forward or backward field. 
 3. Run the beam file created with high energy BERT physics list and track positrons this time. No electric field is simulated because do not want to move the muons because is meant to be stopped. 
+
+### Example input file for the experiment 
+
+### Python script to remove Nan and produce the beamfile
+
+This python script aims to take the beamloss file to create beam file for the experiment. This was done by first creating the two files the beam.txt and nan_outside.txt files. Then loading in the beamlossntuple, all_loss.txt, calculate the number of muons that made it past the end electrode, this so the correct number of samples is put into the x and y distribution that is imposed on the muons that made it past the electrode. This is because the muons spread out after leaving the electrode and wandering in the simulation. The i and j variables are counter variables. 
+
+```python
+
+filename = 'all_loss.txt'
+x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight,Bx,By,Bz,Ex,Ey,Ez,ProperTime,PathLength,PolX,PolY,PolZ,InitX,InitY,InitZ,InitT,InitKE = np.loadtxt(filename, unpack=True)
+
+N = (z > 0.25).sum()
+
+mean = 0
+sigma = 5
+
+samples = N
+
+x_dist = np.random.normal(mean, sigma, samples)
+y_dist = np.random.normal(mean, sigma, samples)
+
+j = 0 
+k = 0 
+
+```
+
+Next is where the files are written using a for loop with nested if statements, this is to make sure that the write entries are written to the correct file. The if statement separates the entries out by whether they have a Nan entries, if Nan entries are found the values are written to the Nan file. But if there are no Nan then the entries are separated by whether they are still in the cell or not. If the muon left the cell then the xy distribution is imposed on the muons. These entries are written to the beam file. 
+
+```python
+for i in range(0, len(Px), 1):
+
+
+	if np.isnan(Px[i]) or np.isnan(Py[i]) or np.isnan(Pz[i]) or np.isnan(t[i]) or np.isnan(x[i]) or np.isnan(y[i]) or np.isnan(z[i]) :
+		print('got one')
+		with open('nan_outside.txt', 'a') as g:
+			g.write(str(x[i]) + ' ' + str(y[i]) + ' ' + str(z[i]) + ' ' + str(Px[i]) + ' ' + str(Py[i]) + ' ' + str(Pz[i]) + ' ' + str(t[i]) +  ' ' + str(PDGid[i]) + ' ' + str(EventID[i]) + ' ' + str(TrackID[i]) + ' ' + str(ParentID[i])+ ' ' + str(Weight[i]) + ' ' + str(Bx[i]) + ' ' + str(By[i]) + ' ' + str(Bz[i]) + ' ' + str(Ex[i]) + ' ' + str(Ey[i]) + ' ' + str(Ez[i]) + ' ' + str(ProperTime[i]) + ' ' + str(PathLength[i]) + ' ' + str(PolX[i]) + ' ' + str(PolY[i]) + ' ' + str(PolZ[i]) + ' ' + str(InitX[i]) + ' ' + str(InitY[i]) + ' ' + str(InitZ[i]) + ' ' + str(InitT[i]) + ' ' + str(InitKE[i]) + '\n')
+	else:
+		if z[i] > 0.25 :
+			z[i] = 0.25
+			with open('beam.txt', 'a') as f:
+				f.write(str(x_dist[j]) + ' ' + str(y_dist[j]) + ' ' + str(z[i]) + ' ' + str(Px[i]) + ' ' + str(Py[i]) + ' ' + str(Pz[i]) + ' ' + str(t[i]) +  ' ' + str(PDGid[i]) + ' ' + str(EventID[i]) + ' ' + str(TrackID[i]) + ' ' + str(ParentID[i])+ ' ' + str(Weight[i]) + ' ' + str(Bx[i]) + ' ' + str(By[i]) + ' ' + str(Bz[i]) + ' ' + str(Ex[i]) + ' ' + str(Ey[i]) + ' ' + str(Ez[i]) + ' ' + str(ProperTime[i]) + ' ' + str(PathLength[i]) + ' ' + str(PolX[i]) + ' ' + str(PolY[i]) + ' ' + str(PolZ[i]) + ' ' + str(InitX[i]) + ' ' + str(InitY[i]) + ' ' + str(InitZ[i]) + ' ' + str(InitT[i]) + ' ' + str(InitKE[i]) + '\n')
+			j = j + 1
+		else :
+			with open('beam.txt', 'a') as f:
+				f.write(str(x[i]) + ' ' + str(y[i]) + ' ' + str(z[i]) + ' ' + str(Px[i]) + ' ' + str(Py[i]) + ' ' + str(Pz[i]) + ' ' + str(t[i]) +  ' ' + str(PDGid[i]) + ' ' + str(EventID[i]) + ' ' + str(TrackID[i]) + ' ' + str(ParentID[i])+ ' ' + str(Weight[i]) + ' ' + str(Bx[i]) + ' ' + str(By[i]) + ' ' + str(Bz[i]) + ' ' + str(Ex[i]) + ' ' + str(Ey[i]) + ' ' + str(Ez[i]) + ' ' + str(ProperTime[i]) + ' ' + str(PathLength[i]) + ' ' + str(PolX[i]) + ' ' + str(PolY[i]) + ' ' + str(PolZ[i]) + ' ' + str(InitX[i]) + ' ' + str(InitY[i]) + ' ' + str(InitZ[i]) + ' ' + str(InitT[i]) + ' ' + str(InitKE[i]) + '\n')
+
+f.close()
+g.close()
+
+```
+
+<details>
+<summary>make_beam_file_distribution.py</summary>
+
+
+```python
+
+import numpy as np 
+
+with open('beam.txt', 'a') as f:
+		f.write('#x' + ' ' + 'y' + ' ' + 'z' + ' ' + 'Px' + ' ' + 'Py' + ' ' + 'Pz' + ' ' + 't' +  ' ' + 'PDGid' + ' ' + 'EventNum' + ' ' + 'TRACKID' + ' ' + 'Parent' + ' ' + 'Weight' +  ' ' + 'Bx' + ' ' + 'By' + ' ' +  'Bz' + ' ' + 'Ex' + ' ' + 'Ey' + ' ' + 'Ez' + ' ' + 'ProperTime' + ' ' + 'PathLength' + ' ' + 'PolX' + ' ' + 'PolY' + ' ' + 'PolZ'  + ' ' + 'InitX' + ' ' + 'InitY' + ' ' + 'InitZ' + ' ' + 'InitT' + ' ' + 'InitKE' + '\r\n')
+
+f.close()
+
+with open('nan_outside.txt', 'a') as f:
+		f.write('#x' + ' ' + 'y' + ' ' + 'z' + ' ' + 'Px' + ' ' + 'Py' + ' ' + 'Pz' + ' ' + 't' +  ' ' + 'PDGid' + ' ' + 'EventNum' + ' ' + 'TRACKID' + ' ' + 'Parent' + ' ' + 'Weight' +  ' ' + 'Bx' + ' ' + 'By' + ' ' +  'Bz' + ' ' + 'Ex' + ' ' + 'Ey' + ' ' + 'Ez' + ' ' + 'ProperTime' + ' ' + 'PathLength' + ' ' + 'PolX' + ' ' + 'PolY' + ' ' + 'PolZ'  + ' ' + 'InitX' + ' ' + 'InitY' + ' ' + 'InitZ' + ' ' + 'InitT' + ' ' + 'InitKE' + '\r\n')
+
+f.close()
+
+filename = 'all_loss.txt'
+x,y,z,Px,Py,Pz,t,PDGid,EventID,TrackID,ParentID,Weight,Bx,By,Bz,Ex,Ey,Ez,ProperTime,PathLength,PolX,PolY,PolZ,InitX,InitY,InitZ,InitT,InitKE = np.loadtxt(filename, unpack=True)
+
+N = (z > 0.25).sum()
+
+
+mean = 0
+sigma = 5
+
+samples = N
+
+x_dist = np.random.normal(mean, sigma, samples)
+y_dist = np.random.normal(mean, sigma, samples)
+
+j = 0 
+k = 0 
+
+
+for i in range(0, len(Px), 1):
+
+
+	if np.isnan(Px[i]) or np.isnan(Py[i]) or np.isnan(Pz[i]) or np.isnan(t[i]) or np.isnan(x[i]) or np.isnan(y[i]) or np.isnan(z[i]) :
+		print('got one')
+		with open('nan_outside.txt', 'a') as g:
+			g.write(str(x[i]) + ' ' + str(y[i]) + ' ' + str(z[i]) + ' ' + str(Px[i]) + ' ' + str(Py[i]) + ' ' + str(Pz[i]) + ' ' + str(t[i]) +  ' ' + str(PDGid[i]) + ' ' + str(EventID[i]) + ' ' + str(TrackID[i]) + ' ' + str(ParentID[i])+ ' ' + str(Weight[i]) + ' ' + str(Bx[i]) + ' ' + str(By[i]) + ' ' + str(Bz[i]) + ' ' + str(Ex[i]) + ' ' + str(Ey[i]) + ' ' + str(Ez[i]) + ' ' + str(ProperTime[i]) + ' ' + str(PathLength[i]) + ' ' + str(PolX[i]) + ' ' + str(PolY[i]) + ' ' + str(PolZ[i]) + ' ' + str(InitX[i]) + ' ' + str(InitY[i]) + ' ' + str(InitZ[i]) + ' ' + str(InitT[i]) + ' ' + str(InitKE[i]) + '\n')
+	else:
+		if z[i] > 0.25 :
+			z[i] = 0.25
+			with open('beam.txt', 'a') as f:
+				f.write(str(x_dist[j]) + ' ' + str(y_dist[j]) + ' ' + str(z[i]) + ' ' + str(Px[i]) + ' ' + str(Py[i]) + ' ' + str(Pz[i]) + ' ' + str(t[i]) +  ' ' + str(PDGid[i]) + ' ' + str(EventID[i]) + ' ' + str(TrackID[i]) + ' ' + str(ParentID[i])+ ' ' + str(Weight[i]) + ' ' + str(Bx[i]) + ' ' + str(By[i]) + ' ' + str(Bz[i]) + ' ' + str(Ex[i]) + ' ' + str(Ey[i]) + ' ' + str(Ez[i]) + ' ' + str(ProperTime[i]) + ' ' + str(PathLength[i]) + ' ' + str(PolX[i]) + ' ' + str(PolY[i]) + ' ' + str(PolZ[i]) + ' ' + str(InitX[i]) + ' ' + str(InitY[i]) + ' ' + str(InitZ[i]) + ' ' + str(InitT[i]) + ' ' + str(InitKE[i]) + '\n')
+			j = j + 1
+		else :
+			with open('beam.txt', 'a') as f:
+				f.write(str(x[i]) + ' ' + str(y[i]) + ' ' + str(z[i]) + ' ' + str(Px[i]) + ' ' + str(Py[i]) + ' ' + str(Pz[i]) + ' ' + str(t[i]) +  ' ' + str(PDGid[i]) + ' ' + str(EventID[i]) + ' ' + str(TrackID[i]) + ' ' + str(ParentID[i])+ ' ' + str(Weight[i]) + ' ' + str(Bx[i]) + ' ' + str(By[i]) + ' ' + str(Bz[i]) + ' ' + str(Ex[i]) + ' ' + str(Ey[i]) + ' ' + str(Ez[i]) + ' ' + str(ProperTime[i]) + ' ' + str(PathLength[i]) + ' ' + str(PolX[i]) + ' ' + str(PolY[i]) + ' ' + str(PolZ[i]) + ' ' + str(InitX[i]) + ' ' + str(InitY[i]) + ' ' + str(InitZ[i]) + ' ' + str(InitT[i]) + ' ' + str(InitKE[i]) + '\n')
+
+f.close()
+g.close()
+
+```
+
+</details>
