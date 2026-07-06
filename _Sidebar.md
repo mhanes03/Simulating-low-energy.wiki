@@ -9,7 +9,7 @@
   * 
 
 * Python scripts 
-  * [optimise](https://github.com/mhanes03/Simulating-low-energy/edit/main/python/optimise_arg_1_3.py)
+  * [Optimise only voltage]()
 
 
 * Breakdown
