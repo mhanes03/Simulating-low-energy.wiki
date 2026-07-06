@@ -35,7 +35,32 @@ The optimiser used was the scipy differential evolution optimiser [14], this is 
 * A trial vector is then created, a randomly chosen ith parameter and the trial is either taken from b' or the original candidate. The choice between b' and the original is decided by generating a random number between 0 and 1.
 * If the random number is less than the recombination constant then parameters from b' are used
 
+To carry out this optimisation need to have a function to optimise around and a set of bounds to hold the values over which will be changed. The function used in these simulations was the G4Beamline simulation, the bounds can be defined as below. 
+
+```python
+bounds = [(0.5, 1), (0.01, 0.03)]
+```
+
+### To change the variables that are optimised
+
+To change which parameter and how many parameters are optimised you need to change the bounds parameter. The number of parameters would be changed by adding more entries to the list. To change which parameter you need to change the values which you want to optimise and then these are fed into the input file, 
+
+
+```python
+voltage = bounds[0]*paschen(a, b, p*d)
+voltage = voltage/(d*1e-2)
+
+density = bounds[1]*1.6E-4
+
+g4_calc = subprocess.Popen(fr'apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 input.g4bl E_field_magnitude={voltage} He_density={density} > g4_out', shell=True)
+
+
+```
+
+
 [Change of criteria](https://github.com/mhanes03/Simulating-low-energy/wiki/Changing-the-criteria-for-a-captured-muon)
+
+
 [Introduction of the optimiser](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising)
 
 ## Main tools 
