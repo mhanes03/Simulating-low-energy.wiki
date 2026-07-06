@@ -8,6 +8,10 @@
   * [How the experiment was simulated](https://github.com/mhanes03/Simulating-low-energy/wiki/How-the-experiment-was-simulated)
   * 
 
+* Python scripts 
+  * [optimise](https://github.com/mhanes03/Simulating-low-energy/edit/main/python/optimise_arg_1_3.py)
+
+
 * Breakdown
   * [Considering breakdown](https://github.com/mhanes03/Simulating-low-energy/wiki/Breakdown-voltage)
   * [Calculating Breakdown](https://github.com/mhanes03/Simulating-low-energy/wiki/Calculating-Paschen-breakdown-voltage)
