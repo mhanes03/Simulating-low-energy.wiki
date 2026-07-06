@@ -35,8 +35,8 @@ The optimiser used was the scipy differential evolution optimiser [14], this is 
 * A trial vector is then created, a randomly chosen ith parameter and the trial is either taken from b' or the original candidate. The choice between b' and the original is decided by generating a random number between 0 and 1.
 * If the random number is less than the recombination constant then parameters from b' are used
 
-* [Change of criteria](https://github.com/mhanes03/Simulating-low-energy/wiki/Changing-the-criteria-for-a-captured-muon)
-* [Introduction of the optimiser](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising)
+[Change of criteria](https://github.com/mhanes03/Simulating-low-energy/wiki/Changing-the-criteria-for-a-captured-muon)
+[Introduction of the optimiser](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising)
 
 ## Main tools 
 
