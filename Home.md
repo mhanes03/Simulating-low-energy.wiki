@@ -12,9 +12,16 @@ To get the muons accepted by the frictional cooling three methods have been simu
 
 ## Simulation code 
 
-To simulate the low energy interactions of the positive muons in helium gas G4Beamline was used with a low energy physics list called muCool. This was used to develop the muCool device. The physics processes used in this list are shown below with their energy cuts. 
+To simulate the low energy interactions of the positive muons in helium gas G4Beamline was used with a low energy physics list called muCool. This was used to develop the muCool device. The physics processes used in this list are shown below with their energy cuts. The two processes added were low energy collision and charge exchange, which are elastic and inelastic processes.
 
 <img width="613" height="447" alt="image" src="https://github.com/user-attachments/assets/be32c063-79f7-40db-95c8-ccbee1693af4" />
+
+### Elastic and inelastic processes 
+
+Below shows first the cross section of the competing processes taken from [13], which show that below 100 eV the dominant process is elastic collisions and charge exchange is dominant above 300 eV. The second plot is the stopping power as a function of kinetic energy comparing the stopping curve produced by the muCool code compared to the stopping curve produced by SRIM. 
+ 
+<img width="373" height="263" alt="cross_section_data_scaled" src="https://github.com/user-attachments/assets/e84cff9a-caa2-40c4-9a4b-d8eb6b8d3782" />
+<img width="373" height="263" alt="SRIM_modified_g4_stp" src="https://github.com/user-attachments/assets/ffea1533-fe48-481c-8bd6-6f91ad0fd966" />
 
 ## Main tools 
 
