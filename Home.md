@@ -27,7 +27,7 @@ Below shows first the cross section of the competing processes taken from [13], 
 
 ### Optimiser 
 
-The optimiser used was the scipy differential evolution optimiser [14], this is a stochastic population method. This technique goes through the steps 
+The optimiser used was the scipy differential evolution optimiser [14], this is a stochastic population method. This technique goes through the steps shown below, this is minimise the function. To optimise for number low energy muons will try to optimise to minimise the number of muons not in the low energy range, therefore hopefully maxmising the number in the low energy range :
 
 * Each pass of the population it will mutate the candidate by mixing with other candidate solutions to create a trial candidate
 * In the optimisation used the 'best1bin' strategy which mutates the candidate using $b' = b_{0} + mutation*\left(pop[rand_{0}] - population[rand_{1}]\right)$
@@ -53,11 +53,10 @@ density = bounds[1]*1.6E-4
 
 g4_calc = subprocess.Popen(fr'apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 input.g4bl E_field_magnitude={voltage} He_density={density} > g4_out', shell=True)
 ```
-
-
+Initially the criteria was set to minimise the number of muons above 5 keV because it was assumed these would be captured by the frictional cooling regime. But after running this criteria found that it was scoring parameters that stopped a lot of muons well. To reduce this introduced an energy range for the optimiser. This is detailed below : 
 [Change of criteria](https://github.com/mhanes03/Simulating-low-energy/wiki/Changing-the-criteria-for-a-captured-muon)
 
-
+The initial introduction of the optimiser is shown below 
 [Introduction of the optimiser](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising)
 
 ## Main tools 
