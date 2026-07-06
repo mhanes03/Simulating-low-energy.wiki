@@ -18,14 +18,14 @@ To simulate the low energy interactions of the positive muons in helium gas G4Be
 
 ### Elastic and inelastic processes 
 
-Below shows first the cross section of the competing processes taken from [13], which show that below 100 eV the dominant process is elastic collisions and charge exchange is dominant above 300 eV. The second plot is the stopping power as a function of kinetic energy comparing the stopping curve produced by the muCool code compared to the stopping curve produced by SRIM. 
+Below shows first the cross section of the competing processes taken from [13], which show that below 100 eV the dominant process is elastic collisions and charge exchange is dominant above 300 eV. The second plot is the stopping power as a function of kinetic energy comparing the stopping curve produced by the muCool code compared to the stopping curve produced by SRIM. This suggests the simulation code is a good approximation of the low energy collisions of positive muons in helium. 
  
 <img width="373" height="263" alt="cross_section_data_scaled" src="https://github.com/user-attachments/assets/e84cff9a-caa2-40c4-9a4b-d8eb6b8d3782" />
 <img width="373" height="263" alt="SRIM_modified_g4_stp" src="https://github.com/user-attachments/assets/ffea1533-fe48-481c-8bd6-6f91ad0fd966" />
 
 ## Main tools 
 
-To carry out the simulations and optimisations different tools were developed 
+To carry out the simulations and optimisations different tools were developed. 
 
 * [Bash scripts for looping over values](https://github.com/mhanes03/Simulating-low-energy/wiki/Tools-%E2%80%90-bash)
 * [Using awk](https://github.com/mhanes03/Simulating-low-energy/wiki/Awk-MVP)
