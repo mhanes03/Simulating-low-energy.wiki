@@ -63,6 +63,9 @@ The testing of the two criteria is shown below : [Old criteria](https://github.c
 
 For optimising only the voltage using the Paschen factor can be found [here](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising-only-voltage). 
 
+### Note on paths 
+
+If you run the optimiser scripts you must make sure you change the paths to those relevant to your directory otherwise the script won't work, and you should make sure that you have the bash script as well which copies the input file to the relevant folder, along with beam file and fieldmaps. 
 ## Main tools 
 
 To carry out the simulations and optimisations different tools were developed. 
