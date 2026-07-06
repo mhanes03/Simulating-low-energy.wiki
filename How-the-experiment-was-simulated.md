@@ -12,6 +12,25 @@ Below describes the method developed to carry out this simulation :
 
 ### Example input file for the experiment 
 
+<details>
+
+<summary>input_initial_sim.g4bl</summary>
+
+```
+
+```
+
+</details>
+
+<details>
+<summary>high_energy_sim.g4bl</summary>
+
+```
+```
+
+</details>
+
+
 ### Python script to remove Nan and produce the beamfile
 
 This python script aims to take the beamloss file to create beam file for the experiment. This was done by first creating the two files the beam.txt and nan_outside.txt files. Then loading in the beamlossntuple, all_loss.txt, calculate the number of muons that made it past the end electrode, this so the correct number of samples is put into the x and y distribution that is imposed on the muons that made it past the electrode. This is because the muons spread out after leaving the electrode and wandering in the simulation. The i and j variables are counter variables. 
