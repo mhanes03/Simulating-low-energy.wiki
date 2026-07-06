@@ -56,8 +56,10 @@ g4_calc = subprocess.Popen(fr'apptainer run --app g4blmpi ~/g4blmpi_muoncooling_
 Initially the criteria was set to minimise the number of muons above 5 keV because it was assumed these would be captured by the frictional cooling regime. But after running this criteria found that it was scoring parameters that stopped a lot of muons well. To reduce this introduced an energy range for the optimiser. This is detailed below : 
 [Change of criteria](https://github.com/mhanes03/Simulating-low-energy/wiki/Changing-the-criteria-for-a-captured-muon)
 
-The initial introduction of the optimiser is shown below 
+The initial introduction of the optimiser is shown below :  
 [Introduction of the optimiser](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising)
+
+The testing of the two criteria is shown below : [Old criteria](https://github.com/mhanes03/Simulating-low-energy/wiki/Testing-optimiser) and the [New criteria](https://github.com/mhanes03/Simulating-low-energy/wiki/Testing-optimiser-with-different-criteria). 
 
 ## Main tools 
 
