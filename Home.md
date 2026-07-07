@@ -63,7 +63,13 @@ The testing of the two criteria is shown below : [Old criteria](https://github.c
 
 For optimising only the voltage using the Paschen factor can be found [here](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising-only-voltage). 
 
-For optimising density and voltage can be found [here](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising-voltage-and-density) optimising via the Paschen factor and density factor. 
+For optimising density and voltage can be found [here](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising-voltage-and-density)
+
+For optimising the pulsed field timings can be found [here](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimise-timings)
+
+For optimising the pulsed field timings and pressure of helium gas can be found [here](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimise-timings-and-pressure)
+
+For optimising the pulsed field magnitude values can be found [here](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimise-timings-and-field-magnitudes)
 
 ### Things to check if you run any of the python scripts : 
 
