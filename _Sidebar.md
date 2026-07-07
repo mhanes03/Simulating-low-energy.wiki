@@ -4,6 +4,8 @@
    * [Matching stopping powers and electric field](https://github.com/mhanes03/Simulating-low-energy/wiki/muCool-tests)
    * [Higher stopping powers](https://github.com/mhanes03/Simulating-low-energy/wiki/Higher-stopping-powers)
 
+* [Table of scripts](https://github.com/mhanes03/Simulating-low-energy/wiki/Table-of-scripts)
+
 * How to : 
   * [How the experiment was simulated](https://github.com/mhanes03/Simulating-low-energy/wiki/How-the-experiment-was-simulated)
   * [Go between SRIM/TRIM to G4Beamline](https://github.com/mhanes03/Simulating-low-energy/wiki/Making-TRIM.dat-file-and-converting-a-TRANSMIT-file-to-a-BLTrack-file)
