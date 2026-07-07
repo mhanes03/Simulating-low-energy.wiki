@@ -25,6 +25,12 @@
 | [optimise_volts.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_optimisers/Optimise_voltage/optimise_volts.py) | Differential evolution optimiser for a constant density of helium for voltage across the cell | | 
 | [optimise_volts_density.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_optimisers/optimise_volts_density/optimise_volts_density.py) | Differential evolution optimiser for voltage and density of helium | | 
 
+## Bash scripts 
 
+| Script | Function | Related git pages | 
+| -------- | -------- | ------ |
+| [sort_time.sh](https://github.com/mhanes03/Simulating-low-energy/blob/main/Awk_scripts/sort_time.sh) | Takes the timentuple and separates the entries by the particular time in the script | [Awk MVP](https://github.com/mhanes03/Simulating-low-energy/wiki/Awk-MVP) |
+| [remove_le_positrons](https://github.com/mhanes03/Simulating-low-energy/blob/main/Experiment/Bash/remove_le_positrons.sh) | Removes the positrons detected on the virtual detector with an initial energy of less than 26 MeV | |
+| [copy_files.sh](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_optimisers/copy_files.sh) | Copies the beam, input and fieldmap file for the optimiser python script | |
 
 
