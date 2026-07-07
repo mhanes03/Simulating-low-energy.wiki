@@ -1,0 +1,30 @@
+## Python scripts 
+
+| Script | Function | Related git pages | 
+| -------- | -------- | ------ |
+| [convert_to_BLtrack.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_moving_SRIM_and_G4/convert_to_BLtrack.py) | Converts transmit file from TRIM calculation to a G4Beamline beam file |  |
+| [make_TRIM_file.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_moving_SRIM_and_G4/make_TRIM_file.py) | Creates the TRIM.dat file to put into TRIM to introduce an energy distribution |  |
+| [paschen.py](https://github.com/mhanes03/Simulating-low-energy/tree/main/Paschen_calc) | Calculates breakdown voltage in helium and neon for certain pressure and distance |   |
+| [round.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/miscellaneous/round.py) | Rounds the Paschen factor from optimisation trail file to create the captured efficiency plot where the points are connected |  |
+| [number_of_entries.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/miscellaneous/Number_of_entries/number_of_entries.py) | Finds the number of entries from a zntuple |  |
+| [energy_no_muons.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/miscellaneous/Number_of_entries/energy_no_muon.py)| Finds the mean energy, the number of muons and the mean time for different zntuple values |   | 
+| [find_captured.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/miscellaneous/Number_of_entries/find_captured.py) | Finds the number of muons below an energy value at different z values |  | 
+| [how_many_muons_cell](https://github.com/mhanes03/Simulating-low-energy/blob/main/miscellaneous/Number_of_entries/how_many_muons_cell.py) | Finds the number of muons within an energy range at different z values |  | 
+| [asymmetry.py](http://github.com/mhanes03/Simulating-low-energy/blob/main/Experiment/asymmetry.py) | Finds the asymmetry as a function of time | | 
+| [sort_values.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/miscellaneous/match_pz_values/sort_values.py) | Sorts the Pz values before and after a degrader |  |
+| [match_pz_values_50_microns](https://github.com/mhanes03/Simulating-low-energy/blob/main/miscellaneous/match_pz_values/match_pz_values_50_microns.py) | Matches the pz values before and after 50 microns | | 
+| [max.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/miscellaneous/Number_of_entries/max.py) | Finds the entry from the optimisation trail with the highest efficiency for each Paschen factor | | 
+| [mean.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/miscellaneous/mean.py) | Finds mean energy | |
+| [beamloss_beam.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Experiment/beamloss_beam/beamloss_beam.py) | Initial attempt to create beam file from beamloss file | | 
+| [beamloss_beam_distr.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Experiment/beamloss_beam/beamloss_beam_distr.py) | Initial attempt to create the beam from beamloss files and introducing an x and y distribution | |
+| [beamloss_beam_leave_x_y.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Experiment/beamloss_beam/beamloss_beam_leave_x_y.py) | Initial attempt to create beam file from beamloss file | |
+| [beamloss_beam_leave_x_y_reverse.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Experiment/beamloss_beam/beamloss_beam_leave_x_y_reverse.py) | |
+| [make_beam__file.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Experiment/beamloss_beam/make_beam__file.py) | Makes beam file from beamloss file without introducing an x and y distribution | |
+| [make_beam__file_distr.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Experiment/beamloss_beam/make_beam__file_distr.py) | Makes beam file from beamloss file and introducing a distribution to x and y | |
+| [make_beam__file_rev.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Experiment/beamloss_beam/make_beam__file_rev.py) | Makes beam file from beamloss file, introduces an x and y distribution for the reverse field | |
+| [optimise_volts.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_optimisers/Optimise_voltage/optimise_volts.py) | Differential evolution optimiser for a constant density of helium for voltage across the cell | | 
+| [optimise_volts_density.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_optimisers/optimise_volts_density/optimise_volts_density.py) | Differential evolution optimiser for voltage and density of helium | | 
+
+
+
+
