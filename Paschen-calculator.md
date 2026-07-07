@@ -1,5 +1,8 @@
 ## Paschen calculator 
 
+The script can be found [here](https://github.com/mhanes03/Simulating-low-energy/blob/main/python/paschen.py)
+
+
 ```python
 import numpy as np 
 
