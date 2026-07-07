@@ -14,7 +14,7 @@
   * [Optimise only voltage](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising-only-voltage)
   * [Optimise voltage and density](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising-voltage-and-density)
   * [Optimise timings](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimise-timings)
-  * [Optimise timings and pressure]()
+  * [Optimise timings and pressure](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimise-timings-and-pressure)
   * [Optimise field magnitudes]()
 
 
