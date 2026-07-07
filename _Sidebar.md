@@ -8,7 +8,7 @@
   * [How the experiment was simulated](https://github.com/mhanes03/Simulating-low-energy/wiki/How-the-experiment-was-simulated)
   * 
 
-* Python scripts 
+* Python optimisation
   * [Optimise only voltage]()
 
 
