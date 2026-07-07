@@ -22,7 +22,7 @@ Found this forum answer about exporting the field maps : https://www.particleinc
 
 Think it makes sense to take the script shown in the link above and modify it so it directly makes the output file in the format for G4Beamline. To load this script into the programme you need to got to file on the answer and then open lua script. 
 
-```
+```lua
 --bf_output.lua--
 x1=10
 x2=40
@@ -53,7 +53,7 @@ closefile(handle)
 
 After modifying the script above got the script shown below, still want to add the dr and dz values using variables instead of hard coded the same with the current. The script below produced the output shown below. The extendZ flip=Br line mirrors the solenoid so that the whole field can be plotted in the fieldmap. nR is the number of lines in each block and nZ is the number of blocks. 
 
-```
+```lua
 --bf_output.lua--
 r1=0
 r2=30
