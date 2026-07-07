@@ -57,7 +57,7 @@ p[-10:1010][] '50/E_mean_no_muons_z.txt' u 1:(($2*1e6)):3 w p palette title 'E =
 exit 
 
 ```
-<details>
+<\details>
 
 ### Gifs
 
