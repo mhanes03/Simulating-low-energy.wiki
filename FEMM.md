@@ -2,6 +2,8 @@
 
 Want to try and simulate a conical magnetic field, so will try to make a conical solenoid in Femm. Carried out the tutorial found at : https://www.femm.info/doku/doku.php?id=MagneticsTutorial 
 
+Creating fieldmap generator lua script can be found [here](https://github.com/mhanes03/Simulating-low-energy/blob/main/FEMM/fieldmap_g4_format.lua)
+
 ## First attempt at making conical field in Femm
 
 * Wanted to check that could first get the field to work and so didn't choose dimensions carefully 
