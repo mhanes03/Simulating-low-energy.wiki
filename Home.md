@@ -27,7 +27,7 @@ Below shows first the cross section of the competing processes taken from [13], 
 
 ### Optimiser 
 
-The optimiser used was the scipy differential evolution optimiser [14], this is a stochastic population method. This technique goes through the steps shown below, this is minimise the function. To optimise for number low energy muons will try to optimise to minimise the number of muons not in the low energy range, therefore hopefully maxmising the number in the low energy range :
+The optimiser used was the scipy differential evolution optimiser [14], this is a stochastic population method. This technique goes through the steps shown below with the aim to minimise the function. The optimiser aims to minimise the number of muons not in the define low energy range in the hope to maximise the number in the range. 
 
 * Each pass of the population it will mutate the candidate by mixing with other candidate solutions to create a trial candidate
 * In the optimisation used the 'best1bin' strategy which mutates the candidate using $b' = b_{0} + mutation*\left(pop[rand_{0}] - population[rand_{1}]\right)$
@@ -101,9 +101,8 @@ bounds = [(0.5,0.9)]
 g4_calc = subprocess.Popen(fr'apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 input.g4bl E_field_magnitude={bounds[0]} > g4_out', shell=True)
 ```
 
-### Note on paths 
+5. The distance value used in the script 
 
-If you run the optimiser scripts you must make sure you change the paths to those relevant to your directory otherwise the script won't work, and you should make sure that you have the bash script as well which copies the input file to the relevant folder, along with beam file and fieldmaps. 
 ## Main tools 
 
 To carry out the simulations and optimisations different tools were developed. 
@@ -112,7 +111,7 @@ To carry out the simulations and optimisations different tools were developed.
 * [Using awk](https://github.com/mhanes03/Simulating-low-energy/wiki/Awk-MVP)
 * [Python optimiser](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising)
 * [SRIM/TRIM to G4 and back again](https://github.com/mhanes03/Simulating-low-energy/wiki/Making-TRIM.dat-file-and-converting-a-TRANSMIT-file-to-a-BLTrack-file)
-* [Gnuplot]()
+* [Gnuplot](https://github.com/mhanes03/Simulating-low-energy/wiki/Gnuplot)
 * [Python plotting](https://github.com/mhanes03/Simulating-low-energy/wiki/Python-plotting)
 * [Different input files]()
 * [Femm](https://github.com/mhanes03/Simulating-low-energy/wiki/FEMM)
