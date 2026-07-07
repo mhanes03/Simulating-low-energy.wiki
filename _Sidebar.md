@@ -6,7 +6,7 @@
 
 * How to : 
   * [How the experiment was simulated](https://github.com/mhanes03/Simulating-low-energy/wiki/How-the-experiment-was-simulated)
-  * 
+  * [Go between SRIM/TRIM to G4Beamline](https://github.com/mhanes03/Simulating-low-energy/wiki/Making-TRIM.dat-file-and-converting-a-TRANSMIT-file-to-a-BLTrack-file)
 
 * Python optimisation
   * [Optimise only voltage](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising-only-voltage)
