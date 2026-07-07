@@ -25,12 +25,20 @@ cp ../HIFI_2D_symm.BLFieldMap .
 bash = subprocess.Popen('bash ~/bash/copy_files.sh', shell=True)
 ```
 
-3. The bounds are the range that you want to explore 
+3. The bounds are the range that you want to explore, this is outside of the function. 
+
+```python
+# bounds controls what parameters are optimised 
+bounds = [(0.5,0.9)]
+```
+
 4. Make sure that in your input file the parameter you have as the bounds is set as param -unset and not just param otherwise you won't be able to change it. So make sure any of the parameters in the snippet below have been set correctly in the input file. 
 
 ```
 g4_calc = subprocess.Popen(fr'apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 input.g4bl E_field_magnitude={bounds[0]} > g4_out', shell=True)
 ```
+
+## Full script 
 
 ```python
 import subprocess 
