@@ -2,6 +2,35 @@
 
 This optimising on voltage through the Paschen factor, which is the fraction of the voltage breakdown the voltage is. This is for a constant pressure value which can be changed in the function. Link to the script is [here](https://github.com/mhanes03/Simulating-low-energy/blob/main/python/optimiser_125mbar.py)
 
+### Things to check if you run it : 
+
+1. The paths are correct to your directory (snippet below shows the occurrences of the path you need to check is right for your directory)
+
+```python 
+path = fr'/mnt/ceph/home/mh1163604/experiment/optimise_4cm_200/different_pressures_optimisations/125mbar/volt_{str(volt)}'
+path_main = '/mnt/ceph/home/mh1163604/experiment/optimise_4cm_200/different_pressures_optimisations/125mbar/'
+
+if os.path.getsize(fr'/mnt/ceph/home/mh1163604/experiment/optimise_4cm_200/different_pressures_optimisations/125mbar/volt_{str(volt)}/{file}') == 121 :
+```
+
+2. That you have the [bash script](https://github.com/mhanes03/Simulating-low-energy/blob/main/bash/copy_files.sh) that copies the files, and that you have the files. The files in the bash script were the beam file, input file and the magnetic field map, and so these are relevant to your simulation. Also can just remove the files from the script if you don't want a beam or fieldmap file. Also make sure that the path for calling bash script is correct for where your bash script is. 
+
+```bash
+cp ../beam.txt .
+cp ../input.g4bl .
+cp ../HIFI_2D_symm.BLFieldMap .
+
+```
+```python
+bash = subprocess.Popen('bash ~/bash/copy_files.sh', shell=True)
+```
+
+3. The bounds are the range that you want to explore 
+4. Make sure that in your input file the parameter you have as the bounds is set as param -unset and not just param otherwise you won't be able to change it. So make sure any of the parameters in the snippet below have been set correctly in the input file. 
+
+```
+g4_calc = subprocess.Popen(fr'apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 input.g4bl E_field_magnitude={bounds[0]} > g4_out', shell=True)
+```
 
 ```python
 import subprocess 
