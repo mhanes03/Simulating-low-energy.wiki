@@ -10,6 +10,7 @@
 
 * Python optimisation
   * [Optimise only voltage](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising-only-voltage)
+  * [Optimise voltage and density](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising-voltage-and-density)
 
 
 * Breakdown
