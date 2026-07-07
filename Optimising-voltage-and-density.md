@@ -1,5 +1,6 @@
 ## Optimise voltage and density 
 
+Full script [here](https://github.com/mhanes03/Simulating-low-energy/blob/main/python/optimise_arg_1_3.py)
 ### Things to check if you run any of the python scripts : 
 
 1. The paths are correct to your directory (snippet below shows the occurrences of the path you need to check is right for your directory)
