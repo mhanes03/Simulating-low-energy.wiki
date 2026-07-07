@@ -1,5 +1,7 @@
 ## Python scripts 
 
+These are the main python scripts used throughout the wiki, for the optimiser codes in the python folder there is multiple files that optimise over the same parameters and so only one version was left. 
+
 | Script | Function | Related git pages | 
 | -------- | -------- | ------ |
 | [convert_to_BLtrack.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_moving_SRIM_and_G4/convert_to_BLtrack.py) | Converts transmit file from TRIM calculation to a G4Beamline beam file | [How to go between SRIM/TRIM and G4Beamline](https://github.com/mhanes03/Simulating-low-energy/wiki/Making-TRIM.dat-file-and-converting-a-TRANSMIT-file-to-a-BLTrack-file) |
@@ -24,6 +26,10 @@
 | [make_beam__file_rev.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Experiment/beamloss_beam/make_beam__file_rev.py) | Makes beam file from beamloss file, introduces an x and y distribution for the reverse field | |
 | [optimise_volts.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_optimisers/Optimise_voltage/optimise_volts.py) | Differential evolution optimiser for a constant density of helium for voltage across the cell | | 
 | [optimise_volts_density.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_optimisers/optimise_volts_density/optimise_volts_density.py) | Differential evolution optimiser for voltage and density of helium | | 
+| [optimise_time.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_optimisers/Optimise_pulsed_fields/optimise_time.py) | Differential evolution optimiser for the timings of the pulsed fields | |
+| [optimise_timing_pressure.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_optimisers/Optimise_pulsed_fields/optimise_timing_pressure.py) | Differential evolution optimiser for timing of pulsed fields and the pressure of the helium gas | | 
+| [optimise_timings_pusled.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_optimisers/Optimise_pulsed_fields/optimise_timings_pusled.py) | Differential evolution optimiser for timing of pulsed fields | |
+| [optimise_timings_pusled_mag.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_optimisers/Optimise_pulsed_fields/optimise_timings_pusled_mag.py) | Differential evolution optimiser for timing of pulsed fields and magnitude of electric fields of the positive and negative electric fields | | 
 
 ## Bash scripts 
 
