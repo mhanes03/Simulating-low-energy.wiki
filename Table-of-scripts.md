@@ -2,8 +2,8 @@
 
 | Script | Function | Related git pages | 
 | -------- | -------- | ------ |
-| [convert_to_BLtrack.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_moving_SRIM_and_G4/convert_to_BLtrack.py) | Converts transmit file from TRIM calculation to a G4Beamline beam file |  |
-| [make_TRIM_file.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_moving_SRIM_and_G4/make_TRIM_file.py) | Creates the TRIM.dat file to put into TRIM to introduce an energy distribution |  |
+| [convert_to_BLtrack.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_moving_SRIM_and_G4/convert_to_BLtrack.py) | Converts transmit file from TRIM calculation to a G4Beamline beam file | [How to go between SRIM/TRIM and G4Beamline](https://github.com/mhanes03/Simulating-low-energy/wiki/Making-TRIM.dat-file-and-converting-a-TRANSMIT-file-to-a-BLTrack-file) |
+| [make_TRIM_file.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_moving_SRIM_and_G4/make_TRIM_file.py) | Creates the TRIM.dat file to put into TRIM to introduce an energy distribution | [How to go between SRIM/TRIM and G4Beamline](https://github.com/mhanes03/Simulating-low-energy/wiki/Making-TRIM.dat-file-and-converting-a-TRANSMIT-file-to-a-BLTrack-file) |
 | [paschen.py](https://github.com/mhanes03/Simulating-low-energy/tree/main/Paschen_calc) | Calculates breakdown voltage in helium and neon for certain pressure and distance |   |
 | [round.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/miscellaneous/round.py) | Rounds the Paschen factor from optimisation trail file to create the captured efficiency plot where the points are connected |  |
 | [number_of_entries.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/miscellaneous/Number_of_entries/number_of_entries.py) | Finds the number of entries from a zntuple |  |
