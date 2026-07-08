@@ -1,6 +1,6 @@
 * [Home](https://github.com/mhanes03/Simulating-low-energy/wiki)
 
-* Tools :
+General tools :
    * [Python optimiser]()
    * [SRIM/TRIM to G4Beamline](https://github.com/mhanes03/Simulating-low-energy/wiki/Making-TRIM.dat-file-and-converting-a-TRANSMIT-file-to-a-BLTrack-file)
    * [Bash script examples](https://github.com/mhanes03/Simulating-low-energy/wiki/Tools-%E2%80%90-bash)
