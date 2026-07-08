@@ -15,6 +15,7 @@ Project :
 * MuCool code tests
    * [Matching stopping powers and electric field](https://github.com/mhanes03/Simulating-low-energy/wiki/muCool-tests)
    * [Higher stopping powers](https://github.com/mhanes03/Simulating-low-energy/wiki/Higher-stopping-powers)
+   * [How the muCool code works](https://github.com/mhanes03/Simulating-low-energy/wiki/How-the-muCool-code-works)
 
 * Python optimisation
   * [Optimise only voltage](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising-only-voltage)
