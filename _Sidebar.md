@@ -6,6 +6,8 @@ General tools :
    * [Bash script examples](https://github.com/mhanes03/Simulating-low-energy/wiki/Tools-%E2%80%90-bash)
    * [Table of scripts](https://github.com/mhanes03/Simulating-low-energy/wiki/Table-of-scripts)
    * [FEMM](https://github.com/mhanes03/Simulating-low-energy/wiki/FEMM)
+   * [Gnuplot](https://github.com/mhanes03/Simulating-low-energy/wiki/Gnuplot)
+   * [Python](https://github.com/mhanes03/Simulating-low-energy/wiki/Python-plotting)
 
 
 Project :  
