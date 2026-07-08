@@ -1,4 +1,4 @@
-### Optimiser 
+## Optimiser 
 
 The optimiser used was the scipy differential evolution optimiser [14], this is a stochastic population method. This technique goes through the steps shown below with the aim to minimise the function. The optimiser aims to minimise the number of muons not in the define low energy range in the hope to maximise the number in the range. 
 
