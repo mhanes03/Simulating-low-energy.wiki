@@ -34,6 +34,31 @@ $n_{\lambda,i} = \Sigma_{j}\frac{\Delta l_{j}}{\lambda_{i,j}}$
 
 $P_{i} = 1 - e^{-n_{\lambda,i}}$
 
+### If an elastic collision is chosen 
+
+$E{\mu} = E_{\mu} - dT$
+
+$dT = \frac{2m_{\mu}m_{He}}{\left(m_{\mu} + m_{He}\right)^{2}}\left(1 - cos\theta\right)E_{\mu}$
+
+$tan\theta = \frac{sin\chi}{cos\chi + \frac{m_{\mu}}{m_{He}}}$
+
+### If an inelastic collision is chosen 
+
+  $Q_{loss} = 13.6 \  eV + \Delta Q$
+
+
+   $Q_{capture} = 11 \ eV + \Delta Q$
+
+
+
+   $`\Delta Q = \begin{cases}
+        220 \ MeV \ cm^{2}/g \cdot \rho \cdot l \cdot \frac{E_{\mu} - 300 \ eV }{700 eV } & \text{for} \  E_{\mu} > 300 \ eV \\
+        0  & \text{for} \ E_{\mu} < 300 \ eV 
+    \end{cases}`$
+
+
+
+
 ## Limitations of the code 
 
 Inelastic processes such as muonium excitation are not implemented properly and instead an additional energy loss is added between 300 eV and 1 keV. This did not affect the muCool simulations because the muons did not spend a long time in this energy range. This is added as shown in the equations below. 
