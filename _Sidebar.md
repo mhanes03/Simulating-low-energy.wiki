@@ -1,12 +1,11 @@
 * [Home](https://github.com/mhanes03/Simulating-low-energy/wiki)
 
-Tools :
-
-* [Python optimiser]()
-* [SRIM/TRIM to G4Beamline](https://github.com/mhanes03/Simulating-low-energy/wiki/Making-TRIM.dat-file-and-converting-a-TRANSMIT-file-to-a-BLTrack-file)
-* [Bash script examples](https://github.com/mhanes03/Simulating-low-energy/wiki/Tools-%E2%80%90-bash)
-* [Table of scripts](https://github.com/mhanes03/Simulating-low-energy/wiki/Table-of-scripts)
-* [FEMM](https://github.com/mhanes03/Simulating-low-energy/wiki/FEMM)
+* Tools :
+   * [Python optimiser]()
+   * [SRIM/TRIM to G4Beamline](https://github.com/mhanes03/Simulating-low-energy/wiki/Making-TRIM.dat-file-and-converting-a-TRANSMIT-file-to-a-BLTrack-file)
+   * [Bash script examples](https://github.com/mhanes03/Simulating-low-energy/wiki/Tools-%E2%80%90-bash)
+   * [Table of scripts](https://github.com/mhanes03/Simulating-low-energy/wiki/Table-of-scripts)
+   * [FEMM](https://github.com/mhanes03/Simulating-low-energy/wiki/FEMM)
 
 
 * MuCool code tests
