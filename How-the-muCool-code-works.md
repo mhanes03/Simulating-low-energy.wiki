@@ -1,4 +1,5 @@
 ## How the muCool code works 
+For a detailed explanation of how the muCool physics list works look [here](https://github.com/mhanes03/Simulating-low-energy/blob/main/how_mucool_code_works.pdf)
 
 <img width="613" height="447" alt="image" src="https://github.com/user-attachments/assets/be32c063-79f7-40db-95c8-ccbee1693af4" />
 
