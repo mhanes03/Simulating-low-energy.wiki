@@ -12,12 +12,6 @@
    * [Matching stopping powers and electric field](https://github.com/mhanes03/Simulating-low-energy/wiki/muCool-tests)
    * [Higher stopping powers](https://github.com/mhanes03/Simulating-low-energy/wiki/Higher-stopping-powers)
 
-* [Table of scripts](https://github.com/mhanes03/Simulating-low-energy/wiki/Table-of-scripts)
-
-* How to : 
-  * [How the experiment was simulated](https://github.com/mhanes03/Simulating-low-energy/wiki/How-the-experiment-was-simulated)
-  * [Go between SRIM/TRIM to G4Beamline](https://github.com/mhanes03/Simulating-low-energy/wiki/Making-TRIM.dat-file-and-converting-a-TRANSMIT-file-to-a-BLTrack-file)
-
 * Python optimisation
   * [Optimise only voltage](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising-only-voltage)
   * [Optimise voltage and density](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising-voltage-and-density)
@@ -90,7 +84,7 @@
   * [Where are the positrons going?](https://github.com/mhanes03/Simulating-low-energy/wiki/Where-are-positrons-going%3F)
   * [Asymmetry](https://github.com/mhanes03/Simulating-low-energy/wiki/Asymmetry)
   * [Asymmetry plots for no gas cell layouts](https://github.com/mhanes03/Simulating-low-energy/wiki/New-asymmetry-plots)
-  * [Final method used to simulate the experiment](https://github.com/mhanes03/Simulating-low-energy/wiki/How-the-experiment-was-simulated)
+  * [How the experiment was simulated](https://github.com/mhanes03/Simulating-low-energy/wiki/How-the-experiment-was-simulated)
   * [Checking system without muons](https://github.com/mhanes03/Simulating-low-energy/wiki/Testing-experiment-without-muons)
   * [New electrode design](https://github.com/mhanes03/Simulating-low-energy/wiki/New-electrode-design)
 
@@ -103,8 +97,6 @@
   * [Python](https://github.com/mhanes03/Simulating-low-energy/wiki/Python-plotting)
 
 * [Plotting x versus y](https://github.com/mhanes03/Simulating-low-energy/wiki/Adding-a-colour-bar-to-plots)
-* Bash scripts 
-  * [Example bash scripts](https://github.com/mhanes03/Simulating-low-energy/wiki/Tools-%E2%80%90-bash)
 
 * [Calculating stopping curves attempt](https://github.com/mhanes03/Simulating-low-energy/wiki/Calculating-stopping-curves)
 
@@ -113,10 +105,6 @@
   * [Field tests](https://github.com/mhanes03/Simulating-low-energy/wiki/Field-tests)
   * [Matching stopping power and E fields](https://github.com/mhanes03/Simulating-low-energy/wiki/Matching-stopping-powers-and-electric-fields)
   * [Summaries](https://github.com/mhanes03/Simulating-low-energy/wiki/Different-stopping-powers-and-electric-field-positions)
-
-
-* Different magnetic fieldmap 
-  * [Femm](https://github.com/mhanes03/Simulating-low-energy/wiki/FEMM)
 
 * [References](https://github.com/mhanes03/Simulating-low-energy/wiki/References)
 
