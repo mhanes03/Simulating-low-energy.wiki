@@ -6,7 +6,7 @@ This wiki contains explanations and details of the general tools developed to ca
 
 * [Bash scripts for looping over values](https://github.com/mhanes03/Simulating-low-energy/wiki/Tools-%E2%80%90-bash)
 * [Using awk](https://github.com/mhanes03/Simulating-low-energy/wiki/Awk-MVP)
-* [Python optimiser](https://github.com/mhanes03/Simulating-low-energy/wiki/Optimising)
+* [Python optimiser](https://github.com/mhanes03/Simulating-low-energy/wiki/Differential-evolution-optimiser)
 * [SRIM/TRIM to G4 and back again](https://github.com/mhanes03/Simulating-low-energy/wiki/Making-TRIM.dat-file-and-converting-a-TRANSMIT-file-to-a-BLTrack-file)
 * [Gnuplot](https://github.com/mhanes03/Simulating-low-energy/wiki/Gnuplot)
 * [Python plotting](https://github.com/mhanes03/Simulating-low-energy/wiki/Python-plotting)
