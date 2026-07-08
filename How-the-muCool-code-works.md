@@ -1,0 +1,53 @@
+## How the muCool code works 
+
+<img width="613" height="447" alt="image" src="https://github.com/user-attachments/assets/be32c063-79f7-40db-95c8-ccbee1693af4" />
+
+## Comparisons to SRIM/TRIM
+
+### Standard Geant4 
+
+The stopping curve shown below compares the standard Geant4 processes with SRIM and from the comparison can see that the curve do not match below 1 keV. This is because the Geant4 assumes the stopping power is directly proportional to the muon velocity below 1 keV, but this is not an accurate assumption due to the threshold effect. 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5261eeff-f14c-4ac8-af7f-7f46466bd064" />
+
+### Before fudge factor 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3707cfe8-1709-4daf-9c79-6a1bebe98694" />
+
+### Modified Geant4
+
+In standard Geant4 the elastic collisions of muons in helium, and the charge exchange processes of muons are not modelled therefore the cross section data of protons in helium are scaled appropriately. The elastic cross section data was energy scaled and the inelastic cross sections were velocity scaled. 
+
+<img width="373" height="263" alt="cross_section_data_scaled" src="https://github.com/user-attachments/assets/e84cff9a-caa2-40c4-9a4b-d8eb6b8d3782" />
+<img width="373" height="263" alt="SRIM_modified_g4_stp" src="https://github.com/user-attachments/assets/ffea1533-fe48-481c-8bd6-6f91ad0fd966" />
+
+## What muCool code does underneath
+
+Above 1 keV the physics list uses standard Geant4 processes and below 1 keV it switches to using the low energy collision and effective charge processes. The processes are carried out in steps, where one of the competing processes are chosen and carried out. The collisions are done one at a time and between collisions the muon, muonium, propagate freely. 
+
+$\lambda_{i}\left(E_{\mu}\right) = \frac{1}{N\sigma_{i}\left(E_{\mu}\right)}$
+
+$P_{i}\left(l_{i}\right) = 1 - e^{-\frac{l_{i}}{\lambda_{i}}}$
+
+$n_{\lambda,i} = \Sigma_{j}\frac{\Delta l_{j}}{\lambda_{i,j}}$ 
+
+$P_{i} = 1 - e^{-n_{\lambda,i}}$
+
+## Limitations of the code 
+
+Inelastic processes such as muonium excitation are not implemented properly and instead an additional energy loss is added between 300 eV and 1 keV. This did not affect the muCool simulations because the muons did not spend a long time in this energy range. This is added as shown in the equations below. 
+ 
+
+  $Q_{loss} = 13.6 \  eV + \Delta Q$
+
+
+   $Q_{capture} = 11 \ eV + \Delta Q$
+
+
+
+   $`\Delta Q = \begin{cases}
+        220 \ MeV \ cm^{2}/g \cdot \rho \cdot l \cdot \frac{E_{\mu} - 300 \ eV }{700 eV } & \text{for} \  E_{\mu} > 300 \ eV \\
+        0  & \text{for} \ E_{\mu} < 300 \ eV 
+    \end{cases}`$
+
+
