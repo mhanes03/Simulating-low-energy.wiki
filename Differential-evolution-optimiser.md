@@ -14,6 +14,14 @@ To carry out this optimisation need to have a function to optimise around and a 
 bounds = [(0.5, 1), (0.01, 0.03)]
 ```
 
+## How the script is structured 
+
+The optimiser works by making the trial solutions and compares these to the best solution, and once it has found the best solution it will finish. This means in the script you need bounds to optimise around and a function that these bounds are for. 
+
+<img width="646" height="899" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/8952fd74-602b-433f-bce0-5129455f259f" />
+
+In this script the function was a python function that contained the g4bl solution being run and the output from this simulation was the number of muons not in the desired range, it was this number that the optimiser wanted to optimiser, in the hope it would maximise the number in the range. 
+
 ### To change the variables that are optimised
 
 To change which parameter and how many parameters are optimised you need to change the bounds parameter. The number of parameters would be changed by adding more entries to the list. To change which parameter you want to optimise you will define the range you want to optimise over in the bounds list and then when calling the g4 simulation you can change the value as shown below, which is the normal way to change the value of a parameter in the command line. The only thing you need to check is that the parameter you want to optimise is defined in the input file using param -unset and not just param. 
