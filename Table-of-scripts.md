@@ -60,3 +60,4 @@ Below is table of the bash scripts developed
 | [run_simulations_100_neg.sh](https://github.com/mhanes03/Simulating-low-energy/blob/main/bash/run_simulations_neg_100.sh) | Runs simulations for 0.5 to 0.9 Paschen factors for electric fields for 100 mbar | | $${\color{green}Final}$$ |
 | [sample_mag_field.sh](https://github.com/mhanes03/Simulating-low-energy/blob/main/bash/sample_mag_field.sh) | Samples different magnetic field values | | $${\color{green}Final}$$ |
 | [run_python.sh](https://github.com/mhanes03/Simulating-low-energy/blob/main/bash/run_python.sh) | Runs python script for different pressure values | |  $${\color{green}Final}$$ | 
+| [sep_paschen.sh](https://github.com/mhanes03/Simulating-low-energy/blob/main/bash/sep_paschen.sh) | Separates the optimisation trail entries into different Paschen factor values | | $${\color{green}Final}$$ | 
