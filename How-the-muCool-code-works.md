@@ -5,6 +5,7 @@ A pdf with further details can be found [here](https://github.com/mhanes03/Simul
 ## Physics processes in the code 
 
 Above 1 keV the muCool physics list uses the standard Geant4 processes that are shown below, and below 1 keV the low energy processes will turn on. These are low energy elastic collisions and charge exchange processes (the formation and ionisation of muonium). 
+
 <img width="613" height="447" alt="image" src="https://github.com/user-attachments/assets/be32c063-79f7-40db-95c8-ccbee1693af4" />
 
 ## Comparisons to SRIM/TRIM
