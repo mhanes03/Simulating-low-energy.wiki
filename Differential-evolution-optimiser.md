@@ -20,7 +20,7 @@ The optimiser works by making the trial solutions and compares these to the best
 
 <img width="646" height="899" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/8952fd74-602b-433f-bce0-5129455f259f" />
 
-In this script the function was a python function that contained the g4bl solution being run and the output from this simulation was the number of muons not in the desired range, it was this number that the optimiser wanted to optimiser, in the hope it would maximise the number in the range. 
+In this script the function was a python function that contained the g4bl solution being run and the output from this simulation was the number of muons not in the desired range, it was this number that the optimiser wanted to optimise, in the hope it would maximise the number in the range. 
 
 ### To change the variables that are optimised
 
