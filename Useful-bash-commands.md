@@ -21,3 +21,11 @@ This removes the T that is in a transmit file in the first column and removes th
 ```bash
 awk '{OFS=" " ; $1=""; gsub(/[[:space:]]+/, " "); print $0}' TRANSMIT.txt > new_TRANSMIT.txt
 ```
+
+## Ordering values 
+
+This orders the lines of the file by the fifth column 
+
+```bash
+sort -k 5n P$i.txt > Paschen$i.txt 
+```
