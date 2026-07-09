@@ -16,7 +16,7 @@ These are the main python scripts used throughout the wiki, for the optimiser co
 | [sort_values.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/miscellaneous/match_pz_values/sort_values.py) | Sorts the Pz values before and after a degrader |  | $${\color{green}Final}$$|
 | [match_pz_values_50_microns](https://github.com/mhanes03/Simulating-low-energy/blob/main/miscellaneous/match_pz_values/match_pz_values_50_microns.py) | Matches the pz values before and after 50 microns | | $${\color{green}Final}$$|
 | [max.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/miscellaneous/Number_of_entries/max.py) | Finds the entry from the optimisation trail with the highest efficiency for each Paschen factor | | $${\color{green}Final}$$|
-| [mean.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/miscellaneous/mean.py) | Finds mean energy | |
+| [mean.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/miscellaneous/mean.py) | Finds mean energy | | $${\color{green}Final}$$|
 | [beamloss_beam.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Experiment/beamloss_beam/beamloss_beam.py) | Initial attempt to create beam file from beamloss file | |  $${\color{red}Attempt}$$ |
 | [beamloss_beam_distr.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Experiment/beamloss_beam/beamloss_beam_distr.py) | Initial attempt to create the beam from beamloss files and introducing an x and y distribution | | $${\color{red}Attempt}$$ |
 | [beamloss_beam_leave_x_y.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Experiment/beamloss_beam/beamloss_beam_leave_x_y.py) | Initial attempt to create beam file from beamloss file | |  $${\color{red}Attempt}$$ |
