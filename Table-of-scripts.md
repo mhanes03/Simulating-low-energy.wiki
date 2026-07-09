@@ -1,6 +1,6 @@
 ## Python scripts 
 
-These are the main python scripts used throughout the wiki, for the optimiser codes in the python folder there is multiple files that optimise over the same parameters and so only one version was left. 
+Below is table of the python scripts developed 
 
 | Script | Function | Related git pages | Final or attempt |
 | -------- | -------- | ------ | ---- | 
@@ -31,6 +31,8 @@ These are the main python scripts used throughout the wiki, for the optimiser co
 | [optimise_timings_pusled_mag.py](https://github.com/mhanes03/Simulating-low-energy/blob/main/Python_optimisers/Optimise_pulsed_fields/optimise_timings_pusled_mag.py) | Differential evolution optimiser for timing of pulsed fields and magnitude of electric fields of the positive and negative electric fields | |  $${\color{green}Final}$$|
 
 ## Bash scripts 
+
+Below is table of the bash scripts developed 
 
 | Script | Function | Related git pages | Final or attempt |
 | -------- | -------- | ------ | ---- |
