@@ -1,6 +1,10 @@
 ## How the muCool code works 
-For a detailed explanation of how the muCool physics list works look [here](https://github.com/mhanes03/Simulating-low-energy/blob/main/how_mucool_code_works.pdf)
 
+A pdf with further details can be found [here](https://github.com/mhanes03/Simulating-low-energy/blob/main/how_mucool_code_works.pdf), chapters two and three of [13] were used to create these summaries. 
+
+## Physics processes in the code 
+
+Above 1 keV the muCool physics list uses the standard Geant4 processes that are shown below, and below 1 keV the low energy processes will turn on. These are low energy elastic collisions and charge exchange processes (the formation and ionisation of muonium). 
 <img width="613" height="447" alt="image" src="https://github.com/user-attachments/assets/be32c063-79f7-40db-95c8-ccbee1693af4" />
 
 ## Comparisons to SRIM/TRIM
