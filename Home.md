@@ -39,6 +39,6 @@ Below shows first the cross section of the competing processes taken from [13], 
 <img width="373" height="263" alt="cross_section_data_scaled" src="https://github.com/user-attachments/assets/e84cff9a-caa2-40c4-9a4b-d8eb6b8d3782" />
 <img width="373" height="263" alt="SRIM_modified_g4_stp" src="https://github.com/user-attachments/assets/ffea1533-fe48-481c-8bd6-6f91ad0fd966" />
 
-
+Further details on how the code works can be found [here](https://github.com/mhanes03/Simulating-low-energy/wiki/How-the-muCool-code-works)
 
 
