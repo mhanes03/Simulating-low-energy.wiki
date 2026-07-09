@@ -18,12 +18,13 @@ The stopping curve shown below compares the standard Geant4 processes with SRIM 
 
 ### Before fudge factor 
 
-
+The plot shown below shows how the stopping curve changes when these new low energy processes were added, these match better below 100 eV which only the shape of the nuclear contributions being different. This comes from SRIM using an interatomic potential and Geant4 uses Born-Oppenheimer approximation. The discrepancy below 1 keV for the elastic collisions is due to the missing process of muonium excitation. 
+ 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3707cfe8-1709-4daf-9c79-6a1bebe98694" />
 
 ### Modified Geant4
 
-In standard Geant4 the elastic collisions of muons in helium, and the charge exchange processes of muons are not modelled therefore the cross section data of protons in helium are scaled appropriately. The elastic cross section data was energy scaled and the inelastic cross sections were velocity scaled. 
+In standard Geant4 the elastic collisions of muons in helium, and the charge exchange processes of muons are not modelled therefore the cross section data of protons in helium are scaled appropriately. The elastic cross section data was energy scaled and the inelastic cross sections were velocity scaled. Once the muonium excitation was approximated the stopping curves much better as shown below. 
 
 <img width="373" height="263" alt="cross_section_data_scaled" src="https://github.com/user-attachments/assets/e84cff9a-caa2-40c4-9a4b-d8eb6b8d3782" />
 <img width="373" height="263" alt="SRIM_modified_g4_stp" src="https://github.com/user-attachments/assets/ffea1533-fe48-481c-8bd6-6f91ad0fd966" />
@@ -67,7 +68,7 @@ $tan\theta = \frac{sin\chi}{cos\chi + \frac{m_{\mu}}{m_{He}}}$
 
 ## Limitations of the code 
 
-Inelastic processes such as muonium excitation are not implemented properly and instead an additional energy loss is added between 300 eV and 1 keV. This did not affect the muCool simulations because the muons did not spend a long time in this energy range. This is added as shown in the equations below. 
+* Inelastic processes such as muonium excitation are not implemented properly and instead an additional energy loss is added between 300 eV and 1 keV. This did not affect the muCool simulations because the muons did not spend a long time in this energy range. This is added as shown in the equations below. 
  
 
   $Q_{loss} = 13.6 \  eV + \Delta Q$
@@ -82,4 +83,5 @@ Inelastic processes such as muonium excitation are not implemented properly and 
         0  & \text{for} \ E_{\mu} < 300 \ eV 
     \end{cases}`$
 
-
+* Other processes not implemented properly are helium excitation and ionisation which are a very small contribution to the stopping power 
+* Muonium elastic scattering of muonium and helium was predicted to have the same cross section as muons and helium because there are no theoretical predictions for muonium 
