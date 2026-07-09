@@ -4,7 +4,7 @@ A pdf with further details can be found [here](https://github.com/mhanes03/Simul
 
 ## Physics processes in the code 
 
-Above 1 keV the muCool physics list uses the standard Geant4 processes that are shown below, and below 1 keV the low energy processes will turn on. These are low energy elastic collisions and charge exchange processes (the formation and ionisation of muonium). 
+Above 1 keV the muCool physics list uses the standard Geant4 processes that are shown below, these processes are aimed for muons at MeV and GeV energies. Below 1 keV the low energy processes will turn on. These are low energy elastic collisions and charge exchange processes (the formation and ionisation of muonium). These processes are only relevant for low energy positive muons in helium gas. 
 
 <img width="613" height="447" alt="image" src="https://github.com/user-attachments/assets/be32c063-79f7-40db-95c8-ccbee1693af4" />
 
@@ -12,11 +12,12 @@ Above 1 keV the muCool physics list uses the standard Geant4 processes that are 
 
 ### Standard Geant4 
 
-The stopping curve shown below compares the standard Geant4 processes with SRIM and from the comparison can see that the curve do not match below 1 keV. This is because the Geant4 assumes the stopping power is directly proportional to the muon velocity below 1 keV, but this is not an accurate assumption due to the threshold effect. 
+The stopping curve shown below compares the standard Geant4 processes with SRIM and from the comparison can see that the curve do not match below 1 keV. This is because the Geant4 assumes the stopping power is directly proportional to the muon velocity below 1 keV, but this is not an accurate assumption due to the threshold effect. Can see that above 1 keV Geant4 and SRIM do match this is because they use the same velocity scaled proton data up until 200 keV, where Geant4 starts to use theoretical Bethe-Bloch formula with a small correction for a smooth correction above 100 keV which is were the deviation comes from. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5261eeff-f14c-4ac8-af7f-7f46466bd064" />
 
 ### Before fudge factor 
+
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3707cfe8-1709-4daf-9c79-6a1bebe98694" />
 
