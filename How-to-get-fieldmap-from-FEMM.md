@@ -1,6 +1,6 @@
 ## FEMM
 
-To get a fieldmap from FEMM need to make a lua script, it is set up so far by loading a lua script into the GUI after making the field in the GUI. The script below should take the field from the program and put it into the fieldmap format for G4Beamline magnetic fieldmap. 
+To get a fieldmap from FEMM you need to make a lua script, it is set up so far by loading a lua script into the GUI after making the field in the GUI. The script below should take the field from the program and put it into the fieldmap format for G4Beamline magnetic fieldmap. If you implement it you need to make sure that you have picked relevant radius and z values for your field, and the step in r and z, it is also set up for axisymmetric problem not a planar one. Also make sure the current value corresponds to your problem. 
 
 ```lua
 --bf_output.lua--
