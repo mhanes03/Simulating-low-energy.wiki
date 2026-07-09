@@ -43,7 +43,7 @@ $P_{i} = 1 - e^{-n_{\lambda,i}}$
 
 ### If an elastic collision is chosen 
 
-$E{\mu} = E_{\mu} - dT$
+$E_{\mu} = E_{\mu} - dT$
 
 $dT = \frac{2m_{\mu}m_{He}}{\left(m_{\mu} + m_{He}\right)^{2}}\left(1 - cos\theta\right)E_{\mu}$
 
