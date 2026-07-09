@@ -33,14 +33,6 @@ In standard Geant4 the elastic collisions of muons in helium, and the charge exc
 
 Above 1 keV the physics list uses standard Geant4 processes and below 1 keV it switches to using the low energy collision and effective charge processes. The processes are carried out in steps, where one of the competing processes are chosen and carried out. The collisions are done one at a time and between collisions the muon, muonium, propagate freely. 
 
-$\lambda_{i}\left(E_{\mu}\right) = \frac{1}{N\sigma_{i}\left(E_{\mu}\right)}$
-
-$P_{i}\left(l_{i}\right) = 1 - e^{-\frac{l_{i}}{\lambda_{i}}}$
-
-$n_{\lambda,i} = \Sigma_{j}\frac{\Delta l_{j}}{\lambda_{i,j}}$ 
-
-$P_{i} = 1 - e^{-n_{\lambda,i}}$
-
 ### If an elastic collision is chosen 
 
 $E_{\mu} = E_{\mu} - dT$
@@ -62,9 +54,6 @@ $tan\theta = \frac{sin\chi}{cos\chi + \frac{m_{\mu}}{m_{He}}}$
         220 \ MeV \ cm^{2}/g \cdot \rho \cdot l \cdot \frac{E_{\mu} - 300 \ eV }{700 eV } & \text{for} \  E_{\mu} > 300 \ eV \\
         0  & \text{for} \ E_{\mu} < 300 \ eV 
     \end{cases}`$
-
-
-
 
 ## Limitations of the code 
 
