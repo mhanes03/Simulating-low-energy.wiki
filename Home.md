@@ -13,6 +13,7 @@ This wiki contains explanations and details of the general tools developed to ca
 * [Different input files]()
 * [Femm](https://github.com/mhanes03/Simulating-low-energy/wiki/How-to-get-fieldmap-from-FEMM)
 * [Paschen calculator](https://github.com/mhanes03/Simulating-low-energy/wiki/Paschen-calculator)
+* [Useful bash commands](https://github.com/mhanes03/Simulating-low-energy/wiki/Useful-bash-commands)
 
 ## Project details 
 
