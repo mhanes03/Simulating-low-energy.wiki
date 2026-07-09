@@ -11,7 +11,7 @@ This wiki contains explanations and details of the general tools developed to ca
 * [Gnuplot](https://github.com/mhanes03/Simulating-low-energy/wiki/Gnuplot)
 * [Python plotting](https://github.com/mhanes03/Simulating-low-energy/wiki/Python-plotting)
 * [Different input files]()
-* [Femm](https://github.com/mhanes03/Simulating-low-energy/wiki/FEMM)
+* [Femm](https://github.com/mhanes03/Simulating-low-energy/wiki/How-to-get-fieldmap-from-FEMM)
 * [Paschen calculator](https://github.com/mhanes03/Simulating-low-energy/wiki/Paschen-calculator)
 
 ## Project details 
