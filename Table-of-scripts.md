@@ -61,3 +61,4 @@ Below is table of the bash scripts developed
 | [sample_mag_field.sh](https://github.com/mhanes03/Simulating-low-energy/blob/main/bash/sample_mag_field.sh) | Samples different magnetic field values | | $${\color{green}Final}$$ |
 | [run_python.sh](https://github.com/mhanes03/Simulating-low-energy/blob/main/bash/run_python.sh) | Runs python script for different pressure values | |  $${\color{green}Final}$$ | 
 | [sep_paschen.sh](https://github.com/mhanes03/Simulating-low-energy/blob/main/bash/sep_paschen.sh) | Separates the optimisation trail entries into different Paschen factor values | | $${\color{green}Final}$$ | 
+| [run_forward.sh](https://github.com/mhanes03/Simulating-low-energy/blob/main/bash/run_forward.sh) | Runs the python script to make the beam file | | $${\color{green}Final}$$ | 
