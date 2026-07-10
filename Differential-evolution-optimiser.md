@@ -1,6 +1,6 @@
 ## Optimiser 
 
-The optimiser used was the scipy differential evolution optimiser [14], this is a stochastic population method. This technique goes through the steps shown below with the aim to minimise the function. The optimiser aims to minimise the number of muons not in the define low energy range in the hope to maximise the number in the range. 
+The optimiser used was the scipy differential evolution optimiser [14], this is a stochastic population method. This technique goes through the steps shown below with the aim to minimise the function. The optimiser aims to minimise the number of muons not in the defined low energy range in the hope to maximise the number in this range. 
 
 * Each pass of the population it will mutate the candidate by mixing with other candidate solutions to create a trial candidate
 * In the optimisation used the 'best1bin' strategy which mutates the candidate using $b' = b_{0} + mutation*\left(pop[rand_{0}] - population[rand_{1}]\right)$
