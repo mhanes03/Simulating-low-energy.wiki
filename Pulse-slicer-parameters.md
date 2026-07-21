@@ -151,3 +151,8 @@ To alter the python script will need to change the bounds to the timings wanted.
 
 <img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/ae4b7b11-aac9-46bc-9d2f-0180b07e14e3" />
 
+
+## Attempt to find the ideal beam input 
+
+For the frictional cooling section need as many muons to be below 50 keV, so want to see what the ideal beam would be that would maximise number of muons that can be captured by the regime. 
+
