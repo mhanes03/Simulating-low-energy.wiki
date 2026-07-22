@@ -50,5 +50,6 @@ From the plots below the momentum values converge towards 0.1 MeV/c, this sugges
 ## Energy distribution along the cell 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/260c1292-6ac5-4479-bfe3-21f37193aab8" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/872f9b26-65ca-41d0-99be-a722df759d92" />
 
 
