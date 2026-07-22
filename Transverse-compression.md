@@ -31,3 +31,5 @@ First plotted the x and y scatter plots for both electric field directions and y
 
 ## Adding an Ez with Er
 
+So that the muons don't stop after 10 mm simulated a longitudinal electric field with the radial field. 
+ 
