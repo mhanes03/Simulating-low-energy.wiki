@@ -12,6 +12,91 @@ Instead of doing it on a pencil decided to try a 5 % energy spread for a 10 keV 
 
 First plotted the x and y scatter plots for both electric field directions and you can see that the negative field reduces the size of the beam spot. They reach the same energy range this may be because they are being frictionally cooled but can check this by applying the same electric field to muons above 50 keV. The electric field in the r direction would also mean that Pz value would decrease and so it may not be able to propagate in the z direction anymore because the muons stop after 10 mm in the helium gas cell. To check this plotted the Px versus Py and colour the points by the Pz value, from these plots it looks as though the Pz decreases and it is gained by the Px and Py as expected, this will be why they don't propagate in z anymore.  
 
+<details>
+<summary>input.g4bl</summary>
+
+```
+physics muCool list=0 disable=decay
+
+trackcuts keep=mu+ maxTime=1e+9 steppingVerbose=1
+
+param epsMax=1e-3
+
+# Gas constant cm3*atm/K/mol
+param R=82.056
+
+# mass and temperature of He-4
+param MHe=4.002602
+param He_temp=290
+
+# mbar, converted to atm 
+param -unset Pressure=100/1013 
+param He_density=($Pressure*$MHe)/($R*$He_temp)
+
+# define He-4 gas at some density and temperature
+material He Z=2 A=$MHe state=g density=$He_density temperature=$He_temp pressure=$Pressure
+
+**********************************Parameters******************************************
+
+************************************Gas cell*******************************************
+* cell dimensions in mm defined, and He-4 gas parameters defined
+
+# how far from the start of the world the gas cell will begin
+param cell_start=10.0
+
+# length and radius dimensions
+param -unset cell_length=500.0
+param -unset cell_radius=30.0
+
+****************************Placing the gas cell*************************************
+
+tubs gas_cell outerRadius=$cell_radius length=$cell_length material=He color=0,1,0
+
+place gas_cell z=$cell_length/2
+
+*****************************Fields****************************************************
+
+************************Electric field*************************************************
+
+# electric field / MV/m
+param -unset E_field_magnitude=0.1
+
+************************Electric field*************************************************
+
+fieldexpr E_forward length=$cell_length radius=$cell_radius Er=-$E_field_magnitude
+
+place E_forward z=$cell_length/2
+
+*****************************Magnetic field********************************************
+
+fieldmap HIFImap filename=HIFI_2D_symm.BLFieldMap
+
+# field lines shown in visualisation
+fieldlines exit=1 center=0,0,$cell_start nLines=100
+
+place HIFImap z=$cell_length/2 current=5
+
+********************************Setting up the beam************************************
+
+# mean momentum value chosen for Gaussian beam
+param Ek=1e-2 M=105.658
+param P=sqrt(($M+$Ek)*($M+$Ek)-$M*$M)
+
+beam gaussian beamZ=0 sigmaX=5 sigmaY=5 meanMomentum=$P sigmaP=0.05*$P nEvents=10e3 particle=mu+ polarization=0,0,1
+
+************************Setting up the tuples*****************************************
+
+fieldntuple field file=field z=-10,1010,1 format=ascii
+
+**************************zntuple*****************************************************
+
+zntuple zloop=0:1010:10 format=asciiExtended require=(PDGid==-13)
+
+profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start*2+$cell_length):10 coordinates=centerline
+
+```
+
+</details>
 ## Er = 0.1 MV/m (0.05 MV)
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c19fd77d-d591-41df-b454-e4a1f139eead" />
@@ -32,7 +117,91 @@ First plotted the x and y scatter plots for both electric field directions and y
 ## Adding an Ez with Er
 
 So that the muons don't stop after 10 mm simulated a longitudinal electric field with the radial field. Can see that the muons can now propagate through the cell because the muons can now gain energy in the z direction. The muons do not make it past 260 mm which looking at the gif below seems to be because muons don't seem to be able to survive after 2000 ns but not sure why because decay is off. 
- 
+
+<details>
+<summary>input.g4bl</summary>
+
+```
+physics muCool list=0 disable=decay
+
+trackcuts keep=mu+ maxTime=1e+9 steppingVerbose=1
+
+param epsMax=1e-3
+
+# Gas constant cm3*atm/K/mol
+param R=82.056
+
+# mass and temperature of He-4
+param MHe=4.002602
+param He_temp=290
+
+# mbar, converted to atm 
+param -unset Pressure=100/1013 
+param He_density=($Pressure*$MHe)/($R*$He_temp)
+
+# define He-4 gas at some density and temperature
+material He Z=2 A=$MHe state=g density=$He_density temperature=$He_temp pressure=$Pressure
+
+**********************************Parameters******************************************
+
+************************************Gas cell*******************************************
+* cell dimensions in mm defined, and He-4 gas parameters defined
+
+# how far from the start of the world the gas cell will begin
+param cell_start=10.0
+
+# length and radius dimensions
+param -unset cell_length=500.0
+param -unset cell_radius=30.0
+
+****************************Placing the gas cell*************************************
+
+tubs gas_cell outerRadius=$cell_radius length=$cell_length material=He color=0,1,0
+
+place gas_cell z=$cell_length/2
+
+*****************************Fields****************************************************
+
+************************Electric field*************************************************
+
+# electric field / MV/m
+param -unset E_field_magnitude=0.1
+
+************************Electric field*************************************************
+
+fieldexpr E_forward length=$cell_length radius=$cell_radius Er=-$E_field_magnitude Ez=0.1
+
+place E_forward z=$cell_length/2
+
+*****************************Magnetic field********************************************
+
+fieldmap HIFImap filename=HIFI_2D_symm.BLFieldMap
+
+# field lines shown in visualisation
+fieldlines exit=1 center=0,0,$cell_start nLines=100
+
+place HIFImap z=$cell_length/2 current=5
+
+********************************Setting up the beam************************************
+
+# mean momentum value chosen for Gaussian beam
+param Ek=1e-2 M=105.658
+param P=sqrt(($M+$Ek)*($M+$Ek)-$M*$M)
+
+beam gaussian beamZ=0 sigmaX=5 sigmaY=5 meanMomentum=$P sigmaP=0.05*$P nEvents=10e3 particle=mu+ polarization=0,0,1
+
+************************Setting up the tuples*****************************************
+
+fieldntuple field file=field z=-10,1010,1 format=ascii
+
+**************************zntuple*****************************************************
+
+zntuple zloop=0:1010:10 format=asciiExtended require=(PDGid==-13)
+
+profile filename=profile.txt particle=mu+ zloop=-$cell_start:($cell_start*2+$cell_length):10 coordinates=centerline
+```
+
+</details>
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e450b841-2575-4faf-b925-be90877eed8a" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/56073d33-45b9-4fb1-93aa-eeaf6ec1b629" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9821c61e-574b-4f62-bc07-7119e1a92b89" />
