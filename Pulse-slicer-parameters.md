@@ -168,8 +168,6 @@ This flat top was too long as shown by the gif below, but from this can't easily
 
 To see how the energy changes as the time of the simulation goes will use the timentuples 
 
-
-
 ## 40 ns flat top 
 
 
