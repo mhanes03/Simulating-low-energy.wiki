@@ -17,6 +17,10 @@ First plotted the x and y scatter plots for both electric field directions and y
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c19fd77d-d591-41df-b454-e4a1f139eead" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8368c81b-ba81-4df4-bf71-f54478651252" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1c652144-99d1-4439-8be9-6775a67dd428" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0f0874b5-6e62-470f-b7ec-94de9a99a0f7" />
+
+
 ## E $_{r}$ = -0.1 MV/m 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/01354d7f-d890-45ab-95d8-ef5216dc158f" />
