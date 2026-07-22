@@ -31,12 +31,14 @@ First plotted the x and y scatter plots for both electric field directions and y
 
 ## Adding an Ez with Er
 
-So that the muons don't stop after 10 mm simulated a longitudinal electric field with the radial field. 
+So that the muons don't stop after 10 mm simulated a longitudinal electric field with the radial field. Can see that the muons can now propagate through the cell because the muons can now gain energy in the z direction. The muons do not make it past 260 mm which looking at the gif below seems to be because muons don't seem to be able to survive after 2000 ns but not sure why because decay is off. 
  
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e450b841-2575-4faf-b925-be90877eed8a" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/56073d33-45b9-4fb1-93aa-eeaf6ec1b629" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9821c61e-574b-4f62-bc07-7119e1a92b89" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3ef71c15-f316-4fae-9e33-65d60d263fdb" />
+
+From the plots below the momentum values converge towards 0.1 MeV/c, this suggests this is the equilibrium value for the density of helium and electric field values. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8d756311-bc11-4f75-a79e-c65986e7d80f" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/05330b58-2586-48c1-8da7-494310f66134" />
