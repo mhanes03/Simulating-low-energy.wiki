@@ -33,3 +33,10 @@ First plotted the x and y scatter plots for both electric field directions and y
 
 So that the muons don't stop after 10 mm simulated a longitudinal electric field with the radial field. 
  
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e450b841-2575-4faf-b925-be90877eed8a" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/56073d33-45b9-4fb1-93aa-eeaf6ec1b629" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9821c61e-574b-4f62-bc07-7119e1a92b89" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3ef71c15-f316-4fae-9e33-65d60d263fdb" />
+
+
+
