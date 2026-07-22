@@ -8,17 +8,20 @@ In the muCool device transverse compression happens in the first stage after the
 
 ## 10 keV beam 
 
-Instead of doing it on a pencil decided to try a 5 % energy spread for a 10 keV beam, and wanted to see 
+Instead of doing it on a pencil decided to try a 5 % energy spread for a 10 keV beam, the aim was to see what would happen to muons that are able to frictionally cooled, because not sure whether should be doing transverse before, after or during the longitudinal frictional cooling. Also wanted to verify the direction of the E-field needed in the r direction, because using a cylinder so using r,z coordinates. The value of 0.1 MV/m was chosen as the starting point because this is what is used in the muCool device. 
+
+First plotted the x and y scatter plots for both electric field directions and you can see that the negative field reduces the size of the beam spot. They reach the same energy range this may be because they are being frictionally cooled but can check this by applying the same electric field to muons above 50 keV. The electric field in the r direction would also mean that Pz value would decrease and so it may not be able to propagate in the z direction anymore because the muons stop after 10 mm in the helium gas cell.  
 
 ## E $_{r}$ = 0.1 MV/m
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c19fd77d-d591-41df-b454-e4a1f139eead" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8368c81b-ba81-4df4-bf71-f54478651252" />
 
-
 ## E $_{r}$ = -0.1 MV/m 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/01354d7f-d890-45ab-95d8-ef5216dc158f" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e46960a5-b8f8-46ab-a77a-4c3f104fe376" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0bb5dd4f-a33f-4605-8a32-79b463fe20ef" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2481f8f3-788f-4e18-bd4a-e75791be04bb" />
 
