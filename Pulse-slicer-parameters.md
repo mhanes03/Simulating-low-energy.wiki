@@ -162,9 +162,12 @@ The maximum negative electric field that the pulse slicer can give is 40 kV and 
 
 ## 1000 ns flat top 
 
-This flat top was too long as shown by the gif below 
+This flat top was too long as shown by the gif below, but from this can't easily see what a better time would be
 
 <img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/dc488982-c536-48f0-a683-67d9456a34fd" />
+
+To see how the energy changes as the time of the simulation goes will use the timentuples 
+
 
 
 ## 40 ns flat top 
