@@ -170,6 +170,8 @@ To see how the energy changes as the time of the simulation goes will use the ti
 
 ## 40 ns flat top 
 
+Can see that the low energy muons are swept in the right direction but they seem to disappear when the muon goes above 2000 ns, which not sure why. 
+
 <img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/3d7516fb-77e3-4289-9891-576e3d5dcf84" />
 
 
