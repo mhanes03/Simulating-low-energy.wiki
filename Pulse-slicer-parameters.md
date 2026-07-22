@@ -156,3 +156,18 @@ To alter the python script will need to change the bounds to the timings wanted.
 
 For the frictional cooling section need as many muons to be below 50 keV, so want to see what the ideal beam would be that would maximise number of muons that can be captured by the regime. 
 
+## Gaussian beams 
+
+The maximum negative electric field that the pulse slicer can give is 40 kV and so have first tried a 80 keV gaussian beam with a 2 % momentum spread, this is so the vast majority can lose enough energy to be below 50 keV which would allow them to be frictionally cooled. 
+
+## 1000 ns flat top 
+
+This flat top was too long as shown by the gif below 
+
+
+
+## 40 ns flat top 
+
+
+
+
