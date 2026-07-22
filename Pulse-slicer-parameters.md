@@ -170,6 +170,7 @@ To see how the energy changes as the time of the simulation goes will use the ti
 
 ## 40 ns flat top 
 
+<img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/3d7516fb-77e3-4289-9891-576e3d5dcf84" />
 
 
 
