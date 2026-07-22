@@ -40,7 +40,7 @@ Project :
   * [Pulsed fields](https://github.com/mhanes03/Simulating-low-energy/wiki/Pulsed-fields)
 
 * Transverse 
-  * [Transverse compression]()
+  * [Transverse compression](https://github.com/mhanes03/Simulating-low-energy/wiki/Transverse-compression)
 
 * Frictional cooling section
   * [Reaching equilibrium energy](https://github.com/mhanes03/Simulating-low-energy/wiki/Runs-to-reach-equilibrium-energy)
