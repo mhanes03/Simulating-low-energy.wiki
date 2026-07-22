@@ -40,7 +40,7 @@ done
 This loops over the values in the list defined before the do loop 
 
 ```bash
-  variable="6 60 18 42"
+variable="6 60 18 42"
 
 for var in $variable
 do 
