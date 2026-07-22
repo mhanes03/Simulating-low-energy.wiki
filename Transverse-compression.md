@@ -38,6 +38,8 @@ So that the muons don't stop after 10 mm simulated a longitudinal electric field
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9821c61e-574b-4f62-bc07-7119e1a92b89" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/3ef71c15-f316-4fae-9e33-65d60d263fdb" />
 
+<img width="373" height="263" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/2ce70ba2-052e-482d-890c-468388e2c412" />
+
 From the plots below the momentum values converge towards 0.1 MeV/c, this suggests this is the equilibrium value for the density of helium and electric field values. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8d756311-bc11-4f75-a79e-c65986e7d80f" />
@@ -47,7 +49,6 @@ From the plots below the momentum values converge towards 0.1 MeV/c, this sugges
 
 ## Energy distribution along the cell 
 
-<img width="373" height="263" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/2ce70ba2-052e-482d-890c-468388e2c412" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/260c1292-6ac5-4479-bfe3-21f37193aab8" />
 
 
