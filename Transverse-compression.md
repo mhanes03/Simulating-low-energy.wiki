@@ -56,3 +56,7 @@ From the plots below the momentum values converge towards 0.1 MeV/c, this sugges
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/12f0cc48-5d3b-4fcc-be85-0f21c1cd16dc" />
 
+## Sampling Er values 
+
+Sampling 0.2, 0.05, 0.025 and 0.125 MV/m for the same cell because want to see how much smaller the beam spot will get 
+
