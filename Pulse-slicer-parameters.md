@@ -164,6 +164,7 @@ The maximum negative electric field that the pulse slicer can give is 40 kV and 
 
 This flat top was too long as shown by the gif below 
 
+<img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/dc488982-c536-48f0-a683-67d9456a34fd" />
 
 
 ## 40 ns flat top 
