@@ -12,7 +12,7 @@ Instead of doing it on a pencil decided to try a 5 % energy spread for a 10 keV 
 
 First plotted the x and y scatter plots for both electric field directions and you can see that the negative field reduces the size of the beam spot. They reach the same energy range this may be because they are being frictionally cooled but can check this by applying the same electric field to muons above 50 keV. The electric field in the r direction would also mean that Pz value would decrease and so it may not be able to propagate in the z direction anymore because the muons stop after 10 mm in the helium gas cell.  
 
-## E $_{r}$ = 0.1 MV/m
+## E $_{R}$ = 0.1 MV/m
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c19fd77d-d591-41df-b454-e4a1f139eead" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8368c81b-ba81-4df4-bf71-f54478651252" />
@@ -21,7 +21,7 @@ First plotted the x and y scatter plots for both electric field directions and y
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0f0874b5-6e62-470f-b7ec-94de9a99a0f7" />
 
 
-## E $_{r}$ = -0.1 MV/m 
+## E $_{R}$ = -0.1 MV/m 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/01354d7f-d890-45ab-95d8-ef5216dc158f" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e46960a5-b8f8-46ab-a77a-4c3f104fe376" />
