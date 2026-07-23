@@ -129,32 +129,56 @@ enddo
 
 First will make the optimiser to change the flat top time for the negative field, once this has been implemented can optimise on magnitude of the fields and pressure combinations. 
 
-To alter the python script will need to change the bounds to the timings wanted. After running the optimiser it became apparent 
+To alter the python script will need to change the bounds to the timings wanted. After running the optimiser it became apparent that needed to optimise the input file a bit more before running the python optimiser. There were some problems such as none of the candidates simulated gave good efficiencies this could be for a number of reasons such as 
+
+* The distance over which the negative field acted 
+* The magnitude of the negative field/input energy of the muons (how many were below 50 keV)
+* Density of helium used
+
+## Optimisations run that did not give good candidates 
+
+Both optimisations below gave efficiencies that are way too low, this suggests that the set up is not ideal. The main two problems may be that the negative field is acting for too long and for too large a distance because there are few muons that can be slowed enough by it to produce low energy muons, and if it is on for too long these muons will not be able to reach the positive field to be frictionally cooled. 
+
+### Optimising timings 
+
+* Kept the pressure constant, and the electric field magnitudes 
+* Pressure = 100 mbar Temp = 290 K and Ez = +/- 40 kV (over 1000 mm)
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ca6a58ce-d4ea-4e34-889e-97884e3cbc4a" />
+
+### Optimising timings and field 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/04cc72da-5319-40bc-ae44-d1bd58042f22" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9a683b6d-73b4-44cf-80f3-e78c2e8fe8e3" />
 
 ### Modifying distance over which the negative field acts 
 
-* This was after realising that the if 40 kV is applied over 1000 mm then it is only after the 1000 mm will the muons lose 40 kV, this means when the positive field is turned on the low energy muons may not be able to be affected and be frictionally cooled. 
-
+* This was after realising that the if 40 kV is applied over 1000 mm then it is only after the 1000 mm will the muons lose 40 kV, this means when the positive field is turned on the low energy muons may not be able to be affected and be frictionally cooled. Below shows the gif for -40 kV acting over half the cell (0.5 m) instead of the full cell (1 m). This was with the same pressure (100 mbar) and negative field (40 kV) as was simulated above and it looks like an improvement already. 
 
 <img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/29cdc63b-835a-4420-afdb-a61f0275554d" />
 
 ### Modifying the timing over which the negative field acts 
 
+From previous simulations was concerned that the negative field was acting for too long, flat top of 1000 ns, and so decided to shorten it by simulating a 10 ns flat top.
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b40370e7-98dc-48d2-a6a5-071ed036febf" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9d36dcf6-69c7-4299-be67-2fff1cb8382d" />
 
+Ran both pressures shown below with a 10 ns flat top and it looks like the 50 mbar has more low energy muons than the 100 mbar, suggests that the 100 mbar is too high for this electric field. 
 
 ### 100 mbar 
+
 <img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/bdb0731b-89b0-437a-9e74-22cc58a3767b" />
 
 ### 50 mbar 
 
 <img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/ae4b7b11-aac9-46bc-9d2f-0180b07e14e3" />
 
-
 ## Attempt to find the ideal beam input 
 
 For the frictional cooling section need as many muons to be below 50 keV, so want to see what the ideal beam would be that would maximise number of muons that can be captured by the regime. 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6cf66e22-3c73-41e0-a00f-0dafb5a2309c" />
 
 ## Gaussian beams 
 
