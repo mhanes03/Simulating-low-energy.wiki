@@ -181,3 +181,18 @@ Can see that the low energy muons are swept in the right direction but they seem
 ## 15 ns flat top 
 
 ## 10 ns flat top 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/15e9ebe5-e82d-4b47-805e-9ba303c91797" />
+
+
+## Parameters that affect the efficiency of low energy muons produced 
+
+For the pulsed scheme to work best for the pulse slicer parameters the following parameters are important, will fix some of the parameters and then sample the others so that can hopefully find the best combination of the parameters. For the input beam will for now be using an 80 keV beam because then we can see what the best combination is for the muons that could lose enough energy to be frictionally cooled. 
+
+* Distance the positive and negative electric fields act over 
+* Density of the helium used 
+* Timings of the positive and negative fields 
+* Magnitude of the negative field 
+* Input energy of the muons 
+
+
