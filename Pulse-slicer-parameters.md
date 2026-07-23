@@ -174,5 +174,10 @@ Can see that the low energy muons are swept in the right direction but they seem
 
 <img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/3d7516fb-77e3-4289-9891-576e3d5dcf84" />
 
+## 25 ns flat top 
 
+## 20 ns flat top 
 
+## 15 ns flat top 
+
+## 10 ns flat top 
