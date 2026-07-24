@@ -158,6 +158,7 @@ Both optimisations below gave efficiencies that are way too low, this suggests t
 <img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/29cdc63b-835a-4420-afdb-a61f0275554d" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b9d72f8c-0dd5-4e10-ac30-1dbf8e36df7e" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/718580c2-0205-4b62-86d8-17bae64541c5" />
 
 
 ### Modifying the timing over which the negative field acts 
