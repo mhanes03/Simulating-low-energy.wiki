@@ -155,7 +155,8 @@ Both optimisations below gave efficiencies that are way too low, this suggests t
 
 * This was after realising that the if 40 kV is applied over 1000 mm then it is only after the 1000 mm will the muons lose 40 kV, this means when the positive field is turned on the low energy muons may not be able to be affected and be frictionally cooled. Below shows the gif for -40 kV acting over half the cell (0.5 m) instead of the full cell (1 m). This was with the same pressure (100 mbar) and negative field (40 kV) as was simulated above and it looks like an improvement already. 
 
-<img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/29cdc63b-835a-4420-afdb-a61f0275554d" />
+<img width="373" height="263" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/29cdc63b-835a-4420-afdb-a61f0275554d" />
+<img width="373" height="263" alt="energy_v_z_log" src="https://github.com/user-attachments/assets/bca32f54-d6b8-4502-afe7-d5f12224532c" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b9d72f8c-0dd5-4e10-ac30-1dbf8e36df7e" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/718580c2-0205-4b62-86d8-17bae64541c5" />
