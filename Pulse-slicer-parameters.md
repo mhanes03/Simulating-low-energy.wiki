@@ -183,6 +183,7 @@ Ran both pressures shown below with a 10 ns flat top and it looks like the 50 mb
 <img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/ae4b7b11-aac9-46bc-9d2f-0180b07e14e3" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e8a3bc65-f5de-4ad7-81e8-4147e7bacde7" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0063918f-f8de-4830-92fa-e3b5bcc41917" />
 
 
 ## Attempt to find the ideal beam input 
