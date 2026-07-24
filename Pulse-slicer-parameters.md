@@ -157,6 +157,9 @@ Both optimisations below gave efficiencies that are way too low, this suggests t
 
 <img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/29cdc63b-835a-4420-afdb-a61f0275554d" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b9d72f8c-0dd5-4e10-ac30-1dbf8e36df7e" />
+
+
 ### Modifying the timing over which the negative field acts 
 
 From previous simulations was concerned that the negative field was acting for too long, flat top of 1000 ns, and so decided to shorten it by simulating a 10 ns flat top.
@@ -170,9 +173,15 @@ Ran both pressures shown below with a 10 ns flat top and it looks like the 50 mb
 
 <img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/bdb0731b-89b0-437a-9e74-22cc58a3767b" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b43e972b-8f97-40ec-99c3-c132acd5c319" />
+
+
 ### 50 mbar 
 
 <img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/ae4b7b11-aac9-46bc-9d2f-0180b07e14e3" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e8a3bc65-f5de-4ad7-81e8-4147e7bacde7" />
+
 
 ## Attempt to find the ideal beam input 
 
