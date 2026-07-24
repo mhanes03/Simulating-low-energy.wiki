@@ -179,6 +179,9 @@ Ran both pressures shown below with a 10 ns flat top and it looks like the 50 mb
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b43e972b-8f97-40ec-99c3-c132acd5c319" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4c4f2746-b387-44b1-a87b-9333b00fd370" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/51031e91-b4e2-4114-911d-c8551c8fe7c2" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4139f2e4-200e-4edc-b9e9-574a7f5ecbe6" />
+
 ### 50 mbar 
 
 <img width="373" height="263" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/ae4b7b11-aac9-46bc-9d2f-0180b07e14e3" />
