@@ -173,7 +173,7 @@ Ran both pressures shown below with a 10 ns flat top and it looks like the 50 mb
 
 ### 100 mbar 
 
-<img width="640" height="480" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/bdb0731b-89b0-437a-9e74-22cc58a3767b" />
+<img width="373" height="263" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/bdb0731b-89b0-437a-9e74-22cc58a3767b" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b43e972b-8f97-40ec-99c3-c132acd5c319" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4c4f2746-b387-44b1-a87b-9333b00fd370" />
@@ -181,6 +181,7 @@ Ran both pressures shown below with a 10 ns flat top and it looks like the 50 mb
 ### 50 mbar 
 
 <img width="373" height="263" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/ae4b7b11-aac9-46bc-9d2f-0180b07e14e3" />
+<img width="373" height="263" alt="energy_v_z_log" src="https://github.com/user-attachments/assets/4a06a67c-bf28-4557-be89-c1bb03ce9b43" />
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e8a3bc65-f5de-4ad7-81e8-4147e7bacde7" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0063918f-f8de-4830-92fa-e3b5bcc41917" />
