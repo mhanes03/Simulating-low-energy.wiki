@@ -2,6 +2,89 @@
 
 In the muCool device transverse compression happens in the first stage after the muons have been nearly stopped in the helium gas, in our scheme not sure when to have the transverse compression. To see where best to place this will first try transversely compressing a low energy beam that is produced from current schemes. Will also see the impact on different energy muon beams using gaussian beams within G4Beamline. 
 
+<details>
+<summary>x_versus_y_energy.gpl</summary>
+
+```
+# Load styles
+load "~/nature.journal"
+load "~/gpls/bluegold-sl.colour"
+
+cd 'zntuples' 
+
+start = 0
+end = 1000
+step = 10
+
+set term pdfcairo
+
+set xlabel "x (mm)"
+set ylabel "y (mm)" 
+
+set logscale cb
+set format cb "10^{%T}"
+set cbrange [1e-1:5e6]
+
+set cblabel 'Energy (eV)'
+
+set palette rgb 33,13,10
+set colorbox
+
+files(n) = sprintf('Z%d.txt', n)
+
+do for [i=start:end:step] {set output sprintf('%d_with_energy.pdf', i) 
+p[][] files(i) u 1:2:(((((($4)**2)+(($5)**2)+(($6)**2))/(2*105.66))*1e6)) w p palette title sprintf('z = %d mm', i)}
+
+```
+
+</details>
+
+<details>
+
+<summary>Px_v_Py_Pz.gpl</summary>
+
+```
+# Load styles
+load "~/nature.journal"
+load "~/gpls/bluegold-sl.colour"
+
+cd 'zntuples' 
+
+start = 0
+end = 1000
+step = 10
+
+set term pdfcairo
+
+set xlabel "Px (MeV/c)"
+set ylabel "Py (MeV/c)" 
+
+set cblabel 'Pz (MeV/c)'
+
+set logscale cb
+set format cb "10^{%T}"
+set cbrange [1e-10:1e2]
+
+set logscale x
+set format x "10^{%T}"
+
+set logscale y
+set format y "10^{%T}"
+
+set palette rgb 33,13,10
+set colorbox
+
+files(n) = sprintf('Z%d.txt', n)
+
+do for [i=start:end:step] {set output sprintf('%d_with_pz.pdf', i) 
+p[][] files(i) u abs(4):abs(5):abs(6) w p palette title sprintf('z = %d mm', i)}
+
+```
+
+</details>
+
+
+
 ## Mylar beam file 
 
 This is using a higher energy beam file, this is the result after a 4 MeV surface muon beam with a 2 % momentum spread went through 1 mm of mylar, wanted to see how having a transverse field worked. The hope is that we can lose some energy from the transverse field to increase efficiency.
