@@ -198,9 +198,13 @@ This optimisation is different to the previous optimisation because instead of 1
 
 ## Efficiencies of certain flat tops
 
-### 12 ns 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/24564687-8095-41ed-abc6-063a0cf1a3e3" />
 
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4b432d49-8406-4658-9f3a-f7adaa151132" />
+
+## What is impacting z spread? 
+
+* The pressure and electric field combination 
+* The distance over which both the fields act 
 
 
 ## Attempt to find the ideal beam input 
