@@ -235,3 +235,6 @@ From the plots below the momentum values converge towards 0.1 MeV/c, this sugges
 
 Sampling 0.2, 0.05, 0.025 and 0.125 MV/m for the same cell because want to see how much smaller the beam spot will get 
 
+## Fitting a 2D gaussian to the beam spots 
+
+
