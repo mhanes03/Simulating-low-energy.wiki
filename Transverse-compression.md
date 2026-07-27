@@ -89,6 +89,25 @@ p[][] files(i) u abs(4):abs(5):abs(6) w p palette title sprintf('z = %d mm', i)}
 
 This is using a higher energy beam file, this is the result after a 4 MeV surface muon beam with a 2 % momentum spread went through 1 mm of mylar, wanted to see how having a transverse field worked. The hope is that we can lose some energy from the transverse field to increase efficiency.
 
+## Er = 0 MV/m Ez = 0 MV/m
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/94731cb0-a2a2-4f48-a6f3-03ff8be9792a" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9c31fa52-e6cc-43b3-9149-969b348c832c" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cee544e4-2f5a-478c-b11c-b43c591bcb46" />
+
+
+## Er = -0.1 MV/m Ez = 0 MV/m
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/773cc96a-dbf1-43f3-b5c3-d563b8f1f517" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5ecfaec8-564e-4442-8423-66042073d8fd" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e746d2cc-c06c-488a-8fc3-3a02f93412b8" />
+
+
+## Er = 0.1 MV/m Ez = 0 MV/m
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/06aad9d3-9060-4326-b056-b77fef5ab2e0" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/56930e3f-f9cc-475d-9ff1-a78fe113e3e2" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cc942cc8-7fec-40d0-8e59-4f8cc6268e82" />
 
 
 ## Gaussian beams 
