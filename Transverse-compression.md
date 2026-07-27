@@ -95,6 +95,11 @@ This is using a higher energy beam file, this is the result after a 4 MeV surfac
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9c31fa52-e6cc-43b3-9149-969b348c832c" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cee544e4-2f5a-478c-b11c-b43c591bcb46" />
 
+### Efficiency 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4ff7612a-0de0-464b-8690-c693fc89c007" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/aa2ea5e9-9359-4ec4-982b-678f6a2fc85c" />
+
 
 ## Er = -0.1 MV/m Ez = 0 MV/m
 
