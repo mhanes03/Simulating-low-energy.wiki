@@ -103,13 +103,25 @@ This is using a higher energy beam file, this is the result after a 4 MeV surfac
 
 ## Er = -0.1 MV/m Ez = 0 MV/m
 
+### zntuples
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/773cc96a-dbf1-43f3-b5c3-d563b8f1f517" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5ecfaec8-564e-4442-8423-66042073d8fd" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e746d2cc-c06c-488a-8fc3-3a02f93412b8" />
 
+### tntuples
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/143e959e-e420-4931-a6b1-f9ecced52b53" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ca9c7c4e-3d81-4ba5-907b-517717c784d4" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/31af62cc-4f5a-49ab-890f-11b8a46747d3" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/079661bb-d023-4f56-97bc-2c5c1a328aa6" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/cb9ba907-9222-440b-a854-3b13de2b1d08" />
+
+
 ### Efficiency 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ee86009d-4a81-4bc1-9e16-312d3741e973" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/70cb767a-72fc-4601-9725-cb31e6a98f4c" />
+
 
 
 
