@@ -190,6 +190,18 @@ Ran both pressures shown below with a 10 ns flat top and it looks like the 50 mb
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e8a3bc65-f5de-4ad7-81e8-4147e7bacde7" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0063918f-f8de-4830-92fa-e3b5bcc41917" />
 
+## Optimising the timings once again 
+
+This optimisation is different to the previous optimisation because instead of 100 mbar 50 mbar was used because it was suggested from above that it would give a higher equilibrium energy because the pressure is lower. 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d091e79e-4e31-498d-afed-ada3401f0cb1" />
+
+## Efficiencies of certain flat tops
+
+### 12 ns 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4b432d49-8406-4658-9f3a-f7adaa151132" />
+
 
 ## Attempt to find the ideal beam input 
 
