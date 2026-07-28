@@ -133,6 +133,12 @@ This is using a higher energy beam file, this is the result after a 4 MeV surfac
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ee86009d-4a81-4bc1-9e16-312d3741e973" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/70cb767a-72fc-4601-9725-cb31e6a98f4c" />
 
+### Px versus Py from timentuples
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/7d5e7543-0cee-4a64-b7cd-a56890ee0b5f" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1d010d5a-03c9-4b71-a20c-5c0e74cdda6b" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/39318ac7-7523-4c6e-ae28-6190df42f008" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ca04c3cc-2c17-45c3-a67d-4e23a48d2bb1" />
 
 
 
