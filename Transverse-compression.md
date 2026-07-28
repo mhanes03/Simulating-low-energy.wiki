@@ -182,6 +182,7 @@ This is using a higher energy beam file, this is the result after a 4 MeV surfac
 
 ### Efficiency 
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f0ae0028-4d42-4c0f-b775-f6f8c3c6965a" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/96657c6e-d992-43b7-9da8-d57ec3ec5fc6" />
 
 ## Gaussian beams 
