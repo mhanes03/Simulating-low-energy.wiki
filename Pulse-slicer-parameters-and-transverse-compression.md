@@ -187,10 +187,6 @@ def wireframe(xx, yy, f, xlabel, ylabel, zlabel, title, colour):
 
 ## Er = -0.1 MV/m Ez = 0.04 MV/m (0.04 MV) $\sigma_{x,y} =$ 5 mm
 
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/07040d40-c532-40f0-9749-d1ccfb670c08" />
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/2b9f6cf4-3942-4f3f-9a69-ad3e51926aa5" />
-
-
 ## 1000 mm long cell 
 
 * Negative field over half the cell and positive over the whole cell 
