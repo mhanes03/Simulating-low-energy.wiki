@@ -155,6 +155,11 @@ def wireframe(xx, yy, f, xlabel, ylabel, zlabel, title, colour):
 ```
 ## Er = -0.1 MV/m Ez = 0.04 MV/m (0.04 MV) $\sigma_{x,y} =$ 10 mm
 
+### Efficiency
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/74c1f655-9068-447f-a7be-11fffe2f34cb" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d0aa7a39-d328-416a-9567-e14318d7da8d" />
+
 ## Beam spot at z = 100 mm 
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/c4c896c6-dc51-42b3-a3d3-2900b0b25657" />
