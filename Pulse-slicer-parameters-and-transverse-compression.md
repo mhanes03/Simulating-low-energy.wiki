@@ -75,6 +75,84 @@ f.close()
 
 </details>
 
+### 2D Gaussians 
+
+The function below prepares the x and y arrays from the data file so that they can be used to plot the 2D Gaussian distributions in either a contour, surface plot. The functions written below were developed from the website [link](https://medium.com/data-science/simple-example-of-2d-density-plots-in-python-83b83b934f67)
+
+```python 
+def prepare_for_2D_gaussian(x, y):
+    import numpy as np 
+    import matplotlib.pyplot as plt
+    import scipy.stats as st
+    
+    # Define the borders
+    deltaX = (max(x) - min(x))/10
+    deltaY = (max(y) - min(y))/10
+    xmin = min(x) - deltaX
+    xmax = max(x) + deltaX
+    ymin = min(y) - deltaY
+    ymax = max(y) + deltaY
+    print(xmin, xmax, ymin, ymax)
+    # Create meshgrid
+    xx, yy = np.mgrid[xmin:xmax:100j, ymin:ymax:100j]
+    positions = np.vstack([xx.ravel(), yy.ravel()])
+    values = np.vstack([x, y])
+    kernel = st.gaussian_kde(values)
+    f = np.reshape(kernel(positions).T, xx.shape)
+    return xx, yy, f, xmin, xmax, ymin, ymax
+
+```
+
+The function below plots the surface plot for the 2D Gaussian plot 
+
+```python
+def twod_gaussian_surface_plot(xx, yy, f, xlabel, ylabel, color_map, title, angle_one, angle_two):
+    import matplotlib.pyplot as plt
+    from matplotlib import colormaps
+    fig = plt.figure(figsize=(13, 7))
+    ax = plt.axes(projection='3d')
+    surf = ax.plot_surface(xx, yy, f, rstride=1, cstride=1, cmap=color_map, edgecolor='none')
+    ax.set_xlabel(xlabel)
+    ax.set_ylabel(ylabel)
+    ax.set_zlabel('Counts')
+    ax.set_title(title)
+    fig.colorbar(surf, shrink=0.5, aspect=5) # add color bar indicating the PDF
+    ax.view_init(angle_one, angle_two)
+```
+
+The function below plots the contour plot for the 2D Gaussian 
+```python
+def countour_2dgaussian(xmin, xmax, ymin, ymax, xx, yy, f, colour_map, xlabel, ylabel, title):
+    import matplotlib.pyplot as plt
+    from matplotlib import colormaps
+    fig = plt.figure(figsize=(8,8))
+    ax = fig.gca()
+    ax.set_xlim(xmin, xmax)
+    ax.set_ylim(ymin, ymax)
+    cfset = ax.contourf(xx, yy, f, cmap=colour_map)
+    ax.imshow(np.rot90(f), cmap=colour_map, extent=[xmin, xmax, ymin, ymax])
+    cset = ax.contour(xx, yy, f, colors='k')
+    ax.clabel(cset, inline=1, fontsize=10)
+    ax.set_xlabel(xlabel)
+    ax.set_ylabel(ylabel)
+    plt.title(title)
+
+```
+
+The function below plots the surface plot for the 2D Gaussian plot with a wireframe 
+
+```python 
+def wireframe(xx, yy, f, xlabel, ylabel, zlabel, title, colour):
+    import matplotlib.pyplot as plt
+    fig = plt.figure(figsize=(13, 7))
+    ax = plt.axes(projection='3d')
+    w = ax.plot_wireframe(xx, yy, f, color=colour)
+    ax.set_xlabel(xlabel)
+    ax.set_ylabel(ylabel)
+    ax.set_zlabel(zlabel)
+    ax.set_title(title);
+
+```
 ## Er = -0.1 MV/m Ez = 0.04 MV/m (0.04 MV) $\sigma_{x,y} =$ 10 mm
 
 ## Beam spot at z = 100 mm 
