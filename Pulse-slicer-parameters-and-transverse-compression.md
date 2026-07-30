@@ -75,9 +75,17 @@ f.close()
 
 </details>
 
+## Er = -0.1 MV/m Ez = 0.04 MV/m (0.04 MV) $\sigma_{x,y} =$ 10 mm
+
+## 2D Gaussians 
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/13830729-7dcf-43b9-93a0-6043225ded2a" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/92462d51-be06-4ccb-81d3-599f7db3aae1" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/bd4497a8-0410-468d-b228-c3571f2cd4fe" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/78bf0b0e-c7d5-4ce5-8b13-737a0e7c1f62" />
 
 
-## Er = -0.1 MV/m Ez = 0.08 MV/m (0.04 MV) $\sigma_{x,y} =$ 5 mm
+## Er = -0.1 MV/m Ez = 0.04 MV/m (0.04 MV) $\sigma_{x,y} =$ 5 mm
 
 ## 1000 mm long cell 
 
