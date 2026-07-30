@@ -402,6 +402,11 @@ enddo
 
 ## 2D Gaussian plots 
 
+## Beam spot at z = 100 mm 
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/2a820b32-3228-43b4-9f37-446d45120a43" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/8baaeb74-d1a3-4990-a402-7822ce834b79" />
+
 ### Contour plots 
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/04338b81-edfc-4ca6-b0cc-762eedb6cc9b" />
