@@ -321,3 +321,22 @@ enddo
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/71e93d4c-87ab-4425-aa49-21522eae7b60" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6e63422e-2b0a-4ad1-8456-088e84426a4c" />
+
+## 2D Gaussian plots 
+
+### Contour plots 
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/04338b81-edfc-4ca6-b0cc-762eedb6cc9b" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/3226a564-fa20-41eb-9ffe-baeee7a7a028" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/c134ea6d-d638-4fff-b80a-56b87c0e31f6" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/40fac741-88d0-47a2-9bf5-16473c4a725c" />
+
+
+### Surface plots 
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/2fd7a9cc-d91f-464e-b75c-ad5b8c4d8e93" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/440ee14d-05e6-491c-b63f-b3cfc01eb9ab" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/9ec62a87-4cc7-40c4-a5e7-2c6ecf212072" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/08a89c67-fe8e-440e-aee4-1b48f0de5c5e" />
+
+
