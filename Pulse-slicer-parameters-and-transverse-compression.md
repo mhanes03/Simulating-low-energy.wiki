@@ -175,6 +175,11 @@ enddo
 
 </details>
 
+### 2D Gaussians 
+
+<img width="860" height="862" alt="image" src="https://github.com/user-attachments/assets/5a87f427-9d40-40b6-ada2-cdf03e29681f" />
+<img width="944" height="753" alt="image" src="https://github.com/user-attachments/assets/66885328-46d4-4a0f-a5f7-208b4d784565" />
+
 ### Efficiency 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6e4f9959-4182-4a2a-8026-9da909e98701" />
