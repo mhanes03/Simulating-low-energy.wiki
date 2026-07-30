@@ -177,15 +177,15 @@ enddo
 
 ### 2D Gaussians 
 
-<img width="467" height="433" alt="image" src="https://github.com/user-attachments/assets/2014d243-6e6b-4b48-bef1-5c5c00a6346c" />
-<img width="467" height="433" alt="image" src="https://github.com/user-attachments/assets/995e8ffb-ccb0-41b9-aed5-7370e5162a70" />
-<img width="467" height="433" alt="image" src="https://github.com/user-attachments/assets/466099b5-8753-44c6-a8a3-88c5180e44aa" />
-<img width="467" height="433" alt="image" src="https://github.com/user-attachments/assets/5ce93f90-28d9-48ec-a777-ecdc23217976" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/2014d243-6e6b-4b48-bef1-5c5c00a6346c" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/995e8ffb-ccb0-41b9-aed5-7370e5162a70" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/466099b5-8753-44c6-a8a3-88c5180e44aa" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/5ce93f90-28d9-48ec-a777-ecdc23217976" />
 
-<img width="472" height="377" alt="image" src="https://github.com/user-attachments/assets/66885328-46d4-4a0f-a5f7-208b4d784565" />
-<img width="472" height="377" alt="image" src="https://github.com/user-attachments/assets/29c916de-c0ff-4601-8015-962f497a080f" />
-<img width="472" height="377" alt="image" src="https://github.com/user-attachments/assets/bac334a1-ec6d-4b48-9c33-4c934b791097" />
-<img width="472" height="377" alt="image" src="https://github.com/user-attachments/assets/3edb57df-66dd-48b2-8705-04cc783a214b" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/66885328-46d4-4a0f-a5f7-208b4d784565" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/29c916de-c0ff-4601-8015-962f497a080f" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/bac334a1-ec6d-4b48-9c33-4c934b791097" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/3edb57df-66dd-48b2-8705-04cc783a214b" />
 
 
 ### Efficiency 
