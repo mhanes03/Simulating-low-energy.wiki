@@ -77,7 +77,7 @@ f.close()
 
 
 
-## Er = -0.1 MV/m Ez = 0.08 MV/m (0.04 MV) 
+## Er = -0.1 MV/m Ez = 0.08 MV/m (0.04 MV) $\sigma_{x,y} =$ 5 mm
 
 ## 1000 mm long cell 
 
