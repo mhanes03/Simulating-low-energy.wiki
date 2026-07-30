@@ -179,6 +179,8 @@ enddo
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6e4f9959-4182-4a2a-8026-9da909e98701" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1ca6d13e-5c1b-4afd-9629-338d02ee70e5" />
+
+
 ## 2D Gaussians 
 
 Plotted the x and y 2D gaussian distributions by both contour plots and surface plots, can see that the distribution gets much smaller 
