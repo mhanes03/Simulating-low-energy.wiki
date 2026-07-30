@@ -322,7 +322,7 @@ Plotted the x and y 2D gaussian distributions by both contour plots and surface 
 
 ## 500 mm long cell 
 
-* Negative field over half the cell and positive over the full 500 mm 
+* Negative field (-20 kV) over half the cell and positive (40 kV) over the full 500 mm 
 
 <details>
 
