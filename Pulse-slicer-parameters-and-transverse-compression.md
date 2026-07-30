@@ -82,7 +82,7 @@ f.close()
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/c4c896c6-dc51-42b3-a3d3-2900b0b25657" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/5ccc541a-4184-4ef6-a8df-123847330371" />
 
-## 2D Gaussians 
+## 2D Gaussians from tntuples
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/13830729-7dcf-43b9-93a0-6043225ded2a" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/92462d51-be06-4ccb-81d3-599f7db3aae1" />
