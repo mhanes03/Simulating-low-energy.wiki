@@ -77,6 +77,11 @@ f.close()
 
 ## Er = -0.1 MV/m Ez = 0.04 MV/m (0.04 MV) $\sigma_{x,y} =$ 10 mm
 
+## Beam spot at z = 100 mm 
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/c4c896c6-dc51-42b3-a3d3-2900b0b25657" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/5ccc541a-4184-4ef6-a8df-123847330371" />
+
 ## 2D Gaussians 
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/13830729-7dcf-43b9-93a0-6043225ded2a" />
@@ -86,6 +91,10 @@ f.close()
 
 
 ## Er = -0.1 MV/m Ez = 0.04 MV/m (0.04 MV) $\sigma_{x,y} =$ 5 mm
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/07040d40-c532-40f0-9749-d1ccfb670c08" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/2b9f6cf4-3942-4f3f-9a69-ad3e51926aa5" />
+
 
 ## 1000 mm long cell 
 
