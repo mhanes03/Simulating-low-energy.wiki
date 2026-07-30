@@ -175,8 +175,13 @@ enddo
 
 </details>
 
+### Efficiency 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6e4f9959-4182-4a2a-8026-9da909e98701" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1ca6d13e-5c1b-4afd-9629-338d02ee70e5" />
 ## 2D Gaussians 
 
+Plotted the x and y 2D gaussian distributions by both contour plots and surface plots, can see that the distribution gets much smaller 
 ### Contour plot 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/2014d243-6e6b-4b48-bef1-5c5c00a6346c" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/995e8ffb-ccb0-41b9-aed5-7370e5162a70" />
@@ -189,11 +194,6 @@ enddo
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/bac334a1-ec6d-4b48-9c33-4c934b791097" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/3edb57df-66dd-48b2-8705-04cc783a214b" />
 
-
-### Efficiency 
-
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6e4f9959-4182-4a2a-8026-9da909e98701" />
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1ca6d13e-5c1b-4afd-9629-338d02ee70e5" />
 
 
 
