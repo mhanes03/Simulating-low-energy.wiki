@@ -283,6 +283,12 @@ enddo
 
 ## 2D Gaussians 
 
+### Beam spot at z = 100 mm 
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/bf13b559-fc1d-4b1a-931e-d85b8479684d" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/16e6e24e-f3df-4e76-aa80-e9a21807fd45" />
+
+
 Plotted the x and y 2D gaussian distributions by both contour plots and surface plots, can see that the distribution gets much smaller 
 ### Contour plot 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/2014d243-6e6b-4b48-bef1-5c5c00a6346c" />
