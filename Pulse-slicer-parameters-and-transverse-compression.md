@@ -1,7 +1,205 @@
 ## Pulse slicer and transverse compression 
 
-## Er = 0.1 MV/m Ez = 0.08 MV/m (0.04 MV) 
 
+## Er = -0.1 MV/m Ez = 0.08 MV/m (0.04 MV) 
+
+## 1000 mm long cell 
+
+* Negative field over half the cell and positive over the whole cell 
+
+<details>
+
+<summary>input.g4bl</summary>
+
+```
+physics muCool disable=Decay # Muon decays are switched off
+trackcuts keep=mu+ maxTime=1e+9
+
+param epsMax=0.001
+
+param -unset cell_length=1000 cell_radius=40
+param -unset ez_pos=0.04
+param -unset ez_neg=0.08
+
+param -unset ramp_up=10
+param -unset neg_flatop=10
+
+param cell_start=10
+
+param beam_filename=beam.txt
+
+############################# helium ########################################
+
+# mbar to atm 
+param -unset press_mbar=100
+param -unset Pressure=$press_mbar/1013 
+param -unset He_temp=293
+param MHe=4.002602
+param R=82
+
+param he_density=($Pressure*$MHe)/($R*$He_temp)
+material He Z=2 A=4.0026 density=$he_density state=g
+
+tube helium_volume outerRadius=$cell_radius length=$cell_length material=He
+
+place helium_volume z=10+$cell_length/2
+
+############################ beam stop ######################################
+
+tube beam_stop outerRadius=1000 length=99.999 material=Be kill=1
+
+place beam_stop z=$cell_length+50
+
+############################ fields #########################################
+
+############################ electric fields ################################ 
+
+param -unset E_field_magnitude=0.1
+
+fieldexpr negative_field length=$cell_length/2 radius=$cell_radius Ez=-$ez_neg time=t/$ramp_up tmin=0 tmax=$ramp_up timeOffset=0
+
+fieldexpr pos_field length=$cell_length/2 radius=$cell_radius Ez=$ez_pos time=t/$ramp_up tmin=0 tmax=3*$ramp_up timeOffset=$neg_flatop
+
+fieldexpr pos_field_two length=$cell_length/2 radius=$cell_radius Ez=$ez_pos time=t tmin=0 tmax=1 timeOffset=$neg_flatop
+
+fieldexpr E_transverse length=$cell_length radius=$cell_radius Er=-$E_field_magnitude
+
+
+place negative_field z=10+$cell_length/4
+place pos_field z=10+$cell_length/4
+place E_transverse z=10+$cell_length/2
+place pos_field_two z=10+$cell_length/4+$cell_length/2
+
+fieldntuple field file=field t=0.0,2000.0,5.0 z=0,$cell_length,10 format=ascii
+
+############################# magnetic fields ###############################
+
+fieldmap HIFImap filename=HIFI_2D_symm.BLFieldMap
+
+# field lines shown in visualisation
+fieldlines exit=1 center=0,0,10 nLines=100
+
+place HIFImap z=(10+$cell_length/2) current=5
+
+############################# beam ##########################################
+
+beam ascii filename=$beam_filename beamZ=0
+
+############################# zntuples ######################################
+
+zntuple zloop=$cell_start:($cell_start+$cell_length):10 format=asciiExtended
+
+############################# timentuples ###################################
+
+do tim 0 3000
+  timentuple time_output file=time_output time=$tim format=asciiExtended referenceParticle=1
+enddo 
+
+```
+
+</details>
+
+### Efficiency 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/6e4f9959-4182-4a2a-8026-9da909e98701" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/1ca6d13e-5c1b-4afd-9629-338d02ee70e5" />
+
+## 500 mm long cell 
+
+* Negative field over half the cell and positive over the full 500 mm 
+
+<details>
+
+<summary>input.g4bl</summary>
+
+
+```
+physics muCool disable=Decay # Muon decays are switched off
+trackcuts keep=mu+ maxTime=1e+9
+
+param epsMax=0.001
+
+param -unset cell_length=500 cell_radius=40
+param -unset ez_pos=0.08
+param -unset ez_neg=0.08
+
+param -unset ramp_up=10
+param -unset neg_flatop=10
+
+param cell_start=10
+
+param beam_filename=beam.txt
+
+############################# helium ########################################
+
+# mbar to atm 
+param -unset press_mbar=100
+param -unset Pressure=$press_mbar/1013 
+param -unset He_temp=293
+param MHe=4.002602
+param R=82
+
+param he_density=($Pressure*$MHe)/($R*$He_temp)
+material He Z=2 A=4.0026 density=$he_density state=g
+
+tube helium_volume outerRadius=$cell_radius length=$cell_length material=He
+
+place helium_volume z=10+$cell_length/2
+
+############################ beam stop ######################################
+
+tube beam_stop outerRadius=1000 length=99.999 material=Be kill=1
+
+place beam_stop z=$cell_length+50
+
+############################ fields #########################################
+
+############################ electric fields ################################ 
+
+param -unset E_field_magnitude=0.1
+
+fieldexpr negative_field length=$cell_length/2 radius=$cell_radius Ez=-$ez_neg time=t/$ramp_up tmin=0 tmax=$ramp_up timeOffset=0
+
+fieldexpr pos_field length=$cell_length/2 radius=$cell_radius Ez=$ez_pos time=t/$ramp_up tmin=0 tmax=3*$ramp_up timeOffset=$neg_flatop
+
+fieldexpr pos_field_two length=$cell_length/2 radius=$cell_radius Ez=$ez_pos time=t tmin=0 tmax=1 timeOffset=$neg_flatop
+
+fieldexpr E_transverse length=$cell_length radius=$cell_radius Er=-$E_field_magnitude
+
+
+place negative_field z=10+$cell_length/4
+place pos_field z=10+$cell_length/4
+place E_transverse z=10+$cell_length/2
+place pos_field_two z=10+$cell_length/4+$cell_length/2
+
+fieldntuple field file=field t=0.0,2000.0,5.0 z=0,$cell_length,10 format=ascii
+
+############################# magnetic fields ###############################
+
+fieldmap HIFImap filename=HIFI_2D_symm.BLFieldMap
+
+# field lines shown in visualisation
+fieldlines exit=1 center=0,0,10 nLines=100
+
+place HIFImap z=(10+$cell_length/2) current=5
+
+############################# beam ##########################################
+
+beam ascii filename=$beam_filename beamZ=0
+
+############################# zntuples ######################################
+
+zntuple zloop=$cell_start:($cell_start+$cell_length):10 format=asciiExtended
+
+############################# timentuples ###################################
+
+do tim 0 3000
+  timentuple time_output file=time_output time=$tim format=asciiExtended referenceParticle=1
+enddo 
+
+
+
+```
 ### Efficiency 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/71e93d4c-87ab-4425-aa49-21522eae7b60" />
