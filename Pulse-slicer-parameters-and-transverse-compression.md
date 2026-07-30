@@ -75,6 +75,18 @@ f.close()
 
 </details>
 
+## Beam file contour plots and surface plots 
+
+### $\sigma_{x,y} =$ 5 mm 
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/5e0b4f09-ff57-46f1-b4b4-5ed147aaafae" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/b4b59385-2728-4dfd-9aec-6f86aa4385a9" />
+
+### $\sigma_{x,y} =$ 10 mm 
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/58a10296-7af0-4afa-a471-9f3a92a3fbdf" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/2d6a7096-8144-4967-8be8-6499bbe50556" />
+
 ### 2D Gaussians 
 
 The function below prepares the x and y arrays from the data file so that they can be used to plot the 2D Gaussian distributions in either a contour, surface plot. The functions written below were developed from the website [link](https://medium.com/data-science/simple-example-of-2d-density-plots-in-python-83b83b934f67)
