@@ -1,5 +1,78 @@
 ## Pulse slicer and transverse compression 
 
+For the beam file added a realistic x and y sigma so that can see the compression of the beam spot, this was done by adding the distribution to the python script shown in the snippet below 
+
+```python
+mean_x = 0 
+mean_y = 0 
+
+sigma = 5
+
+x = np.random.normal(mean_x, sigma, samples)
+y = np.random.normal(mean_y, sigma, samples)
+```
+
+<details>
+
+<summary>convert_to_BLTrack_x_y_distr.py</summary>
+
+```python
+import numpy as np 
+
+# for the gaussian distribution for time, in ns 
+mean = 100
+sigma = 0.02*100
+
+# rest mass of muon 
+m = 105.66
+
+# g4 variables 
+PDGID = -13 
+TRACKID = 0
+Parent = 0 
+weight = 1
+
+file = 'new_TRANSMIT.txt'
+
+ion_num,atomic_num,E_k,x,y,z,cosine_x,cosine_y,cosine_z= np.loadtxt(file, unpack=True, skiprows=12)
+
+# length of the file to determine number of samples 
+samples = len(x)
+time = np.random.normal(mean, sigma, samples)
+
+# convert units 
+
+# Angstrom to mm 
+x = x*1E-7
+y = y*1E-7
+z = z*1E-7
+
+mean_x = 0 
+sigma = 5
+
+mean_y = 0 
+
+x = np.random.normal(mean_x, sigma, samples)
+y = np.random.normal(mean_y, sigma, samples)
+
+# eV to MeV
+E_k = E_k*1E-6
+
+with open('beam.txt', 'a') as f:
+		f.write('#x' + ' ' + 'y' + ' ' + 'z' + ' ' + 'Px' + ' ' + 'Py' + ' ' + 'Pz' + ' ' + 't' +  ' ' + 'PDGid' + ' ' + 'EventNum' + ' ' + 'TRACKID' + ' ' + 'Parent' + ' ' + 'Weight' + '\r\n')
+
+f.close()
+
+for i in range(1, samples, 1):
+
+	with open('beam.txt', 'a') as f:
+		f.write(str(x[i]) + ' ' + str(y[i]) + ' ' + str(x[i]) + ' ' + str((np.sqrt((m+E_k[i])**2 - m**2))*cosine_z[i]) + ' ' + str((np.sqrt((m+E_k[i])**2 - m**2))*cosine_y[i]) + ' ' + str((np.sqrt((m+E_k[i])**2 - m**2))*cosine_x[i]) + ' ' + str(0) +  ' ' + str(PDGID) + ' ' + str(i) + ' ' + str(TRACKID) + ' ' + str(Parent)+ ' ' + str(weight) + '\r\n')
+
+f.close()
+
+```
+
+<\details>
 
 ## Er = -0.1 MV/m Ez = 0.08 MV/m (0.04 MV) 
 
