@@ -184,6 +184,11 @@ def wireframe(xx, yy, f, xlabel, ylabel, zlabel, title, colour):
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/bd4497a8-0410-468d-b228-c3571f2cd4fe" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/78bf0b0e-c7d5-4ce5-8b13-737a0e7c1f62" />
 
+## Gifs 
+
+<img width="373" height="263" alt="energy_v_z_log" src="https://github.com/user-attachments/assets/1a1592e9-869c-43b6-9a90-6cc74bd5339e" />
+<img width="373" height="263" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/23fb0ab8-0f79-46dc-bd14-1fc11f3ac856" />
+
 
 ## Er = -0.1 MV/m Ez = 0.04 MV/m (0.04 MV) $\sigma_{x,y} =$ 5 mm
 
@@ -310,8 +315,10 @@ Plotted the x and y 2D gaussian distributions by both contour plots and surface 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/bac334a1-ec6d-4b48-9c33-4c934b791097" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/3edb57df-66dd-48b2-8705-04cc783a214b" />
 
+## Gifs 
 
-
+<img width="373" height="263" alt="energy_v_z_log" src="https://github.com/user-attachments/assets/3151bc53-d43b-47b5-86a4-57d5a64d66a3" />
+<img width="373" height="263" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/3a4c2d34-2272-416b-aa66-16a8bea1068c" />
 
 ## 500 mm long cell 
 
@@ -440,5 +447,9 @@ enddo
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/440ee14d-05e6-491c-b63f-b3cfc01eb9ab" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/9ec62a87-4cc7-40c4-a5e7-2c6ecf212072" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/08a89c67-fe8e-440e-aee4-1b48f0de5c5e" />
+
+## Gifs 
+<img width="373" height="263" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/909e8302-be9f-4d6b-9d78-5c8c90cdd5b1" />
+<img width="373" height="263" alt="energy_v_z_log" src="https://github.com/user-attachments/assets/e5d7dc23-5ad8-47ef-80af-97714d1703e2" />
 
 
