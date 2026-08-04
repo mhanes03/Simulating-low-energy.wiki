@@ -182,6 +182,10 @@ Ran both pressures shown below with a 10 ns flat top and it looks like the 50 mb
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/51031e91-b4e2-4114-911d-c8551c8fe7c2" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4139f2e4-200e-4edc-b9e9-574a7f5ecbe6" />
 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/71e025bc-a24b-4555-abd0-841c13b01242" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8f86345a-3749-429b-b1a1-d3657f864125" />
+
+
 ### 50 mbar 
 
 <img width="373" height="263" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/ae4b7b11-aac9-46bc-9d2f-0180b07e14e3" />
@@ -189,6 +193,10 @@ Ran both pressures shown below with a 10 ns flat top and it looks like the 50 mb
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e8a3bc65-f5de-4ad7-81e8-4147e7bacde7" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0063918f-f8de-4830-92fa-e3b5bcc41917" />
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5008172c-be22-4230-8ff8-402f759002ed" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/99c9eadd-0014-46ac-8211-28da8846bf85" />
+
 
 ## Calculating how long it takes different energies to move over 0.5 and 1 m
 
