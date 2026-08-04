@@ -169,7 +169,7 @@ From previous simulations was concerned that the negative field was acting for t
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b40370e7-98dc-48d2-a6a5-071ed036febf" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9d36dcf6-69c7-4299-be67-2fff1cb8382d" />
 
-Ran both pressures shown below with a 10 ns flat top and it looks like the 50 mbar has more low energy muons than the 100 mbar, suggests that the 100 mbar is too high for this electric field. 
+Ran both pressures shown below with a 10 ns flat top and it looks like the 50 mbar has more low energy muons than the 100 mbar, suggests that the 100 mbar is too high for this electric field. Think that the 100 mbar has a more stable efficiency than that compared to 50 mbar because the 50 mbar equilibrium energy is higher and so the low energy muons move faster therefore may transit the cell, and will no longer be counted in the efficiency. 
 
 ### 100 mbar 
 
