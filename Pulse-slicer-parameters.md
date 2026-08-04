@@ -164,7 +164,7 @@ This was after realising that the if 40 kV is applied over 1000 mm then it is on
 
 ### Modifying the timing over which the negative field acts 
 
-From previous simulations was concerned that the negative field was acting for too long, flat top of 1000 ns, and so decided to shorten it by simulating a 10 ns flat top.
+From previous simulations was concerned that the negative field was acting for too long, flat top of 1000 ns, and so decided to shorten it by simulating a 10 ns flat top. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/b40370e7-98dc-48d2-a6a5-071ed036febf" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9d36dcf6-69c7-4299-be67-2fff1cb8382d" />
@@ -189,6 +189,18 @@ Ran both pressures shown below with a 10 ns flat top and it looks like the 50 mb
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e8a3bc65-f5de-4ad7-81e8-4147e7bacde7" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0063918f-f8de-4830-92fa-e3b5bcc41917" />
+
+## Calculating how long it takes different energies to move over 0.5 and 1 m
+
+This did not take into account slowing from the helium because it is assumed that the density chosen (100 mbar at 290 K) will not slow them significantly in 500 mm. The time each takes is hopefully an indication of the best timing for the negative field. If the maximum energy that -40 kV can affect so that it can then be frictionally cooled is 80 keV, then think the field should act for as long as it takes 80 keV muon to travel 500 mm because hopefully by the 500 mm it should have lost 40 keV. 
+
+| Energy of muon | Time taken to travel 0.5 m (ns) | 
+| -------- | -------- |
+| 0.76 MeV (mean energy of the beam file) | 14 | 
+| 0.5 MeV | 14 | 
+| 80 keV | 42 | 
+| 50 keV | 54| 
+|10 keV  | 121 | 
 
 ## Optimising the timings once again 
 
