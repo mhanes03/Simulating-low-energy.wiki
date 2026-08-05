@@ -215,6 +215,11 @@ Ran different flat top times of the negative field to see if this would help wit
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d86d5786-70a4-495f-af8a-d7362b1ed444" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c63cca24-cd0f-42a9-b742-8a15c022cf94" />
 
+### No negative electric field 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f2d6050c-fcac-4c76-8c5c-2c0d6358df8b" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8b5f905c-79d4-4c85-8c55-97d020308ca0" />
+
 ## Optimising the timings once again 
 
 This optimisation is different to the previous optimisation because instead of 100 mbar 50 mbar was used because it was suggested from above that it would give a higher equilibrium energy because the pressure is lower. 
