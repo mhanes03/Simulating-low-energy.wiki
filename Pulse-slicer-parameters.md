@@ -217,6 +217,8 @@ Ran different flat top times of the negative field to see if this would help wit
 
 ### No negative electric field 
 
+Wanted to see if the negative electric field was contributing to the efficiency of the scheme because the flat top time didn't seem to be impacting the cell as much. From the plots below can see that the efficiency is very similar and suggests that the negative field is not contributing heavily to the efficiency. The energy distribution at 1000 ns also looks the same as those above. 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f2d6050c-fcac-4c76-8c5c-2c0d6358df8b" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8b5f905c-79d4-4c85-8c55-97d020308ca0" />
 
