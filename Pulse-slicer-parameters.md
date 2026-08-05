@@ -234,10 +234,12 @@ Wanted to see what happened without any field on to check that the efficiency of
 ### 25 mbar 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/43611d95-ff48-4ef7-9c00-f80bba127f00" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f8d6e109-907f-4511-ab21-1a699687e0ed" />
 
 ### 10 mbar 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2b9b3262-93f8-4901-a6ea-331d08468d0b" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5adf176f-3e5d-4197-88d0-0c6b4e7d4720" />
 
 
 ## Optimising the timings once again 
