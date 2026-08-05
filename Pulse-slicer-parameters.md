@@ -222,6 +222,12 @@ Wanted to see if the negative electric field was contributing to the efficiency 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f2d6050c-fcac-4c76-8c5c-2c0d6358df8b" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8b5f905c-79d4-4c85-8c55-97d020308ca0" />
 
+### No fields 
+
+Wanted to see what happened without any field on to check that the efficiency of the scheme was related to the density of the helium used. 
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/52becb2b-07a2-4631-accf-df8b1af624c0" />
+
+
 ## Optimising the timings once again 
 
 This optimisation is different to the previous optimisation because instead of 100 mbar 50 mbar was used because it was suggested from above that it would give a higher equilibrium energy because the pressure is lower. 
