@@ -252,6 +252,9 @@ Wanted to see what happened without any field on to check that the efficiency of
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0b7df0b3-0224-4a4b-b2f9-9c958d0bb5b7" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/76c99652-57fc-449f-9904-d04b7c731b97" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/fd436c7e-bcb4-4a42-a0e9-c98878d08282" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/f0a0ec18-a61d-4e27-97de-7ec9e87f9520" />
+
 
 ### Higher field 
 
