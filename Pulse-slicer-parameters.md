@@ -210,6 +210,11 @@ This did not take into account slowing from the helium because it is assumed tha
 | 50 keV | 54| 
 |10 keV  | 121 | 
 
+Ran different flat top times of the negative field to see if this would help with efficiency
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d86d5786-70a4-495f-af8a-d7362b1ed444" />
+
+
 ## Optimising the timings once again 
 
 This optimisation is different to the previous optimisation because instead of 100 mbar 50 mbar was used because it was suggested from above that it would give a higher equilibrium energy because the pressure is lower. 
