@@ -225,6 +225,7 @@ Wanted to see if the negative electric field was contributing to the efficiency 
 ### No fields 
 
 Wanted to see what happened without any field on to check that the efficiency of the scheme was related to the density of the helium used. 
+
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/52becb2b-07a2-4631-accf-df8b1af624c0" />
 
 
