@@ -213,7 +213,7 @@ This did not take into account slowing from the helium because it is assumed tha
 Ran different flat top times of the negative field to see if this would help with efficiency
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d86d5786-70a4-495f-af8a-d7362b1ed444" />
-
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c63cca24-cd0f-42a9-b742-8a15c022cf94" />
 
 ## Optimising the timings once again 
 
