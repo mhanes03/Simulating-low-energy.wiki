@@ -229,6 +229,15 @@ Wanted to see what happened without any field on to check that the efficiency of
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/52becb2b-07a2-4631-accf-df8b1af624c0" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e27e8504-0fa5-487e-9cbf-9d3f94403026" />
 
+## Lower densities 
+### 50 mbar 
+
+
+### 25 mbar 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/43611d95-ff48-4ef7-9c00-f80bba127f00" />
+
+### 10 mbar 
 
 ## Optimising the timings once again 
 
