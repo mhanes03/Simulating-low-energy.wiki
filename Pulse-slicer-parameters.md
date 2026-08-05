@@ -231,6 +231,11 @@ Wanted to see what happened without any field on to check that the efficiency of
 
 ## Lower densities 
 
+### 50 mbar 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/123bca6c-be55-418f-b7ca-e48af3f6cf7b" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/08153623-e589-4d8b-9271-1839901ca6f3" />
+
 ### 25 mbar 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/43611d95-ff48-4ef7-9c00-f80bba127f00" />
