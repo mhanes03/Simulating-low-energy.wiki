@@ -210,7 +210,7 @@ This did not take into account slowing from the helium because it is assumed tha
 | 50 keV | 54| 
 |10 keV  | 121 | 
 
-Ran different flat top times of the negative field to see if this would help with efficiency
+Ran different flat top times of the negative field to see if this would help with efficiency, for the efficiencies shown below chose to find the number of muons between 0.1 eV and 1 keV. Though it was meant to improve the efficiency each of the flat tops seem to be the same. The energy distribution at 1000 ns for each of the flat tops seemed to be very low. This might mean that the density was too high for the electric field. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d86d5786-70a4-495f-af8a-d7362b1ed444" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c63cca24-cd0f-42a9-b742-8a15c022cf94" />
