@@ -259,8 +259,7 @@ Wanted to see what happened without any field on to check that the efficiency of
 ### Higher field 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4d7aab47-0459-4c8c-a43a-9699550be1df" />
-<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/ba0dd8ff-fd50-406b-a189-92c2274d7c74" />
-
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/62743982-e20c-4f2a-92d7-1504d97534eb" />
 
 ## Optimising the timings once again 
 
