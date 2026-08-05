@@ -246,12 +246,16 @@ Wanted to see what happened without any field on to check that the efficiency of
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/2b9b3262-93f8-4901-a6ea-331d08468d0b" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/5adf176f-3e5d-4197-88d0-0c6b4e7d4720" />
 
-## Shorter cell 
+## Change you reduce z spread? 
 
 ### 250 mm 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0b7df0b3-0224-4a4b-b2f9-9c958d0bb5b7" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/76c99652-57fc-449f-9904-d04b7c731b97" />
+
+### Higher field 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/4d7aab47-0459-4c8c-a43a-9699550be1df" />
 
 ## Optimising the timings once again 
 
