@@ -14,6 +14,8 @@ Conical coils are used in :
 * Alongside plasma jets in advanced plasma experiments, used for guiding, confining or stabilising plasma jets  
 * Space plasma thrusters, materials research, high energy plasma experiments and fusion research
 
+An alternative to using a conical coil is using an electron plasma (Gabor) lens, this exploits the electrostatic fields from the plasma to focus the proton beam. Gabor lenses are a good approach for providing strong focusing, it does this by using a trapped cloud of electrons. These lenses have the potential to reduce the magnetic field, for example a field of 0.06 T is needed for a focal length of 1 m with a Gabor lens, without the lens the field would need to be 2.6 T [16]. 
+
 
 ## In FEMM 
 
