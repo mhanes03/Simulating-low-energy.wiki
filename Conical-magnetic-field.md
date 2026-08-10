@@ -1,6 +1,6 @@
 ## Conical magnetic field 
 
-Found a paper [15] which details the focusing effects of solenoid configurations for a laser plasma accelerated proton beam, using a solenoid set up shown below 
+Found a paper [15] which details the focusing effects of solenoid configurations for a laser plasma accelerated proton beam, using a solenoid set up shown below. The first picture shows just the set up of the solenoid configuration, and the second picture shows how this configuration affects the different energy protons, the last picture is the result of the optimised set up. Can see that the solenoid configurations focus the beam effectively and where the beam ends up in z changes depending on the energy of the proton. The lower energy protons appear to be more affected by the magnetic field and are focused sooner in z than the higher energy protons, this has been optimised in the last picture where the 4 MeV protons focus to a point after the second solenoid. 
 
 <img width="885" height="449" alt="image" src="https://github.com/user-attachments/assets/fe8dbc69-e7d0-4145-bad9-21e49026e0fa" />
 <img width="885" height="449" alt="image" src="https://github.com/user-attachments/assets/d0630d04-4e2c-4e75-a98f-94f7fa36d123" />
