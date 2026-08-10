@@ -14,3 +14,5 @@ Found a paper [15] which details the focusing effects of solenoid configurations
 * R1 = 60 mm R2 = 5 mm 
 * Coil and solenoid separation = 10 mm 
 * Coil length = 5 mm 
+
+<img width="869" height="444" alt="image" src="https://github.com/user-attachments/assets/ea290f3f-9837-4cbf-b0ff-1864e27eed8a" />
