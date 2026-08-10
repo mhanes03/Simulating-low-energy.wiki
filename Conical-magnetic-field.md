@@ -38,6 +38,10 @@ An alternative to using a conical coil is using an electron plasma (Gabor) lens,
 
 ## In FEMM 
 
+### Recreating the scheme from the paper above 
+
+<img width="869" height="444" alt="image" src="https://github.com/user-attachments/assets/1da8b2fe-a04a-41e9-8848-c5dcebaca3f9" />
+
 ### Conical solenoid and a coil 
 
 * Pure iron used 
