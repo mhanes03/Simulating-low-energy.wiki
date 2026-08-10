@@ -8,13 +8,32 @@ Found a paper [15] which details the focusing effects of solenoid configurations
 
 ## Main points from the paper 
 
-The purpose of the paper was to produce a configuration that was able to focus the proton beam to a mm scale spot, to achieve they varied the radius of the solenoid and the wire, the axial and radial pitch, and the number of turns
+The purpose of the paper was to produce a configuration that was able to focus the proton beam to a mm scale spot, to achieve they varied the radius of the solenoid and the wire, the axial and radial pitch, and the number of turns.
+
+## Coils simulated 
+
+### The first solenoid  :
+
+* Conical solenoid has 70 turns, R0 = 1.5 cm, wire radius = 1 mm, axial pitch = 2.5 mm and radius pitch = 0.4 mm, current = 20 kA 
+* Peak magnetic field = 9 T
+
+### The second solenoid : 
+
+* Cylindrical solenoid has 50 turns, R = 4 cm, wire radius = 1 mm, axial pitch = 2.5 mm, current = 16 kA 
+* Peak magnetic field = 6 T
+
+While simulating they added an additional 20 turns to this solenoid to strengthen the focusing for the higher energy protons
+
+First focus point was 22.5 cm along the propagation axis, radius 1.7 mm, the second focus point was at 56.5 cm and radius of 4.5 mm for the 4 MeV protons shown in the plot above. 
+
+For the 5 MeV protons the first focal point was at 28.7 cm, the second focus point was 22 cm from the exit of the configuration
 
 Conical coils are used in : 
 * Alongside plasma jets in advanced plasma experiments, used for guiding, confining or stabilising plasma jets  
 * Space plasma thrusters, materials research, high energy plasma experiments and fusion research
 
 An alternative to using a conical coil is using an electron plasma (Gabor) lens, this exploits the electrostatic fields from the plasma to focus the proton beam. Gabor lenses are a good approach for providing strong focusing, it does this by using a trapped cloud of electrons. These lenses have the potential to reduce the magnetic field, for example a field of 0.06 T is needed for a focal length of 1 m with a Gabor lens, without the lens the field would need to be 2.6 T [16]. 
+
 
 
 ## In FEMM 
