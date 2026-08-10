@@ -27,3 +27,6 @@
 13. Belosevic I. Simulation and experimental verification of transverse and longitudinal compression of positive muon beams: Towards a novel high-brightness low-energy muon beam-line; 2019
 
 14. SciPy. scipy.optimize.differentialevolution — SciPy v1.9.1 Manual;. Available from: https://docs.scipy.org/doc/scipy/reference/generated/scipy. optimize.differential_evolution.html.
+
+15. Nălbaru L, Arnold M, Ticoş CM. Conical coil focusing of laser-plasma accelerated proton beams for applications. Physical Review Accelerators and Beams. 2025 Nov 24;28(11).
+
