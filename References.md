@@ -30,3 +30,4 @@
 
 15. Nălbaru L, Arnold M, Ticoş CM. Conical coil focusing of laser-plasma accelerated proton beams for applications. Physical Review Accelerators and Beams. 2025 Nov 24;28(11).
 
+16. Nonnenmacher T, Dascalu TS, Bingham R, Cheung CL, Lau HT, Long K, et al. Anomalous Beam Transport through Gabor (plasma) Lens prototype. Applied Sciences. 2021 May 11;11(10):4357.
