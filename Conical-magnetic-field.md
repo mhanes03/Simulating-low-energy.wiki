@@ -6,6 +6,15 @@ Found a paper [15] which details the focusing effects of solenoid configurations
 <img width="885" height="449" alt="image" src="https://github.com/user-attachments/assets/d0630d04-4e2c-4e75-a98f-94f7fa36d123" />
 <img width="885" height="449" alt="image" src="https://github.com/user-attachments/assets/9b11bc20-c03d-4191-b19f-0bdde6ab4c54" />
 
+## Main points from the paper 
+
+The purpose of the paper was to produce a configuration that was able to focus the proton beam to a mm scale spot, to achieve they varied the radius of the solenoid and the wire, the axial and radial pitch, and the number of turns
+
+Conical coils are used in : 
+* Alongside plasma jets in advanced plasma experiments, used for guiding, confining or stabilising plasma jets  
+* Space plasma thrusters, materials research, high energy plasma experiments and fusion research
+
+
 ## In FEMM 
 
 ### Conical solenoid and a coil 
