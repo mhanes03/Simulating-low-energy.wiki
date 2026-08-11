@@ -58,9 +58,51 @@ Using the equation from the paper for the focal length with a solenoid the focal
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/b3e387d0-beca-45e3-8a2c-b71a56a497c0" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/cf32dd01-16a5-4bb2-8b6e-5cb8f963d638" />
 
+
+
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/34d0f660-f72b-4cbf-8987-7b1cb5156e01" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/a537d6a1-9ddb-41ae-bf49-cc95b42fb3d2" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/3d77084e-6c97-48d8-80f9-bd77e34d8fc9" />
+
+
+## Recentring the fieldmap 
+
+```
+param cell_length=500
+
+fieldmap conical filename=recreate_paper.BLFieldMap
+
+# field lines shown in visualisation
+fieldlines exit=1 center=0,0,10 nLines=100
+
+place conical z=$cell_length/2 current=9
+
+virtualdetector Det_one radius=30 length=10 format=asciiExtended 
+virtualdetector Det_two radius=30 length=10 format=asciiExtended color=1,0,0
+virtualdetector Det_three radius=30 length=10 format=asciiExtended color=0,1,0
+virtualdetector Det_four radius=30 length=10 format=asciiExtended color=0,0,1
+
+place Det_one z=-50
+place Det_two z=0
+place Det_three z=60
+place Det_four z=-240
+```
+
+<img width="463" height="273" alt="image" src="https://github.com/user-attachments/assets/54f3f048-4649-47eb-abad-e9a96e187e71" />
+
+### Gaussians 
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/1ebbc6c2-9fec-4451-9bfa-77ae18bd1337" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/40cc6a67-e585-4f4d-aafd-def77d4cbc52" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/05d31302-e3bc-4d85-9ed5-20a7d7e0b01e" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/26ab0b21-9b96-4a03-80b3-15ec44650360" />
+
+
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/27d24fa0-065c-49d5-9b8b-5a63b41ae32e" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/61e7b484-ce73-4109-88bb-4372a65c6a9b" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/df646b8a-fea3-45aa-8775-0c97f6dc3b3c" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/1f5bc366-aa94-41f6-b297-9e6e42ff78e8" />
 
 
 
