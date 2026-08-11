@@ -40,6 +40,9 @@ An alternative to using a conical coil is using an electron plasma (Gabor) lens,
 
 ### Recreating the scheme from the paper above 
 
+<img width="889" height="393" alt="image" src="https://github.com/user-attachments/assets/cd0e4cab-ec5f-4efe-9b6b-665809dd3f1c" />
+
+
 <img width="869" height="444" alt="image" src="https://github.com/user-attachments/assets/1da8b2fe-a04a-41e9-8848-c5dcebaca3f9" />
 <img width="594" height="459" alt="image" src="https://github.com/user-attachments/assets/be926e29-21a7-4ec3-bfbf-07317656d98a" />
 
