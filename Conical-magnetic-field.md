@@ -34,7 +34,11 @@ Conical coils are used in :
 
 An alternative to using a conical coil is using an electron plasma (Gabor) lens, this exploits the electrostatic fields from the plasma to focus the proton beam. Gabor lenses are a good approach for providing strong focusing, it does this by using a trapped cloud of electrons. These lenses have the potential to reduce the magnetic field, for example a field of 0.06 T is needed for a focal length of 1 m with a Gabor lens, without the lens the field would need to be 2.6 T [16]. 
 
+### Focal length equation of a solenoid
 
+$\frac{1}{f} = \frac{B^{2} l_{coil}}{4\left( \frac{p}{q} \right)^{2}}$
+
+Where f is the focal length, B is the axial magnetic field, $l_{coil}$ is the total length of the coil, and p and q are the momentum and charge of the particle. 
 
 ## In FEMM 
 
@@ -46,7 +50,9 @@ An alternative to using a conical coil is using an electron plasma (Gabor) lens,
 
 ## 2D Gaussians 
 
-* From the focal length equation predict that the focal point will be within the first solenoid ~ 95 mm 
+These are the initial simulations carried out after producing the fieldmap shown above. Realised after attempting to add virtual detectors that the field was not centered correctly and so the field started at -250 mm instead of 0 mm. 
+
+Using the equation from the paper for the focal length with a solenoid the focal length equation was predicted to be very small ~ 10 $^{-4}$ m. 
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/b1a4ddf9-e59e-4f05-a6c7-9013abe5005c" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/b3e387d0-beca-45e3-8a2c-b71a56a497c0" />
