@@ -42,6 +42,7 @@ Project :
 * Transverse 
   * [Transverse compression](https://github.com/mhanes03/Simulating-low-energy/wiki/Transverse-compression)
   * [Pulse slicer and transverse](https://github.com/mhanes03/Simulating-low-energy/wiki/Pulse-slicer-parameters-and-transverse-compression)
+  * [Using magnetic fields](https://github.com/mhanes03/Simulating-low-energy/wiki/Conical-magnetic-field)
 
 * Frictional cooling section
   * [Reaching equilibrium energy](https://github.com/mhanes03/Simulating-low-energy/wiki/Runs-to-reach-equilibrium-energy)
