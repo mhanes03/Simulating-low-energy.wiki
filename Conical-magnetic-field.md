@@ -121,6 +121,28 @@ place Det_four z=-240
 <img width="869" height="444" alt="image" src="https://github.com/user-attachments/assets/1f8e5282-b505-4c64-ac95-5ccab53f1d20" />
 <img width="428" height="263" alt="image" src="https://github.com/user-attachments/assets/2803349d-52a3-4f31-ab5e-e9674c90ae36" />
 
+## Gaussians from the virtual detectors
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/f7200e62-72ae-40b1-84f2-b2a8daf2d84e" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/0fc43cb7-411f-4e09-b85c-1cb1ca2b3b27" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/30edd69d-7aba-483a-91f7-2cba875b95f1" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/5c92391a-cb77-44e3-86b0-54a94854bc8f" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/ce775be5-0c68-4224-97e5-97f6c51cc856" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/1bf48dfc-43e0-4367-b550-096dfb3aedbf" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/2ac3079a-ebff-469b-855e-175aa0103421" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/1708675d-01da-4b38-93c5-58d040b22ea2" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/42adf41d-54bb-4f40-b065-8442f3784ffb" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/9edbe3c6-d74b-4c57-8025-a12e5b7e2e33" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/adf28918-a4bc-47b0-832f-c29438ad08cc" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/dcdbe2b0-b0a7-4013-945a-9fbecbbf083f" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/82e3fd59-288e-425f-b8fd-d71f6532a213" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/89a2ae7d-1a71-4ea1-b960-a91492492000" />
 
 
 ### Conical solenoid and a coil 
