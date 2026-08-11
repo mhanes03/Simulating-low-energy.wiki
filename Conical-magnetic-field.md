@@ -41,8 +41,6 @@ An alternative to using a conical coil is using an electron plasma (Gabor) lens,
 ### Recreating the scheme from the paper above 
 
 <img width="889" height="393" alt="image" src="https://github.com/user-attachments/assets/cd0e4cab-ec5f-4efe-9b6b-665809dd3f1c" />
-
-
 <img width="869" height="444" alt="image" src="https://github.com/user-attachments/assets/1da8b2fe-a04a-41e9-8848-c5dcebaca3f9" />
 <img width="594" height="459" alt="image" src="https://github.com/user-attachments/assets/be926e29-21a7-4ec3-bfbf-07317656d98a" />
 
@@ -50,10 +48,14 @@ An alternative to using a conical coil is using an electron plasma (Gabor) lens,
 
 * From the focal length equation predict that the focal point will be within the first solenoid ~ 95 mm 
 
+<img width="702" height="699" alt="image" src="https://github.com/user-attachments/assets/b3e387d0-beca-45e3-8a2c-b71a56a497c0" />
 <img width="661" height="692" alt="image" src="https://github.com/user-attachments/assets/b1a4ddf9-e59e-4f05-a6c7-9013abe5005c" />
 <img width="721" height="714" alt="image" src="https://github.com/user-attachments/assets/cf32dd01-16a5-4bb2-8b6e-5cb8f963d638" />
 
+<img width="825" height="606" alt="image" src="https://github.com/user-attachments/assets/a537d6a1-9ddb-41ae-bf49-cc95b42fb3d2" />
 <img width="815" height="605" alt="image" src="https://github.com/user-attachments/assets/3d77084e-6c97-48d8-80f9-bd77e34d8fc9" />
+<img width="801" height="609" alt="image" src="https://github.com/user-attachments/assets/34d0f660-f72b-4cbf-8987-7b1cb5156e01" />
+
 
 ### Conical solenoid and a coil 
 
