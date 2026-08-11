@@ -96,6 +96,8 @@ place Det_four z=-240
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/40cc6a67-e585-4f4d-aafd-def77d4cbc52" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/05d31302-e3bc-4d85-9ed5-20a7d7e0b01e" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/26ab0b21-9b96-4a03-80b3-15ec44650360" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/c9073acd-2a6e-44bc-ab00-100ed53ad9b9" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/27316c8d-83f5-446c-97b7-065e817547ce" />
 
 
 
@@ -103,6 +105,8 @@ place Det_four z=-240
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/61e7b484-ce73-4109-88bb-4372a65c6a9b" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/df646b8a-fea3-45aa-8775-0c97f6dc3b3c" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/1f5bc366-aa94-41f6-b297-9e6e42ff78e8" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/8d2a2081-c7fa-4f7a-8f20-d88aa716f2f7" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/9e58c608-dcae-4332-8fc1-77391ba8353c" />
 
 
 
