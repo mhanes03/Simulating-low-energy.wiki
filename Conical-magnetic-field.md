@@ -118,7 +118,7 @@ place Det_four z=-240
 
 ## Lower current in the solenoid 
 
-<img width="1731" height="884" alt="image" src="https://github.com/user-attachments/assets/1f8e5282-b505-4c64-ac95-5ccab53f1d20" />
+<img width="869" height="444" alt="image" src="https://github.com/user-attachments/assets/1f8e5282-b505-4c64-ac95-5ccab53f1d20" />
 <img width="428" height="263" alt="image" src="https://github.com/user-attachments/assets/2803349d-52a3-4f31-ab5e-e9674c90ae36" />
 
 ### Conical solenoid and a coil 
