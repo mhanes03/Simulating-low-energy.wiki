@@ -203,7 +203,7 @@ Can see from the gifs that the z spread of the low energy muons is over the whol
 
 ## 1000 mm long cell 
 
-* Negative field over half the cell and positive over the whole cell 
+For this cell the negative field was over half the cell and the positive field was over the whole cell, and for the smaller sigma value of 5 mm. 
 
 <details>
 
@@ -331,7 +331,7 @@ Plotted the x and y 2D gaussian distributions by both contour plots and surface 
 
 ## 500 mm long cell 
 
-* Negative field (-20 kV) over half the cell and positive (40 kV) over the full 500 mm 
+This was a negative field (-20 kV) over half the cell and positive (40 kV) over the full 500 mm, this was an attempt to see if the z spread could be reduced because the muons have a shorter distance to travel. Initially can see that the efficiency of the system was less than previous simulations, now ~ 2.5 % instead of ~ 6 %. 
 
 <details>
 
