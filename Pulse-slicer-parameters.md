@@ -244,6 +244,7 @@ Had 1 MV/m over 500 mm and this has increased the efficiency of the system consi
 
 ## Lower densities 
 
+To attempt to see the relevance of the density checked 50, 25 and 10 mbar, because suspected that this was the key parameter affecting the efficiency of each of the cells. From the plots below can see that the efficiency decreases as the pressure is decreased. The mean energy of the distribution increases as the pressure decreases as expected because the field was the same for each - 40 kV. The distributions narrow as the pressure decreases, there are also peaks that appear in very low energies, below 0.1 eV, this may be related to the bug within the muCool code. 
 ### 50 mbar 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/123bca6c-be55-418f-b7ca-e48af3f6cf7b" />
