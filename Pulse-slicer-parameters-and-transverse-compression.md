@@ -444,6 +444,8 @@ enddo
 
 ### Contour plots 
 
+Compared to the contour plots for the set of parameters above, the beam spots did not get as small getting to between -3 and 3 mm instead of less than 1 mm. 
+
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/04338b81-edfc-4ca6-b0cc-762eedb6cc9b" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/3226a564-fa20-41eb-9ffe-baeee7a7a028" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/c134ea6d-d638-4fff-b80a-56b87c0e31f6" />
