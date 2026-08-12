@@ -54,15 +54,13 @@ Below shows the results from implementing the solenoids shown in scheme above, a
 
 ## 2D Gaussians 
 
-These are the initial simulations carried out after producing the fieldmap shown above. Realised after attempting to add virtual detectors that the field was not centered correctly and so the field started at -250 mm instead of 0 mm. 
+These are the initial simulations carried out after producing the fieldmap shown above. Realised after attempting to add virtual detectors that the field was not centered correctly and so the field started at -250 mm instead of 0 mm. In these simulations we have a gaussian beam with 5 mm sigma in x and y to give a more realistic beam spot to the simulation. The muons only have the magnetic field to affect them as there is no helium in these simulations because assumed these muons were at transport energy, between 10-30 keV, and would be transversely compressed. 
 
 Using the equation from the paper for the focal length with a solenoid the focal length equation was predicted to be very small ~ 10 $^{-4}$ m. 
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/b1a4ddf9-e59e-4f05-a6c7-9013abe5005c" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/b3e387d0-beca-45e3-8a2c-b71a56a497c0" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/cf32dd01-16a5-4bb2-8b6e-5cb8f963d638" />
-
-
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/34d0f660-f72b-4cbf-8987-7b1cb5156e01" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/a537d6a1-9ddb-41ae-bf49-cc95b42fb3d2" />
@@ -71,6 +69,7 @@ Using the equation from the paper for the focal length with a solenoid the focal
 
 ## Recentring the fieldmap 
 
+In the initial simulations the fieldmap wasn't centred properly and so the muons were not entering from the right part of the field map, but using virtual detectors think the map is correct now. 
 ```
 param cell_length=500
 
