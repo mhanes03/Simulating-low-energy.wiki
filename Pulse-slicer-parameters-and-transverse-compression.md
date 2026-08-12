@@ -463,4 +463,13 @@ Compared to the contour plots for the set of parameters above, the beam spots di
 <img width="373" height="263" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/909e8302-be9f-4d6b-9d78-5c8c90cdd5b1" />
 <img width="373" height="263" alt="energy_v_z_log" src="https://github.com/user-attachments/assets/e5d7dc23-5ad8-47ef-80af-97714d1703e2" />
 
+## Time distributions
 
+If the system had a cryogenic solid then would need to know the time distribution of these muons when they arrive at the moderator. From the efficiency plot versus z decided to look at the 270 - 300 mm and their time distributions. 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8c4c64cf-5283-43a8-8da3-d49268986ac0" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/16f69d73-b5fa-4d72-bffc-b77965825bc7" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9158a946-4695-4bce-801b-199123d9963a" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c44906b1-6102-4702-920b-94a13293d056" />
+
+ 
