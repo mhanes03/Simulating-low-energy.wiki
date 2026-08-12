@@ -128,10 +128,21 @@ place Det_four z=-240
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/416c36d8-a42b-4ca0-b962-dc1b0424060a" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/02925f06-6aaf-47a5-a40a-6d84dc24288c" />
 
+## Spin polarisation! 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/858c8824-11b4-4156-9a9f-8bc6f8371809" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/203aabf6-88cd-4784-91b8-cbd2de2686b3" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/8a23c856-95dc-4fc2-9413-26e8f3fbd348" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/05b53e12-63c6-4da4-aa70-0d00c8ef6b73" />
+
+
+
 ## Lower current in the solenoid 
 
 <img width="869" height="444" alt="image" src="https://github.com/user-attachments/assets/1f8e5282-b505-4c64-ac95-5ccab53f1d20" />
 <img width="428" height="263" alt="image" src="https://github.com/user-attachments/assets/2803349d-52a3-4f31-ab5e-e9674c90ae36" />
+
+
 
 ## Gaussians from the virtual detectors
 
