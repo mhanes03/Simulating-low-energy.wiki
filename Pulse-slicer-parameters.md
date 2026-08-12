@@ -229,6 +229,19 @@ Wanted to see what happened without any field on to check that the efficiency of
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/52becb2b-07a2-4631-accf-df8b1af624c0" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/e27e8504-0fa5-487e-9cbf-9d3f94403026" />
 
+
+### Higher negative fields 
+
+To see if the negative field was having an affect increased the negative field because the different flat top values did not have a difference on the efficiency of the system. 
+
+### Ez = - 1 MV/m (- 0.5 MV)
+
+Had 1 MV/m over 500 mm and this has increased the efficiency of the system considerably reaching an efficiency ~ 12 % 
+
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/fac6682b-ca65-4f26-a217-fc58d84e6845" />
+<img width="373" height="23" alt="image" src="https://github.com/user-attachments/assets/44bd1234-a2f2-4aad-b397-b6fe59f6e2b8" />
+
+
 ## Lower densities 
 
 ### 50 mbar 
