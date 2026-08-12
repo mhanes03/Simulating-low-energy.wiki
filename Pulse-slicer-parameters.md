@@ -262,7 +262,11 @@ To attempt to see the relevance of the density checked 50, 25 and 10 mbar, becau
 
 ## Change you reduce z spread? 
 
+Wanted to reduce the z spread because this will improve the time spread and mean the muons could reach a potential sample after the end of the cooling cell. 
+
 ### 250 mm 
+
+Tried to do this by reducing the cooling cell, because then the muons will hopefully traverse the cell quicker and therefore reduce the z spread. Can see that the energy distribution is about 100 eV instead of very low ~ eV energy. 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/0b7df0b3-0224-4a4b-b2f9-9c958d0bb5b7" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/76c99652-57fc-449f-9904-d04b7c731b97" />
