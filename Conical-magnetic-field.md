@@ -110,18 +110,20 @@ place Det_four z=-240
 
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/c9073acd-2a6e-44bc-ab00-100ed53ad9b9" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/8d2a2081-c7fa-4f7a-8f20-d88aa716f2f7" /> 
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/27316c8d-83f5-446c-97b7-065e817547ce" />
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/8d2a2081-c7fa-4f7a-8f20-d88aa716f2f7" />
-
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/be99a89c-5184-4e50-968e-29d2e583490a" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/9e58c608-dcae-4332-8fc1-77391ba8353c" />
 
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/22b60f02-b2b8-4fe9-80fc-46a3a231f94b" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/be99a89c-5184-4e50-968e-29d2e583490a" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/c78a7a3b-3a19-479c-84dc-acf5e03c3f9b" />
 
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/43cf304d-ecd4-4504-9ec7-7b38dede7472" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/22b60f02-b2b8-4fe9-80fc-46a3a231f94b" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/2e049a4b-5a2a-4cde-af03-c97734cd985b" />
+
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/43cf304d-ecd4-4504-9ec7-7b38dede7472" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/f0ffbb13-353c-427f-ad36-ab5577aa7880" />
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/416c36d8-a42b-4ca0-b962-dc1b0424060a" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/f0ffbb13-353c-427f-ad36-ab5577aa7880" />
