@@ -69,7 +69,10 @@ Using the equation from the paper for the focal length with a solenoid the focal
 
 ## Recentring the fieldmap 
 
-In the initial simulations the fieldmap wasn't centred properly and so the muons were not entering from the right part of the field map, but using virtual detectors think the map is correct now. 
+In the initial simulations the fieldmap wasn't centred properly and so the muons were not entering from the right part of the field map, but using virtual detectors think the map is correct now. Below shows the coordinates of the two solenoid system. 
+
+<img width="850" height="350" alt="image" src="https://github.com/user-attachments/assets/ed4af1c9-61ec-45f6-aac6-5bbf99d0d8ec" />
+
 ```
 param cell_length=500
 
