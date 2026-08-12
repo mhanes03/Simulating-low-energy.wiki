@@ -331,7 +331,7 @@ Plotted the x and y 2D gaussian distributions by both contour plots and surface 
 
 ## 500 mm long cell 
 
-This was a negative field (-20 kV) over half the cell and positive (40 kV) over the full 500 mm, this was an attempt to see if the z spread could be reduced because the muons have a shorter distance to travel. Initially can see that the efficiency of the system was less than previous simulations, now ~ 2.5 % instead of ~ 6 %. 
+This was a negative field (-20 kV) over half the cell and positive (40 kV) over the full 500 mm, this was an attempt to see if the z spread could be reduced because the muons have a shorter distance to travel. Initially can see that the efficiency of the system was less than previous simulations, now ~ 2.5 % instead of ~ 6 %. This may be because the efficiency of the system is very linked to the density of helium used and because the cell is now half the size then there is less helium for the muons to lose energy from. 
 
 <details>
 
