@@ -59,11 +59,11 @@ These are the initial simulations carried out after producing the fieldmap shown
 Using the equation from the paper for the focal length with a solenoid the focal length equation was predicted to be very small ~ 10 $^{-4}$ m. 
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/b1a4ddf9-e59e-4f05-a6c7-9013abe5005c" />
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/b3e387d0-beca-45e3-8a2c-b71a56a497c0" />
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/cf32dd01-16a5-4bb2-8b6e-5cb8f963d638" />
-
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/34d0f660-f72b-4cbf-8987-7b1cb5156e01" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/b3e387d0-beca-45e3-8a2c-b71a56a497c0" />
+
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/a537d6a1-9ddb-41ae-bf49-cc95b42fb3d2" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/cf32dd01-16a5-4bb2-8b6e-5cb8f963d638" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/3d77084e-6c97-48d8-80f9-bd77e34d8fc9" />
 
 
