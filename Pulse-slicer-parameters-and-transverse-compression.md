@@ -184,7 +184,7 @@ Below shows the result for the larger sigma value
 
 ## 2D Gaussians from tntuples
 
-Chose to look at the beam spots greater than 50 ns because after this time only the low energy muons were still in the cell, and so this will be the beam spot of the low energy muons. From these gaussians can see that the beam spot squishes to between -1 and 1 mm by 1500 ns.
+Chose to look at the beam spots greater than 50 ns because after this time only the low energy muons were still in the cell, and so this will be the beam spot of the low energy muons. From these gaussians can see that the beam spot squishes to between -1 and 1 mm by 1500 ns. 
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/13830729-7dcf-43b9-93a0-6043225ded2a" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/92462d51-be06-4ccb-81d3-599f7db3aae1" />
@@ -192,6 +192,8 @@ Chose to look at the beam spots greater than 50 ns because after this time only 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/78bf0b0e-c7d5-4ce5-8b13-737a0e7c1f62" />
 
 ## Gifs 
+
+Can see from the gifs that the z spread of the low energy muons is over the whole cell, and that there are a few muons that has a very low energy ~ 0.01 eV and they do not move once reaching this energy. 
 
 <img width="373" height="263" alt="energy_v_z_log" src="https://github.com/user-attachments/assets/1a1592e9-869c-43b6-9a90-6cc74bd5339e" />
 <img width="373" height="263" alt="energy_v_time_log" src="https://github.com/user-attachments/assets/23fb0ab8-0f79-46dc-bd14-1fc11f3ac856" />
