@@ -126,8 +126,7 @@ place Det_four z=-240
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/f0ffbb13-353c-427f-ad36-ab5577aa7880" />
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/416c36d8-a42b-4ca0-b962-dc1b0424060a" />
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/f0ffbb13-353c-427f-ad36-ab5577aa7880" />
-
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/02925f06-6aaf-47a5-a40a-6d84dc24288c" />
 
 ## Lower current in the solenoid 
 
