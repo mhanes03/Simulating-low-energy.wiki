@@ -106,11 +106,10 @@ place Det_four z=-240
 
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/26ab0b21-9b96-4a03-80b3-15ec44650360" />
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/df646b8a-fea3-45aa-8775-0c97f6dc3b3c" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/1f5bc366-aa94-41f6-b297-9e6e42ff78e8" />
 
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/c9073acd-2a6e-44bc-ab00-100ed53ad9b9" />
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/1f5bc366-aa94-41f6-b297-9e6e42ff78e8" />
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/27316c8d-83f5-446c-97b7-065e817547ce" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/8d2a2081-c7fa-4f7a-8f20-d88aa716f2f7" />
