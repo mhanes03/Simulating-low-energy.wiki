@@ -239,7 +239,7 @@ To see if the negative field was having an affect increased the negative field b
 Had 1 MV/m over 500 mm and this has increased the efficiency of the system considerably reaching an efficiency ~ 12 % 
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/fac6682b-ca65-4f26-a217-fc58d84e6845" />
-<img width="373" height="23" alt="image" src="https://github.com/user-attachments/assets/44bd1234-a2f2-4aad-b397-b6fe59f6e2b8" />
+<img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/44bd1234-a2f2-4aad-b397-b6fe59f6e2b8" />
 
 
 ## Lower densities 
