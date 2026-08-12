@@ -56,7 +56,7 @@ Below shows the results from implementing the solenoids shown in scheme above, a
 
 These are the initial simulations carried out after producing the fieldmap shown above. Realised after attempting to add virtual detectors that the field was not centered correctly and so the field started at -250 mm instead of 0 mm. In these simulations we have a gaussian beam with 5 mm sigma in x and y to give a more realistic beam spot to the simulation. The muons only have the magnetic field to affect them as there is no helium in these simulations because assumed these muons were at transport energy, between 10-30 keV, and would be transversely compressed. 
 
-Using the equation from the paper for the focal length with a solenoid the focal length equation was predicted to be very small ~ 10 $^{-4}$ m. 
+Using the equation from the paper for the focal length with a solenoid the focal length equation was predicted to be very small ~ 10 $^{-4}$ m. The plots below show the beam spot at different z positions, it looks that though the field map is incorrectly placed that it is compressing the beam still. 
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/b1a4ddf9-e59e-4f05-a6c7-9013abe5005c" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/34d0f660-f72b-4cbf-8987-7b1cb5156e01" />
@@ -96,26 +96,43 @@ place Det_four z=-240
 ### Gaussians 
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/1ebbc6c2-9fec-4451-9bfa-77ae18bd1337" />
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/40cc6a67-e585-4f4d-aafd-def77d4cbc52" />
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/05d31302-e3bc-4d85-9ed5-20a7d7e0b01e" />
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/26ab0b21-9b96-4a03-80b3-15ec44650360" />
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/c9073acd-2a6e-44bc-ab00-100ed53ad9b9" />
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/27316c8d-83f5-446c-97b7-065e817547ce" />
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/be99a89c-5184-4e50-968e-29d2e583490a" />
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/22b60f02-b2b8-4fe9-80fc-46a3a231f94b" />
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/43cf304d-ecd4-4504-9ec7-7b38dede7472" />
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/416c36d8-a42b-4ca0-b962-dc1b0424060a" />
-
-
-
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/27d24fa0-065c-49d5-9b8b-5a63b41ae32e" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/40cc6a67-e585-4f4d-aafd-def77d4cbc52" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/61e7b484-ce73-4109-88bb-4372a65c6a9b" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/05d31302-e3bc-4d85-9ed5-20a7d7e0b01e" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/df646b8a-fea3-45aa-8775-0c97f6dc3b3c" />
+
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/26ab0b21-9b96-4a03-80b3-15ec44650360" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/df646b8a-fea3-45aa-8775-0c97f6dc3b3c" />
+
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/c9073acd-2a6e-44bc-ab00-100ed53ad9b9" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/1f5bc366-aa94-41f6-b297-9e6e42ff78e8" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/27316c8d-83f5-446c-97b7-065e817547ce" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/8d2a2081-c7fa-4f7a-8f20-d88aa716f2f7" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/be99a89c-5184-4e50-968e-29d2e583490a" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/9e58c608-dcae-4332-8fc1-77391ba8353c" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/22b60f02-b2b8-4fe9-80fc-46a3a231f94b" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/c78a7a3b-3a19-479c-84dc-acf5e03c3f9b" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/43cf304d-ecd4-4504-9ec7-7b38dede7472" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/2e049a4b-5a2a-4cde-af03-c97734cd985b" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/416c36d8-a42b-4ca0-b962-dc1b0424060a" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/f0ffbb13-353c-427f-ad36-ab5577aa7880" />
+
+
+
+
+
+
+
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/f0ffbb13-353c-427f-ad36-ab5577aa7880" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/e9d665bb-399b-4971-ab94-e063103f8942" />
 
