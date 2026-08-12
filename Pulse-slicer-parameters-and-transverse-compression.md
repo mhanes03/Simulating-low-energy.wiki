@@ -1,6 +1,6 @@
 ## Pulse slicer and transverse compression 
 
-For the beam file added a realistic x and y sigma so that can see the compression of the beam spot, this was done by adding the distribution to the python script shown in the snippet below 
+For the beam file added a realistic x and y sigma so that can see the compression of the beam spot, this was done by adding the distribution to the python script shown in the snippet below.
 
 ```python
 mean_x = 0 
@@ -77,6 +77,8 @@ f.close()
 
 ## Beam file contour plots and surface plots 
 
+Below shows the 2D Gaussians for the beam files from the TRIM data, first shows the realistic beam spread for 5 mm sigma and then an even larger beam spot with 10 mm sigma. This was to check how effective the compression was. 
+
 ### $\sigma_{x,y} =$ 5 mm 
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/5e0b4f09-ff57-46f1-b4b4-5ed147aaafae" />
@@ -89,7 +91,7 @@ f.close()
 
 ### 2D Gaussians 
 
-The function below prepares the x and y arrays from the data file so that they can be used to plot the 2D Gaussian distributions in either a contour, surface plot. The functions written below were developed from the website [link](https://medium.com/data-science/simple-example-of-2d-density-plots-in-python-83b83b934f67)
+The function below prepares the x and y arrays from the data file so that they can be used to plot the 2D Gaussian distributions in either a contour, surface plot. The functions written below were developed from the website [link](https://medium.com/data-science/simple-example-of-2d-density-plots-in-python-83b83b934f67). 
 
 ```python 
 def prepare_for_2D_gaussian(x, y):
@@ -167,7 +169,10 @@ def wireframe(xx, yy, f, xlabel, ylabel, zlabel, title, colour):
 ```
 ## Er = -0.1 MV/m Ez = 0.04 MV/m (0.04 MV) $\sigma_{x,y} =$ 10 mm
 
+Below shows the result for the larger sigma value
+
 ### Efficiency
+
 
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/74c1f655-9068-447f-a7be-11fffe2f34cb" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/d0aa7a39-d328-416a-9567-e14318d7da8d" />
@@ -178,6 +183,8 @@ def wireframe(xx, yy, f, xlabel, ylabel, zlabel, title, colour):
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/5ccc541a-4184-4ef6-a8df-123847330371" />
 
 ## 2D Gaussians from tntuples
+
+Chose to look at the beam spots greater than 50 ns because after this time only the low energy muons were still in the cell, and so this will be the beam spot of the low energy muons. From these gaussians can see that the beam spot squishes to between -1 and 1 mm by 1500 ns.
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/13830729-7dcf-43b9-93a0-6043225ded2a" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/92462d51-be06-4ccb-81d3-599f7db3aae1" />
