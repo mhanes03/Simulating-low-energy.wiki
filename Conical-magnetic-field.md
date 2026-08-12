@@ -41,10 +41,14 @@ $\frac{1}{f} = \frac{B^{2} l_{coil}}{4\left( \frac{p}{q} \right)^{2}}$
 Where f is the focal length, B is the axial magnetic field, $l_{coil}$ is the total length of the coil, and p and q are the momentum and charge of the particle. 
 
 ## In FEMM 
+First tried to recreate the solenoid system from the paper, from the paper think the arrangement is as shown below, the length of the coils may be not be accurate to the system in the paper. 
+
+<img width="889" height="393" alt="image" src="https://github.com/user-attachments/assets/cd0e4cab-ec5f-4efe-9b6b-665809dd3f1c" />
 
 ### Recreating the scheme from the paper above 
 
-<img width="889" height="393" alt="image" src="https://github.com/user-attachments/assets/cd0e4cab-ec5f-4efe-9b6b-665809dd3f1c" />
+Below shows the results from implementing the solenoids shown in scheme above, and the second image shows them being implemented into G4Beamline. Not sure if the map is plotting itself more than once because one end looks like fringe fields interacting. 
+
 <img width="869" height="444" alt="image" src="https://github.com/user-attachments/assets/1da8b2fe-a04a-41e9-8848-c5dcebaca3f9" />
 <img width="594" height="459" alt="image" src="https://github.com/user-attachments/assets/be926e29-21a7-4ec3-bfbf-07317656d98a" />
 
