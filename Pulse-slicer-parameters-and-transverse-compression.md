@@ -525,7 +525,7 @@ done
 
 ### Er = -0.05 MV/m
 
-<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/50763bee-1022-4e0a-aacf-978653070527" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/8a0faead-7f55-4461-abb8-df2f23da5714" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/3265509a-695b-4b49-8457-4b32be211708" />
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/45e1e0e7-e335-40fc-99c5-a6fcf77fae0b" />
