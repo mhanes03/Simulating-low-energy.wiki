@@ -472,4 +472,60 @@ If the system had a cryogenic solid then would need to know the time distributio
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/9158a946-4695-4bce-801b-199123d9963a" />
 <img width="373" height="263" alt="image" src="https://github.com/user-attachments/assets/c44906b1-6102-4702-920b-94a13293d056" />
 
- 
+## Sampling transverse fields 
+
+Wanted to sample smaller transverse fields to see how much compression could be achieved from lower transverse fields. 
+
+<details>
+
+<summary>sample_transverse_fields.sh</summary>
+
+
+```bash
+variable="0.05 0.025 0.01"
+
+for var in $variable
+do 
+   # makes directory for pressure
+   mkdir $var
+
+   # copying the input file into the directory corresponds to thickness being run
+   cp -r ./input.g4bl ./beam.txt ./HIFI_2D_symm.BLFieldMap ./$var
+
+   # moves into the directory for thickness being sampled
+   cd $var
+
+   # prints the current working directory
+   pwd 
+
+   # prints which thickness the simulation is being run with 
+   echo "Running simulation for variable = "$var
+
+   # runs simulation in the correct thickness directory
+   apptainer run --app g4blmpi ~/g4blmpi_muoncooling_20250821.sif 16 input.g4bl E_field_magnitude=$var > g4_out
+
+   # puts zntuple data together
+   mkdir zntuples
+   mv Z* ./zntuples
+
+   bash ~/bash/sort_time.sh
+
+   # move to previous directory
+   cd ..
+
+done 
+
+
+
+```
+
+
+</details>
+
+
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/50763bee-1022-4e0a-aacf-978653070527" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/3265509a-695b-4b49-8457-4b32be211708" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/45e1e0e7-e335-40fc-99c5-a6fcf77fae0b" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/fbbb0db5-df17-4e1f-b8a5-e4c7c490004c" />
