@@ -523,9 +523,26 @@ done
 </details>
 
 
+### Er = -0.05 MV/m
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/50763bee-1022-4e0a-aacf-978653070527" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/3265509a-695b-4b49-8457-4b32be211708" />
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/45e1e0e7-e335-40fc-99c5-a6fcf77fae0b" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/fbbb0db5-df17-4e1f-b8a5-e4c7c490004c" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/e9cd8c92-f18b-4c4a-98eb-36b877128cd8" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/ec2c7592-39b7-4280-a5df-bffd1c625d6d" />
+
+
+### Er = -0.025 MV/m 
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/0b929587-1855-4f5d-b5e4-8767bbc5d818" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/c45d6161-f0b1-44de-9491-893afbf6b52b" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/51e1f6a9-eb7e-494a-9678-cceb872dfcec" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/51d96bda-e53e-481c-9544-7ec0a741d69b" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/b7e678c3-b7fa-4acf-9aea-a533c4c35a18" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/5ae3c74b-44b8-459f-b0dd-84cf2aa70e4e" />
+
