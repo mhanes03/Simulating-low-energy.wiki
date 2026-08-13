@@ -180,3 +180,16 @@ place Det_four z=-240
 * z1 = 10 mm  z2 = 1015 mm
 
 <img width="869" height="444" alt="image" src="https://github.com/user-attachments/assets/ea290f3f-9837-4cbf-b0ff-1864e27eed8a" />
+
+From the equation for the focal length think that the choice of length the solenoid may have made the focal point very small because they are inversely proportional
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/348b79ba-cfbf-40ab-a896-5815ee8e935f" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/6070939e-5510-4604-9eb8-dd9ca27ba94e" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/09c925fa-76f2-4ec1-914a-125b37528705" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/57b95925-6dc1-42b6-a0b1-1e8dd7d437e9" />
+
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/8001091e-3eb4-40c4-aa13-80b5e22ba59f" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/60ae457a-a70d-4ab3-a962-f03c224fab3f" />
+
+
