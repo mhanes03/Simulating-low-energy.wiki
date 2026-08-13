@@ -181,7 +181,7 @@ place Det_four z=-240
 
 <img width="869" height="444" alt="image" src="https://github.com/user-attachments/assets/ea290f3f-9837-4cbf-b0ff-1864e27eed8a" />
 
-From the equation for the focal length think that the choice of length the solenoid may have made the focal point very small because they are inversely proportional
+From the equation for the focal length think that the choice of length the solenoid may have made the focal point very small because they are inversely proportional. This is because from the plots below there is no focusing happening for the beam spot. 
 
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/fbee89ac-1666-4912-b8b8-71de1403e1a7" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/c29f8e86-ea10-426e-850d-cc4e35740ecc" />
@@ -195,4 +195,12 @@ From the equation for the focal length think that the choice of length the solen
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/8001091e-3eb4-40c4-aa13-80b5e22ba59f" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/60ae457a-a70d-4ab3-a962-f03c224fab3f" />
 
+Think the field map was not centred properly and so ran it again below but used a pencil beam first to test like the simulations done above for the solenoid system. 
+
+## Recentring the fieldmap
+
+Wanted to make sure that the field map was where thought it was, so have used virtual detectors to label where in z the field is. From the visualisations it looks like the map has been reflected on the left side, not clear why unsure if it is because of the flip command used. 
+
+<img width="585" height="456" alt="image" src="https://github.com/user-attachments/assets/52b5a80f-99e9-47a2-984f-b9c7bccf6eff" />
+<img width="427" height="161" alt="image" src="https://github.com/user-attachments/assets/356e23dd-f09e-4dff-901e-f78c50667029" />
 
