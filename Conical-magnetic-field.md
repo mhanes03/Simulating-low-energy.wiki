@@ -183,6 +183,9 @@ place Det_four z=-240
 
 From the equation for the focal length think that the choice of length the solenoid may have made the focal point very small because they are inversely proportional
 
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/fbee89ac-1666-4912-b8b8-71de1403e1a7" />
+<img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/c29f8e86-ea10-426e-850d-cc4e35740ecc" />
+
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/348b79ba-cfbf-40ab-a896-5815ee8e935f" />
 <img width="373" height="346" alt="image" src="https://github.com/user-attachments/assets/6070939e-5510-4604-9eb8-dd9ca27ba94e" />
 
